@@ -3166,3 +3166,14 @@ def _():
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('MEI', 'Teto', 'R$ 110 mil', '#7a5a2f')))
         + g(1300, 560, 0, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('dia-d-dengue-28-11', '#2f6f4f', (60, 100, 760))
+def _():
+    rows = label_rows([('Dia D', '28/11'), ('Estados', '10 e DF'), ('Mensagens', '30 mi'), ('Casos 2026', '489,1 mil')], 46, 170, 408, 64, 21, hl=(0, '#d6eadf'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DIA D CONTRA A DENGUE', '#1f5238', rows))
+        + g(690, 130, 4, 1, tag('Combate ao Aedes', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('NOV 2026', 0, 30, marks=(28,), accent='#1f5238', mark_color='#1f5238'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('SAÚDE', 'Dia D', '28 de novembro', '#2f6f4f')))
+    )

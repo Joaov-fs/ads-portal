@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'contas-do-governo-superavit-de-r-52-3-bi-em-outubro-acima-da-projecao-de-r-43-4-bi':
     'Contas do governo: superávit de R$ 52,3 bi',
+  'dia-d-contra-dengue-28-11-dez-estados-e-df-e-saude-envia-mensagens-a-30-milhoes':
+    'Dia D contra a dengue: 10 estados e DF em 28/11',
   'covid-19-saude-envia-mensagens-por-whatsapp-e-gov-br-e-soma-2-1-milhoes-de-doses-extras':
     'Covid-19: Saúde reforça vacina com 2,1 mi de doses',
   'governo-ve-tarifa-de-10-dos-eua-sobre-avioes-e-acucar-como-pressao-sobre-big-techs':
