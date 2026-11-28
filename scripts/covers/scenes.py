@@ -3142,3 +3142,27 @@ def _():
         + g(780, 470, -4, 0.9, banknote(330, 160, value='R$'))
         + g(1300, 560, 0, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('pnad-desemprego-outubro-2026', '#35577a', (60, 100, 760))
+def _():
+    rows = label_rows([('Desemprego', '5,1%'), ('Ocupados', '103,7 mi'), ('Renda média', 'R$ 3.812'), ('Massa', 'R$ 390,3 bi')], 46, 170, 408, 64, 21, hl=(0, '#dbe6f2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PNAD ATÉ OUTUBRO', '#274866', rows))
+        + g(690, 130, 4, 1, tag('Até outubro', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, booklet(260, 360))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('IBGE', '5,1%', 'desocupação', '#35577a')))
+        + g(1300, 560, 0, 1, coins_stack(3), 'sh')
+    )
+
+
+@scene('reforma-tributaria-2027-nanoempreendedor-mei', '#7a5a2f', (60, 100, 760))
+def _():
+    rows = label_rows([('MEI', 'R$ 110 mil'), ('Nano', 'R$ 55 mil'), ('Aplicativo', 'R$ 220 mil'), ('Início', '1º/1/2027')], 46, 170, 408, 64, 21, hl=(1, '#f1e6d2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'TETOS EM 2027', '#5c431f', rows))
+        + g(690, 130, 4, 1, tag('CBS e IBS', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(), accent='#5c431f', mark_color='#5c431f'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('MEI', 'Teto', 'R$ 110 mil', '#7a5a2f')))
+        + g(1300, 560, 0, 1, coins_stack(3), 'sh')
+    )

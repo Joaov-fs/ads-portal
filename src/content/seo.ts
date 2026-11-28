@@ -384,6 +384,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Fies: 50 mil vagas com inscrição até 3/11',
   'aneel-mantem-bandeira-verde-em-novembro-de-2026-conta-de-luz-sem-taxa-extra':
     'Bandeira verde em novembro: luz sem taxa extra',
+  'pnad-desemprego-5-1-ate-outubro-renda-de-r-3-812-e-103-7-milhoes-de-ocupados':
+    'Desemprego de 5,1% e renda de R$ 3.812',
+  'nanoempreendedor-ate-r-55-mil-e-app-ate-r-220-mil-reforma-tributaria-2027':
+    'Nano até R$ 55 mil e MEI de R$ 110 mil em 2027',
   'pnad-desemprego-3o-trimestre-5-2-menor-desde-2012-103-6-milhoes-ocupados':
     'Desemprego cai a 5,2%, o menor desde 2012',
   'gasolina-sem-tributos-vence-9-11-r-0-89-por-litro-prorrogacao-nao-confirmada':
