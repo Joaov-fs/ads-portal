@@ -3177,3 +3177,14 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('NOV 2026', 0, 30, marks=(28,), accent='#1f5238', mark_color='#1f5238'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('SAÚDE', 'Dia D', '28 de novembro', '#2f6f4f')))
     )
+
+
+@scene('pec-fundo-constitucional-df-plenario-1-12', '#4a5a7a', (60, 100, 760))
+def _():
+    rows = label_rows([('PEC', '1/2025'), ('Plenário', '1º/12'), ('Fundo', 'FCDF'), ('Tema', 'Segurança do DF')], 46, 170, 408, 64, 21, hl=(1, '#dde3f0'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PEC DO FUNDO DO DF', '#2f3d5c', rows))
+        + g(690, 130, 4, 1, tag('Pauta do Senado', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(1,), accent='#2f3d5c', mark_color='#2f3d5c'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('SENADO', 'PEC 1/2025', 'Plenário em 1º/12', '#4a5a7a')))
+    )

@@ -242,6 +242,7 @@ import { newsNfseAluguel1Dezembro } from './nfs-e-de-aluguel-vale-em-1-12-pessoa
 import { newsCamaraPl4675MercadosDigitais } from './camara-pode-votar-pl-4675-2025-mercados-digitais-regras-do-cade-para-big-techs';
 import { newsIbgeExpectativaDeVida2025 } from './ibge-expectativa-de-vida-2025-mulheres-80-1-anos-e-homens-73-5';
 import { newsDinoSuspendeEmendasFlavioBolsonaro } from './dino-suspende-14-emendas-de-flavio-bolsonaro-ao-orcamento-de-2027-r-79-3-milhoes';
+import { newsPecFundoConstitucionalDf } from './pec-1-2025-fundo-constitucional-do-df-vai-ao-plenario-em-1-12-sem-correcao-automatica';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -466,6 +467,7 @@ export const newsFiles = [
   newsIgpmNovembro2026,
   newsNfseAluguel1Dezembro,
   newsSenadoPl2896QuarentenaEstatais,
+  newsPecFundoConstitucionalDf,
   newsCmnAmplia1BilhaoCreditoEstadosMunicipios,
   newsDolarFecha27Novembro2026,
   newsSuperavitOutubro2026,

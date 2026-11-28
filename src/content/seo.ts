@@ -150,6 +150,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dino suspende 14 emendas de R$ 79,3 mi ao PLOA',
   'pl-2896-2022-senado-analisa-em-1-12-quarentena-de-estatais-de-3-anos-para-1-mes':
     'Senado analisa PL 2.896: quarentena de estatais',
+  'pec-1-2025-fundo-constitucional-do-df-vai-ao-plenario-em-1-12-sem-correcao-automatica':
+    'Senado vota PEC do Fundo Constitucional do DF',
   'cmn-amplia-em-r-1-bilhao-limite-de-credito-a-estados-e-municipios-para-r-31-6-bi':
     'CMN eleva limite de crédito a estados em R$ 1 bi',
   'nfs-e-de-aluguel-vale-em-1-12-pessoa-fisica-so-com-mais-de-3-imoveis-e-r-240-mil':
