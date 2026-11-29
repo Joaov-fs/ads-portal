@@ -590,6 +590,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Mpox: Rio suspende vacina por falta de doses',
   'open-finance-iniciador-actions-automatiza-transferencias-entre-contas-proprias-via-pix':
     'Open Finance: automação de transferências via Pix',
+  'endividamento-das-familias-50-em-setembro-renda-comprometida-29-e-inadimplencia-do-credito-livre-8-2':
+    'Endividamento das famílias chega a 50%, diz BC',
   'cmn-bc-cartao-reduz-limite-rotativo-3-faturas-em-6-meses-regras-valem-de-julho-de-2027':
     'Cartão: limite cai para quem usa o rotativo',
   'caged-de-outubro-marinho-apresenta-em-30-11-as-14h30':

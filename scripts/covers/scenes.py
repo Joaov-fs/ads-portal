@@ -3199,3 +3199,14 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('NOV 2026', 0, 30, marks=(29,), accent='#263b5e', mark_color='#263b5e'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('ENADE', 'Domingo', 'portões fecham às 13h', '#35507a')))
     )
+
+
+@scene('endividamento-familias-50-bc-setembro', '#5a4a7a', (60, 100, 760))
+def _():
+    rows = label_rows([('Endividamento', '50%'), ('Renda comprometida', '29%'), ('Inadimplência livre', '8,2%'), ('Juros do livre', '62,6% a.a.')], 46, 170, 408, 64, 21, hl=(0, '#e4def0'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DÍVIDAS DAS FAMÍLIAS', '#3d3057', rows))
+        + g(690, 130, 4, 1, tag('Dados do BC', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, card(340, 214, '#7c5cbf', '#4b3480', 'CARTÃO'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('CRÉDITO', 'R$ 4,7 tri', 'famílias em outubro', '#5a4a7a')))
+    )
