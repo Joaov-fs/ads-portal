@@ -3188,3 +3188,14 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(1,), accent='#2f3d5c', mark_color='#2f3d5c'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('SENADO', 'PEC 1/2025', 'Plenário em 1º/12', '#4a5a7a')))
     )
+
+
+@scene('enade-2026-prova-29-11', '#35507a', (60, 100, 760))
+def _():
+    rows = label_rows([('Prova', '29/11'), ('Portões', '12h às 13h'), ('Início', '13h30'), ('Término', '17h30')], 46, 170, 408, 64, 21, hl=(0, '#dce6f5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ENADE 2026', '#263b5e', rows))
+        + g(690, 130, 4, 1, tag('18 áreas avaliadas', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('NOV 2026', 0, 30, marks=(29,), accent='#263b5e', mark_color='#263b5e'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('ENADE', 'Domingo', 'portões fecham às 13h', '#35507a')))
+    )

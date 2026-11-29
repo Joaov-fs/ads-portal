@@ -596,6 +596,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Caged de outubro: coletiva em 30/11, às 14h30',
   'aneel-mantem-bandeira-verde-em-dezembro-de-2026-terceiro-mes-seguido-sem-taxa-extra':
     'Bandeira verde em dezembro: luz sem taxa extra',
+  'enade-2026-18-areas-prova-domingo-29-11-portoes-fecham-as-13h':
+    'Enade 2026: prova em 29/11, portões fecham às 13h',
   'tesouro-direto-outubro-2026-vendas-de-r-10-56-bilhoes-estoque-de-r-285-2-bilhoes-e-3-99-milhoes-de-investidores-ativos':
     'Tesouro Direto: R$ 10,56 bi vendidos em outubro',
 };
