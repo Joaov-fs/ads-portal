@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'distribuidoras-renegociam-dividas-de-luz-com-desconto-ate-31-12-13o-e-parcelamento':
     'Dívida de luz: desconto de até 98% até 31/12',
+  'inmet-alerta-chuva-29-e-30-de-novembro-11-estados-50-a-100-mm-mg-e-rj':
+    'Inmet alerta chuva em 11 estados em 29 e 30/11',
   'contas-do-governo-superavit-de-r-52-3-bi-em-outubro-acima-da-projecao-de-r-43-4-bi':
     'Contas do governo: superávit de R$ 52,3 bi',
   'dia-d-contra-dengue-28-11-dez-estados-e-df-e-saude-envia-mensagens-a-30-milhoes':

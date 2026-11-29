@@ -3221,3 +3221,14 @@ def _():
         + g(1130, 90, 5, 0.9, boleto(520, 230, 'CONTA DE LUZ', '#6b4713', 'EM ATRASO'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('ENERGIA', 'Negocie', 'pelo app ou site', '#8a5f1f')))
     )
+
+
+@scene('inmet-alerta-chuva-29-30-novembro-2026', '#2b4a66', (60, 100, 760))
+def _():
+    rows = label_rows([('Estados com alerta', '11'), ('Chuva em 24 h', '50 a 100 mm'), ('Vale até', 'manhã de 30/11'), ('Defesa Civil', '199')], 46, 170, 408, 64, 21, hl=(1, '#dbe9f5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ALERTA DO INMET', '#1d3347', rows))
+        + g(690, 130, 4, 1, calendar_month('NOVEMBRO', 0, 30, marks=(29, 30), w=520, h=520, accent='#2f6f9f', mark_color='#e8590c'))
+        + g(1290, 110, 6, 1, tag('29 e 30/11', 300, '#e8590c'))
+        + g(1010, 760, -4, 1, stamp('CHUVA FORTE', 440, '#dbe9f5', -4))
+    )
