@@ -3210,3 +3210,14 @@ def _():
         + g(1130, 90, 5, 0.9, card(340, 214, '#7c5cbf', '#4b3480', 'CARTÃO'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('CRÉDITO', 'R$ 4,7 tri', 'famílias em outubro', '#5a4a7a')))
     )
+
+
+@scene('distribuidoras-renegociacao-dividas-luz', '#8a5f1f', (60, 100, 760))
+def _():
+    rows = label_rows([('Campanhas', 'até 31/12'), ('Energisa', 'até 98%'), ('Parcelas', 'até 36x'), ('Enel', 'até 12x'), ], 46, 170, 408, 64, 21, hl=(0, '#f3e6cc'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DÍVIDA DE LUZ', '#6b4713', rows))
+        + g(690, 130, 4, 1, tag('Negocie a dívida', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, boleto(520, 230, 'CONTA DE LUZ', '#6b4713', 'EM ATRASO'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('ENERGIA', 'Negocie', 'pelo app ou site', '#8a5f1f')))
+    )

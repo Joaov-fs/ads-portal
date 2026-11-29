@@ -54,6 +54,7 @@ import { newsFiesRemanescentes2026 } from './fies-vagas-remanescentes-2026-inscr
 import { newsInssMutirao2829Novembro2026 } from './inss-mutirao-28-e-29-de-novembro-18-082-vagas-pericia-e-avaliacao-social';
 import { newsSalarioQuintoDiaUtilDezembro2026 } from './salario-de-novembro-quinto-dia-util-cai-em-sabado-5-12-prazo-e-pagamento';
 import { newsTesouroDiretoOutubro2026 } from './tesouro-direto-outubro-2026-vendas-de-r-10-56-bilhoes-estoque-de-r-285-2-bilhoes-e-3-99-milhoes-de-investidores-ativos';
+import { newsDistribuidorasRenegociamDividasLuz2026 } from './distribuidoras-renegociam-dividas-de-luz-com-desconto-ate-31-12-13o-e-parcelamento';
 import { newsEnade2026Prova29Novembro } from './enade-2026-18-areas-prova-domingo-29-11-portoes-fecham-as-13h';
 import { newsAneelBandeiraVerdeDezembro2026 } from './aneel-mantem-bandeira-verde-em-dezembro-de-2026-terceiro-mes-seguido-sem-taxa-extra';
 import { newsAneelBandeiraVerdeNovembro2026 } from './aneel-mantem-bandeira-verde-em-novembro-de-2026-conta-de-luz-sem-taxa-extra';
@@ -487,4 +488,5 @@ export const newsFiles = [
   newsNanoempreendedorReformaTributaria2027,
   newsDiaDDengue2026,
   newsEnade2026Prova29Novembro,
+  newsDistribuidorasRenegociamDividasLuz2026,
 ] as const;
