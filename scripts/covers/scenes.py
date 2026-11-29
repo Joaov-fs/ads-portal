@@ -3232,3 +3232,14 @@ def _():
         + g(1290, 110, 6, 1, tag('29 e 30/11', 300, '#e8590c'))
         + g(1010, 760, -4, 1, stamp('CHUVA FORTE', 440, '#dbe9f5', -4))
     )
+
+
+@scene('pib-3o-trimestre-2-12-agenda-semana', '#2f5d62', (60, 100, 760))
+def _():
+    rows = label_rows([('PIB do 3º tri', '2/12'), ('Horário', '9h'), ('Projeção Bradesco', '-0,2%'), ('Produção industrial', '3/12')], 46, 170, 408, 64, 21, hl=(0, '#d9ecee'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'AGENDA DA SEMANA', '#1f4448', rows))
+        + g(690, 130, 4, 1, tag('PIB sai em 2/12', 380, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(2,), accent='#1f4448', mark_color='#e8590c'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('PIB', '3º trimestre', 'IBGE divulga às 9h', '#2f5d62')))
+    )
