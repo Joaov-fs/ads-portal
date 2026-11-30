@@ -3243,3 +3243,15 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(2,), accent='#1f4448', mark_color='#e8590c'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('PIB', '3º trimestre', 'IBGE divulga às 9h', '#2f5d62')))
     )
+
+
+@scene('focus-30-novembro-2026', '#6a3d7c', (50, 100, 740))
+def _():
+    rows = label_rows([('IPCA 2026', '5,17%'), ('IPCA 2027', '5,19%'), ('PIB 2027', '0,90%'), ('Dólar fim de 2026', 'R$ 5,60')], 46, 170, 408, 64, 21, hl=(3, '#eadcf0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BOLETIM FOCUS 30/11', '#4d2a5c', rows))
+        + g(690, 120, 4, 1, calendar_month('NOVEMBRO 2026', 0, 30, marks=(30,), w=520, h=520, accent='#4d2a5c', mark_color='#e8590c'))
+        + g(1270, 110, 6, 1, tag('R$ 5,60', 260, '#e8590c'))
+        + g(1300, 480, 5, 1, coins_stack(5), 'sh')
+        + g(1180, 700, -4, 1, pen(300))
+    )
