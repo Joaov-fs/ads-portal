@@ -434,6 +434,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'PIB do 3º tri sai em 2/12; Bradesco vê queda de 0,2%',
   'stf-julgamento-4-12-pedido-do-psd-por-segundo-turno-no-rio-vai-a-plenario-virtual-ate-15-12':
     'STF julga em 4/12 pedido de 2º turno no Rio',
+  'camara-adia-votacao-da-pec-da-maioridade-penal-para-2-12-comissao-especial-reune-as-14h30':
+    'PEC da maioridade penal: comissão vota em 2/12',
   'focus-30-novembro-ipca-2027-sobe-a-5-19-pib-de-2027-cai-a-0-90-e-dolar-vai-a-r-5-60':
     'Focus: IPCA de 2027 a 5,19% e dólar a R$ 5,60',
   'focus-23-novembro-ipca-2027-sobe-a-5-12-selic-de-2027-vai-a-13-e-dolar-a-r-5-55':

@@ -250,6 +250,7 @@ import { newsIbgeExpectativaDeVida2025 } from './ibge-expectativa-de-vida-2025-m
 import { newsDinoSuspendeEmendasFlavioBolsonaro } from './dino-suspende-14-emendas-de-flavio-bolsonaro-ao-orcamento-de-2027-r-79-3-milhoes';
 import { newsPecFundoConstitucionalDf } from './pec-1-2025-fundo-constitucional-do-df-vai-ao-plenario-em-1-12-sem-correcao-automatica';
 import { newsStfEleicaoRioPlenarioVirtual2026 } from './stf-julgamento-4-12-pedido-do-psd-por-segundo-turno-no-rio-vai-a-plenario-virtual-ate-15-12';
+import { newsCamaraMaioridadePenalComissao2Dez2026 } from './camara-adia-votacao-da-pec-da-maioridade-penal-para-2-12-comissao-especial-reune-as-14h30';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -497,4 +498,5 @@ export const newsFiles = [
   newsInmetAlertaChuva29e30Novembro2026,
   newsPib3oTrimestreAgendaSemana2026,
   newsStfEleicaoRioPlenarioVirtual2026,
+  newsCamaraMaioridadePenalComissao2Dez2026,
 ] as const;
