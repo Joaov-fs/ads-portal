@@ -3300,3 +3300,26 @@ def _():
         + g(1230, 330, 6, 1, phone(250, 500, phone_screen('Salário médio', 'R$ 2.420,63', 'de admissão em out/2026', '#14463b')))
         + g(700, 640, -4, 1, banknote(330, 160, value='R$'))
     )
+
+
+@scene('fechamento-ibovespa-178-mil-30-novembro-2026', '#2c5a7a', (60, 100, 760))
+def _():
+    rows = label_rows([('Ibovespa (fechamento)', '178.348'), ('Alta no dia', '1,01%'), ('Alta em novembro', '6,21%'), ('Dólar', 'R$ 5,57')], 46, 170, 408, 64, 21, hl=(2, '#d6e6f1'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'FECHAMENTO 30/11', '#1d3f57', rows))
+        + g(690, 130, 4, 1, chart_paper(480, 360, pts=(0.1, 0.35, 0.3, 0.6, 0.75, 0.9), color='#2f9e44', title='IBOVESPA EM NOVEMBRO'))
+        + g(1290, 110, 6, 1, tag('+6,21% no mês', 330, '#2b8a3e'))
+        + g(1330, 500, -4, 1, coin(70))
+        + g(1010, 700, -5, 1, stamp('MELHOR MÊS DESDE JAN', 520, '#f4e3c3', -4))
+    )
+
+
+@scene('alckmin-ministerio-seguranca-publica-2026', '#3f4f6e', (50, 100, 740))
+def _():
+    rows = label_rows([('Convite de Lula', '30/11'), ('Cargo', 'Ministro'), ('Pasta', 'Segurança Pública'), ('Novo mandato', 'a partir de 5/1')], 46, 170, 408, 64, 21, hl=(2, '#dde3f0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MINISTÉRIO NOVO', '#26324a', rows))
+        + g(690, 130, 4, 1, tag('Alckmin convidado', 400, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(5,), accent='#26324a', mark_color='#e8590c'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Segurança', 'Pública', 'Pasta será criada', '#3f4f6e', check=False)))
+    )

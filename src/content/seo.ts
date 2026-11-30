@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibovespa-fecha-novembro-a-178-3-mil-pontos-com-alta-de-6-21-no-mes-e-dolar-sobe-1-a-r-5-57-em-30-11':
+    'Ibovespa sobe 6,21% em novembro; dólar a R$ 5,57',
+  'lula-convida-alckmin-para-comandar-o-ministerio-da-seguranca-publica-a-partir-de-5-de-janeiro':
+    'Alckmin será ministro da Segurança Pública em 2027',
   'caged-outubro-2026-saldo-de-3-271-vagas-acumulado-de-1-26-milhao-e-salario-de-admissao-de-r-2-420':
     'Caged de outubro: 3.271 vagas e 1,26 mi no ano',
   'distribuidoras-renegociam-dividas-de-luz-com-desconto-ate-31-12-13o-e-parcelamento':

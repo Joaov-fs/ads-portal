@@ -254,6 +254,8 @@ import { newsCamaraMaioridadePenalComissao2Dez2026 } from './camara-adia-votacao
 import { newsHpvResgateVacinal31Dez2026 } from './hpv-resgate-vacinal-vai-ate-31-12-jovens-de-15-a-19-anos-sem-registro-podem-se-vacinar-no-sus';
 
 import { newsCagedOutubro2026 } from './caged-outubro-2026-saldo-de-3-271-vagas-acumulado-de-1-26-milhao-e-salario-de-admissao-de-r-2-420';
+import { newsFechamento30Novembro2026 } from './ibovespa-fecha-novembro-a-178-3-mil-pontos-com-alta-de-6-21-no-mes-e-dolar-sobe-1-a-r-5-57-em-30-11';
+import { newsAlckminMinisterioSegurancaPublica } from './lula-convida-alckmin-para-comandar-o-ministerio-da-seguranca-publica-a-partir-de-5-de-janeiro';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -504,4 +506,6 @@ export const newsFiles = [
   newsCamaraMaioridadePenalComissao2Dez2026,
   newsHpvResgateVacinal31Dez2026,
   newsCagedOutubro2026,
+  newsFechamento30Novembro2026,
+  newsAlckminMinisterioSegurancaPublica,
 ] as const;
