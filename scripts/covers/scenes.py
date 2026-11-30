@@ -3255,3 +3255,14 @@ def _():
         + g(1300, 480, 5, 1, coins_stack(5), 'sh')
         + g(1180, 700, -4, 1, pen(300))
     )
+
+
+@scene('stf-eleicao-rio-plenario-virtual-4-12', '#4a4f7a', (50, 100, 740))
+def _():
+    rows = label_rows([('Ação', 'PSD'), ('Relator', 'Zanin'), ('Sessão virtual', 'a partir de 4/12'), ('Votação até', '15/12')], 46, 170, 408, 64, 21, hl=(2, '#dfe1f2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PLENÁRIO VIRTUAL', '#2f3359', rows))
+        + g(690, 130, 4, 1, tag('Julgamento em 4/12', 400, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(4, 15), accent='#2f3359', mark_color='#e8590c'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Rio', '2º turno?', 'STF analisa pedido', '#4a4f7a', check=False)))
+    )
