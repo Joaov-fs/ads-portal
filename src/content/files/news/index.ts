@@ -253,6 +253,8 @@ import { newsStfEleicaoRioPlenarioVirtual2026 } from './stf-julgamento-4-12-pedi
 import { newsCamaraMaioridadePenalComissao2Dez2026 } from './camara-adia-votacao-da-pec-da-maioridade-penal-para-2-12-comissao-especial-reune-as-14h30';
 import { newsHpvResgateVacinal31Dez2026 } from './hpv-resgate-vacinal-vai-ate-31-12-jovens-de-15-a-19-anos-sem-registro-podem-se-vacinar-no-sus';
 
+import { newsCagedOutubro2026 } from './caged-outubro-2026-saldo-de-3-271-vagas-acumulado-de-1-26-milhao-e-salario-de-admissao-de-r-2-420';
+
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
   newsFiesRemanescentes2026,
@@ -501,4 +503,5 @@ export const newsFiles = [
   newsStfEleicaoRioPlenarioVirtual2026,
   newsCamaraMaioridadePenalComissao2Dez2026,
   newsHpvResgateVacinal31Dez2026,
+  newsCagedOutubro2026,
 ] as const;

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'caged-outubro-2026-saldo-de-3-271-vagas-acumulado-de-1-26-milhao-e-salario-de-admissao-de-r-2-420':
+    'Caged de outubro: 3.271 vagas e 1,26 mi no ano',
   'distribuidoras-renegociam-dividas-de-luz-com-desconto-ate-31-12-13o-e-parcelamento':
     'Dívida de luz: desconto de até 98% até 31/12',
   'inmet-alerta-chuva-29-e-30-de-novembro-11-estados-50-a-100-mm-mg-e-rj':

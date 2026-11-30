@@ -3288,3 +3288,15 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(31,), accent='#1d4a44', mark_color='#e8590c'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('HPV', 'Vacina no SUS', 'Leve a carteira', '#2f6b63', check=True)))
     )
+
+
+@scene('caged-outubro-2026', '#1f6a5a', (50, 100, 740))
+def _():
+    rows = label_rows([('Saldo em outubro', '3.271'), ('Setembro de 2026', '121,3 mil'), ('Acumulado 2026', '1,26 mi'), ('Salário de admissão', 'R$ 2.420')], 46, 170, 408, 64, 21, hl=(0, '#d3ebe4'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'CAGED: OUTUBRO 2026', '#14463b', rows))
+        + g(660, 150, 5, 1, booklet(260, 360))
+        + g(1000, 120, 8, 1, tag('3.271 vagas', 290, '#e8590c'))
+        + g(1230, 330, 6, 1, phone(250, 500, phone_screen('Salário médio', 'R$ 2.420,63', 'de admissão em out/2026', '#14463b')))
+        + g(700, 640, -4, 1, banknote(330, 160, value='R$'))
+    )
