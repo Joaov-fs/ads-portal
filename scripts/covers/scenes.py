@@ -3277,3 +3277,14 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(2,), accent='#4a2623', mark_color='#e8590c'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('2/12', 'Comissão', 'Votação adiada', '#6b3f3a', check=False)))
     )
+
+
+@scene('hpv-resgate-vacinal-ate-31-12', '#2f6b63', (50, 100, 740))
+def _():
+    rows = label_rows([('Idade', '15 a 19 anos'), ('Prazo', 'até 31/12'), ('Onde', 'Unidade de saúde'), ('Doses aplicadas', '287 mil')], 46, 170, 408, 64, 21, hl=(1, '#d8efe9'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'RESGATE CONTRA HPV', '#1d4a44', rows))
+        + g(690, 130, 4, 1, tag('Prazo: 31/12', 340, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(31,), accent='#1d4a44', mark_color='#e8590c'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('HPV', 'Vacina no SUS', 'Leve a carteira', '#2f6b63', check=True)))
+    )

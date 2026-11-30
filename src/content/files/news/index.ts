@@ -251,6 +251,7 @@ import { newsDinoSuspendeEmendasFlavioBolsonaro } from './dino-suspende-14-emend
 import { newsPecFundoConstitucionalDf } from './pec-1-2025-fundo-constitucional-do-df-vai-ao-plenario-em-1-12-sem-correcao-automatica';
 import { newsStfEleicaoRioPlenarioVirtual2026 } from './stf-julgamento-4-12-pedido-do-psd-por-segundo-turno-no-rio-vai-a-plenario-virtual-ate-15-12';
 import { newsCamaraMaioridadePenalComissao2Dez2026 } from './camara-adia-votacao-da-pec-da-maioridade-penal-para-2-12-comissao-especial-reune-as-14h30';
+import { newsHpvResgateVacinal31Dez2026 } from './hpv-resgate-vacinal-vai-ate-31-12-jovens-de-15-a-19-anos-sem-registro-podem-se-vacinar-no-sus';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -499,4 +500,5 @@ export const newsFiles = [
   newsPib3oTrimestreAgendaSemana2026,
   newsStfEleicaoRioPlenarioVirtual2026,
   newsCamaraMaioridadePenalComissao2Dez2026,
+  newsHpvResgateVacinal31Dez2026,
 ] as const;
