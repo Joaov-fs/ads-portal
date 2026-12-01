@@ -632,6 +632,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'eSocial: prazo de 15/01 para atualizar jornadas',
   'ibge-muda-cesta-do-ipca-em-2027-plano-de-saude-pesa-5-95-e-cuiaba-entra-na-pesquisa':
     'IPCA 2027: nova cesta e plano de saúde com 5,95%',
+  'biometria-cin-prazo-31-12-beneficios-sociais-quem-precisa-e-como-agendar':
+    'Biometria para benefício social: prazo é 31/12',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

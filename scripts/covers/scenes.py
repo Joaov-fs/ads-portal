@@ -3381,3 +3381,25 @@ def _():
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('IPCA', '353', 'subitens pesquisados', '#7a4b2d', check=True)))
         + g(1280, 560, 6, 1, calculator())
     )
+
+
+def id_card(w=460, h=290, accent='#0b6e6e'):
+    b = f'<rect width="{w}" height="{h}" rx="20" fill="#f7fbfa"/><rect width="{w}" height="62" rx="20" fill="{accent}"/><rect y="40" width="{w}" height="22" fill="{accent}"/>'
+    b += '<text x="26" y="42" font-size="24" font-weight="800" letter-spacing="2" fill="#fff">IDENTIDADE</text>'
+    b += '<rect x="26" y="88" width="120" height="150" rx="10" fill="#cfe3df"/><circle cx="86" cy="140" r="26" fill="#9bbdb6"/><path d="M40 238 Q86 170 132 238 Z" fill="#9bbdb6"/>'
+    b += lines(170, 104, 250, 5, gap=30, h=11, color='#c3cfcb', seed=7)
+    for r in (12, 22, 32, 42):
+        b += f'<path d="M{w - 80 - r} 250 a{r} {r} 0 0 1 {r * 2} 0" fill="none" stroke="{accent}" stroke-width="4" opacity=".5"/>'
+    return b
+
+
+@scene('cin-biometria', '#2f5d62', (60, 100, 740))
+def _():
+    rows = label_rows([('Prazo', '31/12/2026'), ('Primeira via em papel', 'Grátis'), ('Só a CIN vale', 'desde 2028'), ('Coleta', 'Digitais e foto')], 46, 170, 408, 64, 21, hl=(0, '#d8f3dc'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BIOMETRIA', '#1f4e52', rows))
+        + g(690, 130, 4, 1, tag('Agende a coleta', 340, '#e8590c'))
+        + g(1060, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(31,), accent='#1f4e52', mark_color='#e8590c'))
+        + g(700, 470, -4, 0.95, id_card())
+        + g(1280, 560, 6, 0.9, phone(250, 500, phone_screen('Agendamento', '31/12', 'prazo da biometria', '#2f5d62', check=True)))
+    )

@@ -261,6 +261,7 @@ import { newsAlckminMinisterioSegurancaPublica } from './lula-convida-alckmin-pa
 import { newsIbgeNovaCestaIpca2027 } from './ibge-muda-cesta-do-ipca-em-2027-plano-de-saude-pesa-5-95-e-cuiaba-entra-na-pesquisa';
 import { newsConfazPmpfCombustiveis1Dezembro2026 } from './confaz-atualiza-precos-de-referencia-de-combustiveis-para-o-icms-a-partir-de-1-12';
 import { newsEsocialPrazoJornadas15Janeiro2026 } from './esocial-prazo-15-de-janeiro-atualizar-jornadas-regras-de-42-horas-valem-desde-16-12';
+import { newsBiometriaCinPrazo31Dez2026 } from './biometria-cin-prazo-31-12-beneficios-sociais-quem-precisa-e-como-agendar';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -518,4 +519,5 @@ export const newsFiles = [
   newsEsocialPrazoJornadas15Janeiro2026,
   newsDecreto13177Orcamento2026,
   newsIbgeNovaCestaIpca2027,
+  newsBiometriaCinPrazo31Dez2026,
 ] as const;
