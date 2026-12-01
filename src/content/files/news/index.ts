@@ -258,6 +258,7 @@ import { newsCagedOutubro2026 } from './caged-outubro-2026-saldo-de-3-271-vagas-
 import { newsFechamento30Novembro2026 } from './ibovespa-fecha-novembro-a-178-3-mil-pontos-com-alta-de-6-21-no-mes-e-dolar-sobe-1-a-r-5-57-em-30-11';
 import { newsAlckminMinisterioSegurancaPublica } from './lula-convida-alckmin-para-comandar-o-ministerio-da-seguranca-publica-a-partir-de-5-de-janeiro';
 import { newsConfazPmpfCombustiveis1Dezembro2026 } from './confaz-atualiza-precos-de-referencia-de-combustiveis-para-o-icms-a-partir-de-1-12';
+import { newsEsocialPrazoJornadas15Janeiro2026 } from './esocial-prazo-15-de-janeiro-atualizar-jornadas-regras-de-42-horas-valem-desde-16-12';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -512,4 +513,5 @@ export const newsFiles = [
   newsAlckminMinisterioSegurancaPublica,
   newsDecreto536Nomeacoes2026,
   newsConfazPmpfCombustiveis1Dezembro2026,
+  newsEsocialPrazoJornadas15Janeiro2026,
 ] as const;

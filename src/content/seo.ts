@@ -626,6 +626,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Enade 2026: prova em 29/11, portões fecham às 13h',
   'tesouro-direto-outubro-2026-vendas-de-r-10-56-bilhoes-estoque-de-r-285-2-bilhoes-e-3-99-milhoes-de-investidores-ativos':
     'Tesouro Direto: R$ 10,56 bi vendidos em outubro',
+  'esocial-prazo-15-de-janeiro-atualizar-jornadas-regras-de-42-horas-valem-desde-16-12':
+    'eSocial: prazo de 15/01 para atualizar jornadas',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

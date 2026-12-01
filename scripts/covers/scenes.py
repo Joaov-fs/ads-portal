@@ -3347,3 +3347,14 @@ def _():
         + g(1130, 640, -4, 1, tag('1º/12', 240, '#e8590c'))
         + g(1000, 690, 3, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('esocial-jornada-prazo-2026', '#2d5b7a', (50, 100, 740))
+def _():
+    rows = label_rows([('Novas regras', '16/12'), ('Jornada máxima', '42h'), ('Descanso', '2 dias'), ('Prazo eSocial', '15/01')], 46, 170, 408, 64, 21, hl=(3, '#d9e8f2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'JORNADA NO ESOCIAL', '#1f4560', rows))
+        + g(690, 130, 4, 1, tag('Prazo: 15/01', 330, '#e8590c'))
+        + g(1130, 90, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(15,), accent='#1f4560', mark_color='#e8590c'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('eSocial', '42h', 'dados contratuais', '#2d5b7a', check=True)))
+    )
