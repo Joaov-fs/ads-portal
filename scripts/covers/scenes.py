@@ -3414,3 +3414,15 @@ def _():
         + g(700, 470, -4, 0.95, id_card())
         + g(1280, 560, 6, 0.9, phone(250, 500, phone_screen('Agendamento', '31/12', 'prazo da biometria', '#2f5d62', check=True)))
     )
+
+
+@scene('ibovespa-queda-primeiro-pregao-dezembro-2026', '#4a3a6b', (80, 100, 860))
+def _():
+    rows = label_rows([('Ibovespa', '174.631 pts'), ('Queda no dia', '-2,08%'), ('Dólar', 'R$ 5,58'), ('Alta no dia', '+0,33%')], 46, 170, 408, 64, 21, hl=(1, '#e4dcf3'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'MERCADO 1/12/2026', '#3a2c5c', rows + '<g transform="translate(30 450)">' + chart_paper(440, 100, bars=((1.0, '#c9bde6'), (0.7, '#8d78c4'), (0.45, '#3a2c5c'))) + '</g>'))
+        + g(700, 110, 5, 1, banknote(380, 190, '#7f6bb8', '#5a4891', 'US$'))
+        + g(760, 380, -4, 1, calculator(260, 360) + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">5,58</text>')
+        + g(1250, 120, 7, 1, phone(250, 500, phone_screen('Ibovespa', '174.631', 'fechamento de 1/12', '#3a2c5c', check=False)))
+        + g(1060, 640, -4, 1, tag('Queda de 2,08%', 300, '#e03131'), 'shs')
+    )

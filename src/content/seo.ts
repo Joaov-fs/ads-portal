@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibovespa-fecha-1-12-com-queda-de-2-08-a-174-6-mil-pontos-e-dolar-sobe-a-r-5-58':
+    'Ibovespa cai 2,08% em 1/12; dólar fecha a R$ 5,58',
   'senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps':
     'Senado pode votar em 2/12 a quarentena de estatais',
   'ibovespa-fecha-novembro-a-178-3-mil-pontos-com-alta-de-6-21-no-mes-e-dolar-sobe-1-a-r-5-57-em-30-11':
