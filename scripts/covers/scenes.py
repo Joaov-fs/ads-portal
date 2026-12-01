@@ -3369,3 +3369,15 @@ def _():
         + g(980, 600, 0, 1, coins_stack(4), 'sh')
         + g(1250, 640, -6, 1, stamp('PUBLICADO', 240, '#2b8a3e'))
     )
+
+
+@scene('ipca-nova-cesta-2027', '#7a4b2d', (60, 100, 740))
+def _():
+    rows = label_rows([('Subitens IPCA', '377 → 353'), ('Plano de saúde', '5,95%'), ('Gasolina', '4,97%'), ('Cidades', '16 → 17')], 46, 170, 408, 64, 21, hl=(1, '#f3e1d3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'CESTA DO IPCA', '#5a3419', rows))
+        + g(690, 130, 4, 1, tag('A partir de 2027', 360, '#2b8a3e'))
+        + g(1130, 90, 5, 0.95, chart_paper(430, 330, bars=[(0.9, '#c9915f'), (0.7, '#c9915f'), (0.5, '#e9b949'), (0.35, '#e9b949'), (0.3, '#e9b949')], title='PESOS'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('IPCA', '353', 'subitens pesquisados', '#7a4b2d', check=True)))
+        + g(1280, 560, 6, 1, calculator())
+    )

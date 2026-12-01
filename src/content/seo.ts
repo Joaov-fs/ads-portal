@@ -630,6 +630,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Tesouro Direto: R$ 10,56 bi vendidos em outubro',
   'esocial-prazo-15-de-janeiro-atualizar-jornadas-regras-de-42-horas-valem-desde-16-12':
     'eSocial: prazo de 15/01 para atualizar jornadas',
+  'ibge-muda-cesta-do-ipca-em-2027-plano-de-saude-pesa-5-95-e-cuiaba-entra-na-pesquisa':
+    'IPCA 2027: nova cesta e plano de saúde com 5,95%',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */
