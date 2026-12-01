@@ -147,6 +147,7 @@ import { newsCongressoCreditos1524Bi2026 } from './congresso-aprova-r-152-4-bi-e
 import { newsGasolinaAte9Dezembro2026 } from './gasolina-sem-tributos-ate-9-12-decreto-13-159-corte-de-r-0-89-por-litro';
 import { newsAvisoTempestades1314Novembro2026 } from './chuva-forte-aviso-amarelo-inmet-centro-oeste-sudeste-13-e-14-de-novembro';
 import { newsCnu3Modelo2027 } from './cnu-3-2027-governo-estuda-prova-como-o-enem-e-1-3-mil-vagas-remanescentes';
+import { newsDecreto536Nomeacoes2026 } from './decreto-536-nomeacoes-sete-orgaos-federais-ibama-icmbio-fiocruz';
 import { newsCnu2Edital300Lista2026 } from './cnu-2-novo-edital-300-2026-refaz-lista-de-espera-de-544-vagas-confira-no-diario-oficial';
 import { newsCbsTransicaoOpcional2027 } from './cbs-regra-de-transicao-opcional-primeira-apuracao-em-fevereiro-de-2027';
 import { newsMp1376SenadoSancao2026 } from './mp-1376-senado-aprova-plv-16-2026-dividas-rurais-vai-a-sancao';
@@ -508,4 +509,5 @@ export const newsFiles = [
   newsCagedOutubro2026,
   newsFechamento30Novembro2026,
   newsAlckminMinisterioSegurancaPublica,
+  newsDecreto536Nomeacoes2026,
 ] as const;

@@ -3323,3 +3323,15 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(5,), accent='#26324a', mark_color='#e8590c'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Segurança', 'Pública', 'Pasta será criada', '#3f4f6e', check=False)))
     )
+
+
+@scene('decreto-536-nomeacoes-2026', '#5a4a6e', (50, 100, 740))
+def _():
+    rows = label_rows([('Total autorizado', '536'), ('Ibama', '150'), ('Fiocruz', '137'), ('ICMBio', '110')], 46, 170, 408, 64, 21, hl=(0, '#e4dcef'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'DECRETO 13.176/2026', '#3a2d4d', rows))
+        + g(690, 130, 4, 1, tag('536 nomeações', 360, '#e8590c'))
+        + g(1130, 100, 5, 1, envelope(430, 270))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Nomeações', '536', 'sete órgãos federais', '#4b3b63', check=True)))
+        + g(1260, 560, 6, 1, pen(360))
+    )
