@@ -210,6 +210,7 @@ import { newsFechamento24Novembro2026 } from './dolar-fecha-a-r-5-91-ibovespa-ca
 import { newsFechamento25Novembro2026 } from './dolar-cai-a-r-5-82-ibovespa-sobe-1-58-a-166-7-mil-pontos-e-embraer-perde-4-em-25-11';
 import { newsFechamento23Novembro2026 } from './dolar-fecha-a-r-5-92-apos-tocar-r-6-ibovespa-cai-0-95-e-petrobras-recua-mais-de-3';
 import { newsPlanoNacionalCulturaSenado } from './plano-nacional-de-cultura-senado-aprova-pl-5894-2025-e-texto-vai-a-sancao';
+import { newsDecreto13177Orcamento2026 } from './decreto-13177-orcamento-2026-limites-por-ministerio-contencao-r-12-5-bi';
 import { newsOrcamento2026LiberaR343Bi } from './orcamento-2026-governo-libera-r-3-43-bi-contencao-cai-para-r-12-63-bi';
 import { newsLeiBenicioCasPl21072026 } from './lei-benicio-cas-aprova-pl-2107-2026-seguranca-no-atendimento-pediatrico';
 import { newsLc239AjusteFiscalSancionado } from './lc-239-ajuste-fiscal-sancionado-sem-vetos-meta-2027-r-18-7-bi';
@@ -514,4 +515,5 @@ export const newsFiles = [
   newsDecreto536Nomeacoes2026,
   newsConfazPmpfCombustiveis1Dezembro2026,
   newsEsocialPrazoJornadas15Janeiro2026,
+  newsDecreto13177Orcamento2026,
 ] as const;

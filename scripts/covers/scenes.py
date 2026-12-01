@@ -3358,3 +3358,14 @@ def _():
         + g(1130, 90, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(15,), accent='#1f4560', mark_color='#e8590c'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('eSocial', '42h', 'dados contratuais', '#2d5b7a', check=True)))
     )
+
+
+@scene('decreto-orcamento', '#3d5a80', (140, 120, 800))
+def _():
+    return (
+        g(150, 130, -5, 1, doc(500, 600, 'DECRETO', '#3d5a80', label_rows([('Contenção', 'R$ 12,6 bi'), ('Liberado', 'R$ 3,43 bi'), ('Prazo', '2 dias úteis')], 46, 150, 408, 56, 20, hl=(0, '#fff3bf')) + lines(46, 360, 408, 8, seed=52)))
+        + g(760, 200, 6, 1, chart_paper(460, 330, bars=[(0.9, '#e07a5f'), (0.7, '#e07a5f'), (0.5, '#81b29a'), (0.35, '#81b29a'), (0.3, '#81b29a')], title='LIMITES'))
+        + g(1290, 150, -8, 1, calculator())
+        + g(980, 600, 0, 1, coins_stack(4), 'sh')
+        + g(1250, 640, -6, 1, stamp('PUBLICADO', 240, '#2b8a3e'))
+    )
