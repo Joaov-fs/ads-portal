@@ -263,6 +263,8 @@ import { newsConfazPmpfCombustiveis1Dezembro2026 } from './confaz-atualiza-preco
 import { newsEsocialPrazoJornadas15Janeiro2026 } from './esocial-prazo-15-de-janeiro-atualizar-jornadas-regras-de-42-horas-valem-desde-16-12';
 import { newsBiometriaCinPrazo31Dez2026 } from './biometria-cin-prazo-31-12-beneficios-sociais-quem-precisa-e-como-agendar';
 
+import { newsSenadoPauta2Dez } from './senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps';
+
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
   newsFiesRemanescentes2026,
@@ -520,4 +522,5 @@ export const newsFiles = [
   newsDecreto13177Orcamento2026,
   newsIbgeNovaCestaIpca2027,
   newsBiometriaCinPrazo31Dez2026,
+  newsSenadoPauta2Dez,
 ] as const;

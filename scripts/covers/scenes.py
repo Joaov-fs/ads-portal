@@ -3004,6 +3004,17 @@ def _():
     )
 
 
+@scene('senado-pauta-2-12-estatais-aprendiz', '#5b3f7a', (80, 100, 860))
+def _():
+    rows = label_rows([('Sessão', 'quarta, 2/12'), ('Quarentena', '36 meses a 30 dias'), ('MPs somadas', 'R$ 7,785 bi'), ('Itens citados', '7')], 46, 170, 408, 64, 21, hl=(1, '#ebe2f5'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'PAUTA DO PLENÁRIO', '#5b3f7a', rows))
+        + g(700, 90, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(2,), w=460, h=500, accent='#5b3f7a', mark_color='#e8590c'))
+        + g(1320, 210, 6, 1, clock(110, 10, 0))
+        + g(1160, 560, -4, 1, tag('MPs E ESTATUTO', 330, '#e8590c'))
+    )
+
+
 @scene('cmn-limite-credito-estados-2026', '#2f6b5f', (80, 100, 860))
 def _():
     rows = label_rows([('Limite antes', 'R$ 30,625 bi'), ('Limite agora', 'R$ 31,625 bi'), ('Com garantia da União', 'R$ 11 bi'), ('Reunião do CMN', '26/11')], 46, 170, 408, 64, 20, hl=(1, '#d5efe8'))
