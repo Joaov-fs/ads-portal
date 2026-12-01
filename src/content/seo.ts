@@ -352,6 +352,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Senado aprova acesso da ANP a notas fiscais',
   'pe-de-meia-universitario-r-700-por-mes-e-r-10-mil-ao-formar-previsto-para-2027':
     'Pé-de-Meia Universitário: R$ 700 por mês em 2027',
+  'confaz-atualiza-precos-de-referencia-de-combustiveis-para-o-icms-a-partir-de-1-12':
+    'ICMS dos combustíveis: novos preços desde 1º/12',
   'decreto-536-nomeacoes-sete-orgaos-federais-ibama-icmbio-fiocruz':
     'Decreto autoriza 536 nomeações em 7 órgãos federais',
   'cnu-2-novo-edital-300-2026-refaz-lista-de-espera-de-544-vagas-confira-no-diario-oficial':

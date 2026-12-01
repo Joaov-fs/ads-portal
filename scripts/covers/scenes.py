@@ -3335,3 +3335,15 @@ def _():
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Nomeações', '536', 'sete órgãos federais', '#4b3b63', check=True)))
         + g(1260, 560, 6, 1, pen(360))
     )
+
+
+@scene('confaz-icms-combustiveis', '#2f5d62', (80, 100, 860))
+def _():
+    rows = label_rows([('Vigência', '1º/12/2026'), ('Etanol no DF', 'R$ 4,58/L'), ('GNV no DF', 'R$ 6,78/m³'), ('QAV em TO', 'R$ 11,52/L')], 46, 170, 408, 64, 21, hl=(0, '#d6ebec'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'PREÇOS PARA O ICMS', '#2f5d62', rows + '<g transform="translate(30 450)">' + chart_paper(440, 100, bars=((0.6, '#9cc7ca'), (0.8, '#5f9ca1'), (1.0, '#2f5d62'))) + '</g>'))
+        + g(700, 90, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(1,), w=460, h=500, accent='#2f5d62', mark_color='#e8590c'))
+        + g(1290, 150, 7, 1, fuel_pump())
+        + g(1130, 640, -4, 1, tag('1º/12', 240, '#e8590c'))
+        + g(1000, 690, 3, 1, coins_stack(3), 'sh')
+    )
