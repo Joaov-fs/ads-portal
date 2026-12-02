@@ -148,6 +148,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dívida de luz: desconto de até 98% até 31/12',
   'inmet-aviso-vermelho-tempestade-sul-rs-sc-pr-1-12-como-receber-alerta-da-defesa-civil':
     'Aviso vermelho de tempestade no Sul: o que fazer',
+  'firjan-el-nino-pode-reduzir-pib-em-1-1-r-143-bi-e-694-mil-empregos-com-carteira-em-risco':
+    'El Niño pode cortar até 1,1% do PIB, diz Firjan',
   'inmet-alerta-chuva-29-e-30-de-novembro-11-estados-50-a-100-mm-mg-e-rj':
     'Inmet alerta chuva em 11 estados em 29 e 30/11',
   'contas-do-governo-superavit-de-r-52-3-bi-em-outubro-acima-da-projecao-de-r-43-4-bi':
