@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'pib-cai-0-4-no-3o-trimestre-de-2026-primeira-queda-desde-2021':
     'PIB cai 0,4% no 3º tri, 1ª queda desde 2021',
+  'meu-sus-digital-qr-code-ips-brasil-historico-de-saude-em-ate-15-dias':
+    'Meu SUS Digital terá QR Code de histórico',
   'ibovespa-fecha-1-12-com-queda-de-2-08-a-174-6-mil-pontos-e-dolar-sobe-a-r-5-58':
     'Ibovespa cai 2,08% em 1/12; dólar fecha a R$ 5,58',
   'senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps':
