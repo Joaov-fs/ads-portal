@@ -3484,3 +3484,14 @@ def _():
         + g(1100, 90, 5, 0.95, '<rect width="250" height="250" rx="16" fill="#fff"/>' + qr)
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Meu SUS Digital', '72 h', 'validade do QR Code', '#1f5f7a', check=True)))
     )
+
+
+@scene('pec-seguranca-promulgacao-3-12', '#3b4a6b', (60, 100, 620))
+def _():
+    rows = label_rows([('Proposta', 'PEC 18/2025'), ('Sessão', '3/12, 10h'), ('Local', 'Plenário do Senado'), ('Votação no Senado', 'Unânime'), ('Cria na Constituição', 'Susp')], 46, 170, 408, 64, 21, hl=(1, '#dde3f0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PROMULGAÇÃO DA PEC', '#2b3752', rows))
+        + g(690, 130, 4, 1, tag('Congresso', 280, '#e8590c'))
+        + g(1130, 110, 5, 0.9, stamp('SESSÃO 3/12', 300, '#c0392b', -8))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Congresso', '3/12', 'sessão às 10h', '#3b4a6b', check=False)))
+    )

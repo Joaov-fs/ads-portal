@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pec-da-seguranca-sera-promulgada-em-3-12-as-10h-o-que-entra-na-constituicao':
+    'PEC da Segurança será promulgada em 3/12, às 10h',
   'pib-cai-0-4-no-3o-trimestre-de-2026-primeira-queda-desde-2021':
     'PIB cai 0,4% no 3º tri, 1ª queda desde 2021',
   'meu-sus-digital-qr-code-ips-brasil-historico-de-saude-em-ate-15-dias':
