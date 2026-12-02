@@ -270,6 +270,7 @@ import { newsInmetAvisoVermelhoSul1Dezembro2026 } from './inmet-aviso-vermelho-t
 import { newsFirjanElNinoPib2026 } from './firjan-el-nino-pode-reduzir-pib-em-1-1-r-143-bi-e-694-mil-empregos-com-carteira-em-risco';
 import { newsPibCai3oTrimestre2026 } from './pib-cai-0-4-no-3o-trimestre-de-2026-primeira-queda-desde-2021';
 import { newsPecSegurancaPromulgacao3Dez2026 } from './pec-da-seguranca-sera-promulgada-em-3-12-as-10h-o-que-entra-na-constituicao';
+import { newsComefRendaComprometidaRecorde2026 } from './comef-ata-renda-comprometida-com-dividas-recorde-21-anos-bc-pede-cautela-no-credito';
 import { newsMeuSusDigitalQrCode2026 } from './meu-sus-digital-qr-code-ips-brasil-historico-de-saude-em-ate-15-dias';
 
 export const newsFiles = [
@@ -537,4 +538,5 @@ export const newsFiles = [
   newsPibCai3oTrimestre2026,
   newsMeuSusDigitalQrCode2026,
   newsPecSegurancaPromulgacao3Dez2026,
+  newsComefRendaComprometidaRecorde2026,
 ] as const;

@@ -3495,3 +3495,14 @@ def _():
         + g(1130, 110, 5, 0.9, stamp('SESSÃO 3/12', 300, '#c0392b', -8))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Congresso', '3/12', 'sessão às 10h', '#3b4a6b', check=False)))
     )
+
+
+@scene('comef-renda-comprometida-recorde', '#37594f', (60, 100, 620))
+def _():
+    rows = label_rows([('Documento', 'Ata do Comef'), ('Divulgação', '2/12'), ('Renda com dívidas', 'Máxima em 21 anos'), ('Pesa mais', 'Cartão de crédito'), ('Concessão', 'Mais cautela')], 46, 170, 408, 64, 21, hl=(2, '#d9ebe5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PRESSÃO SOBRE AS FAMÍLIAS', '#264238', rows))
+        + g(690, 130, 4, 1, tag('Banco Central', 290, '#e8a317'))
+        + g(1110, 90, 5, 0.95, chart_paper(430, 330, bars=[(0.45, '#8fb8aa'), (0.55, '#8fb8aa'), (0.7, '#8fb8aa'), (0.95, '#e03131')], title='Renda comprometida'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Comef', '21 anos', 'máxima da série', '#37594f', check=False)))
+    )

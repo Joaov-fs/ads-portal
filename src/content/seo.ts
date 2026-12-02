@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'pec-da-seguranca-sera-promulgada-em-3-12-as-10h-o-que-entra-na-constituicao':
     'PEC da Segurança será promulgada em 3/12, às 10h',
+  'comef-ata-renda-comprometida-com-dividas-recorde-21-anos-bc-pede-cautela-no-credito':
+    'Renda comprometida com dívidas bate recorde, diz BC',
   'pib-cai-0-4-no-3o-trimestre-de-2026-primeira-queda-desde-2021':
     'PIB cai 0,4% no 3º tri, 1ª queda desde 2021',
   'meu-sus-digital-qr-code-ips-brasil-historico-de-saude-em-ate-15-dias':
