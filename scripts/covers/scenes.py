@@ -3426,3 +3426,26 @@ def _():
         + g(1250, 120, 7, 1, phone(250, 500, phone_screen('Ibovespa', '174.631', 'fechamento de 1/12', '#3a2c5c', check=False)))
         + g(1060, 640, -4, 1, tag('Queda de 2,08%', 300, '#e03131'), 'shs')
     )
+
+
+@scene('aviso-vermelho-sul-1-dezembro-2026', '#3a4f6b', (60, 100, 760))
+def _():
+    rows = label_rows([('Aviso', 'Vermelho'), ('Estados', 'RS, SC e PR'), ('Risco', 'Granizo e vento'), ('Defesa Civil', '199')], 46, 170, 408, 64, 21, hl=(0, '#f6dcdc'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'AVISO DO INMET', '#7a1f1f', rows))
+        + g(690, 130, 4, 1, tag('Tempestade no Sul', 380, '#e03131'))
+        + g(1130, 90, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(1,), accent='#7a1f1f', mark_color='#e03131'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('ALERTA', 'CEP 40199', 'Defesa Civil por SMS', '#a52a2a', check=False)))
+        + g(1160, 600, 4, 1, stamp('GRANDE PERIGO', 360, '#e03131', 4))
+    )
+
+
+@scene('firjan-el-nino-pib-2026', '#7a4b2d', (60, 100, 760))
+def _():
+    rows = label_rows([('Perda do PIB', 'até 1,1%'), ('Em reais', 'R$ 143 bi'), ('Empregos em risco', '694 mil'), ('Mato Grosso', '-6,4%')], 46, 170, 408, 64, 21, hl=(0, '#f3e1cf'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'EL NIÑO E O PIB', '#5a3319', rows))
+        + g(690, 130, 4, 1, tag('Estudo da Firjan', 340, '#e8590c'))
+        + g(1130, 110, 5, 0.9, banknote(380, 190, '#b88a5e', '#7a4b2d', 'R$'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('El Niño', '-1,1%', 'do PIB, segundo a Firjan', '#7a4b2d', check=False)))
+    )

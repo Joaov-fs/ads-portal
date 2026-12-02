@@ -265,6 +265,7 @@ import { newsBiometriaCinPrazo31Dez2026 } from './biometria-cin-prazo-31-12-bene
 
 import { newsFechamento1Dezembro2026 } from './ibovespa-fecha-1-12-com-queda-de-2-08-a-174-6-mil-pontos-e-dolar-sobe-a-r-5-58';
 import { newsSenadoPauta2Dez } from './senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps';
+import { newsInmetAvisoVermelhoSul1Dezembro2026 } from './inmet-aviso-vermelho-tempestade-sul-rs-sc-pr-1-12-como-receber-alerta-da-defesa-civil';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -525,4 +526,5 @@ export const newsFiles = [
   newsBiometriaCinPrazo31Dez2026,
   newsSenadoPauta2Dez,
   newsFechamento1Dezembro2026,
+  newsInmetAvisoVermelhoSul1Dezembro2026,
 ] as const;
