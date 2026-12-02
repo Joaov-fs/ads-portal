@@ -138,6 +138,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'PEC da Segurança será promulgada em 3/12, às 10h',
   'comef-ata-renda-comprometida-com-dividas-recorde-21-anos-bc-pede-cautela-no-credito':
     'Renda comprometida com dívidas bate recorde, diz BC',
+  'inss-afastamento-protetivo-5-mil-pedidos-2-12-quem-tem-direito-e-como-pedir':
+    'Afastamento protetivo: 5 mil pedidos ao INSS',
   'pib-cai-0-4-no-3o-trimestre-de-2026-primeira-queda-desde-2021':
     'PIB cai 0,4% no 3º tri, 1ª queda desde 2021',
   'meu-sus-digital-qr-code-ips-brasil-historico-de-saude-em-ate-15-dias':

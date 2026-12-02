@@ -3506,3 +3506,14 @@ def _():
         + g(1110, 90, 5, 0.95, chart_paper(430, 330, bars=[(0.45, '#8fb8aa'), (0.55, '#8fb8aa'), (0.7, '#8fb8aa'), (0.95, '#e03131')], title='Renda comprometida'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Comef', '21 anos', 'máxima da série', '#37594f', check=False)))
     )
+
+
+@scene('inss-afastamento-protetivo-5-mil', '#6b3b5e', (60, 100, 620))
+def _():
+    rows = label_rows([('Benefício', 'Afastamento protetivo'), ('Pedidos até 2/12', '5 mil'), ('Duração', 'Até 6 meses'), ('Carência', 'Nenhuma'), ('Perícia', 'Dispensada')], 46, 170, 408, 64, 21, hl=(1, '#f3e1ee'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PEDIDOS AO INSS', '#4b2742', rows))
+        + g(690, 130, 4, 1, tag('Meu INSS', 280, '#e8590c'))
+        + g(1130, 110, 5, 0.9, stamp('SEM PERÍCIA', 300, '#c0392b', -8))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Meu INSS', '5 mil', 'pedidos feitos', '#6b3b5e', check=True)))
+    )
