@@ -237,6 +237,7 @@ import { newsBbGoogleBloqueiamFalsaCentral4004 } from './bb-e-google-bloqueiam-7
 import { newsFechamento26Novembro2026 } from './dolar-fecha-a-r-5-74-ibovespa-dispara-6-07-a-176-8-mil-pontos-em-26-11';
 import { newsAnvisaTirzepatidaRetatrutidaSemRegistro } from './anvisa-tirzepatida-retatrutida-sem-registro-4-produtos-apreendidos';
 import { newsPix2027AgendaFraudeMensagens } from './pix-2027-indicador-de-fraude-mensagens-ofensivas-e-devolucao-simples-anunciados-pelo-bc';
+import { newsTrabucoFebrabanPrimeiraFala } from './trabuco-febraban-primeira-fala-metas-fiscais-conter-gastos-e-estabilizar-a-divida';
 import { newsTrabucoMinistroFazenda2027 } from './trabuco-aceita-convite-de-lula-e-sera-ministro-da-fazenda-a-partir-de-2027';
 import { newsIgpmNovembro2026 } from './igp-m-novembro-1-24-acumulado-6-26-aluguel-de-r-2-000-vai-a-r-2-125-20';
 import { newsSenadoPl2896QuarentenaEstatais } from './pl-2896-2022-senado-analisa-em-1-12-quarentena-de-estatais-de-3-anos-para-1-mes';
@@ -490,6 +491,7 @@ export const newsFiles = [
   newsAposentadoria2027IdadePontos,
   newsReceitaBagagemCotaLimites,
   newsTrabucoMinistroFazenda2027,
+  newsTrabucoFebrabanPrimeiraFala,
   newsIgpmNovembro2026,
   newsNfseAluguel1Dezembro,
   newsSenadoPl2896QuarentenaEstatais,

@@ -178,6 +178,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'IGP-M de novembro: 1,24% e 6,26% em 12 meses',
   'trabuco-aceita-convite-de-lula-e-sera-ministro-da-fazenda-a-partir-de-2027':
     'Trabuco aceita comandar a Fazenda no governo Lula',
+  'trabuco-febraban-primeira-fala-metas-fiscais-conter-gastos-e-estabilizar-a-divida':
+    'Trabuco na Febraban: metas fiscais e dívida',
   'aposentadoria-2027-mulheres-60-anos-ou-94-pontos-e-homens-65-ou-104-pontos':
     'Aposentadoria 2027: 60/65 anos ou 94/104 pontos',
   'receita-bagagem-cota-de-us-1-000-no-aviao-e-us-500-por-terra-limites-de-20-unidades':

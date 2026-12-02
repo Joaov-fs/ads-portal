@@ -3449,3 +3449,14 @@ def _():
         + g(1130, 110, 5, 0.9, banknote(380, 190, '#b88a5e', '#7a4b2d', 'R$'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('El Niño', '-1,1%', 'do PIB, segundo a Firjan', '#7a4b2d', check=False)))
     )
+
+
+@scene('trabuco-febraban-fala-fiscal-2026', '#2f4858', (80, 100, 860))
+def _():
+    rows = label_rows([('Evento', 'Almoço da Febraban'), ('Data', '01/12'), ('Compromisso', 'Metas fiscais'), ('Gasto', 'Conter alta'), ('Dívida', 'Estabilizar')], 46, 170, 408, 64, 21, hl=(2, '#d8e6ee'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'FALA FISCAL', '#1f3340', rows))
+        + g(690, 130, 4, 1, tag('Fazenda 2027', 300, '#e8a317'))
+        + g(1180, 110, 5, 0.9, coin(70, '#e9b949', '#b8862b', 'R$'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Meta fiscal', '01/12', 'primeira fala pública', '#2f4858', check=False)))
+    )
