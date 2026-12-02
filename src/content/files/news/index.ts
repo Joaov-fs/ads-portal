@@ -268,6 +268,7 @@ import { newsFechamento1Dezembro2026 } from './ibovespa-fecha-1-12-com-queda-de-
 import { newsSenadoPauta2Dez } from './senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps';
 import { newsInmetAvisoVermelhoSul1Dezembro2026 } from './inmet-aviso-vermelho-tempestade-sul-rs-sc-pr-1-12-como-receber-alerta-da-defesa-civil';
 import { newsFirjanElNinoPib2026 } from './firjan-el-nino-pode-reduzir-pib-em-1-1-r-143-bi-e-694-mil-empregos-com-carteira-em-risco';
+import { newsPibCai3oTrimestre2026 } from './pib-cai-0-4-no-3o-trimestre-de-2026-primeira-queda-desde-2021';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -531,4 +532,5 @@ export const newsFiles = [
   newsFechamento1Dezembro2026,
   newsInmetAvisoVermelhoSul1Dezembro2026,
   newsFirjanElNinoPib2026,
+  newsPibCai3oTrimestre2026,
 ] as const;

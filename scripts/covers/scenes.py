@@ -3460,3 +3460,27 @@ def _():
         + g(1180, 110, 5, 0.9, coin(70, '#e9b949', '#b8862b', 'R$'))
         + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Meta fiscal', '01/12', 'primeira fala pública', '#2f4858', check=False)))
     )
+
+
+@scene('pib-3t-2026-queda', '#5b3a46', (60, 100, 620))
+def _():
+    rows = label_rows([('PIB no trimestre', '-0,4%'), ('Contra 3T de 2025', '+1,1%'), ('Em 4 trimestres', '+2,0%'), ('Serviços', '-0,4%'), ('Comércio', '-1,3%')], 46, 170, 408, 64, 21, hl=(0, '#f1dde3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PIB DO 3º TRIMESTRE', '#4a2a37', rows))
+        + g(690, 130, 4, 1, tag('Dado do IBGE', 320, '#e8590c'))
+        + g(1110, 90, 5, 0.95, chart_paper(430, 330, bars=[(0.9, '#c98a9d'), (0.8, '#c98a9d'), (0.85, '#c98a9d'), (0.6, '#e03131')], title='PIB'))
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('PIB 3T', '-0,4%', 'primeira queda desde 2021', '#5b3a46', check=False)))
+        + g(1280, 560, 6, 1, calculator())
+    )
+
+
+@scene('meu-sus-digital-qr-code', '#1f5f7a', (60, 100, 620))
+def _():
+    rows = label_rows([('Documento', 'IPS Brasil'), ('Validade do QR', '72 horas'), ('Tentativas de senha', '4'), ('Acesso', 'CPF e gov.br'), ('Previsão', 'até 15 dias')], 46, 170, 408, 64, 21, hl=(1, '#d3ebf5'))
+    qr = ''.join(f'<rect x="{20 + (i % 7) * 30}" y="{20 + (i // 7) * 30}" width="26" height="26" fill="#102a36"/>' for i in range(49) if (i * 7 + i // 3) % 3 != 0)
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'HISTÓRICO DE SAÚDE', '#144659', rows))
+        + g(690, 130, 4, 1, tag('QR Code', 230, '#2b8a3e'))
+        + g(1100, 90, 5, 0.95, '<rect width="250" height="250" rx="16" fill="#fff"/>' + qr)
+        + g(780, 470, -4, 0.9, phone(250, 500, phone_screen('Meu SUS Digital', '72 h', 'validade do QR Code', '#1f5f7a', check=True)))
+    )
