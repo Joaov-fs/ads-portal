@@ -3724,3 +3724,15 @@ def _():
         + g(720, 600, -6, 1, banknote(value='US$'))
         + g(1110, 760, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('reforma-tributaria-decreto-13194', '#3c3f7a', (20, 205, 650))
+def _():
+    rows = label_rows([('CBS', 'Decreto 13.194'), ('IBS', 'Resolução 23'), ('Notas fiscais', 'correção'), ('Imóveis', 'permuta'), ('Cooperativas', 'até 15/12')], 46, 170, 408, 64, 21, hl=(4, '#e0e3ff'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'REGULAMENTO AJUSTADO', '#25275a', rows))
+        + g(670, 130, 4, 1, sheet(420, 560, 'NOTA FISCAL', '#3c3f7a', seed=5))
+        + g(1160, 130, 5, 0.7, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#25275a', mark_color='#e8590c'))
+        + g(1210, 540, 7, 0.72, booklet(280, 390, '#25275a', 'REFORMA', 'TRIBUTÁRIA'))
+        + g(780, 770, -5, 1, pen(340))
+    )
