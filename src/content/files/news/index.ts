@@ -285,6 +285,7 @@ import { newsNovoAppCaixaSaldos } from './novo-app-caixa-saldos-esquecidos-fgts-
 import { newsProducaoIndustrialOutubro2026 } from './producao-industrial-outubro-2026-cai-0-2-e-perde-4-5-desde-maio';
 import { newsAmazoniaQueimadasNovembro2026 } from './amazonia-pior-novembro-queimadas-em-22-anos-areas-embargadas';
 import { newsEmenda142SegurancaPublica } from './pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao';
+import { newsInssIdadeMinimaPrazos23Dias } from './inss-ministro-descarta-subir-idade-minima-analise-leva-23-dias-regras-2027';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -565,4 +566,5 @@ export const newsFiles = [
   newsProducaoIndustrialOutubro2026,
   newsAmazoniaQueimadasNovembro2026,
   newsEmenda142SegurancaPublica,
+  newsInssIdadeMinimaPrazos23Dias,
 ] as const;

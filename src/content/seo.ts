@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'inss-ministro-descarta-subir-idade-minima-analise-leva-23-dias-regras-2027':
+    'INSS: sem nova idade mínima e análise em 23 dias',
   'pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao':
     'PEC da Segurança vira Emenda 142: o que muda',
   'amazonia-pior-novembro-queimadas-em-22-anos-areas-embargadas':
