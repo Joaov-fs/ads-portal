@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai':
+    'Saque-aniversário FGTS 2027: calendário e valores',
   'maioridade-penal-relator-propoe-16-anos-para-qualquer-crime-e-votacao-e-adiada':
     'Maioridade penal: parecer propõe 16 anos',
   'estatuto-do-aprendiz-senado-aprova-pl-6461-com-mudanca-e-texto-volta-a-camara':

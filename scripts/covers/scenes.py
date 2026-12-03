@@ -3575,3 +3575,38 @@ def _():
         + g(1280, 200, 6, 0.9, phone(250, 500, phone_screen('Comissão', 'Vista', 'votação adiada', '#4a4458', check=False)))
         + g(800, 720, -4, 1, pen(360))
     )
+
+
+@scene('fgts-saque-aniversario-calendario-2027', '#1d5c8a', (30, 130, 840))
+def _():
+    rows = label_rows([('Saldo', 'Saque'), ('R$ 400', 'R$ 200'), ('R$ 2.000', 'R$ 750'), ('R$ 8.000', 'R$ 2.250'), ('R$ 25.000', 'R$ 4.150')], 46, 170, 408, 64, 21, hl=(2, '#d8e9f6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SAQUE-ANIVERSÁRIO', '#15446a', rows))
+        + g(690, 140, 4, 0.95, calendar_month('JANEIRO 2027', 5, 31, marks=(4,), accent='#15446a', mark_color='#e8590c'))
+        + g(1250, 170, 6, 0.95, cake(120, 1) if False else booklet(260, 360, '#15446a'))
+        + g(820, 700, -4, 1, banknote(330, 160, '#5fb37a', '#3c8f5a', 'R$'))
+        + g(1310, 700, 0, 1, coin(60))
+    )
+
+
+@scene('pec-fundo-df-senado-aprova', '#5c3d6e', (30, 130, 840))
+def _():
+    rows = label_rows([('Proposta', 'PEC 1/2025'), ('1º turno', '59 a 1'), ('2º turno', '63 a 0'), ('Fundo', 'FCDF'), ('Próximo passo', 'Câmara')], 46, 170, 408, 64, 21, hl=(2, '#ebdff2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'APROVADA NO SENADO', '#432b52', rows))
+        + g(700, 140, 4, 0.95, calendar_month('DEZEMBRO 2026', 2, 31, marks=(2,), accent='#432b52', mark_color='#e8590c'))
+        + g(1280, 190, 6, 0.9, phone(250, 500, phone_screen('Senado', '63 a 0', '2º turno', '#5c3d6e', check=True)))
+        + g(800, 720, -4, 1, pen(360))
+    )
+
+
+@scene('bc-leilao-de-linha-2-bilhoes', '#17514a', (30, 130, 840))
+def _():
+    rows = label_rows([('Data', '2/12/2026'), ('Total vendido', 'US$ 2 bi'), ('Leilão A', 'US$ 1,25 bi'), ('Leilão B', 'US$ 750 mi'), ('Entrega', '4/1/2027')], 46, 170, 408, 64, 21, hl=(1, '#d5ece7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'LEILÕES DE LINHA', '#103a35', rows))
+        + g(720, 130, 6, 1, banknote(400, 200, '#5fa8a1', '#2f7d76', 'US$'))
+        + g(750, 400, -5, 1, banknote(400, 200, '#6fbf8c', '#3c8f5a', 'US$'))
+        + g(1230, 150, 5, 0.95, phone(250, 500, phone_screen('Banco Central', 'US$ 2 bi', 'com recompra', '#17514a', check=False)))
+        + g(1130, 690, -4, 1, tag('Com recompra', 380, '#e8a317'))
+    )

@@ -1,3 +1,4 @@
+import { newsSaqueAniversarioFgtsCalendario2027 } from './saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai';
 import { newsAposentadoria2027IdadePontos } from './aposentadoria-2027-mulheres-60-anos-ou-94-pontos-e-homens-65-ou-104-pontos';
 import { newsReceitaBagagemCotaLimites } from './receita-bagagem-cota-de-us-1-000-no-aviao-e-us-500-por-terra-limites-de-20-unidades';
 import { newsStfPisoProfessoresEstadosMunicipios26Novembro2026 } from './stf-piso-professores-estados-e-municipios-ate-fim-do-ano';
@@ -551,4 +552,5 @@ export const newsFiles = [
   newsUltraprocessadosEscolasCas,
   newsEstatutoAprendizSenadoAprova,
   newsMaioridadePenalParecerVista,
+  newsSaqueAniversarioFgtsCalendario2027,
 ] as const;
