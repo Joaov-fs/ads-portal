@@ -276,6 +276,7 @@ import { newsFechamento2Dezembro2026 } from './ibovespa-fecha-2-12-com-queda-de-
 import { newsMeuSusDigitalQrCode2026 } from './meu-sus-digital-qr-code-ips-brasil-historico-de-saude-em-ate-15-dias';
 import { newsIpcFipeNovembro2026 } from './ipc-fipe-novembro-2026-sobe-0-50-em-sao-paulo-e-12-meses-vao-a-3-90';
 import { newsUltraprocessadosEscolasCas } from './ultraprocessados-nas-escolas-comissao-do-senado-aprova-proibicao-em-1o-turno';
+import { newsEstatutoAprendizSenadoAprova } from './estatuto-do-aprendiz-senado-aprova-pl-6461-com-mudanca-e-texto-volta-a-camara';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -547,4 +548,5 @@ export const newsFiles = [
   newsFechamento2Dezembro2026,
   newsIpcFipeNovembro2026,
   newsUltraprocessadosEscolasCas,
+  newsEstatutoAprendizSenadoAprova,
 ] as const;
