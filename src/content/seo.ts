@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'compras-internacionais-natal-2026-imposto-ate-us-50-icms-ia-da-receita':
+    'Compra do exterior no Natal: quanto de imposto',
   'mutirao-cancer-de-pele-5-de-dezembro-atendimento-gratuito-9h-as-15h':
     'Mutirão do câncer de pele grátis em 5/12',
   'bolsa-familia-dezembro-2026-todos-recebem-em-10-de-dezembro':

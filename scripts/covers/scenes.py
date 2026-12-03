@@ -3711,3 +3711,16 @@ def _():
         + g(930, 620, -6, 1, magnifier(110))
         + g(1300, 690, -5, 0.8, glasses())
     )
+
+
+@scene('compras-internacionais-imposto-natal-2026', '#1f5c4a', (20, 205, 650))
+def _():
+    rows = label_rows([('Compra (US$ 40)', 'R$ 224,00'), ('Importação', 'R$ 0,00'), ('ICMS 17%', 'R$ 45,88'), ('Total', 'R$ 269,88'), ('Dólar usado', 'R$ 5,60')], 46, 170, 408, 64, 21, hl=(3, '#d3f9d8'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SITE CERTIFICADO', '#123b2f', rows))
+        + g(670, 150, 5, 1, box(420, 320))
+        + g(1200, 120, 8, 1, gift())
+        + g(1220, 450, -5, 0.8, phone(250, 500, phone_screen('Receita', 'IA', 'tira dúvidas', '#1f5c4a', check=True)))
+        + g(720, 600, -6, 1, banknote(value='US$'))
+        + g(1110, 760, 0, 1, coins_stack(4, 48))
+    )

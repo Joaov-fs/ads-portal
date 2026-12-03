@@ -289,6 +289,7 @@ import { newsAmazoniaQueimadasNovembro2026 } from './amazonia-pior-novembro-quei
 import { newsEmenda142SegurancaPublica } from './pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao';
 import { newsInssIdadeMinimaPrazos23Dias } from './inss-ministro-descarta-subir-idade-minima-analise-leva-23-dias-regras-2027';
 import { newsMutiraoCancerDePele5Dezembro } from './mutirao-cancer-de-pele-5-de-dezembro-atendimento-gratuito-9h-as-15h';
+import { newsComprasInternacionaisNatal2026Ia } from './compras-internacionais-natal-2026-imposto-ate-us-50-icms-ia-da-receita';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -573,4 +574,5 @@ export const newsFiles = [
   newsBolsaFamiliaDezembroPagamentoUnico,
   newsAbandonoAfetivoPl4909,
   newsMutiraoCancerDePele5Dezembro,
+  newsComprasInternacionaisNatal2026Ia,
 ] as const;
