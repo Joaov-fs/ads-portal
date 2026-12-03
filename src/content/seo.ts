@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'adicional-de-fronteira-lei-15563-sancionada-com-veto-ao-reajuste-de-r-191':
+    'Adicional de fronteira: reajuste a R$ 191 é vetado',
   'big-techs-camara-aprova-pl-4675-cade-placar-311-a-160':
     'Câmara aprova projeto das big techs por 311 a 160',
   'dolar-fecha-a-r-5-68-em-3-12-quarta-alta-seguida-e-ibovespa-recua':

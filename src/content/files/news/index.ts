@@ -296,6 +296,7 @@ import { newsMutiraoCancerDePele5Dezembro } from './mutirao-cancer-de-pele-5-de-
 import { newsComprasInternacionaisNatal2026Ia } from './compras-internacionais-natal-2026-imposto-ate-us-50-icms-ia-da-receita';
 import { newsReformaTributariaDecreto13194 } from './reforma-tributaria-decreto-13194-ajustes-cbs-ibs-cooperativas-ate-15-12';
 import { newsBigTechsCamaraAprovaPl4675 } from './big-techs-camara-aprova-pl-4675-cade-placar-311-a-160';
+import { newsAdicionalDeFronteiraLei15563 } from './adicional-de-fronteira-lei-15563-sancionada-com-veto-ao-reajuste-de-r-191';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -587,4 +588,5 @@ export const newsFiles = [
   newsComprasInternacionaisNatal2026Ia,
   newsReformaTributariaDecreto13194,
   newsBigTechsCamaraAprovaPl4675,
+  newsAdicionalDeFronteiraLei15563,
 ] as const;

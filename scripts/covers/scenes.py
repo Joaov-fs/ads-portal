@@ -3799,3 +3799,16 @@ def _():
         + g(990, 750, -5, 1, pen(340))
         + g(1400, 700, 0, 0.9, magnifier(105))
     )
+
+
+@scene('adicional-de-fronteira-veto', '#4d5a2a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Lei', '15.563'), ('Valor por dia', 'R$ 91'), ('Reajuste R$ 191', 'vetado'), ('Origem', 'MP 1.375'), ('Vetos', 'ao Congresso')], 46, 170, 408, 64, 21, hl=(2, '#f6dede'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ADICIONAL DE FRONTEIRA', '#323b1a', rows))
+        + g(670, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(3,), accent='#323b1a', mark_color='#e8590c'))
+        + g(1400, 230, 8, 1, stamp('VETO PARCIAL', 340, '#c0392b', -6))
+        + g(1240, 400, 5, 1, banknote())
+        + g(790, 750, -4, 1, pen(340))
+        + g(1370, 700, 0, 1, coins_stack(4, 48))
+    )
