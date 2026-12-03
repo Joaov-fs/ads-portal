@@ -3786,3 +3786,16 @@ def _():
         + g(880, 690, -5, 1, pen(340))
         + g(1360, 690, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('big-techs-pl-4675-aprovado', '#243b6b', (30, 80, 1180))
+def _():
+    rows = label_rows([('A favor', '311'), ('Contra', '160'), ('Mundo', 'R$ 50 bi'), ('Brasil', 'R$ 5 bi'), ('Próxima etapa', 'Senado')], 46, 170, 408, 64, 21, hl=(0, '#dbe4fa'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 4675/2025', '#152444', rows))
+        + g(690, 130, 4, 1.1, phone(250, 500, phone_screen('Apps', '6', 'requisitos', '#243b6b', check=True)))
+        + g(1070, 150, -4, 1.05, booklet(280, 390, '#152444', 'LEI DA', 'CONCORRÊNCIA'))
+        + g(1420, 200, 6, 0.9, sheet(320, 480, 'CADE', '#243b6b', seed=4))
+        + g(990, 750, -5, 1, pen(340))
+        + g(1400, 700, 0, 0.9, magnifier(105))
+    )
