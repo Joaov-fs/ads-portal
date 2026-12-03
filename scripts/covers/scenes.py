@@ -3773,3 +3773,16 @@ def _():
         + g(1040, 640, -6, 1, pen(340))
         + g(1360, 720, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('dolar-3-12-quarta-alta', '#12324a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Dólar em 3/12', '≈ R$ 5,68'), ('Dólar em 2/12', 'R$ 5,5873'), ('Altas seguidas', '4'), ('Ibovespa à tarde', '≈ -1,1%'), ('Pontos', '≈ 170,7 mil')], 46, 170, 408, 64, 21, hl=(0, '#d8e9f6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MERCADO EM 3/12', '#0c2234', rows))
+        + g(660, 140, 4, 1.05, chart_paper(500, 360, pts=(0.2, 0.3, 0.42, 0.55, 0.9)))
+        + g(1230, 180, 6, 1, banknote(value='US$'))
+        + g(1260, 420, -5, 1, banknote(value="R$"))
+        + g(880, 690, -5, 1, pen(340))
+        + g(1360, 690, 0, 1, coins_stack(4, 48))
+    )

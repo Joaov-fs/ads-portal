@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'dolar-fecha-a-r-5-68-em-3-12-quarta-alta-seguida-e-ibovespa-recua':
+    'Dólar fecha perto de R$ 5,68 em 3/12; Bolsa cai',
   'contrata-brasil-supera-r-100-milhoes-mei-ate-r-13-098-por-contrato':
     'Contrata+Brasil: MEI vende até R$ 13 mil ao governo',
   'indicacao-ao-stf-fica-para-2027-vaga-de-barroso-segue-aberta':

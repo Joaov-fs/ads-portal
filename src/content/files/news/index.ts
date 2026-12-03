@@ -1,3 +1,4 @@
+import { newsDolarFecha3Dezembro2026 } from './dolar-fecha-a-r-5-68-em-3-12-quarta-alta-seguida-e-ibovespa-recua';
 import { newsContrataBrasil100Milhoes } from './contrata-brasil-supera-r-100-milhoes-mei-ate-r-13-098-por-contrato';
 import { newsIndicacaoStf2027 } from './indicacao-ao-stf-fica-para-2027-vaga-de-barroso-segue-aberta';
 import { newsCpnu1SextaConvocacao1388 } from './cpnu-1-sexta-convocacao-lista-de-espera-1388-vagas-18-orgaos';
@@ -296,6 +297,7 @@ import { newsComprasInternacionaisNatal2026Ia } from './compras-internacionais-n
 import { newsReformaTributariaDecreto13194 } from './reforma-tributaria-decreto-13194-ajustes-cbs-ibs-cooperativas-ate-15-12';
 
 export const newsFiles = [
+  newsDolarFecha3Dezembro2026,
   newsContrataBrasil100Milhoes,
   newsIndicacaoStf2027,
   newsCpnu1SextaConvocacao1388,
