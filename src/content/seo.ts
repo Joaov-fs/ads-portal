@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'maioridade-penal-relator-propoe-16-anos-para-qualquer-crime-e-votacao-e-adiada':
+    'Maioridade penal: parecer propõe 16 anos',
   'estatuto-do-aprendiz-senado-aprova-pl-6461-com-mudanca-e-texto-volta-a-camara':
     'Estatuto do Aprendiz: Senado aprova e texto volta',
   'ultraprocessados-nas-escolas-comissao-do-senado-aprova-proibicao-em-1o-turno':

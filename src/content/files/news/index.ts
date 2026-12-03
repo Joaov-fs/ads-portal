@@ -277,6 +277,7 @@ import { newsMeuSusDigitalQrCode2026 } from './meu-sus-digital-qr-code-ips-brasi
 import { newsIpcFipeNovembro2026 } from './ipc-fipe-novembro-2026-sobe-0-50-em-sao-paulo-e-12-meses-vao-a-3-90';
 import { newsUltraprocessadosEscolasCas } from './ultraprocessados-nas-escolas-comissao-do-senado-aprova-proibicao-em-1o-turno';
 import { newsEstatutoAprendizSenadoAprova } from './estatuto-do-aprendiz-senado-aprova-pl-6461-com-mudanca-e-texto-volta-a-camara';
+import { newsMaioridadePenalParecerVista } from './maioridade-penal-relator-propoe-16-anos-para-qualquer-crime-e-votacao-e-adiada';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -549,4 +550,5 @@ export const newsFiles = [
   newsIpcFipeNovembro2026,
   newsUltraprocessadosEscolasCas,
   newsEstatutoAprendizSenadoAprova,
+  newsMaioridadePenalParecerVista,
 ] as const;
