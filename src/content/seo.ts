@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ultraprocessados-nas-escolas-comissao-do-senado-aprova-proibicao-em-1o-turno':
+    'Ultraprocessados nas escolas: o que pode mudar',
   'ipc-fipe-novembro-2026-sobe-0-50-em-sao-paulo-e-12-meses-vao-a-3-90':
     'IPC-Fipe de novembro: 0,50% e 3,90% em 12 meses',
   'pec-da-seguranca-sera-promulgada-em-3-12-as-10h-o-que-entra-na-constituicao':
