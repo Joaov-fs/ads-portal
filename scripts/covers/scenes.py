@@ -3695,3 +3695,19 @@ def _():
         + g(1180, 370, 6, 0.9, booklet(280, 390, '#1c2f3b', 'CÓDIGO', 'CIVIL'))
         + g(760, 760, -4, 1, pen(340))
     )
+
+
+@scene('mutirao-cancer-de-pele-5-12', '#c9661a', (20, 205, 650))
+def _():
+    rows = label_rows([('Data', '5/12'), ('Horário', '9h às 15h'), ('Postos', 'mais de 100'), ('Custo', 'gratuito'), ('Levar', 'identidade')], 46, 170, 408, 64, 21, hl=(0, '#fde3cc'))
+    bottle = ('<rect x="40" y="0" width="90" height="60" rx="10" fill="#e8590c"/><rect y="50" width="170" height="300" rx="42" fill="#fff"/>'
+              '<rect x="20" y="140" width="130" height="120" rx="14" fill="#ffd8a8"/>'
+              '<text x="85" y="195" font-size="26" font-weight="900" text-anchor="middle" fill="#7a3a0a">PROTETOR</text>'
+              '<text x="85" y="232" font-size="26" font-weight="900" text-anchor="middle" fill="#7a3a0a">SOLAR</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MUTIRÃO DA PELE', '#8a3f0b', rows))
+        + g(660, 120, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(5,), accent='#8a3f0b', mark_color='#1864ab'))
+        + g(1290, 150, 8, 1.1, bottle)
+        + g(930, 620, -6, 1, magnifier(110))
+        + g(1300, 690, -5, 0.8, glasses())
+    )
