@@ -1,3 +1,4 @@
+import { newsIndicacaoStf2027 } from './indicacao-ao-stf-fica-para-2027-vaga-de-barroso-segue-aberta';
 import { newsCpnu1SextaConvocacao1388 } from './cpnu-1-sexta-convocacao-lista-de-espera-1388-vagas-18-orgaos';
 import { newsBolsaFamiliaDezembroPagamentoUnico } from './bolsa-familia-dezembro-2026-todos-recebem-em-10-de-dezembro';
 import { newsAbandonoAfetivoPl4909 } from './abandono-afetivo-camara-aprova-pl-4909-fim-do-vinculo-de-filiacao';
@@ -294,6 +295,7 @@ import { newsComprasInternacionaisNatal2026Ia } from './compras-internacionais-n
 import { newsReformaTributariaDecreto13194 } from './reforma-tributaria-decreto-13194-ajustes-cbs-ibs-cooperativas-ate-15-12';
 
 export const newsFiles = [
+  newsIndicacaoStf2027,
   newsCpnu1SextaConvocacao1388,
   newsPetrobrasPlano2027a2031,
   newsFiesRemanescentes2026,

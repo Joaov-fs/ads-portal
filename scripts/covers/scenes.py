@@ -3748,3 +3748,15 @@ def _():
         + g(930, 700, -4, 1, pen(340))
         + g(1380, 650, 0, 0.9, magnifier(105))
     )
+
+
+@scene('stf-indicacao-fica-para-2027', '#3a3047', (30, 80, 1180))
+def _():
+    rows = label_rows([('Indicação', '2027'), ('Vaga desde', 'out/2025'), ('Etapa 1', 'CCJ'), ('Etapa 2', 'Plenário'), ('Mínimo', '41 de 81')], 46, 170, 408, 64, 21, hl=(0, '#e9e0f5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'VAGA NO SUPREMO', '#251d30', rows))
+        + g(670, 130, 4, 1, calendar_month('JANEIRO 2027', 5, 31, accent='#251d30', mark_color='#e8590c'))
+        + g(1230, 150, 6, 1.1, booklet(280, 390, '#251d30', 'CONSTITUIÇÃO', 'FEDERAL'))
+        + g(790, 750, -4, 1, pen(340))
+        + g(1400, 660, 0, 0.9, glasses())
+    )
