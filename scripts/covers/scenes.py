@@ -3683,3 +3683,15 @@ def _():
         + g(700, 690, -5, 1, banknote())
         + g(1130, 720, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('filiacao-abandono-afetivo-pl-4909', '#2f4858', (60, 100, 620))
+def _():
+    rows = label_rows([('Decisão', 'só judicial'), ('Pensão entre ambos', 'acaba'), ('Herança do filho', 'mantida'), ('Sobrenome', 'pode sair'), ('Próxima etapa', 'Senado')], 46, 170, 408, 64, 21, hl=(0, '#dbe9f1'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 4909/2026', '#1c2f3b', rows))
+        + g(670, 130, 4, 1, sheet(430, 560, 'CERTIDÃO DE NASCIMENTO', '#3d6478', seed=7))
+        + g(1130, 160, 5, 0.95, stamp('AVERBAÇÃO', 330, '#c0392b', -8))
+        + g(1180, 370, 6, 0.9, booklet(280, 390, '#1c2f3b', 'CÓDIGO', 'CIVIL'))
+        + g(760, 760, -4, 1, pen(340))
+    )

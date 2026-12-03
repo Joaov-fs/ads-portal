@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'bolsa-familia-dezembro-2026-todos-recebem-em-10-de-dezembro':
     'Bolsa Família: todos recebem em 10 de dezembro',
+  'abandono-afetivo-camara-aprova-pl-4909-fim-do-vinculo-de-filiacao':
+    'Abandono afetivo: Câmara aprova fim de vínculo',
   'inss-ministro-descarta-subir-idade-minima-analise-leva-23-dias-regras-2027':
     'INSS: sem nova idade mínima e análise em 23 dias',
   'pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao':
