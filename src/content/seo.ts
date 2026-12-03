@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bolsa-familia-dezembro-2026-todos-recebem-em-10-de-dezembro':
+    'Bolsa Família: todos recebem em 10 de dezembro',
   'inss-ministro-descarta-subir-idade-minima-analise-leva-23-dias-regras-2027':
     'INSS: sem nova idade mínima e análise em 23 dias',
   'pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao':

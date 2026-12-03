@@ -3671,3 +3671,15 @@ def _():
         + g(760, 700, -4, 1, glasses(0.9) if False else pen(340))
         + g(1130, 700, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('bolsa-familia-dezembro-dia-10', '#6b2f5c', (60, 100, 620))
+def _():
+    rows = label_rows([('Pagamento', '10/12'), ('Finais de NIS', '1 a 0'), ('Antes: final 1', '10/12'), ('Antes: final 2', '11/12'), ('Antes: finais 3 a 0', '14/12')], 46, 170, 408, 64, 21, hl=(0, '#f4dcee'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BOLSA FAMÍLIA', '#4a1d40', rows))
+        + g(660, 120, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#4a1d40', mark_color='#e8590c'))
+        + g(1240, 160, 6, 0.95, phone(250, 500, phone_screen('Caixa Tem', '10/12', 'todos os finais', '#6b2f5c', check=True)))
+        + g(700, 690, -5, 1, banknote())
+        + g(1130, 720, 0, 1, coins_stack(4, 48))
+    )

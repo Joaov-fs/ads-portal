@@ -4,9 +4,9 @@ export const newsBolsaFamiliaNovembroDezembro2026 = {
   kind: 'news',
   slug: 'bolsa-familia-novembro-16-17-e-18-dezembro-10-11-e-14-calendario-do-nis',
   title:
-    'Bolsa Família: novembro paga em 16, 17 e 18/11 e dezembro em 10, 11 e 14/12; veja seu NIS',
+    'Bolsa Família: calendário de novembro e dezembro; parcela de dezembro foi unificada em 10/12',
   description:
-    'O calendário extraordinário do MDS segue em novembro e dezembro: três dias de pagamento por mês. Veja a data do seu NIS e quanto vale cada benefício.',
+    'Atualizado: a parcela de dezembro do Bolsa Família sai em 10/12 para todos os finais de NIS. Veja o que mudou no calendário e quanto vale o benefício.',
   category: 'beneficios',
   coverImage: {
     src: '/images/news/bolsa-familia-novembro-16-17-e-18-dezembro-10-11-e-14-calendario-do-nis.jpg',
@@ -15,7 +15,7 @@ export const newsBolsaFamiliaNovembroDezembro2026 = {
   },
   authorId: 'sara-souza',
   publishedAt: '2026-10-28',
-  updatedAt: '2026-10-28',
+  updatedAt: '2026-12-03',
   tags: ['bolsa-familia', 'beneficios', 'calendario', 'caixa', 'nis'],
   featuredCalculators: ['bolsa-familia'],
   highlights: [
@@ -26,8 +26,8 @@ export const newsBolsaFamiliaNovembroDezembro2026 = {
     },
     {
       value: '10/12',
-      label: 'NIS final 1 em dezembro',
-      note: 'Final 2 recebe em 11/12 e os demais finais, em 14/12.',
+      label: 'Dezembro para todos',
+      note: 'Data unificada, anunciada em dezembro.',
     },
     {
       value: 'R$ 691',
@@ -44,8 +44,9 @@ export const newsBolsaFamiliaNovembroDezembro2026 = {
     {
       heading: 'Quais são as datas de novembro e de dezembro?',
       paragraphs: [
+        'Atualização de 3/12/2026: o governo antecipou e unificou a parcela de dezembro. Todos os finais de NIS passam a receber em 10/12. As datas de 11/12 e 14/12 citadas no calendário anterior deixaram de valer.',
         'O Ministério do Desenvolvimento e Assistência Social (MDS) adotou um calendário extraordinário para outubro, novembro e dezembro de 2026. Em vez de pagar o Bolsa Família ao longo de quase duas semanas, com um final de NIS por dia útil, a Caixa concentra os depósitos em três dias por mês. A medida consta da Portaria MDS nº 1.221, publicada em 19 de outubro. Em outubro, o primeiro grupo recebeu em 19/10 e os demais, até 21/10.',
-        'Para novembro, o NIS final 1 recebe em 16/11, o final 2 em 17/11 e todos os demais finais (3 a 9 e 0) em 18/11. Em dezembro, as datas são 10/12 para o final 1, 11/12 para o final 2 e 14/12 para os finais 3 a 9 e 0. O NIS considerado é o do responsável familiar, o mesmo número que aparece no aplicativo Bolsa Família.',
+        'Para novembro, o NIS final 1 recebe em 16/11, o final 2 em 17/11 e todos os demais finais (3 a 9 e 0) em 18/11. Para dezembro, o calendário original previa 10/12 para o final 1, 11/12 para o final 2 e 14/12 para os finais 3 a 9 e 0, datas depois unificadas em 10/12. O NIS considerado é o do responsável familiar, o mesmo número que aparece no aplicativo Bolsa Família.',
       ],
       table: {
         caption:
@@ -53,8 +54,8 @@ export const newsBolsaFamiliaNovembroDezembro2026 = {
         columns: ['Final do NIS', 'Novembro', 'Dezembro'],
         rows: [
           ['1', '16/11', '10/12'],
-          ['2', '17/11', '11/12'],
-          ['3, 4, 5, 6, 7, 8, 9 e 0', '18/11', '14/12'],
+          ['2', '17/11', '10/12'],
+          ['3, 4, 5, 6, 7, 8, 9 e 0', '18/11', '10/12'],
         ],
       },
     },
@@ -93,7 +94,7 @@ export const newsBolsaFamiliaNovembroDezembro2026 = {
     {
       question: 'Quem tem NIS final 0 recebe em 30 de novembro?',
       answer:
-        'Não. Com o calendário extraordinário, os finais 3 a 9 e 0 recebem juntos em 18/11, e em dezembro em 14/12.',
+        'Não. Com o calendário extraordinário, os finais 3 a 9 e 0 receberam juntos em 18/11, e em dezembro todos recebem em 10/12.',
     },
     {
       question: 'O calendário concentrado aumenta o valor da parcela?',

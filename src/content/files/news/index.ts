@@ -1,3 +1,4 @@
+import { newsBolsaFamiliaDezembroPagamentoUnico } from './bolsa-familia-dezembro-2026-todos-recebem-em-10-de-dezembro';
 import { newsBcLeiloesDeLinha2Dezembro2026 } from './bc-vende-us-2-bilhoes-em-leiloes-de-linha-em-2-12-dolares-voltam-em-2027';
 import { newsPecFundoDfSenadoAprova } from './pec-1-2025-senado-aprova-fundo-do-df-na-constituicao-e-texto-vai-a-camara';
 import { newsSaqueAniversarioFgtsCalendario2027 } from './saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai';
@@ -567,4 +568,5 @@ export const newsFiles = [
   newsAmazoniaQueimadasNovembro2026,
   newsEmenda142SegurancaPublica,
   newsInssIdadeMinimaPrazos23Dias,
+  newsBolsaFamiliaDezembroPagamentoUnico,
 ] as const;
