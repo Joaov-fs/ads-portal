@@ -283,6 +283,7 @@ import { newsEstatutoAprendizSenadoAprova } from './estatuto-do-aprendiz-senado-
 import { newsMaioridadePenalParecerVista } from './maioridade-penal-relator-propoe-16-anos-para-qualquer-crime-e-votacao-e-adiada';
 import { newsNovoAppCaixaSaldos } from './novo-app-caixa-saldos-esquecidos-fgts-abono-como-consultar';
 import { newsProducaoIndustrialOutubro2026 } from './producao-industrial-outubro-2026-cai-0-2-e-perde-4-5-desde-maio';
+import { newsAmazoniaQueimadasNovembro2026 } from './amazonia-pior-novembro-queimadas-em-22-anos-areas-embargadas';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -561,4 +562,5 @@ export const newsFiles = [
   newsBcLeiloesDeLinha2Dezembro2026,
   newsNovoAppCaixaSaldos,
   newsProducaoIndustrialOutubro2026,
+  newsAmazoniaQueimadasNovembro2026,
 ] as const;
