@@ -281,6 +281,7 @@ import { newsIpcFipeNovembro2026 } from './ipc-fipe-novembro-2026-sobe-0-50-em-s
 import { newsUltraprocessadosEscolasCas } from './ultraprocessados-nas-escolas-comissao-do-senado-aprova-proibicao-em-1o-turno';
 import { newsEstatutoAprendizSenadoAprova } from './estatuto-do-aprendiz-senado-aprova-pl-6461-com-mudanca-e-texto-volta-a-camara';
 import { newsMaioridadePenalParecerVista } from './maioridade-penal-relator-propoe-16-anos-para-qualquer-crime-e-votacao-e-adiada';
+import { newsNovoAppCaixaSaldos } from './novo-app-caixa-saldos-esquecidos-fgts-abono-como-consultar';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -557,4 +558,5 @@ export const newsFiles = [
   newsSaqueAniversarioFgtsCalendario2027,
   newsPecFundoDfSenadoAprova,
   newsBcLeiloesDeLinha2Dezembro2026,
+  newsNovoAppCaixaSaldos,
 ] as const;

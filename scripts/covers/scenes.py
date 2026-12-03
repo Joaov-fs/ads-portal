@@ -3610,3 +3610,39 @@ def _():
         + g(1230, 150, 5, 0.95, phone(250, 500, phone_screen('Banco Central', 'US$ 2 bi', 'com recompra', '#17514a', check=False)))
         + g(1130, 690, -4, 1, tag('Com recompra', 380, '#e8a317'))
     )
+
+
+@scene('app-caixa-saldos', '#1f5f8b', (60, 100, 780))
+def _():
+    rows = label_rows([('FGTS', 'ver contas'), ('Abono salarial', 'consultar'), ('Seguro-desemprego', 'consultar'), ('Conta e poupança', 'saldo')], 46, 170, 408, 64, 21, hl=(0, '#d9ecf7'))
+    return (
+        g(80, 110, -3, 1, doc(500, 580, 'SALDOS NO CPF', '#143f5e', rows))
+        + g(690, 120, 5, 1.1, phone(250, 500, phone_screen('Consulta', 'Grátis', 'só em loja oficial', '#1f5f8b', check=True)))
+        + g(1250, 230, -5, 1, magnifier(120))
+        + g(1120, 500, 6, 1, banknote(value='R$'))
+        + g(1000, 640, -4, 1, coins_stack(5, 50))
+    )
+
+
+@scene('industria-outubro-2026', '#7a4a26', (60, 100, 800))
+def _():
+    rows = label_rows([('Outubro x setembro', '-0,2%'), ('Contra out/2025', '-2,8%'), ('Desde maio', '-4,5%'), ('Janeiro a outubro', '+0,1%')], 46, 170, 408, 64, 21, hl=(0, '#f6e3d3'))
+    return (
+        g(80, 110, -3, 1, doc(500, 580, 'INDÚSTRIA: IBGE', '#4d2c14', rows))
+        + g(670, 130, 4, 1, chart_paper(500, 360, bars=((0.95, '#e8c3a0'), (0.86, '#d9a273'), (0.86, '#c98250'), (0.8, '#b86a36'), (0.73, '#9a5427'), (0.71, '#6d3a18'))))
+        + g(1240, 170, 7, 0.85, calculator())
+        + g(800, 540, -5, 1, box(360, 260))
+        + g(1280, 620, 0, 1, coins_stack(4, 48))
+    )
+
+
+@scene('amazonia-queimadas-novembro-2026', '#2f4a36', (60, 100, 800))
+def _():
+    rows = label_rows([('Focos em novembro', '21.638'), ('Ano de 2026', '70.125'), ('Todo 2025', '43.131'), ('Pará no mês', '14.582')], 46, 170, 408, 64, 21, hl=(0, '#fbe0cf'))
+    return (
+        g(80, 110, -3, 1, doc(500, 580, 'QUEIMADAS: INPE', '#1d3324', rows))
+        + g(670, 120, 4, 1, chart_paper(500, 350, bars=((0.6, '#f6b48a'), (0.97, '#d9480f'))))
+        + g(1180, 130, 5, 0.7, calendar_month('NOV 2026', 0, 30, accent='#b23b0e', mark_color='#b23b0e'))
+        + g(700, 580, -4, 1, tag('Áreas embargadas', 420, '#e8590c'))
+        + g(1320, 630, 5, 0.9, magnifier(100))
+    )
