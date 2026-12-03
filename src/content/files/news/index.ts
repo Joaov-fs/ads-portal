@@ -284,6 +284,7 @@ import { newsMaioridadePenalParecerVista } from './maioridade-penal-relator-prop
 import { newsNovoAppCaixaSaldos } from './novo-app-caixa-saldos-esquecidos-fgts-abono-como-consultar';
 import { newsProducaoIndustrialOutubro2026 } from './producao-industrial-outubro-2026-cai-0-2-e-perde-4-5-desde-maio';
 import { newsAmazoniaQueimadasNovembro2026 } from './amazonia-pior-novembro-queimadas-em-22-anos-areas-embargadas';
+import { newsEmenda142SegurancaPublica } from './pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao';
 
 export const newsFiles = [
   newsPetrobrasPlano2027a2031,
@@ -563,4 +564,5 @@ export const newsFiles = [
   newsNovoAppCaixaSaldos,
   newsProducaoIndustrialOutubro2026,
   newsAmazoniaQueimadasNovembro2026,
+  newsEmenda142SegurancaPublica,
 ] as const;

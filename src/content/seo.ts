@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pec-da-seguranca-vira-emenda-142-o-que-muda-com-a-promulgacao':
+    'PEC da Segurança vira Emenda 142: o que muda',
   'amazonia-pior-novembro-queimadas-em-22-anos-areas-embargadas':
     'Amazônia tem pior novembro de queimadas em 22 anos',
   'producao-industrial-outubro-2026-cai-0-2-e-perde-4-5-desde-maio':

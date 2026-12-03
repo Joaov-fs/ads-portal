@@ -3646,3 +3646,28 @@ def _():
         + g(700, 580, -4, 1, tag('Áreas embargadas', 420, '#e8590c'))
         + g(1320, 630, 5, 0.9, magnifier(100))
     )
+
+
+@scene('pec-seguranca-emenda-142-promulgada', '#24505c', (60, 100, 620))
+def _():
+    rows = label_rows([('Emenda', 'nº 142/2026'), ('Origem', 'PEC 18/2025'), ('Promulgação', '3/12'), ('Susp', 'na Constituição'), ('Fundos', '50% repassados')], 46, 170, 408, 64, 21, hl=(0, '#d6eaee'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'EMENDA PROMULGADA', '#17363f', rows))
+        + g(660, 130, 4, 1, tag('Em vigor', 270, '#e8a317'))
+        + g(1100, 150, 5, 0.95, stamp('PROMULGADA', 340, '#c0392b', -8))
+        + g(760, 330, -4, 1, booklet(280, 390, '#17363f', 'CONSTITUIÇÃO', 'FEDERAL'))
+        + g(1180, 350, 6, 0.95, phone(250, 500, phone_screen('Congresso', '3/12', 'sessão no Senado', '#24505c', check=True)))
+        + g(790, 790, -3, 1, pen(330))
+    )
+
+
+@scene('inss-idade-minima-prazos-ministro', '#8a5a1f', (60, 100, 620))
+def _():
+    rows = label_rows([('Análise de pedido', '23 dias'), ('Espera por perícia', '16 dias'), ('Prazo legal', '45 dias'), ('Mulher em 2027', '60 anos'), ('Homem em 2027', '65 anos')], 46, 170, 408, 64, 21, hl=(0, '#f7ead3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'INSS: PRAZOS E IDADE', '#5e3c12', rows))
+        + g(690, 130, 4, 0.95, calendar_month('JANEIRO 2027', 5, 31, marks=(1,), accent='#5e3c12', mark_color='#e8590c'))
+        + g(1270, 160, 6, 0.95, phone(250, 500, phone_screen('Meu INSS', '23 dias', 'análise média', '#8a5a1f', check=True)))
+        + g(760, 700, -4, 1, glasses(0.9) if False else pen(340))
+        + g(1130, 700, 0, 1, coins_stack(4, 48))
+    )
