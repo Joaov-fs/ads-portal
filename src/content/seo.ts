@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'contrata-brasil-supera-r-100-milhoes-mei-ate-r-13-098-por-contrato':
+    'Contrata+Brasil: MEI vende até R$ 13 mil ao governo',
   'indicacao-ao-stf-fica-para-2027-vaga-de-barroso-segue-aberta':
     'Indicação ao STF fica para 2027: o que muda',
   'cpnu-1-sexta-convocacao-lista-de-espera-1388-vagas-18-orgaos':

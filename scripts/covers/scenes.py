@@ -3760,3 +3760,16 @@ def _():
         + g(790, 750, -4, 1, pen(340))
         + g(1400, 660, 0, 0.9, glasses())
     )
+
+
+@scene('contrata-brasil-mei-100-milhoes', '#1d6a63', (30, 80, 1180))
+def _():
+    rows = label_rows([('Contratações', '+ R$ 100 mi'), ('Serviços', 'R$ 48,6 mi'), ('Agric. familiar', 'R$ 50,5 mi'), ('Fornecedores', '45 mil'), ('Ocupações', '272')], 46, 170, 408, 64, 21, hl=(0, '#d5f0ec'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BALANÇO ATÉ OUTUBRO', '#10433e', rows))
+        + g(680, 140, 5, 1.05, phone(250, 500, phone_screen('MEI', '13.098', 'R$ por contrato', '#1d6a63', check=True)))
+        + g(1080, 150, -4, 1, booklet(280, 390, '#10433e', 'PEQUENOS', 'REPAROS'))
+        + g(1370, 470, 6, 1, banknote())
+        + g(1040, 640, -6, 1, pen(340))
+        + g(1360, 720, 0, 1, coins_stack(4, 48))
+    )
