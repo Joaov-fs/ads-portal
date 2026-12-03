@@ -3529,3 +3529,49 @@ def _():
         + g(1250, 120, 7, 1, phone(250, 500, phone_screen('Ibovespa', '172.625', 'fechamento de 2/12', '#174543', check=False)))
         + g(1060, 640, -4, 1, tag('Queda de 1,15%', 300, '#e03131'), 'shs')
     )
+
+
+@scene('ipc-fipe-novembro-2026', '#7a4b2a', (30, 130, 840))
+def _():
+    rows = label_rows([('Índice', 'IPC-Fipe'), ('Novembro', '0,50%'), ('12 meses', '3,90%'), ('Alimentação', '1,16%'), ('Cidade', 'São Paulo')], 46, 170, 408, 64, 21, hl=(1, '#f6e3d2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PREÇOS EM NOVEMBRO', '#5a361d', rows))
+        + g(700, 100, 4, 0.95, chart_paper(430, 330, bars=[(0.55, '#e3b58f'), (0.63, '#c9824f'), (0.9, '#8a4f28')], title='IPC-Fipe'))
+        + g(780, 480, -4, 1, calculator(260, 360) + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">0,50</text>')
+        + g(1190, 400, 6, 0.9, phone(250, 500, phone_screen('IPC-Fipe', '0,50%', 'em novembro', '#7a4b2a', check=False)))
+    )
+
+
+@scene('ultraprocessados-escolas-cas', '#2f6b45', (30, 130, 840))
+def _():
+    rows = label_rows([('Projeto', 'PL 4.501/2020'), ('Comissão', 'CAS, 1º turno'), ('Escolas', 'Públicas e privadas'), ('Lanche saudável', '1 por dia'), ('Adaptação', '12 meses')], 46, 170, 408, 64, 21, hl=(3, '#dcefe0'))
+    fruit = lambda c: f'<circle r="86" fill="{c}"/><ellipse cx="-26" cy="-30" rx="24" ry="16" fill="#fff" opacity=".35"/><path d="M0 -80 q4 -34 22 -46" stroke="#5b3a24" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M14 -110 q38 -22 62 4 q-36 24 -62 -4" fill="#8ccf5f"/>'
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ALIMENTAÇÃO ESCOLAR', '#214d31', rows))
+        + g(800, 250, -6, 1, fruit('#e0483b'))
+        + g(1010, 320, 8, 0.95, fruit('#f29f2e'))
+        + g(700, 460, -4, 1, box(420, 300))
+        + g(1190, 150, 6, 0.95, phone(250, 500, phone_screen('Senado', '12 meses', 'para adaptar', '#2f6b45', check=False)))
+    )
+
+
+@scene('estatuto-aprendiz-senado-aprova', '#274b7a', (30, 130, 840))
+def _():
+    rows = label_rows([('Projeto', 'PL 6.461/2019'), ('Cota', '5% a 15%'), ('Contrato', 'até 2 anos'), ('Emenda', '35 a 33'), ('Próximo passo', 'Câmara')], 46, 170, 408, 64, 21, hl=(1, '#dbe6f6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ESTATUTO DO APRENDIZ', '#1b3557', rows))
+        + g(720, 120, 6, 1, booklet(260, 360))
+        + g(780, 540, -5, 1, id_card(420, 265, '#274b7a'))
+        + g(1190, 150, 5, 0.95, phone(250, 500, phone_screen('Senado', '5% a 15%', 'cota de aprendizes', '#274b7a', check=False)))
+    )
+
+
+@scene('maioridade-penal-parecer-vista', '#4a4458', (30, 130, 840))
+def _():
+    rows = label_rows([('Proposta', 'PEC 32/2015'), ('Leitura', '2/12'), ('Idade proposta', '16 anos'), ('Votação', 'Adiada (vista)'), ('Hoje', '18 anos')], 46, 170, 408, 64, 21, hl=(3, '#e6e1f0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PARECER NA COMISSÃO', '#342f40', rows))
+        + g(690, 140, 4, 0.95, calendar_month('DEZEMBRO 2026', 2, 31, marks=(2,), accent='#4a4458', mark_color='#e8590c'))
+        + g(1280, 200, 6, 0.9, phone(250, 500, phone_screen('Comissão', 'Vista', 'votação adiada', '#4a4458', check=False)))
+        + g(800, 720, -4, 1, pen(360))
+    )
