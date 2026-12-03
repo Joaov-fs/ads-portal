@@ -3736,3 +3736,15 @@ def _():
         + g(1210, 540, 7, 0.72, booklet(280, 390, '#25275a', 'REFORMA', 'TRIBUTÁRIA'))
         + g(780, 770, -5, 1, pen(340))
     )
+
+
+@scene('cpnu-1-sexta-convocacao-1388', '#1f4a7a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Convocados', '1.388'), ('Cargos', '122'), ('Órgãos', '18'), ('Remanescentes', '1.333'), ('Adicionais', '55')], 46, 170, 408, 64, 21, hl=(0, '#dbe8f8'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'CPNU 1: 6ª CHAMADA', '#12304f', rows))
+        + g(670, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(3,), accent='#12304f', mark_color='#e8590c'))
+        + g(1240, 140, 6, 0.95, sheet(330, 520, 'DIÁRIO OFICIAL', '#12304f', seed=8))
+        + g(930, 700, -4, 1, pen(340))
+        + g(1380, 650, 0, 0.9, magnifier(105))
+    )

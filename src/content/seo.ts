@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cpnu-1-sexta-convocacao-lista-de-espera-1388-vagas-18-orgaos':
+    'CPNU 1: 1.388 chamados da lista de espera',
   'reforma-tributaria-decreto-13194-ajustes-cbs-ibs-cooperativas-ate-15-12':
     'Reforma tributária: o que o decreto 13.194 ajusta',
   'compras-internacionais-natal-2026-imposto-ate-us-50-icms-ia-da-receita':

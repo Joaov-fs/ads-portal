@@ -1,3 +1,4 @@
+import { newsCpnu1SextaConvocacao1388 } from './cpnu-1-sexta-convocacao-lista-de-espera-1388-vagas-18-orgaos';
 import { newsBolsaFamiliaDezembroPagamentoUnico } from './bolsa-familia-dezembro-2026-todos-recebem-em-10-de-dezembro';
 import { newsAbandonoAfetivoPl4909 } from './abandono-afetivo-camara-aprova-pl-4909-fim-do-vinculo-de-filiacao';
 import { newsBcLeiloesDeLinha2Dezembro2026 } from './bc-vende-us-2-bilhoes-em-leiloes-de-linha-em-2-12-dolares-voltam-em-2027';
@@ -293,6 +294,7 @@ import { newsComprasInternacionaisNatal2026Ia } from './compras-internacionais-n
 import { newsReformaTributariaDecreto13194 } from './reforma-tributaria-decreto-13194-ajustes-cbs-ibs-cooperativas-ate-15-12';
 
 export const newsFiles = [
+  newsCpnu1SextaConvocacao1388,
   newsPetrobrasPlano2027a2031,
   newsFiesRemanescentes2026,
   newsPnadDesemprego3Trimestre2026,
