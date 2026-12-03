@@ -1,3 +1,4 @@
+import { newsPecFundoDfSenadoAprova } from './pec-1-2025-senado-aprova-fundo-do-df-na-constituicao-e-texto-vai-a-camara';
 import { newsSaqueAniversarioFgtsCalendario2027 } from './saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai';
 import { newsAposentadoria2027IdadePontos } from './aposentadoria-2027-mulheres-60-anos-ou-94-pontos-e-homens-65-ou-104-pontos';
 import { newsReceitaBagagemCotaLimites } from './receita-bagagem-cota-de-us-1-000-no-aviao-e-us-500-por-terra-limites-de-20-unidades';
@@ -553,4 +554,5 @@ export const newsFiles = [
   newsEstatutoAprendizSenadoAprova,
   newsMaioridadePenalParecerVista,
   newsSaqueAniversarioFgtsCalendario2027,
+  newsPecFundoDfSenadoAprova,
 ] as const;

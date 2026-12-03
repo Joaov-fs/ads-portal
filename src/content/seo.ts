@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pec-1-2025-senado-aprova-fundo-do-df-na-constituicao-e-texto-vai-a-camara':
+    'PEC do Fundo do DF passa no Senado e vai à Câmara',
   'saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai':
     'Saque-aniversário FGTS 2027: calendário e valores',
   'maioridade-penal-relator-propoe-16-anos-para-qualquer-crime-e-votacao-e-adiada':
