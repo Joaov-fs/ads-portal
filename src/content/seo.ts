@@ -146,6 +146,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Meu SUS Digital terá QR Code de histórico',
   'ibovespa-fecha-1-12-com-queda-de-2-08-a-174-6-mil-pontos-e-dolar-sobe-a-r-5-58':
     'Ibovespa cai 2,08% em 1/12; dólar fecha a R$ 5,58',
+  'ibovespa-fecha-2-12-com-queda-de-1-15-a-172-6-mil-pontos-apos-pib-e-dolar-fica-em-r-5-59':
+    'Ibovespa cai 1,15% em 2/12; dólar fecha a R$ 5,59',
   'senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps':
     'Senado pode votar em 2/12 a quarentena de estatais',
   'ibovespa-fecha-novembro-a-178-3-mil-pontos-com-alta-de-6-21-no-mes-e-dolar-sobe-1-a-r-5-57-em-30-11':
