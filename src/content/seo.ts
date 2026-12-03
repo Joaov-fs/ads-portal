@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'producao-industrial-outubro-2026-cai-0-2-e-perde-4-5-desde-maio':
+    'Produção industrial cai 0,2% em outubro',
   'novo-app-caixa-saldos-esquecidos-fgts-abono-como-consultar':
     'Novo App Caixa: como ver saldos parados no CPF',
   'bc-vende-us-2-bilhoes-em-leiloes-de-linha-em-2-12-dolares-voltam-em-2027':
