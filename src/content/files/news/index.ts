@@ -1,3 +1,4 @@
+import { newsBcLeiloesDeLinha2Dezembro2026 } from './bc-vende-us-2-bilhoes-em-leiloes-de-linha-em-2-12-dolares-voltam-em-2027';
 import { newsPecFundoDfSenadoAprova } from './pec-1-2025-senado-aprova-fundo-do-df-na-constituicao-e-texto-vai-a-camara';
 import { newsSaqueAniversarioFgtsCalendario2027 } from './saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai';
 import { newsAposentadoria2027IdadePontos } from './aposentadoria-2027-mulheres-60-anos-ou-94-pontos-e-homens-65-ou-104-pontos';
@@ -555,4 +556,5 @@ export const newsFiles = [
   newsMaioridadePenalParecerVista,
   newsSaqueAniversarioFgtsCalendario2027,
   newsPecFundoDfSenadoAprova,
+  newsBcLeiloesDeLinha2Dezembro2026,
 ] as const;

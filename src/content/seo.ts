@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bc-vende-us-2-bilhoes-em-leiloes-de-linha-em-2-12-dolares-voltam-em-2027':
+    'BC vende US$ 2 bilhões em leilões de linha',
   'pec-1-2025-senado-aprova-fundo-do-df-na-constituicao-e-texto-vai-a-camara':
     'PEC do Fundo do DF passa no Senado e vai à Câmara',
   'saque-aniversario-fgts-2027-calendario-completo-por-mes-e-quanto-sai':
