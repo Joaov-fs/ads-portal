@@ -3831,3 +3831,18 @@ def _():
         + g(1280, 590, 6, 1, banknote())
         + g(1450, 760, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('ministerio-seguranca-mp', '#6b2b3d', (30, 80, 1180))
+def _():
+    rows = label_rows([('PF', 'Segurança'), ('PRF', 'Segurança'), ('Polícia Penal', 'Segurança'), ('Abin', 'Justiça'), ('Assinatura', '3/12')], 46, 170, 408, 64, 21, hl=(0, '#f5dee4'))
+    folder = lambda c, t: (f'<path d="M0 30 Q0 12 18 12 L120 12 L150 42 L330 42 Q348 42 348 60 L348 250 Q348 268 330 268 L18 268 Q0 268 0 250 Z" fill="{c}"/>'
+                           f'<rect x="36" y="110" width="276" height="66" rx="10" fill="#fff"/><text x="174" y="153" font-size="28" font-weight="900" text-anchor="middle" fill="#2d3436">{t}</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'NOVA DIVISÃO', '#3f1621', rows))
+        + g(690, 110, 5, 1, folder('#e9b949', 'SEGURANÇA'))
+        + g(700, 450, -5, 1, folder('#7fb3c8', 'JUSTIÇA'))
+        + g(1130, 160, 5, 1.05, phone(250, 500, phone_screen('MP', '3/12', 'assinada', '#6b2b3d', check=True)))
+        + g(1450, 300, 12, 1, pen(340))
+        + g(1420, 720, 0, 0.9, glasses())
+    )

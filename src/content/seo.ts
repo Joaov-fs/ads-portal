@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'aereas-linha-de-credito-r-3-bilhoes-querosene-mp-leasing-3-por-cento':
     'Aéreas terão crédito de até R$ 3 bilhões',
+  'ministerio-da-seguranca-publica-criado-por-mp-pf-prf-abin-o-que-muda':
+    'Ministério da Segurança Pública: o que muda',
   'adicional-de-fronteira-lei-15563-sancionada-com-veto-ao-reajuste-de-r-191':
     'Adicional de fronteira: reajuste a R$ 191 é vetado',
   'big-techs-camara-aprova-pl-4675-cade-placar-311-a-160':
