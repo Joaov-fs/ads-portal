@@ -299,6 +299,7 @@ import { newsBigTechsCamaraAprovaPl4675 } from './big-techs-camara-aprova-pl-467
 import { newsAdicionalDeFronteiraLei15563 } from './adicional-de-fronteira-lei-15563-sancionada-com-veto-ao-reajuste-de-r-191';
 import { newsAereasCredito3Bilhoes } from './aereas-linha-de-credito-r-3-bilhoes-querosene-mp-leasing-3-por-cento';
 import { newsMinisterioSegurancaCriadoMp } from './ministerio-da-seguranca-publica-criado-por-mp-pf-prf-abin-o-que-muda';
+import { newsPlanaltoBpcPrevidenciaPacoteFiscal } from './planalto-descarta-cortes-no-bpc-e-previdencia-pacote-fiscal-ate-7-12';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -593,4 +594,5 @@ export const newsFiles = [
   newsAdicionalDeFronteiraLei15563,
   newsAereasCredito3Bilhoes,
   newsMinisterioSegurancaCriadoMp,
+  newsPlanaltoBpcPrevidenciaPacoteFiscal,
 ] as const;

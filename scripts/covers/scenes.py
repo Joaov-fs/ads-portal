@@ -3846,3 +3846,16 @@ def _():
         + g(1450, 300, 12, 1, pen(340))
         + g(1420, 720, 0, 0.9, glasses())
     )
+
+
+@scene('planalto-bpc-previdencia-pacote-fiscal', '#5a3d7a', (30, 80, 1180))
+def _():
+    rows = label_rows([('BPC', 'sem mudança'), ('Previdência', 'sem cortes'), ('Pacote até', '7/12'), ('PEC', '3/5 dos votos'), ('Texto', 'a enviar')], 46, 170, 408, 64, 21, hl=(0, '#e9def5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'NOTA DE 3/12', '#2e1c45', rows))
+        + g(670, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7,), accent='#2e1c45', mark_color='#e8590c'))
+        + g(1230, 190, 7, 1.1, card(c1='#3aa6a0', c2='#1f6f78', label='BENEFÍCIO'))
+        + g(1260, 480, -6, 1, banknote())
+        + g(790, 750, -4, 1, pen(340))
+        + g(1400, 710, 0, 1, coins_stack(4, 48))
+    )

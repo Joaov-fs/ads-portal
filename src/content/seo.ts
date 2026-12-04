@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'planalto-descarta-cortes-no-bpc-e-previdencia-pacote-fiscal-ate-7-12':
+    'Planalto descarta cortes no BPC e na Previdência',
   'aereas-linha-de-credito-r-3-bilhoes-querosene-mp-leasing-3-por-cento':
     'Aéreas terão crédito de até R$ 3 bilhões',
   'ministerio-da-seguranca-publica-criado-por-mp-pf-prf-abin-o-que-muda':
