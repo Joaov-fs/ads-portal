@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-segundo-turno-no-rio-zanin-e-moraes-votam-contra-pedido-do-psd':
+    '2º turno no Rio: STF tem 2 a 0 contra ação do PSD',
   'lei-da-dosimetria-placar-4-a-0-gilmar-e-zanin-votam-para-validar':
     'Lei da Dosimetria: placar no STF vai a 4 a 0',
   'dolar-fecha-a-r-5-708-em-4-12-e-sobe-3-5-na-semana-ibovespa-fica-estavel':

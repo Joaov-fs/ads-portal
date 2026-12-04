@@ -317,6 +317,7 @@ import { newsDosimetriaMoraesToffoliVotos } from './lei-da-dosimetria-moraes-e-t
 import { newsEnamed2026ResultadoIndividual } from './enamed-2026-resultado-individual-4-12-nota-minima-60';
 import { newsDolarFecha4Dezembro2026 } from './dolar-fecha-a-r-5-708-em-4-12-e-sobe-3-5-na-semana-ibovespa-fica-estavel';
 import { newsDosimetriaPlacar4a0 } from './lei-da-dosimetria-placar-4-a-0-gilmar-e-zanin-votam-para-validar';
+import { newsStfRioZaninMoraesVotos } from './stf-segundo-turno-no-rio-zanin-e-moraes-votam-contra-pedido-do-psd';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -629,4 +630,5 @@ export const newsFiles = [
   newsEnamed2026ResultadoIndividual,
   newsDolarFecha4Dezembro2026,
   newsDosimetriaPlacar4a0,
+  newsStfRioZaninMoraesVotos,
 ] as const;
