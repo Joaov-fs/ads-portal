@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'justificativa-eleitoral-prazo-do-1o-turno-acabou-2o-turno-vai-ate-8-de-janeiro':
+    'Justificativa eleitoral: 2º turno vai até 8/1',
   'vacina-hpv-sem-limite-de-idade-para-quem-vive-com-hiv-ou-usa-prep':
     'Vacina contra HPV: sem limite de idade com HIV',
   'planalto-descarta-cortes-no-bpc-e-previdencia-pacote-fiscal-ate-7-12':

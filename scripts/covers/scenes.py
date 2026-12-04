@@ -3879,3 +3879,43 @@ def _():
         + g(830, 650, -9, 1.15, syringe)
         + g(1380, 700, 0, 0.9, glasses())
     )
+
+
+@scene('justificativa-eleitoral-prazos', '#2f4a73', (30, 80, 1180))
+def _():
+    rows = label_rows([('1º turno', '4/10'), ('Prazo', 'encerrado'), ('2º turno', '25/10'), ('Justificar até', '8/1'), ('Multa/turno', 'R$ 3,51')], 46, 170, 408, 64, 21, hl=(3, '#dde7f7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'JUSTIFICATIVA', '#1b2d4a', rows))
+        + g(670, 130, 4, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(8,), accent='#1b2d4a', mark_color='#e8590c'))
+        + g(1230, 160, 6, 1.05, phone(250, 500, phone_screen('2º turno', '8/1', 'prazo', '#2f4a73', check=True)))
+        + g(790, 750, -4, 1, pen(340))
+        + g(1450, 720, 0, 0.9, glasses())
+    )
+
+
+@scene('escala-5x2-stf-quatro-acoes', '#7a4a1f', (30, 80, 1180))
+def _():
+    rows = label_rows([('ADI 8041', 'CNC'), ('ADI 8042', 'CNI'), ('ADI 8051', 'CNI'), ('ADI 8052', 'CACB'), ('Julgamento', 'conjunto')], 46, 170, 408, 64, 21, hl=(2, '#f7e8d6'))
+    clock = ('<circle r="150" fill="#2d3436"/><circle r="128" fill="#fffaf2"/>'
+             + ''.join(f'<rect x="-4" y="-118" width="8" height="22" rx="4" fill="#4a3320" transform="rotate({i * 30})"/>' for i in range(12))
+             + '<rect x="-6" y="-80" width="12" height="90" rx="6" fill="#2d3436"/><rect x="-5" y="-5" width="98" height="10" rx="5" fill="#e8590c"/><circle r="12" fill="#2d3436"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ESCALA 5x2 NO STF', '#4a2c12', rows))
+        + g(670, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#4a2c12', mark_color='#e8590c'))
+        + g(1370, 340, 0, 1.1, clock)
+        + g(790, 750, -4, 1, pen(340))
+        + g(1340, 710, 0, 1, coins_stack(4, 48))
+    )
+
+
+@scene('bancos-fim-de-ano-2026', '#1d6b4f', (330, 80, 1270))
+def _():
+    rows = label_rows([('8/12', 'feriado local'), ('24/12', 'reduzido'), ('25/12', 'fechado'), ('31/12', 'sem público'), ('Retorno', '4/1/2027')], 46, 170, 408, 64, 21, hl=(3, '#daf0e6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'AGÊNCIAS', '#0f3f2e', rows))
+        + g(690, 120, 3, 1.15, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8, 25, 31), accent='#0f3f2e', mark_color='#e8590c'))
+        + g(1340, 210, 7, 1.05, card(c1='#3b6fb5', c2='#223f6e', label='DÉBITO'))
+        + g(1320, 480, -6, 1, banknote())
+        + g(790, 770, -4, 1, pen(340))
+        + g(1450, 740, 0, 1, coins_stack(4, 48))
+    )
