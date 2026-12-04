@@ -301,6 +301,7 @@ import { newsAereasCredito3Bilhoes } from './aereas-linha-de-credito-r-3-bilhoes
 import { newsMinisterioSegurancaCriadoMp } from './ministerio-da-seguranca-publica-criado-por-mp-pf-prf-abin-o-que-muda';
 import { newsPlanaltoBpcPrevidenciaPacoteFiscal } from './planalto-descarta-cortes-no-bpc-e-previdencia-pacote-fiscal-ate-7-12';
 import { newsVacinaHpvAcima45HivPrep } from './vacina-hpv-sem-limite-de-idade-para-quem-vive-com-hiv-ou-usa-prep';
+import { newsBancosEmDezembro2026UltimoAtendimento3012 } from './bancos-em-dezembro-2026-8-12-24-12-e-31-12-ultimo-atendimento-30-12';
 import { newsStfEscala5x2Dino5DiasGovernoExplicarDecreto } from './stf-escala-5x2-dino-da-5-dias-para-governo-explicar-decreto';
 import { newsJustificativaEleitoralPrazo1oTurnoAcabou } from './justificativa-eleitoral-prazo-do-1o-turno-acabou-2o-turno-vai-ate-8-de-janeiro';
 
@@ -601,4 +602,5 @@ export const newsFiles = [
   newsVacinaHpvAcima45HivPrep,
   newsJustificativaEleitoralPrazo1oTurnoAcabou,
   newsStfEscala5x2Dino5DiasGovernoExplicarDecreto,
+  newsBancosEmDezembro2026UltimoAtendimento3012,
 ] as const;
