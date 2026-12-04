@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ocde-preve-pib-do-brasil-em-1-6-em-2027-e-selic-a-12':
+    'OCDE: PIB do Brasil em 1,6% e Selic a 12% em 2027',
   'bc-liquida-duas-empresas-do-bmp-e-a-conta-pronta-sem-cobertura-do-fgc':
     'BC liquida empresas do BMP e a Conta Pronta',
   'bancos-em-dezembro-2026-8-12-24-12-e-31-12-ultimo-atendimento-30-12':

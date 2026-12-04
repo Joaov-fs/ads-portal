@@ -305,6 +305,7 @@ import { newsBancosEmDezembro2026UltimoAtendimento3012 } from './bancos-em-dezem
 import { newsStfEscala5x2Dino5DiasGovernoExplicarDecreto } from './stf-escala-5x2-dino-da-5-dias-para-governo-explicar-decreto';
 import { newsJustificativaEleitoralPrazo1oTurnoAcabou } from './justificativa-eleitoral-prazo-do-1o-turno-acabou-2o-turno-vai-ate-8-de-janeiro';
 import { newsBcLiquidaBmpContaPronta } from './bc-liquida-duas-empresas-do-bmp-e-a-conta-pronta-sem-cobertura-do-fgc';
+import { newsOcdePibBrasil2027Selic12 } from './ocde-preve-pib-do-brasil-em-1-6-em-2027-e-selic-a-12';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -605,4 +606,5 @@ export const newsFiles = [
   newsStfEscala5x2Dino5DiasGovernoExplicarDecreto,
   newsBancosEmDezembro2026UltimoAtendimento3012,
   newsBcLiquidaBmpContaPronta,
+  newsOcdePibBrasil2027Selic12,
 ] as const;
