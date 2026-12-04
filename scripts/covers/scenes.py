@@ -4033,3 +4033,21 @@ def _():
         + g(1330, 720, 0, 1, coins_stack(5, 48))
         + g(1560, 700, 0, 1, coins_stack(3, 48))
     )
+
+
+@scene('balanca-comercial-novembro-2026', '#1d5c46', (30, 80, 1180))
+def _():
+    rows = label_rows([('Exportações', 'US$ 35,04 bi'), ('Importações', 'US$ 27,37 bi'), ('Saldo nov', 'US$ 7,66 bi'), ('No ano', 'US$ 78,47 bi'), ('Petróleo', '+126,9%')], 46, 170, 408, 64, 21, hl=(2, '#dcefe6'))
+    ribs = ''.join(f'<rect x="{x}" y="14" width="14" height="172" fill="#000" opacity=".16"/>' for x in range(24, 380, 40))
+    container = f'<rect width="400" height="200" rx="8" fill="#e8590c"/>{ribs}'
+    container2 = f'<rect width="400" height="200" rx="8" fill="#2d6cdf"/>{ribs}'
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'COMÉRCIO EXTERIOR', '#0e3326', rows))
+        + g(660, 130, 4, 1.15, chart_paper(520, 400, title='Novembro (US$ bi)', bars=[(0.88, '#2a9d8f'), (0.69, '#e8590c'), (0.19, '#1d5c46')])
+            + '<text x="108" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">vendas</text><text x="260" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">compras</text><text x="412" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">saldo</text>')
+        + g(1300, 150, 5, 1, container)
+        + g(1270, 390, -4, 1, container2)
+        + g(790, 770, -4, 1, pen(340))
+        + g(1340, 720, 0, 1, coins_stack(5, 48))
+        + g(1560, 700, 0, 1, coins_stack(3, 48))
+    )

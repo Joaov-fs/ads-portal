@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'balanca-comercial-novembro-2026-superavit-us-7-66-bilhoes':
+    'Balança comercial: superávit de US$ 7,66 bi',
   'sabesp-reajuste-6-2-em-1-1-2027-conta-de-agua-r-80-05':
     'Sabesp: conta de água sobe 6,2% em janeiro de 2027',
   'lei-da-dosimetria-stf-comeca-julgamento-de-4-acoes-vai-ate-15-12':

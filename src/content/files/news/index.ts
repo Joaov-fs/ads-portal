@@ -312,6 +312,7 @@ import { newsFenabraveNovembro2026 } from './fenabrave-novembro-2026-carros-e-le
 import { newsPayrollEuaNovembro2026 } from './payroll-eua-novembro-2026-menos-6-mil-vagas-dolar-r-5-68';
 import { newsDosimetriaStfInicioJulgamento } from './lei-da-dosimetria-stf-comeca-julgamento-de-4-acoes-vai-ate-15-12';
 import { newsSabespReajusteJaneiro2027 } from './sabesp-reajuste-6-2-em-1-1-2027-conta-de-agua-r-80-05';
+import { newsBalancaComercialNovembro2026 } from './balanca-comercial-novembro-2026-superavit-us-7-66-bilhoes';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -619,4 +620,5 @@ export const newsFiles = [
   newsPayrollEuaNovembro2026,
   newsDosimetriaStfInicioJulgamento,
   newsSabespReajusteJaneiro2027,
+  newsBalancaComercialNovembro2026,
 ] as const;
