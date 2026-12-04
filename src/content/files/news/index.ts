@@ -315,6 +315,7 @@ import { newsSabespReajusteJaneiro2027 } from './sabesp-reajuste-6-2-em-1-1-2027
 import { newsBalancaComercialNovembro2026 } from './balanca-comercial-novembro-2026-superavit-us-7-66-bilhoes';
 import { newsDosimetriaMoraesToffoliVotos } from './lei-da-dosimetria-moraes-e-toffoli-votam-para-validar';
 import { newsEnamed2026ResultadoIndividual } from './enamed-2026-resultado-individual-4-12-nota-minima-60';
+import { newsDolarFecha4Dezembro2026 } from './dolar-fecha-a-r-5-708-em-4-12-e-sobe-3-5-na-semana-ibovespa-fica-estavel';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -625,4 +626,5 @@ export const newsFiles = [
   newsBalancaComercialNovembro2026,
   newsDosimetriaMoraesToffoliVotos,
   newsEnamed2026ResultadoIndividual,
+  newsDolarFecha4Dezembro2026,
 ] as const;

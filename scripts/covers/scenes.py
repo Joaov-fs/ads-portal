@@ -4083,3 +4083,49 @@ def _():
         + g(1250, 700, -6, 1, cup())
         + g(1540, 720, 0, 0.9, glasses())
     )
+
+
+@scene('dosimetria-placar-4-a-0', '#2e3a66', (30, 80, 1180))
+def _():
+    rows = label_rows([('Moraes (relator)', 'validar'), ('Toffoli', 'validar'), ('Gilmar Mendes', 'validar'), ('Zanin', 'validar'), ('Placar 4/12', '4 a 0')], 46, 170, 408, 64, 21, hl=(4, '#e2e7f7'))
+    gavel = ('<g transform="rotate(-35)"><rect x="-130" y="-55" width="260" height="110" rx="26" fill="#a06a40"/><rect x="-95" y="-62" width="28" height="124" rx="8" fill="#c9a227"/>'
+             '<rect x="67" y="-62" width="28" height="124" rx="8" fill="#c9a227"/><rect x="-22" y="50" width="44" height="260" rx="20" fill="#7d5030"/></g>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PLACAR NO STF', '#151d3d', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4, 15), accent='#151d3d', mark_color='#e8590c'))
+        + g(1400, 300, 0, 1.1, gavel)
+        + g(790, 770, -4, 1, pen(340))
+        + g(1300, 640, -6, 1, cup())
+        + g(1560, 720, 0, 0.9, glasses())
+    )
+
+
+@scene('dolar-fechamento-4-12', '#14503f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Dólar 4/12', 'R$ 5,708'), ('Semana', '+3,5%'), ('No ano', '+3,99%'), ('Ibovespa', '~170,6 mil'), ('PETR4', '+0,92%')], 46, 170, 408, 64, 21, hl=(0, '#dcefe6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MERCADO 4/12', '#0a2c22', rows))
+        + g(660, 130, 4, 1.15, chart_paper(520, 400, title='Dólar comercial (R$)', bars=[(0.74, '#c9cfcc'), (0.80, '#e8590c')])
+            + '<text x="145" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">3/12: 5,679</text><text x="375" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">4/12: 5,708</text>')
+        + g(1330, 190, 8, 1.05, banknote(c1='#6aa585', c2='#3f7a5c', value='US$'))
+        + g(1300, 450, -6, 1.05, banknote(c1='#5a86b8', c2='#37608c', value='R$'))
+        + g(790, 770, -4, 1, pen(340))
+        + g(1360, 720, 0, 1, coins_stack(5, 48))
+        + g(1560, 680, 0, 0.9, glasses())
+    )
+
+
+@scene('stf-rio-votos-4-12', '#6b3f2a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Zanin (relator)', 'encerrar'), ('Moraes', 'encerrar'), ('Placar 4/12', '2 a 0'), ('Antes da anulação', '49,27%'), ('Depois', '50,88%')], 46, 170, 408, 64, 21, hl=(2, '#f6e7dd'))
+    urn = ('<rect x="-170" y="-60" width="340" height="250" rx="22" fill="#e9e4da"/><rect x="-190" y="-110" width="380" height="76" rx="18" fill="#cfc7b8"/>'
+           '<rect x="-90" y="-82" width="180" height="20" rx="10" fill="#3a2a20"/><g transform="rotate(-6)"><rect x="-70" y="-220" width="140" height="150" rx="6" fill="#fff"/>'
+           '<rect x="-45" y="-190" width="90" height="10" rx="5" fill="#b9b3a8"/><rect x="-45" y="-160" width="90" height="10" rx="5" fill="#b9b3a8"/></g>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ELEIÇÃO NO RIO', '#3b2015', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4, 15), accent='#3b2015', mark_color='#1e7d55'))
+        + g(1410, 360, 3, 1, urn)
+        + g(790, 770, -4, 1, pen(340))
+        + g(1440, 790, 6, 0.85, glasses())
+        + g(1190, 760, 0, 0.7, cup())
+    )

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'dolar-fecha-a-r-5-708-em-4-12-e-sobe-3-5-na-semana-ibovespa-fica-estavel':
+    'Dólar fecha a R$ 5,708 e sobe 3,5% na semana',
   'enamed-2026-resultado-individual-4-12-nota-minima-60':
     'Enamed 2026: resultado sai e nota mínima é 60',
   'lei-da-dosimetria-moraes-e-toffoli-votam-para-validar':
