@@ -3859,3 +3859,23 @@ def _():
         + g(790, 750, -4, 1, pen(340))
         + g(1400, 710, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('vacina-hpv-sem-limite-hiv-prep', '#1f6f6a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Idade máxima', 'sem limite'), ('Grupos', 'HIV e PrEP'), ('1ª dose', 'início'), ('2ª dose', '2 meses'), ('3ª dose', '6 meses')], 46, 170, 408, 64, 21, hl=(0, '#d6f0ec'))
+    syringe = ('<rect x="0" y="0" width="300" height="70" rx="12" fill="#f4fbfd" stroke="#9cc4cf" stroke-width="5"/>'
+               '<rect x="12" y="12" width="170" height="46" rx="6" fill="#8fd3f4" opacity=".8"/>'
+               + ''.join(f'<rect x="{40 + i * 34}" y="4" width="4" height="22" fill="#547a85"/>' for i in range(7))
+               + '<rect x="-90" y="26" width="92" height="18" fill="#c9d6da"/><rect x="-104" y="-4" width="20" height="78" rx="8" fill="#e8590c"/>'
+               '<rect x="298" y="20" width="34" height="30" rx="6" fill="#e8590c"/><rect x="330" y="32" width="110" height="6" fill="#8a9a9f"/>')
+    vial = ('<rect x="20" y="0" width="90" height="44" rx="8" fill="#e8590c"/><rect x="0" y="38" width="130" height="190" rx="22" fill="#eef8fa" stroke="#a9ccd4" stroke-width="5"/>'
+            '<rect x="0" y="90" width="130" height="86" fill="#fff"/><text x="65" y="145" font-size="30" font-weight="900" text-anchor="middle" fill="#124a46">HPV</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'VACINA CONTRA HPV', '#10413e', rows))
+        + g(700, 160, 5, 1.05, booklet(280, 390, '#10413e', 'CADERNETA DE', 'VACINAÇÃO'))
+        + g(1130, 170, 8, 1.15, vial)
+        + g(1370, 220, -6, 1.1, vial)
+        + g(830, 650, -9, 1.15, syringe)
+        + g(1380, 700, 0, 0.9, glasses())
+    )

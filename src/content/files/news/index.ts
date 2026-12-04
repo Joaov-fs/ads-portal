@@ -300,6 +300,7 @@ import { newsAdicionalDeFronteiraLei15563 } from './adicional-de-fronteira-lei-1
 import { newsAereasCredito3Bilhoes } from './aereas-linha-de-credito-r-3-bilhoes-querosene-mp-leasing-3-por-cento';
 import { newsMinisterioSegurancaCriadoMp } from './ministerio-da-seguranca-publica-criado-por-mp-pf-prf-abin-o-que-muda';
 import { newsPlanaltoBpcPrevidenciaPacoteFiscal } from './planalto-descarta-cortes-no-bpc-e-previdencia-pacote-fiscal-ate-7-12';
+import { newsVacinaHpvAcima45HivPrep } from './vacina-hpv-sem-limite-de-idade-para-quem-vive-com-hiv-ou-usa-prep';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -595,4 +596,5 @@ export const newsFiles = [
   newsAereasCredito3Bilhoes,
   newsMinisterioSegurancaCriadoMp,
   newsPlanaltoBpcPrevidenciaPacoteFiscal,
+  newsVacinaHpvAcima45HivPrep,
 ] as const;
