@@ -3987,3 +3987,49 @@ def _():
         + g(1320, 700, 0, 1.2, keys())
         + g(1570, 700, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('payroll-eua-novembro-2026', '#1f3f63', (30, 80, 1180))
+def _():
+    rows = label_rows([('Vagas nov', '-6 mil'), ('Desemprego', '4,0%'), ('Revisões', '-78 mil'), ('Salário/hora', '+3% ano'), ('Dólar 13h46', 'R$ 5,682')], 46, 170, 408, 64, 21, hl=(0, '#dde9f7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'EMPREGO NOS EUA', '#102642', rows))
+        + g(660, 130, 4, 1.15, chart_paper(520, 400, title='Vagas revisadas (mil)', bars=[(0.05, '#c9cfcc'), (0.85, '#2a9d8f'), (0.03, '#e8590c')])
+            + '<text x="108" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">set: +3</text><text x="260" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">out: +144</text><text x="412" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">nov: -6</text>')
+        + g(1330, 190, 8, 1.05, banknote(c1='#6aa585', c2='#3f7a5c', value='US$'))
+        + g(1300, 450, -6, 1.05, banknote(c1='#5a86b8', c2='#37608c', value='R$'))
+        + g(790, 770, -4, 1, pen(340))
+        + g(1360, 720, 0, 1, coins_stack(5, 48))
+        + g(1560, 680, 0, 0.9, glasses())
+    )
+
+
+@scene('stf-dosimetria-sessao-4-a-15-12', '#4b3b2c', (30, 80, 1180))
+def _():
+    rows = label_rows([('ADI 7966', 'ABI'), ('ADI 7967', 'PSOL-Rede'), ('ADI 7968', 'PDT'), ('ADI 7969', 'PT, PCdoB, PV'), ('Lei', '15.402/2026')], 46, 170, 408, 64, 21, hl=(4, '#efe6da'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'JULGAMENTO NO STF', '#2b1f14', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4, 15), accent='#2b1f14', mark_color='#e8590c'))
+        + g(1380, 330, 0, 1.05, clock(150, 10, 10, '#fff', '#b08d57'))
+        + g(790, 770, -4, 1, pen(340))
+        + g(1300, 640, -6, 1, cup())
+        + g(1560, 720, 0, 0.9, glasses())
+    )
+
+
+@scene('sabesp-reajuste-janeiro-2027', '#0f6674', (30, 80, 1180))
+def _():
+    rows = label_rows([('Residencial', 'R$ 80,05'), ('Social', 'R$ 22,70'), ('Vulnerável', 'R$ 17,31'), ('Reajuste', '6,2%'), ('Municípios', '371')], 46, 170, 408, 64, 21, hl=(3, '#d9f0f3'))
+    tap = ('<rect x="-190" y="-130" width="220" height="70" rx="18" fill="#c7d0d4"/><path d="M0 -130 H70 Q150 -130 150 -40 V20 H78 V-40 Q78 -60 56 -60 H0 Z" fill="#c7d0d4"/>'
+           '<rect x="-110" y="-200" width="40" height="80" rx="10" fill="#8f9ba1"/><rect x="-160" y="-225" width="140" height="38" rx="19" fill="#e8590c"/>'
+           '<rect x="68" y="14" width="92" height="26" rx="8" fill="#8f9ba1"/>'
+           '<path d="M114 70 Q150 130 150 155 A36 36 0 0 1 78 155 Q78 130 114 70 Z" fill="#7fd0f0"/>'
+           '<path d="M114 220 Q136 258 136 273 A22 22 0 0 1 92 273 Q92 258 114 220 Z" fill="#7fd0f0"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'CONTA DE ÁGUA', '#06353d', rows))
+        + g(670, 130, 4, 1.05, calendar_month('JANEIRO 2027', 5, 31, marks=(1,), accent='#06353d', mark_color='#e8590c'))
+        + g(1360, 330, 0, 1.1, tap)
+        + g(790, 770, -4, 1, pen(340))
+        + g(1330, 720, 0, 1, coins_stack(5, 48))
+        + g(1560, 700, 0, 1, coins_stack(3, 48))
+    )
