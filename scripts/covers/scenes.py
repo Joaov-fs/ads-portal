@@ -4051,3 +4051,18 @@ def _():
         + g(1340, 720, 0, 1, coins_stack(5, 48))
         + g(1560, 700, 0, 1, coins_stack(3, 48))
     )
+
+
+@scene('dosimetria-votos-moraes-toffoli', '#5a2f3a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Moraes (relator)', 'validar'), ('Toffoli', 'validar'), ('Votos até 4/12', '2'), ('Mínimo', '6'), ('Lei', '15.402/2026')], 46, 170, 408, 64, 21, hl=(2, '#f3e3e7'))
+    gavel = ('<g transform="rotate(-35)"><rect x="-130" y="-55" width="260" height="110" rx="26" fill="#8a5a36"/><rect x="-95" y="-62" width="28" height="124" rx="8" fill="#c9a227"/>'
+             '<rect x="67" y="-62" width="28" height="124" rx="8" fill="#c9a227"/><rect x="-22" y="50" width="44" height="260" rx="20" fill="#6e4528"/></g>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PLACAR PARCIAL NO STF', '#3a1620', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4, 15), accent='#3a1620', mark_color='#e8590c'))
+        + g(1400, 300, 0, 1.1, gavel)
+        + g(790, 770, -4, 1, pen(340))
+        + g(1300, 680, 6, 1, glasses())
+        + g(1560, 720, 0, 0.9, cup())
+    )
