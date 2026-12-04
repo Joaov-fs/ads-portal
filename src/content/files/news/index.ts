@@ -311,6 +311,7 @@ import { newsPortaria2141JornadasEspeciais } from './escala-5x2-portaria-2141-te
 import { newsFenabraveNovembro2026 } from './fenabrave-novembro-2026-carros-e-leves-262-mil-alta-de-15-7';
 import { newsPayrollEuaNovembro2026 } from './payroll-eua-novembro-2026-menos-6-mil-vagas-dolar-r-5-68';
 import { newsDosimetriaStfInicioJulgamento } from './lei-da-dosimetria-stf-comeca-julgamento-de-4-acoes-vai-ate-15-12';
+import { newsSabespReajusteJaneiro2027 } from './sabesp-reajuste-6-2-em-1-1-2027-conta-de-agua-r-80-05';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -617,4 +618,5 @@ export const newsFiles = [
   newsFenabraveNovembro2026,
   newsPayrollEuaNovembro2026,
   newsDosimetriaStfInicioJulgamento,
+  newsSabespReajusteJaneiro2027,
 ] as const;
