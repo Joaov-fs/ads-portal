@@ -1,3 +1,4 @@
+import { newsInssMutirao56Dezembro2026 } from './inss-mutirao-5-e-6-de-dezembro-8-547-vagas-pericia-e-avaliacao-social';
 import { newsDolarFecha3Dezembro2026 } from './dolar-fecha-a-r-5-68-em-3-12-quarta-alta-seguida-e-ibovespa-recua';
 import { newsContrataBrasil100Milhoes } from './contrata-brasil-supera-r-100-milhoes-mei-ate-r-13-098-por-contrato';
 import { newsIndicacaoStf2027 } from './indicacao-ao-stf-fica-para-2027-vaga-de-barroso-segue-aberta';
@@ -631,4 +632,5 @@ export const newsFiles = [
   newsDolarFecha4Dezembro2026,
   newsDosimetriaPlacar4a0,
   newsStfRioZaninMoraesVotos,
+  newsInssMutirao56Dezembro2026,
 ] as const;

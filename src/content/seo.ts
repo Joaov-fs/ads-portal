@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'inss-mutirao-5-e-6-de-dezembro-8-547-vagas-pericia-e-avaliacao-social':
+    'INSS: mutirão em 5 e 6/12 tem 8.547 vagas',
   'stf-segundo-turno-no-rio-zanin-e-moraes-votam-contra-pedido-do-psd':
     '2º turno no Rio: STF tem 2 a 0 contra ação do PSD',
   'lei-da-dosimetria-placar-4-a-0-gilmar-e-zanin-votam-para-validar':

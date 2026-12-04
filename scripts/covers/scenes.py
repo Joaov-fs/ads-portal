@@ -4129,3 +4129,36 @@ def _():
         + g(1440, 790, 6, 0.85, glasses())
         + g(1190, 760, 0, 0.7, cup())
     )
+
+
+@scene('inss-mutirao-5-6-12', '#4a5a8a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Datas', '5 e 6/12'), ('Total de vagas', '8.547'), ('Estados', '16 e DF'), ('Agendar', 'Meu INSS'), ('Telefone', '135')], 46, 170, 408, 64, 21, hl=(1, '#e1e7f7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MUTIRÃO DO INSS', '#26325a', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(5, 6), accent='#26325a', mark_color='#e8590c'))
+        + g(1280, 130, 5, 0.9, phone(250, 500, phone_screen('MEU INSS', 'Central 135', 'agende o horário', '#4a5a8a')))
+        + g(790, 770, -4, 1, pen(340))
+        + g(1450, 720, 0, 0.9, glasses())
+        + g(1190, 750, 0, 0.7, cup())
+    )
+
+
+@scene('anp-precos-semana-29-11', '#7a3b2e', (30, 80, 1180))
+def _():
+    rows = label_rows([('Gasolina (litro)', 'R$ 6,47'), ('Diesel S-10', 'R$ 7,19'), ('Gás 13 kg', 'R$ 115,11'), ('Semana', '29/11 a 5/12'), ('Prazo tributos', '9/12')], 46, 170, 408, 64, 21, hl=(0, '#f7e2dc'))
+    pump = ('<rect x="-130" y="-190" width="260" height="420" rx="28" fill="#e9ecef"/><rect x="-95" y="-150" width="190" height="130" rx="12" fill="#1d2b2a"/>'
+            '<text x="0" y="-68" font-size="52" font-weight="900" text-anchor="middle" fill="#8ce99a">6,47</text>'
+            '<rect x="-95" y="20" width="190" height="60" rx="10" fill="#e8590c"/><rect x="-150" y="225" width="300" height="40" rx="10" fill="#868e96"/>'
+            '<path d="M130 -60 C230 -60 230 180 190 180 C150 180 180 40 130 40" stroke="#2d3436" stroke-width="20" fill="none" stroke-linecap="round"/>')
+    cyl = ('<rect x="-45" y="-200" width="90" height="60" rx="14" fill="none" stroke="#495057" stroke-width="18"/>'
+           '<rect x="-110" y="-160" width="220" height="330" rx="80" fill="#4c6ef5"/><rect x="-110" y="-30" width="220" height="90" fill="#dbe4ff"/>'
+           '<text x="0" y="30" font-size="42" font-weight="900" text-anchor="middle" fill="#1c2f7a">13 kg</text><rect x="-80" y="160" width="160" height="30" rx="8" fill="#364fc7"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PREÇO MÉDIO NA ANP', '#4a1f17', rows))
+        + g(850, 330, 3, 1.05, pump)
+        + g(1340, 370, -3, 1.05, cyl)
+        + g(700, 780, -4, 1, pen(340))
+        + g(1180, 720, 0, 1, coins_stack(4, 48))
+        + g(1520, 750, 0, 0.8, glasses())
+    )
