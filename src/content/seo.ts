@@ -722,6 +722,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Biometria para benefício social: prazo é 31/12',
   'ibge-pobreza-cai-a-24-8-em-2025-menor-taxa-da-serie':
     'IBGE: pobreza cai a 24,8%, menor da série',
+  'escala-5x2-portaria-2141-telemarketing-36-horas-a-partir-de-16-12':
+    'Escala 5x2: regras do telemarketing e jornalistas',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */
