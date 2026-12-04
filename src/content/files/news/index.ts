@@ -304,6 +304,7 @@ import { newsVacinaHpvAcima45HivPrep } from './vacina-hpv-sem-limite-de-idade-pa
 import { newsBancosEmDezembro2026UltimoAtendimento3012 } from './bancos-em-dezembro-2026-8-12-24-12-e-31-12-ultimo-atendimento-30-12';
 import { newsStfEscala5x2Dino5DiasGovernoExplicarDecreto } from './stf-escala-5x2-dino-da-5-dias-para-governo-explicar-decreto';
 import { newsJustificativaEleitoralPrazo1oTurnoAcabou } from './justificativa-eleitoral-prazo-do-1o-turno-acabou-2o-turno-vai-ate-8-de-janeiro';
+import { newsBcLiquidaBmpContaPronta } from './bc-liquida-duas-empresas-do-bmp-e-a-conta-pronta-sem-cobertura-do-fgc';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -603,4 +604,5 @@ export const newsFiles = [
   newsJustificativaEleitoralPrazo1oTurnoAcabou,
   newsStfEscala5x2Dino5DiasGovernoExplicarDecreto,
   newsBancosEmDezembro2026UltimoAtendimento3012,
+  newsBcLiquidaBmpContaPronta,
 ] as const;

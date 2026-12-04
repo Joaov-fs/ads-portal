@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bc-liquida-duas-empresas-do-bmp-e-a-conta-pronta-sem-cobertura-do-fgc':
+    'BC liquida empresas do BMP e a Conta Pronta',
   'bancos-em-dezembro-2026-8-12-24-12-e-31-12-ultimo-atendimento-30-12':
     'Bancos em dezembro: o que muda em 8, 24 e 31/12',
   'stf-escala-5x2-dino-da-5-dias-para-governo-explicar-decreto':

@@ -3919,3 +3919,30 @@ def _():
         + g(790, 770, -4, 1, pen(340))
         + g(1450, 740, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('bc-liquidacao-tres-instituicoes', '#5b2333', (30, 80, 1180))
+def _():
+    rows = label_rows([('BMP SCMEPP', 'liquidada'), ('BMP SCD', 'liquidada'), ('Conta Pronta', 'liquidada'), ('Data', '4/12'), ('Cobertura FGC', 'não havia')], 46, 170, 408, 64, 21, hl=(4, '#f6dde3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'LIQUIDAÇÃO', '#3d0f1d', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4,), accent='#3d0f1d', mark_color='#e8590c'))
+        + g(1300, 160, 6, 1.05, phone(250, 500, phone_screen('Conta digital', 'saldo', 'confira o extrato', '#5b2333', check=False)))
+        + g(790, 760, -4, 1, pen(340))
+        + g(1520, 640, 12, 1, keys())
+        + g(1230, 760, 0, 1, coins_stack(4, 48))
+    )
+
+
+@scene('ocde-projecoes-brasil-2027', '#1f5a73', (30, 80, 1180))
+def _():
+    rows = label_rows([('PIB 2026', '1,8%'), ('PIB 2027', '1,6%'), ('PIB 2028', '2,0%'), ('Selic fim 2027', '12%'), ('IPCA 2027', '4,5%')], 46, 170, 408, 64, 21, hl=(1, '#d8ecf3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PROJEÇÕES: BRASIL', '#0e3545', rows))
+        + g(660, 130, 4, 1.15, chart_paper(520, 400, title='PIB (% ao ano)', bars=[(0.72, '#2a9d8f'), (0.64, '#e8590c'), (0.80, '#2a9d8f')])
+            + '<text x="108" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">2026</text><text x="260" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">2027</text><text x="412" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">2028</text>')
+        + g(1390, 300, 0, 1.1, cup(), 'sh')
+        + g(790, 760, -4, 1, pen(340))
+        + g(1360, 690, 0, 1, coins_stack(5, 48))
+        + g(1540, 640, 0, 0.9, glasses())
+    )
