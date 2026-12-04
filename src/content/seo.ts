@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-da-dosimetria-stf-comeca-julgamento-de-4-acoes-vai-ate-15-12':
+    'Lei da Dosimetria: STF julga 4 ações até 15/12',
   'payroll-eua-novembro-2026-menos-6-mil-vagas-dolar-r-5-68':
     'EUA perdem 6 mil vagas: o que muda no dólar',
   'ocde-preve-pib-do-brasil-em-1-6-em-2027-e-selic-a-12':
