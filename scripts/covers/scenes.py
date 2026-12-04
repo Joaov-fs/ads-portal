@@ -3812,3 +3812,22 @@ def _():
         + g(790, 750, -4, 1, pen(340))
         + g(1370, 700, 0, 1, coins_stack(4, 48))
     )
+
+
+@scene('aereas-credito-3-bi', '#1b5578', (30, 80, 1180))
+def _():
+    rows = label_rows([('Crédito até', 'R$ 3 bi'), ('Operador', 'BB'), ('Leasing 2027', '3%'), ('Sem a MP', '15%'), ('Tarifas até', '28/12')], 46, 170, 408, 64, 21, hl=(0, '#d8ecf8'))
+    plane = ('<g fill="#f4f7f9"><path d="M-22 -190 Q0 -225 22 -190 L26 -50 L210 55 L210 92 L24 40 L18 130 L80 175 L80 200 L0 180 L-80 200 L-80 175 L-18 130 L-24 40 L-210 92 L-210 55 L-26 -50 Z"/></g>'
+             '<rect x="-8" y="-180" width="16" height="22" rx="7" fill="#35566b"/>')
+    ticket = ('<rect width="520" height="220" rx="18" fill="#fff"/><rect width="520" height="62" rx="18" fill="#e8590c"/>'
+              '<text x="28" y="42" font-size="24" font-weight="800" fill="#fff" letter-spacing="2">CARTÃO DE EMBARQUE</text>'
+              '<circle cx="385" cy="62" r="12" fill="#1b5578"/><circle cx="385" cy="220" r="12" fill="#1b5578"/>'
+              + lines(28, 96, 320, 4, gap=28, h=10, seed=21) + lines(405, 96, 90, 4, gap=28, h=10, seed=22))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SETOR AÉREO', '#103a54', rows))
+        + g(880, 290, 32, 1.05, plane)
+        + g(1370, 240, 0, 1.1, magnifier(115))
+        + g(700, 580, -6, 1, ticket)
+        + g(1280, 590, 6, 1, banknote())
+        + g(1450, 760, 0, 1, coins_stack(4, 48))
+    )

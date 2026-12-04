@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'aereas-linha-de-credito-r-3-bilhoes-querosene-mp-leasing-3-por-cento':
+    'Aéreas terão crédito de até R$ 3 bilhões',
   'adicional-de-fronteira-lei-15563-sancionada-com-veto-ao-reajuste-de-r-191':
     'Adicional de fronteira: reajuste a R$ 191 é vetado',
   'big-techs-camara-aprova-pl-4675-cade-placar-311-a-160':
