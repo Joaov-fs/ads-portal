@@ -4066,3 +4066,20 @@ def _():
         + g(1300, 680, 6, 1, glasses())
         + g(1560, 720, 0, 0.9, cup())
     )
+
+
+@scene('enamed-2026-resultado', '#245c78', (30, 80, 1180))
+def _():
+    rows = label_rows([('Nota de corte', '60'), ('Inscritos', '152,9 mil'), ('Prova', '13/9'), ('Conceito cursos', '14/12'), ('4º ano', '12/1/2027')], 46, 170, 408, 64, 21, hl=(0, '#dcebf4'))
+    steth = ('<path d="M-130 -160 C-150 40 -90 110 0 110 C90 110 150 40 130 -160" fill="none" stroke="#1d2b36" stroke-width="24" stroke-linecap="round"/>'
+             '<path d="M0 110 C0 230 150 270 190 160" fill="none" stroke="#1d2b36" stroke-width="22" stroke-linecap="round"/>'
+             '<circle cx="195" cy="120" r="62" fill="#c7d0d4"/><circle cx="195" cy="120" r="36" fill="#8f9ba1"/>'
+             '<circle cx="-130" cy="-170" r="20" fill="#c7d0d4"/><circle cx="130" cy="-170" r="20" fill="#c7d0d4"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BOLETIM ENAMED 2026', '#10364a', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4, 14), accent='#10364a', mark_color='#e8590c'))
+        + g(1400, 330, 0, 1.1, steth)
+        + g(790, 770, -4, 1, pen(340))
+        + g(1250, 700, -6, 1, cup())
+        + g(1540, 720, 0, 0.9, glasses())
+    )
