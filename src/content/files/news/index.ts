@@ -308,6 +308,7 @@ import { newsBcLiquidaBmpContaPronta } from './bc-liquida-duas-empresas-do-bmp-e
 import { newsOcdePibBrasil2027Selic12 } from './ocde-preve-pib-do-brasil-em-1-6-em-2027-e-selic-a-12';
 import { newsIbgePobreza2025 } from './ibge-pobreza-cai-a-24-8-em-2025-menor-taxa-da-serie';
 import { newsPortaria2141JornadasEspeciais } from './escala-5x2-portaria-2141-telemarketing-36-horas-a-partir-de-16-12';
+import { newsFenabraveNovembro2026 } from './fenabrave-novembro-2026-carros-e-leves-262-mil-alta-de-15-7';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -611,4 +612,5 @@ export const newsFiles = [
   newsOcdePibBrasil2027Selic12,
   newsIbgePobreza2025,
   newsPortaria2141JornadasEspeciais,
+  newsFenabraveNovembro2026,
 ] as const;

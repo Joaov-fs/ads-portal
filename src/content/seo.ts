@@ -724,6 +724,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'IBGE: pobreza cai a 24,8%, menor da série',
   'escala-5x2-portaria-2141-telemarketing-36-horas-a-partir-de-16-12':
     'Escala 5x2: regras do telemarketing e jornalistas',
+  'fenabrave-novembro-2026-carros-e-leves-262-mil-alta-de-15-7':
+    'Carros: melhor novembro desde 2014, alta de 15,7%',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */
