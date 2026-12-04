@@ -3946,3 +3946,44 @@ def _():
         + g(1360, 690, 0, 1, coins_stack(5, 48))
         + g(1540, 640, 0, 0.9, glasses())
     )
+
+
+@scene('ibge-pobreza-2025', '#8a4b2a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Pobreza 2025', '24,8%'), ('Pobreza 2024', '26,5%'), ('Extrema', '4,6%'), ('Linha/pessoa', 'R$ 773'), ('Renda média', 'R$ 2.264')], 46, 170, 408, 64, 21, hl=(0, '#f7e6da'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'RENDA E POBREZA', '#52270f', rows))
+        + g(660, 130, 4, 1.15, chart_paper(520, 400, title='Pobreza (% da população)', bars=[(0.82, '#c9cfcc'), (0.76, '#2a9d8f')])
+            + '<text x="145" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">2024</text><text x="375" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">2025</text>')
+        + g(1360, 190, 5, 1.1, house())
+        + g(790, 770, -4, 1, pen(340))
+        + g(1360, 700, 0, 1, coins_stack(5, 48))
+        + g(1560, 640, 0, 0.9, glasses())
+    )
+
+
+@scene('portaria-jornadas-especiais-telemarketing', '#3d3a7a', (30, 80, 1180))
+def _():
+    rows = label_rows([('16/12/2026', '36 h'), ('16/12/2027', '34 h'), ('16/12/2028', '30 h'), ('Folgas', '2 por semana'), ('Categorias', '7')], 46, 170, 408, 64, 21, hl=(0, '#e6e4f7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'TELEATENDIMENTO', '#25225a', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#25225a', mark_color='#e8590c'))
+        + g(1380, 330, 0, 1.05, clock(150, 7, 12, '#fff', '#e8590c'))
+        + g(790, 770, -4, 1, pen(340))
+        + g(1300, 640, -6, 1, cup())
+        + g(1560, 720, 0, 0.9, glasses())
+    )
+
+
+@scene('fenabrave-emplacamentos-novembro-2026', '#2f4a3f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Carros e leves', '262.876'), ('Sobre nov/2025', '+15,7%'), ('Todos os tipos', '485.966'), ('Acumulado', '5,2 milhões'), ('Motos no ano', '2,18 milhões')], 46, 170, 408, 64, 21, hl=(0, '#dcefe6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'EMPLACAMENTOS NOV', '#15302a', rows))
+        + g(660, 130, 4, 1.15, chart_paper(520, 400, title='Carros e leves em novembro', bars=[(0.70, '#c9cfcc'), (0.81, '#e8590c')])
+            + '<text x="145" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">nov/2025</text><text x="375" y="392" font-size="18" font-weight="800" text-anchor="middle" fill="#2d3436">nov/2026</text>')
+        + g(1420, 330, 8, 1, glasses())
+        + g(790, 770, -4, 1, pen(340))
+        + g(1320, 700, 0, 1.2, keys())
+        + g(1570, 700, 0, 1, coins_stack(4, 48))
+    )

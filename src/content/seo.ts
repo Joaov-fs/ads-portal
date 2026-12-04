@@ -720,6 +720,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'IPCA 2027: nova cesta e plano de saúde com 5,95%',
   'biometria-cin-prazo-31-12-beneficios-sociais-quem-precisa-e-como-agendar':
     'Biometria para benefício social: prazo é 31/12',
+  'ibge-pobreza-cai-a-24-8-em-2025-menor-taxa-da-serie':
+    'IBGE: pobreza cai a 24,8%, menor da série',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */
