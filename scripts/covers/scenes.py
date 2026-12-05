@@ -4198,3 +4198,25 @@ def _():
         + g(1290, 720, -6, 1, mask)
         + g(690, 780, -4, 1, pen(340))
     )
+
+
+@scene('chuva-sp-5-12', '#1f4a6b', (30, 80, 1180))
+def _():
+    rows = label_rows([('Dias', '5 e 6/12'), ('Maiores volumes', 'Campinas'), ('Também', 'Mantiqueira'), ('Alerta por SMS', '40199'), ('Defesa Civil', '199')], 46, 170, 408, 64, 21, hl=(0, '#dcebf7'))
+    umbrella = ('<path d="M0 -188 V190 C0 245 -75 245 -75 195" stroke="#ced4da" stroke-width="18" fill="none" stroke-linecap="round"/>'
+                '<path d="M-210 0 C-200 -250 200 -250 210 0 C170 -45 110 -45 70 0 C40 -45 -40 -45 -70 0 C-110 -45 -170 -45 -210 0 Z" fill="#f59f00"/>'
+                '<rect x="-7" y="-215" width="14" height="35" rx="7" fill="#ced4da"/>')
+    drops = ''.join(f'<path d="M{x} {y} q24 36 0 50 q-24 -14 0 -50 Z" fill="#a5d8ff"/>' for x, y in ((650, 120), (790, 70), (930, 150), (1480, 530), (1540, 120), (610, 640)))
+    sms = ('<rect width="250" height="500" fill="#eef6fd"/><rect width="250" height="120" fill="#1864ab"/>'
+           '<text x="125" y="82" font-size="30" font-weight="800" text-anchor="middle" fill="#fff">SMS</text>'
+           '<rect x="22" y="160" width="206" height="90" rx="18" fill="#fff"/><text x="125" y="217" font-size="26" font-weight="800" text-anchor="middle" fill="#33414d">seu CEP</text>'
+           '<text x="125" y="340" font-size="24" font-weight="700" text-anchor="middle" fill="#5c6b77">enviar para</text>'
+           '<text x="125" y="405" font-size="56" font-weight="900" text-anchor="middle" fill="#0b3d66">40199</text>')
+    return (
+        drops
+        + g(60, 100, -3, 1, doc(500, 580, 'CHUVA EM SP', '#0f2d45', rows))
+        + g(820, 430, -14, 1, umbrella)
+        + g(1080, 120, 5, 0.75, calendar_month('DEZEMBRO 2026', 2, 31, marks=(5, 6), accent='#0f2d45', mark_color='#1971c2'))
+        + g(1200, 500, 7, 0.62, phone(250, 500, sms))
+        + g(670, 780, -4, 1, pen(340))
+    )

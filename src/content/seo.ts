@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'chuva-em-sao-paulo-5-e-6-de-dezembro-defesa-civil-regioes-em-atencao-40199':
+    'Chuva em SP em 5 e 6/12: regiões em alerta',
   'cibercrime-custa-ate-r-57-8-bilhoes-ao-pib-golpe-leva-r-1-287-por-vitima':
     'Golpes digitais custam até R$ 57,8 bi ao PIB',
   'queimadas-no-norte-governo-envia-2-038-brigadistas-e-aeronaves':
