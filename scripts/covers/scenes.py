@@ -4220,3 +4220,18 @@ def _():
         + g(1200, 500, 7, 0.62, phone(250, 500, sms))
         + g(670, 780, -4, 1, pen(340))
     )
+
+
+@scene('tse-contas-diplomacao-4-12', '#1f5c4a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Contas', 'aprovadas'), ('Data', '4/12'), ('Diplomação', 'até 18/12'), ('Posse presidente', '5/1/2027'), ('Congresso', '1/2/2027')], 46, 170, 408, 64, 21, hl=(0, '#dff1e8'))
+    diploma = ('<rect x="-250" y="-90" width="500" height="180" rx="30" fill="#f6ecd2"/><ellipse cx="-250" cy="0" rx="42" ry="90" fill="#e6d6ad"/>'
+               '<ellipse cx="250" cy="0" rx="42" ry="90" fill="#fbf4e2"/><rect x="-45" y="-92" width="90" height="184" fill="#c92a2a"/>'
+               '<path d="M-35 90 L-80 220 L-35 195 L-5 230 L15 90 Z" fill="#a61e1e"/><circle cx="0" cy="0" r="58" fill="#e9b949"/><circle cx="0" cy="0" r="38" fill="#f5d27a"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ATÉ A POSSE', '#10382d', rows))
+        + g(900, 330, -10, 0.95, diploma)
+        + g(1180, 120, 5, 0.75, calendar_month('DEZEMBRO 2026', 2, 31, marks=(18,), accent='#10382d', mark_color='#c92a2a'))
+        + g(700, 740, -4, 1, pen(340))
+        + g(1320, 700, 0, 1, glasses())
+    )
