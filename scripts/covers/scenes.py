@@ -4363,3 +4363,37 @@ def _():
         + g(1230, 750, 0, 0.85, cup())
         + g(610, 790, -4, 1, pen(300))
     )
+
+
+@scene('mpox-segunda-morte-5-12', '#6a3b4f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Casos no Brasil', '2.205'), ('Mortes no ano', '2'), ('Casos no RJ', '634'), ('Em apuração', '666'), ('Doses', '2 em 28 dias')], 46, 170, 408, 64, 21, hl=(0, '#f5e0e8'))
+    vial = ('<rect x="-55" y="-70" width="110" height="220" rx="22" fill="#d0ebff"/><rect x="-35" y="-120" width="70" height="55" fill="#ced4da"/>'
+            '<rect x="-48" y="-150" width="96" height="34" rx="8" fill="#495057"/><rect x="-55" y="-10" width="110" height="90" fill="#fff"/>'
+            '<text y="46" font-size="26" font-weight="900" text-anchor="middle" fill="#862e9c">VACINA</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MPOX EM 2026', '#3d1f2d', rows))
+        + g(720, 150, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4,), accent='#3d1f2d', mark_color='#e8590c'))
+        + g(1340, 320, 12, 1.15, vial)
+        + g(1280, 700, 0, 1, magnifier(120))
+        + g(900, 750, -6, 1, pen(340, '#862e9c'))
+    )
+
+
+@scene('itaipu-anexo-c-4-12', '#1f4a5c', (30, 80, 1180))
+def _():
+    rows = label_rows([('Tarifa 2026', 'US$ 17,66'), ('Média até 2022', 'US$ 27,86'), ('Unidade', 'kW ao mês'), ('Cota por país', '50%'), ('Anexo C', 'em negociação')], 46, 170, 408, 64, 21, hl=(0, '#dcedf5'))
+    dam = ('<rect width="520" height="380" rx="18" fill="#a5d8ff"/><rect y="250" width="520" height="130" rx="18" fill="#1971c2"/>'
+           '<path d="M20 110 L500 110 L470 290 L50 290 Z" fill="#adb5bd"/><rect x="20" y="86" width="480" height="30" fill="#868e96"/>'
+           + ''.join(f'<rect x="{80 + i * 75}" y="130" width="30" height="150" rx="8" fill="#e7f5ff"/>' for i in range(5))
+           + '<path d="M40 320 q40 -20 80 0 t80 0 t80 0 t80 0 t80 0" stroke="#d0ebff" stroke-width="8" fill="none"/>')
+    bulb = ('<circle r="85" fill="#ffe066"/><rect x="-38" y="70" width="76" height="70" rx="12" fill="#868e96"/>'
+            '<path d="M-30 20 L-10 -25 L10 20 L30 -25" stroke="#e67700" stroke-width="9" fill="none"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ENERGIA DE ITAIPU', '#0f2c38', rows))
+        + g(690, 90, 3, 1, dam)
+        + g(1380, 260, 12, 1, bulb)
+        + g(760, 540, -6, 1, boleto(420, 200, 'CONTA DE LUZ', '#0f2c38', 'kWh'))
+        + g(1230, 480, 8, 0.95, calculator().replace('1.621,00', '17,66'))
+        + g(610, 790, -4, 1, pen(300))
+    )

@@ -333,6 +333,7 @@ import { newsDosimetriaPlacar5a0 } from './lei-da-dosimetria-nunes-marques-vota-
 import { newsMercosulBrasilNegociaSozinho } from './mercosul-lula-anuncia-que-brasil-vai-negociar-acordos-comerciais-sozinho';
 import { newsConcursoReceitaFederal146Vagas } from './concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil';
 import { newsRoamingObrigatorioAnatel } from './celular-em-area-sem-sinal-roaming-obrigatorio-anatel-prazos-90-150-210-dias';
+import { newsMpoxSegundaMorte2026 } from './mpox-segunda-morte-em-2026-brasil-tem-2205-casos-sintomas-e-vacina';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -661,4 +662,5 @@ export const newsFiles = [
   newsMercosulBrasilNegociaSozinho,
   newsConcursoReceitaFederal146Vagas,
   newsRoamingObrigatorioAnatel,
+  newsMpoxSegundaMorte2026,
 ] as const;

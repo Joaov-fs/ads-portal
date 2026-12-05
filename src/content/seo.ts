@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mpox-segunda-morte-em-2026-brasil-tem-2205-casos-sintomas-e-vacina':
+    'Mpox: 2ª morte no ano e 2.205 casos no Brasil',
   'celular-em-area-sem-sinal-roaming-obrigatorio-anatel-prazos-90-150-210-dias':
     'Celular sem sinal: roaming novo e prazos',
   'concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil':
