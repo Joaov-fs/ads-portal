@@ -1,4 +1,5 @@
 import { newsCibercrimePib578Bilhoes } from './cibercrime-custa-ate-r-57-8-bilhoes-ao-pib-golpe-leva-r-1-287-por-vitima';
+import { newsQueimadasNorteReforcoFederal } from './queimadas-no-norte-governo-envia-2-038-brigadistas-e-aeronaves';
 import { newsGasolinaAnpPrimeiraSemanaDezembro2026 } from './gasolina-r-6-47-na-1a-semana-de-dezembro-anp-desoneracao-vence-9-12';
 import { newsInssMutirao56Dezembro2026 } from './inss-mutirao-5-e-6-de-dezembro-8-547-vagas-pericia-e-avaliacao-social';
 import { newsDolarFecha3Dezembro2026 } from './dolar-fecha-a-r-5-68-em-3-12-quarta-alta-seguida-e-ibovespa-recua';
@@ -637,4 +638,5 @@ export const newsFiles = [
   newsInssMutirao56Dezembro2026,
   newsGasolinaAnpPrimeiraSemanaDezembro2026,
   newsCibercrimePib578Bilhoes,
+  newsQueimadasNorteReforcoFederal,
 ] as const;

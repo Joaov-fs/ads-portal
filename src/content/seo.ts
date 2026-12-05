@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'cibercrime-custa-ate-r-57-8-bilhoes-ao-pib-golpe-leva-r-1-287-por-vitima':
     'Golpes digitais custam até R$ 57,8 bi ao PIB',
+  'queimadas-no-norte-governo-envia-2-038-brigadistas-e-aeronaves':
+    'Queimadas no Norte: reforço com 2.038 brigadistas',
   'gasolina-r-6-47-na-1a-semana-de-dezembro-anp-desoneracao-vence-9-12':
     'Gasolina a R$ 6,47; tributos zerados até 9/12',
   'inss-mutirao-5-e-6-de-dezembro-8-547-vagas-pericia-e-avaliacao-social':
