@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-da-dosimetria-nunes-marques-vota-e-stf-chega-a-5-a-0-falta-1-voto':
+    'Dosimetria no STF: 5 a 0, falta 1 voto',
   'anvisa-proibe-body-splash-enaldinho-irregular-e-serum-intimo-clareador':
     'Anvisa proíbe body splash irregular e sérum íntimo',
   'simples-nacional-2027-receitas-anteriores-a-opcao-pgdas-d-ate-20-12':
