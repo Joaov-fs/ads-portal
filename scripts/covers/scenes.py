@@ -4410,3 +4410,16 @@ def _():
         + g(1060, 730, 3, 1, coins_stack(3), 'sh')
         + g(520, 780, -5, 1, pen(320))
     )
+
+
+@scene('petrobras-data-com-7-12', '#14532d', (80, 100, 860))
+def _():
+    rows = label_rows([('Por ação', 'R$ 1,21'), ('Data de corte', '7/12'), ('Data ex', '8/12'), ('Pagamento', '23/12'), ('100 ações', 'R$ 121,04')], 46, 170, 408, 64, 21, hl=(1, '#fff3bf'))
+    return (
+        g(110, 110, -4, 1, doc(500, 580, 'DIVIDENDO EXTRA', '#0b2e19', rows))
+        + g(700, 90, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7, 23), w=460, h=500, accent='#0b2e19', mark_color='#e8590c'))
+        + g(1260, 130, 8, 1, calculator().replace('1.621,00', '121,04'))
+        + g(1180, 560, -6, 1, chart_paper(360, 240, (0.35, 0.5, 0.45, 0.7), '#2b8a3e'))
+        + g(800, 720, 0, 1, coins_stack(3), 'sh')
+        + g(1030, 770, -8, 1, pen(300))
+    )
