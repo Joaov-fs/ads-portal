@@ -4162,3 +4162,39 @@ def _():
         + g(1180, 720, 0, 1, coins_stack(4, 48))
         + g(1520, 750, 0, 0.8, glasses())
     )
+
+
+@scene('cibercrime-pib-4-12', '#3d2a5c', (30, 80, 1180))
+def _():
+    rows = label_rows([('PIB não gerado', 'até R$ 57,8 bi'), ('Vítimas', '16,5 milhões'), ('Perda média', 'R$ 1.287'), ('Mediana', 'R$ 296'), ('Pix: MED', '80 dias')], 46, 170, 408, 64, 21, hl=(0, '#ece3fa'))
+    alert = ('<rect width="250" height="500" fill="#fdf2f2"/><rect width="250" height="130" fill="#c92a2a"/>'
+             '<text x="125" y="92" font-size="26" font-weight="800" text-anchor="middle" fill="#fff">MENSAGEM</text>'
+             '<path d="M125 180 L190 295 H60 Z" fill="#fab005"/><rect x="117" y="215" width="16" height="42" rx="8" fill="#3d2a00"/><circle cx="125" cy="274" r="9" fill="#3d2a00"/>'
+             '<text x="125" y="355" font-size="34" font-weight="900" text-anchor="middle" fill="#7a1414">Suspeita!</text>'
+             '<text x="125" y="395" font-size="19" font-weight="700" text-anchor="middle" fill="#5c4a4a">não clique no link</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'GOLPES DIGITAIS', '#26173f', rows))
+        + g(710, 150, 6, 1.1, phone(250, 500, alert))
+        + g(1100, 190, -8, 1.1, card(340, 214, '#5c7cfa', '#364fc7', 'CARTÃO'))
+        + g(1270, 520, 0, 0.9, magnifier(120))
+        + g(770, 780, -4, 1, pen(340))
+        + g(1120, 740, 0, 1, coins_stack(4, 48))
+    )
+
+
+@scene('queimadas-reforco-4-12', '#8a3b12', (30, 80, 1180))
+def _():
+    rows = label_rows([('Brigadistas', '2.038'), ('Kits de proteção', '2.335'), ('Aviões no Amapá', '2'), ('Cestas (Santarém)', '2,5 mil'), ('Emergência', '192 e 193')], 46, 170, 408, 64, 21, hl=(0, '#fbe5d6'))
+    plane = ('<rect x="-200" y="-34" width="400" height="68" rx="34" fill="#ffd43b"/><path d="M-40 -20 L-90 -210 L-20 -210 L70 -20 Z" fill="#fab005"/>'
+             '<path d="M-40 20 L-90 210 L-20 210 L70 20 Z" fill="#fab005"/><path d="M-185 -10 L-235 -100 L-190 -100 L-130 -10 Z" fill="#e67700"/>'
+             '<path d="M-185 10 L-235 100 L-190 100 L-130 10 Z" fill="#e67700"/><ellipse cx="110" cy="0" rx="46" ry="22" fill="#a5d8ff"/><rect x="200" y="-70" width="14" height="140" rx="7" fill="#495057"/>')
+    mask = ('<path d="M-150 -70 Q0 -130 150 -70 L120 70 Q0 130 -120 70 Z" fill="#f8f9fa"/><path d="M-120 -20 H120 M-105 25 H105" stroke="#ced4da" stroke-width="8"/>'
+            '<path d="M-150 -70 C-250 -60 -240 60 -120 70 M150 -70 C250 -60 240 60 120 70" stroke="#e9ecef" stroke-width="10" fill="none"/>'
+            '<text x="0" y="8" font-size="34" font-weight="900" text-anchor="middle" fill="#495057">PFF2</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'COMBATE AO FOGO', '#4a1d08', rows))
+        + g(860, 520, -18, 0.95, plane)
+        + g(1140, 130, 4, 0.75, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#4a1d08', mark_color='#1e7d55'))
+        + g(1290, 720, -6, 1, mask)
+        + g(690, 780, -4, 1, pen(340))
+    )
