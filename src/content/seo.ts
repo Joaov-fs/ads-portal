@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'salario-minimo-2027-pode-ir-a-r-1744-com-revisao-do-pib-de-2025':
+    'Salário mínimo 2027 pode ir a R$ 1.744',
   'pec-de-ajuste-fiscal-lula-da-aval-e-texto-deve-ir-ao-senado-em-7-12':
     'PEC de ajuste fiscal deve ir ao Senado em 7/12',
   'gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12':
