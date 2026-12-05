@@ -331,6 +331,7 @@ import { newsSimplesReceitasAnterioresPgdas } from './simples-nacional-2027-rece
 import { newsAnvisaBodySplashSerum } from './anvisa-proibe-body-splash-enaldinho-irregular-e-serum-intimo-clareador';
 import { newsDosimetriaPlacar5a0 } from './lei-da-dosimetria-nunes-marques-vota-e-stf-chega-a-5-a-0-falta-1-voto';
 import { newsMercosulBrasilNegociaSozinho } from './mercosul-lula-anuncia-que-brasil-vai-negociar-acordos-comerciais-sozinho';
+import { newsConcursoReceitaFederal146Vagas } from './concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -657,4 +658,5 @@ export const newsFiles = [
   newsAnvisaBodySplashSerum,
   newsDosimetriaPlacar5a0,
   newsMercosulBrasilNegociaSozinho,
+  newsConcursoReceitaFederal146Vagas,
 ] as const;

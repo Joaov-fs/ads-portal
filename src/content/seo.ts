@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil':
+    'Concurso Receita Federal: 146 vagas, edital perto',
   'mercosul-lula-anuncia-que-brasil-vai-negociar-acordos-comerciais-sozinho':
     'Mercosul: Brasil vai negociar acordos sozinho',
   'lei-da-dosimetria-nunes-marques-vota-e-stf-chega-a-5-a-0-falta-1-voto':
