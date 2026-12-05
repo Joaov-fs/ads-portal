@@ -328,6 +328,7 @@ import { newsSemanaCopomIpcaDezembro2026 } from './copom-8-e-9-de-dezembro-selic
 import { newsIbgeIdososTrabalhando2025 } from './ibge-idosos-trabalhando-batem-recorde-24-8-em-2025';
 import { newsReformaTributariaProgramaConformidade2027 } from './reforma-tributaria-ato-9-programa-de-conformidade-boa-fe-2027';
 import { newsSimplesReceitasAnterioresPgdas } from './simples-nacional-2027-receitas-anteriores-a-opcao-pgdas-d-ate-20-12';
+import { newsAnvisaBodySplashSerum } from './anvisa-proibe-body-splash-enaldinho-irregular-e-serum-intimo-clareador';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -651,4 +652,5 @@ export const newsFiles = [
   newsIbgeIdososTrabalhando2025,
   newsReformaTributariaProgramaConformidade2027,
   newsSimplesReceitasAnterioresPgdas,
+  newsAnvisaBodySplashSerum,
 ] as const;

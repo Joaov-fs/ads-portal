@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'anvisa-proibe-body-splash-enaldinho-irregular-e-serum-intimo-clareador':
+    'Anvisa proíbe body splash irregular e sérum íntimo',
   'simples-nacional-2027-receitas-anteriores-a-opcao-pgdas-d-ate-20-12':
     'Simples 2027: confira receitas no PGDAS-D até 20/12',
   'reforma-tributaria-ato-9-programa-de-conformidade-boa-fe-2027':
