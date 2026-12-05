@@ -332,6 +332,7 @@ import { newsAnvisaBodySplashSerum } from './anvisa-proibe-body-splash-enaldinho
 import { newsDosimetriaPlacar5a0 } from './lei-da-dosimetria-nunes-marques-vota-e-stf-chega-a-5-a-0-falta-1-voto';
 import { newsMercosulBrasilNegociaSozinho } from './mercosul-lula-anuncia-que-brasil-vai-negociar-acordos-comerciais-sozinho';
 import { newsConcursoReceitaFederal146Vagas } from './concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil';
+import { newsRoamingObrigatorioAnatel } from './celular-em-area-sem-sinal-roaming-obrigatorio-anatel-prazos-90-150-210-dias';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -659,4 +660,5 @@ export const newsFiles = [
   newsDosimetriaPlacar5a0,
   newsMercosulBrasilNegociaSozinho,
   newsConcursoReceitaFederal146Vagas,
+  newsRoamingObrigatorioAnatel,
 ] as const;
