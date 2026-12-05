@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibge-idosos-trabalhando-batem-recorde-24-8-em-2025':
+    'Idosos trabalhando: recorde de 24,8% no IBGE',
   'copom-8-e-9-de-dezembro-selic-13-75-e-ipca-de-novembro-em-11-12':
     'Copom em 9/12 e IPCA em 11/12: o que esperar',
   'tse-aprova-contas-de-lula-e-alckmin-diplomacao-ate-18-12-posse-5-de-janeiro':
