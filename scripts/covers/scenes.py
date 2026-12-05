@@ -4449,3 +4449,29 @@ def _():
         + g(900, 740, -6, 1, pen(340, '#1d4e89'))
         + g(600, 790, 0, 0.8, glasses())
     )
+
+
+@scene('feirao-ultimo-dia-6-12', '#1f4a5e', (30, 80, 1180))
+def _():
+    rows = label_rows([('Prazo', '6/12'), ('Até', '23h59'), ('Desconto', 'até 99%'), ('Cupom à vista', 'até R$ 500'), ('Baixa do nome', '5 dias úteis')], 46, 170, 408, 64, 21, hl=(0, '#fff3bf'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ACORDO DE DÍVIDA', '#0f2c38', rows))
+        + g(720, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(6,), accent='#0f2c38', mark_color='#e8590c'))
+        + g(1300, 90, 9, 1, phone(250, 500, '<rect x="30" y="80" width="190" height="130" rx="14" fill="#e8f6ee"/><text x="125" y="157" font-size="38" font-weight="900" text-anchor="middle" fill="#1e7d55">R$ 400</text>' + lines(34, 240, 182, 6, seed=5)))
+        + g(760, 710, -7, 0.9, boleto(520, 230, 'BOLETO DO ACORDO', '#0f2c38', 'R$ 400,00'))
+        + g(1360, 720, 0, 1, coins_stack(3), 'sh')
+        + g(520, 790, -4, 1, pen(300))
+    )
+
+
+@scene('stf-sumula-pautas-bomba', '#4a2a4f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Início', '11/12, 11h'), ('Votos até', '18/12'), ('Formato', 'virtual'), ('Regra', 'art. 113 ADCT'), ('Para aprovar', '2/3')], 46, 170, 408, 64, 21, hl=(0, '#efe2f2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PROPOSTA DE SÚMULA', '#2c1630', rows))
+        + g(720, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(11, 18), accent='#2c1630', mark_color='#e8590c'))
+        + g(1290, 140, 8, 1, calculator().replace('1.621,00', '140 bi'))
+        + g(1210, 590, -6, 1, chart_paper(380, 260, (0.2, 0.35, 0.5, 0.8), '#862e9c', 'DESPESAS'))
+        + g(880, 730, -6, 1, pen(320, '#1d4e89'))
+        + g(600, 790, 0, 0.8, glasses())
+    )

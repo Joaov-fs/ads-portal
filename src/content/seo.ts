@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'feirao-limpa-nome-ultimo-dia-6-12-o-que-conferir-antes-de-fechar-acordo':
+    'Feirão Limpa Nome acaba em 6/12: o que conferir',
   'salario-minimo-2027-pode-ir-a-r-1744-com-revisao-do-pib-de-2025':
     'Salário mínimo 2027 pode ir a R$ 1.744',
   'pec-de-ajuste-fiscal-lula-da-aval-e-texto-deve-ir-ao-senado-em-7-12':
