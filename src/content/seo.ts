@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12':
+    'Gás do Povo: último lote de 2026 sai em 10/12',
   'mpox-segunda-morte-em-2026-brasil-tem-2205-casos-sintomas-e-vacina':
     'Mpox: 2ª morte no ano e 2.205 casos no Brasil',
   'itaipu-anexo-c-brasil-e-paraguai-priorizam-acordo-sobre-tarifa-de-energia':

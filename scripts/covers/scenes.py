@@ -4397,3 +4397,16 @@ def _():
         + g(1230, 480, 8, 0.95, calculator().replace('1.621,00', '17,66'))
         + g(610, 790, -4, 1, pen(300))
     )
+
+
+@scene('gas-do-povo-lote-10-12', '#47611f', (80, 100, 860))
+def _():
+    rows = label_rows([('Último lote', '10/12'), ('Botijão', '13 kg'), ('Média ANP', 'R$ 115,11'), ('Renda por pessoa', 'até R$ 810,50')], 46, 170, 408, 64, 21, hl=(0, '#e6f0d3'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'GÁS DO POVO', '#2f4214', rows))
+        + g(700, 90, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), w=460, h=500, accent='#2f4214', mark_color='#e8590c'))
+        + g(1280, 330, 6, 1, botijao())
+        + g(1300, 90, -4, 1, tag('R$ 115,11', 290, '#e8590c'))
+        + g(1060, 730, 3, 1, coins_stack(3), 'sh')
+        + g(520, 780, -5, 1, pen(320))
+    )

@@ -1,3 +1,4 @@
+import { newsGasDoPovoUltimoLote2026 } from './gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12';
 import { newsCibercrimePib578Bilhoes } from './cibercrime-custa-ate-r-57-8-bilhoes-ao-pib-golpe-leva-r-1-287-por-vitima';
 import { newsQueimadasNorteReforcoFederal } from './queimadas-no-norte-governo-envia-2-038-brigadistas-e-aeronaves';
 import { newsGasolinaAnpPrimeiraSemanaDezembro2026 } from './gasolina-r-6-47-na-1a-semana-de-dezembro-anp-desoneracao-vence-9-12';
@@ -337,6 +338,7 @@ import { newsMpoxSegundaMorte2026 } from './mpox-segunda-morte-em-2026-brasil-te
 import { newsItaipuAnexoCPrioridade } from './itaipu-anexo-c-brasil-e-paraguai-priorizam-acordo-sobre-tarifa-de-energia';
 
 export const newsFiles = [
+  newsGasDoPovoUltimoLote2026,
   newsDolarFecha3Dezembro2026,
   newsContrataBrasil100Milhoes,
   newsIndicacaoStf2027,
