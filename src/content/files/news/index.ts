@@ -340,6 +340,7 @@ import { newsItaipuAnexoCPrioridade } from './itaipu-anexo-c-brasil-e-paraguai-p
 import { newsPecAjusteFiscalAval } from './pec-de-ajuste-fiscal-lula-da-aval-e-texto-deve-ir-ao-senado-em-7-12';
 import { newsSalarioMinimo2027RevisaoPib } from './salario-minimo-2027-pode-ir-a-r-1744-com-revisao-do-pib-de-2025';
 import { newsFeiraoLimpaNomeUltimoDia } from './feirao-limpa-nome-ultimo-dia-6-12-o-que-conferir-antes-de-fechar-acordo';
+import { newsStfSumulaPautasBomba } from './stf-julga-de-11-a-18-12-sumula-contra-pautas-bomba-no-congresso';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -675,4 +676,5 @@ export const newsFiles = [
   newsPecAjusteFiscalAval,
   newsSalarioMinimo2027RevisaoPib,
   newsFeiraoLimpaNomeUltimoDia,
+  newsStfSumulaPautasBomba,
 ] as const;
