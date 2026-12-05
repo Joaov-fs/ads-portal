@@ -337,6 +337,7 @@ import { newsConcursoReceitaFederal146Vagas } from './concurso-receita-federal-1
 import { newsRoamingObrigatorioAnatel } from './celular-em-area-sem-sinal-roaming-obrigatorio-anatel-prazos-90-150-210-dias';
 import { newsMpoxSegundaMorte2026 } from './mpox-segunda-morte-em-2026-brasil-tem-2205-casos-sintomas-e-vacina';
 import { newsItaipuAnexoCPrioridade } from './itaipu-anexo-c-brasil-e-paraguai-priorizam-acordo-sobre-tarifa-de-energia';
+import { newsPecAjusteFiscalAval } from './pec-de-ajuste-fiscal-lula-da-aval-e-texto-deve-ir-ao-senado-em-7-12';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -669,4 +670,5 @@ export const newsFiles = [
   newsRoamingObrigatorioAnatel,
   newsMpoxSegundaMorte2026,
   newsItaipuAnexoCPrioridade,
+  newsPecAjusteFiscalAval,
 ] as const;

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pec-de-ajuste-fiscal-lula-da-aval-e-texto-deve-ir-ao-senado-em-7-12':
+    'PEC de ajuste fiscal deve ir ao Senado em 7/12',
   'gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12':
     'Gás do Povo: último lote de 2026 sai em 10/12',
   'petrobras-dividendo-extra-data-com-segunda-7-12-pagamento-23-12':

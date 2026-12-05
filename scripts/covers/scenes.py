@@ -4423,3 +4423,29 @@ def _():
         + g(800, 720, 0, 1, coins_stack(3), 'sh')
         + g(1030, 770, -8, 1, pen(300))
     )
+
+
+@scene('minimo-2027-1744', '#274b6d', (30, 80, 1180))
+def _():
+    rows = label_rows([('Piso em 2026', 'R$ 1.621'), ('PIB 2025', '2,5%'), ('Projeção 2027', 'R$ 1.744'), ('INPC sai em', '11/12'), ('Vale desde', '1/1/2027')], 46, 170, 408, 64, 21, hl=(2, '#fff3bf'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SALÁRIO MÍNIMO', '#14304a', rows))
+        + g(720, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(11,), accent='#14304a', mark_color='#e8590c'))
+        + g(1290, 130, 8, 1, calculator().replace('1.621,00', '1.744,00'))
+        + g(1250, 620, -8, 1.1, banknote())
+        + g(1000, 750, 0, 1.1, coins_stack(5, 52))
+        + g(640, 790, -4, 1, pen(300))
+    )
+
+
+@scene('pec-ajuste-fiscal-7-12', '#5c3327', (30, 80, 1180))
+def _():
+    rows = label_rows([('Envio esperado', '7/12'), ('Começa no', 'Senado'), ('Votos no Senado', '49'), ('Votos na Câmara', '308'), ('Orçamento', '17/12')], 46, 170, 408, 64, 21, hl=(0, '#f5e6e0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PEC DO AJUSTE', '#33190f', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7, 17), accent='#33190f', mark_color='#e8590c'))
+        + g(1290, 150, 8, 1, chart_paper(420, 300, (0.25, 0.4, 0.55, 0.75), '#c92a2a'))
+        + g(1230, 560, -6, 1, calculator().replace('1.621,00', '80 bi'))
+        + g(900, 740, -6, 1, pen(340, '#1d4e89'))
+        + g(600, 790, 0, 0.8, glasses())
+    )
