@@ -4276,3 +4276,49 @@ def _():
         + g(640, 780, -4, 1, pen(340))
         + g(1450, 720, 0, 0.9, coins_stack(4, 46))
     )
+
+
+@scene('simples-receitas-anteriores', '#3d4f1f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Dez/25 a nov/26', 'até 20/12'), ('Dez/2026', 'até 20/1'), ('Receita bruta', 'conferir'), ('Folha', 'conferir'), ('Opção vale em', '1/1/2027')], 46, 170, 408, 64, 21, hl=(0, '#eaf2d3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SIMPLES 2027', '#26330f', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(20,), accent='#26330f', mark_color='#e8590c'))
+        + g(1270, 150, 7, 1, booklet(color='#26330f', title='RECEITA', title2='E FOLHA'))
+        + g(1000, 720, 0, 1, coins_stack(5, 52))
+        + g(660, 780, -4, 1, pen(300))
+        + g(1270, 710, -6, 1, banknote(value='R$'))
+    )
+
+
+@scene('anvisa-cosmeticos-4-12', '#4b2a63', (30, 80, 1180))
+def _():
+    rows = label_rows([('Publicação', '4/12'), ('Resolução', '4.732/2026'), ('Spray corporal', '250 ml'), ('CNPJ final', '0001-64'), ('Sérum clareador', 'recolher')], 46, 170, 408, 64, 21, hl=(0, '#eee3f6'))
+    spray = ('<rect x="-75" y="-170" width="150" height="380" rx="40" fill="#74c0fc"/><rect x="-35" y="-230" width="70" height="70" rx="8" fill="#ced4da"/>'
+             '<rect x="-48" y="-262" width="96" height="38" rx="10" fill="#495057"/><rect x="-75" y="-50" width="150" height="150" fill="#fff"/>'
+             '<text y="20" font-size="30" font-weight="900" text-anchor="middle" fill="#364fc7">SPRAY</text><text y="66" font-size="26" font-weight="700" text-anchor="middle" fill="#364fc7">250 ml</text>')
+    serum = ('<rect x="-62" y="-80" width="124" height="230" rx="26" fill="#ffc9c9"/><rect x="-30" y="-140" width="60" height="65" fill="#f1f3f5"/>'
+             '<ellipse cx="0" cy="-165" rx="30" ry="42" fill="#343a40"/><rect x="-62" y="-5" width="124" height="90" fill="#fff"/>'
+             '<text y="52" font-size="28" font-weight="900" text-anchor="middle" fill="#a61e4d">SÉRUM</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ANVISA: PROIBIÇÃO', '#2f1740', rows))
+        + g(790, 390, -9, 1.1, spray)
+        + g(1070, 470, 8, 1.1, serum)
+        + g(1330, 260, 20, 1, magnifier(130))
+        + g(1180, 750, 0, 1.2, stamp('PROIBIDO', 280, '#ff8787'))
+        + g(620, 790, -4, 1, pen(300))
+    )
+
+
+@scene('dosimetria-5a0-5-12', '#3a2e5c', (30, 80, 1180))
+def _():
+    rows = label_rows([('Pela validade', '5'), ('Contra', '0'), ('Mínimo', '6 votos'), ('Sem voto', '5'), ('Fim previsto', '15/12')], 46, 170, 408, 64, 21, hl=(0, '#e6e0f5'))
+    gavel = ('<rect x="-170" y="-70" width="340" height="140" rx="30" fill="#8d5524"/><rect x="-120" y="-70" width="26" height="140" fill="#e9b949"/>'
+             '<rect x="94" y="-70" width="26" height="140" fill="#e9b949"/><rect x="-25" y="70" width="50" height="280" rx="20" fill="#a86b32"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PLACAR NO STF: 5 A 0', '#241a42', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4, 15), accent='#241a42', mark_color='#e8590c'))
+        + g(1330, 330, 35, 1, gavel)
+        + g(1330, 760, 0, 1, glasses())
+        + g(610, 790, -4, 1, pen(300))
+    )
