@@ -334,6 +334,7 @@ import { newsMercosulBrasilNegociaSozinho } from './mercosul-lula-anuncia-que-br
 import { newsConcursoReceitaFederal146Vagas } from './concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil';
 import { newsRoamingObrigatorioAnatel } from './celular-em-area-sem-sinal-roaming-obrigatorio-anatel-prazos-90-150-210-dias';
 import { newsMpoxSegundaMorte2026 } from './mpox-segunda-morte-em-2026-brasil-tem-2205-casos-sintomas-e-vacina';
+import { newsItaipuAnexoCPrioridade } from './itaipu-anexo-c-brasil-e-paraguai-priorizam-acordo-sobre-tarifa-de-energia';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -663,4 +664,5 @@ export const newsFiles = [
   newsConcursoReceitaFederal146Vagas,
   newsRoamingObrigatorioAnatel,
   newsMpoxSegundaMorte2026,
+  newsItaipuAnexoCPrioridade,
 ] as const;

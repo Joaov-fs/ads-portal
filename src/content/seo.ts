@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'mpox-segunda-morte-em-2026-brasil-tem-2205-casos-sintomas-e-vacina':
     'Mpox: 2ª morte no ano e 2.205 casos no Brasil',
+  'itaipu-anexo-c-brasil-e-paraguai-priorizam-acordo-sobre-tarifa-de-energia':
+    'Itaipu: acordo sobre tarifa vira prioridade',
   'celular-em-area-sem-sinal-roaming-obrigatorio-anatel-prazos-90-150-210-dias':
     'Celular sem sinal: roaming novo e prazos',
   'concurso-receita-federal-146-vagas-edital-previsto-para-dezembro-salario-ate-r-24-mil':
