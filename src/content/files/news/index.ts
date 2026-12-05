@@ -326,6 +326,7 @@ import { newsChuvaSaoPaulo5e6Dezembro2026 } from './chuva-em-sao-paulo-5-e-6-de-
 import { newsTseContasDiplomacao2026 } from './tse-aprova-contas-de-lula-e-alckmin-diplomacao-ate-18-12-posse-5-de-janeiro';
 import { newsSemanaCopomIpcaDezembro2026 } from './copom-8-e-9-de-dezembro-selic-13-75-e-ipca-de-novembro-em-11-12';
 import { newsIbgeIdososTrabalhando2025 } from './ibge-idosos-trabalhando-batem-recorde-24-8-em-2025';
+import { newsReformaTributariaProgramaConformidade2027 } from './reforma-tributaria-ato-9-programa-de-conformidade-boa-fe-2027';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -647,4 +648,5 @@ export const newsFiles = [
   newsTseContasDiplomacao2026,
   newsSemanaCopomIpcaDezembro2026,
   newsIbgeIdososTrabalhando2025,
+  newsReformaTributariaProgramaConformidade2027,
 ] as const;

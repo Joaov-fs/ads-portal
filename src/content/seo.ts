@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'reforma-tributaria-ato-9-programa-de-conformidade-boa-fe-2027':
+    'Reforma tributária: boa-fé afasta multa em 2027',
   'ibge-idosos-trabalhando-batem-recorde-24-8-em-2025':
     'Idosos trabalhando: recorde de 24,8% no IBGE',
   'copom-8-e-9-de-dezembro-selic-13-75-e-ipca-de-novembro-em-11-12':
