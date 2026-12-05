@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'copom-8-e-9-de-dezembro-selic-13-75-e-ipca-de-novembro-em-11-12':
+    'Copom em 9/12 e IPCA em 11/12: o que esperar',
   'tse-aprova-contas-de-lula-e-alckmin-diplomacao-ate-18-12-posse-5-de-janeiro':
     'TSE aprova contas de Lula; diplomação até 18/12',
   'chuva-em-sao-paulo-5-e-6-de-dezembro-defesa-civil-regioes-em-atencao-40199':

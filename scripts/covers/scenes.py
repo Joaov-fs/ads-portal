@@ -4235,3 +4235,44 @@ def _():
         + g(700, 740, -4, 1, pen(340))
         + g(1320, 700, 0, 1, glasses())
     )
+
+
+@scene('copom-ipca-semana-9-12', '#2b3a67', (30, 80, 1180))
+def _():
+    rows = label_rows([('Selic atual', '13,75%'), ('Copom', '8 e 9/12'), ('IPCA nov.', '11/12'), ('IPCA-15 12 meses', '4,64%'), ('Focus 2026', '13,75%')], 46, 170, 408, 64, 21, hl=(0, '#e3e8f8'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SEMANA DOS JUROS', '#16204a', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8, 9, 11), accent='#16204a', mark_color='#e8590c'))
+        + g(1280, 250, 7, 1, calculator())
+        + g(1020, 720, 0, 1, coins_stack(5, 52))
+        + g(660, 770, -4, 1, pen(300))
+        + g(1280, 740, -6, 0.9, glasses())
+    )
+
+
+@scene('idosos-trabalho-ibge-4-12', '#6b3f5b', (30, 80, 1180))
+def _():
+    rows = label_rows([('Ocupados 60+', '24,8%'), ('Pessoas', '8,7 milhões'), ('Conta própria', '42,2%'), ('Desocupação', '2,4%'), ('Ano', '2025')], 46, 170, 408, 64, 21, hl=(0, '#f6e3ee'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'TRABALHO APÓS OS 60', '#4a2340', rows))
+        + g(740, 170, 6, 1.15, booklet())
+        + g(1260, 260, 0, 1, clock(150, 8, 0))
+        + g(940, 700, -8, 1, glasses(1.2))
+        + g(1220, 660, 5, 0.9, banknote(value='R$'))
+        + g(1450, 520, 0, 0.9, plant(110))
+        + g(560, 780, -4, 1, pen(300))
+    )
+
+
+@scene('conformidade-reforma-ato-9', '#0f5257', (30, 80, 1180))
+def _():
+    rows = label_rows([('Dúvida relevante', '✓'), ('Fundamento técnico', '✓'), ('Sem intenção indevida', '✓'), ('Sem omissão', '✓'), ('Sem obstáculo ao fisco', '✓')], 46, 170, 408, 64, 21, hl=(0, '#d9f0ee'))
+    nf = doc(380, 460, 'NOTA FISCAL', '#0f5257', label_rows([('Serviço', 'R$ 10.000'), ('CBS ref.', '11,3%'), ('Valor', 'R$ 1.130')], 36, 150, 308, 60, 20) + lines(36, 340, 308, 4, seed=9))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BOA-FÉ EM 2027', '#0f5257', rows))
+        + g(680, 190, 5, 1, nf)
+        + g(1230, 150, 8, 1, calculator())
+        + g(1180, 690, 0, 1.2, stamp('BOA-FÉ', 250, '#ffe066'))
+        + g(640, 780, -4, 1, pen(340))
+        + g(1450, 720, 0, 0.9, coins_stack(4, 46))
+    )

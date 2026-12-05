@@ -324,6 +324,7 @@ import { newsDosimetriaPlacar4a0 } from './lei-da-dosimetria-placar-4-a-0-gilmar
 import { newsStfRioZaninMoraesVotos } from './stf-segundo-turno-no-rio-zanin-e-moraes-votam-contra-pedido-do-psd';
 import { newsChuvaSaoPaulo5e6Dezembro2026 } from './chuva-em-sao-paulo-5-e-6-de-dezembro-defesa-civil-regioes-em-atencao-40199';
 import { newsTseContasDiplomacao2026 } from './tse-aprova-contas-de-lula-e-alckmin-diplomacao-ate-18-12-posse-5-de-janeiro';
+import { newsSemanaCopomIpcaDezembro2026 } from './copom-8-e-9-de-dezembro-selic-13-75-e-ipca-de-novembro-em-11-12';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -643,4 +644,5 @@ export const newsFiles = [
   newsQueimadasNorteReforcoFederal,
   newsChuvaSaoPaulo5e6Dezembro2026,
   newsTseContasDiplomacao2026,
+  newsSemanaCopomIpcaDezembro2026,
 ] as const;
