@@ -330,6 +330,7 @@ import { newsReformaTributariaProgramaConformidade2027 } from './reforma-tributa
 import { newsSimplesReceitasAnterioresPgdas } from './simples-nacional-2027-receitas-anteriores-a-opcao-pgdas-d-ate-20-12';
 import { newsAnvisaBodySplashSerum } from './anvisa-proibe-body-splash-enaldinho-irregular-e-serum-intimo-clareador';
 import { newsDosimetriaPlacar5a0 } from './lei-da-dosimetria-nunes-marques-vota-e-stf-chega-a-5-a-0-falta-1-voto';
+import { newsMercosulBrasilNegociaSozinho } from './mercosul-lula-anuncia-que-brasil-vai-negociar-acordos-comerciais-sozinho';
 
 export const newsFiles = [
   newsDolarFecha3Dezembro2026,
@@ -655,4 +656,5 @@ export const newsFiles = [
   newsSimplesReceitasAnterioresPgdas,
   newsAnvisaBodySplashSerum,
   newsDosimetriaPlacar5a0,
+  newsMercosulBrasilNegociaSozinho,
 ] as const;

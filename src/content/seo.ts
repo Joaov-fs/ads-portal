@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mercosul-lula-anuncia-que-brasil-vai-negociar-acordos-comerciais-sozinho':
+    'Mercosul: Brasil vai negociar acordos sozinho',
   'lei-da-dosimetria-nunes-marques-vota-e-stf-chega-a-5-a-0-falta-1-voto':
     'Dosimetria no STF: 5 a 0, falta 1 voto',
   'anvisa-proibe-body-splash-enaldinho-irregular-e-serum-intimo-clareador':

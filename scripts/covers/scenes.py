@@ -4322,3 +4322,44 @@ def _():
         + g(1330, 760, 0, 1, glasses())
         + g(610, 790, -4, 1, pen(300))
     )
+
+
+@scene('mercosul-cupula-4-12', '#1d4d63', (30, 80, 1180))
+def _():
+    rows = label_rows([('Cúpula', '4/12'), ('Canadá e Japão', 'interesse'), ('Vietnã e Coreia', 'interesse'), ('China', 'diálogo'), ('No bloco', 'continua')], 46, 170, 408, 64, 21, hl=(0, '#dcedf5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'COMÉRCIO EXTERIOR', '#0f2f40', rows))
+        + g(720, 180, 5, 0.9, box())
+        + g(1260, 150, 8, 1, booklet(color='#0f2f40', title='ACORDOS', title2='COMERCIAIS'))
+        + g(1060, 700, 0, 1.1, coins_stack(6, 52))
+        + g(1260, 660, -7, 1, banknote(value='US$'))
+        + g(640, 780, -4, 1, pen(320))
+    )
+
+
+@scene('concurso-receita-146', '#5a2f45', (30, 80, 1180))
+def _():
+    rows = label_rows([('Vagas', '146'), ('Analista', '116'), ('Auditor', '30'), ('Inicial analista', 'R$ 13.927,99'), ('Inicial auditor', 'R$ 24.113,71')], 46, 170, 408, 64, 21, hl=(0, '#f5e0ea'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'CONCURSO RECEITA', '#3a1b2c', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, accent='#3a1b2c', mark_color='#e8590c'))
+        + g(1300, 190, 8, 1, sheet(330, 440, 'EDITAL', '#3a1b2c', seed=21))
+        + g(900, 730, -6, 1, pen(360, '#1d4e89'))
+        + g(1310, 740, 0, 1, glasses())
+    )
+
+
+@scene('roaming-prazos-anatel', '#2f5d3a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Cidades pequenas', '90 dias'), ('Localidades', '150 dias'), ('Rodovias', '210 dias'), ('Início', 'dez/2026'), ('Acesso', 'automático')], 46, 170, 408, 64, 21, hl=(0, '#e0f2e4'))
+    bars = ''.join(f'<rect x="{50 + i * 40}" y="{270 - i * 38}" width="26" height="{40 + i * 38}" rx="6" fill="#2f9e44"/>' for i in range(4))
+    screen = bars + '<text x="125" y="380" font-size="30" font-weight="800" text-anchor="middle" fill="#1b4332">ROAMING</text>'
+    road = ('<rect x="-90" y="-300" width="180" height="640" rx="14" fill="#495057"/>'
+            + ''.join(f'<rect x="-7" y="{-270 + i * 100}" width="14" height="56" fill="#ffd43b"/>' for i in range(6)))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SINAL NO CELULAR', '#17361f', rows))
+        + g(1430, 480, 18, 1, road)
+        + g(790, 220, -7, 1.15, phone(screen=screen))
+        + g(1230, 750, 0, 0.85, cup())
+        + g(610, 790, -4, 1, pen(300))
+    )
