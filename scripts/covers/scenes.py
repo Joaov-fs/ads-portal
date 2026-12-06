@@ -4475,3 +4475,29 @@ def _():
         + g(880, 730, -6, 1, pen(320, '#1d4e89'))
         + g(600, 790, 0, 0.8, glasses())
     )
+
+
+@scene('temporais-6-7-12', '#243b6b', (30, 80, 1180))
+def _():
+    rows = label_rows([('Alerta laranja', '6/12'), ('Estados', '6'), ('Municípios', '1.256'), ('Chuva no dia', '50 a 100 mm'), ('Vento', '60 a 100 km/h')], 46, 170, 408, 64, 21, hl=(0, '#ffe8cc'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'AVISO DE TEMPESTADE', '#14264a', rows))
+        + g(720, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(6, 7), accent='#14264a', mark_color='#e8590c'))
+        + g(1300, 90, 9, 1, phone(250, 500, '<rect x="30" y="80" width="190" height="130" rx="14" fill="#fff4e6"/><text x="125" y="162" font-size="52" font-weight="900" text-anchor="middle" fill="#d9480f">199</text>' + lines(34, 240, 182, 6, seed=9)))
+        + g(920, 740, -12, 1, '<path d="M-230 0 Q0 -210 230 0 Q172 -34 115 0 Q57 -34 0 0 Q-57 -34 -115 0 Q-172 -34 -230 0Z" fill="#f59f00"/><rect x="-6" y="-8" width="12" height="150" rx="6" fill="#3b2a20"/>')
+        + g(1370, 740, 0, 1, cup())
+        + g(520, 790, -4, 1, pen(300))
+    )
+
+
+@scene('fumaca-amazonas-stf', '#1e4d3a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Emergência', '36 cidades'), ('Focos no Pará', '12.075'), ('Focos no AM', '709'), ('Período', '1 a 25/11'), ('Processo', 'ADPF 743')], 46, 170, 408, 64, 21, hl=(0, '#fff3bf'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'RESPOSTA AO STF', '#0f2f22', rows))
+        + g(730, 140, 4, 1, chart_paper(480, 360, color='#e8590c', title='FOCOS DE CALOR', bars=((0.95, '#e8590c'), (0.07, '#2b8a3e'))))
+        + g(1300, 130, 8, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(1,), accent='#0f2f22', mark_color='#e8590c'))
+        + g(960, 720, 0, 1, magnifier(120))
+        + g(1390, 720, 0, 1, plant(130))
+        + g(600, 790, 0, 0.8, glasses())
+    )

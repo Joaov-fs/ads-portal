@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'temporais-6-e-7-de-dezembro-alerta-laranja-do-inmet-em-6-estados':
+    'Temporais em 6/12: alerta laranja em 6 estados',
   'stf-julga-de-11-a-18-12-sumula-contra-pautas-bomba-no-congresso':
     'STF julga súmula contra pautas-bomba em 11/12',
   'feirao-limpa-nome-ultimo-dia-6-12-o-que-conferir-antes-de-fechar-acordo':
