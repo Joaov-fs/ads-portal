@@ -341,6 +341,7 @@ import { newsPecAjusteFiscalAval } from './pec-de-ajuste-fiscal-lula-da-aval-e-t
 import { newsSalarioMinimo2027RevisaoPib } from './salario-minimo-2027-pode-ir-a-r-1744-com-revisao-do-pib-de-2025';
 import { newsFeiraoLimpaNomeUltimoDia } from './feirao-limpa-nome-ultimo-dia-6-12-o-que-conferir-antes-de-fechar-acordo';
 import { newsStfSumulaPautasBomba } from './stf-julga-de-11-a-18-12-sumula-contra-pautas-bomba-no-congresso';
+import { newsFumacaAmazonasRespostaStf } from './fumaca-no-amazonas-estado-responde-ao-stf-36-municipios-em-emergencia';
 import { newsTemporais6e7DezembroInmet } from './temporais-6-e-7-de-dezembro-alerta-laranja-do-inmet-em-6-estados';
 
 export const newsFiles = [
@@ -679,4 +680,5 @@ export const newsFiles = [
   newsFeiraoLimpaNomeUltimoDia,
   newsStfSumulaPautasBomba,
   newsTemporais6e7DezembroInmet,
+  newsFumacaAmazonasRespostaStf,
 ] as const;
