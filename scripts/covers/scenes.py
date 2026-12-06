@@ -4514,3 +4514,16 @@ def _():
         + g(1390, 760, -4, 1, pen(300))
         + g(600, 790, 0, 0.8, glasses())
     )
+
+
+@scene('mais-medicos-especialistas', '#1f5a5e', (30, 80, 1180))
+def _():
+    rows = label_rows([('Médicos em atuação', '2.036'), ('Municípios', '425'), ('Estabelecimentos', '730'), ('Nordeste', '61%'), ('Fora das capitais', '72%')], 46, 170, 408, 64, 21, hl=(0, '#d8f5e8'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MAIS MÉDICOS ESPECIALISTAS', '#0f3a3d', rows))
+        + g(730, 140, 4, 1, chart_paper(480, 360, color='#0b7285', title='MÉDICOS POR REGIÃO', bars=((0.61, '#0b7285'), (0.22, '#3bc9db'), (0.11, '#74c0fc'), (0.04, '#a5d8ff'), (0.014, '#d0ebff'))))
+        + g(1300, 130, 8, 1, phone(250, 500, '<rect x="30" y="80" width="190" height="130" rx="14" fill="#e3fafc"/><text x="125" y="162" font-size="46" font-weight="900" text-anchor="middle" fill="#0b7285">2.036</text>' + lines(34, 240, 182, 6, seed=5)))
+        + g(960, 740, 0, 1, magnifier(120))
+        + g(1390, 740, 0, 1, plant(130))
+        + g(600, 790, 0, 0.8, glasses())
+    )

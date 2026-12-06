@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mais-medicos-especialistas-superam-meta-2-036-medicos-atuam-em-425-municipios':
+    'Mais Médicos Especialistas: 2.036 em atuação',
   'fumaca-no-amazonas-estado-responde-ao-stf-36-municipios-em-emergencia':
     'Fumaça no Amazonas: estado responde ao STF',
   'temporais-6-e-7-de-dezembro-alerta-laranja-do-inmet-em-6-estados':
