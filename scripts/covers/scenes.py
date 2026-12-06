@@ -4501,3 +4501,16 @@ def _():
         + g(1390, 720, 0, 1, plant(130))
         + g(600, 790, 0, 0.8, glasses())
     )
+
+
+@scene('cae-cbs-8-12', '#5a4a1f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Reunião da CAE', '8/12, 10h'), ('Alíquota CBS', '11,3%'), ('Valor exato', '11,3468%'), ('Redutor público', '44,16%'), ('Prazo do Senado', '15/12')], 46, 170, 408, 64, 21, hl=(0, '#fff3bf'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ALÍQUOTA DE REFERÊNCIA', '#2e2510', rows))
+        + g(720, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8, 15), accent='#2e2510', mark_color='#e8590c'))
+        + g(1300, 130, 8, 1, calculator().replace('1.621,00', '11,3%'))
+        + g(960, 740, 0, 1, cup())
+        + g(1390, 760, -4, 1, pen(300))
+        + g(600, 790, 0, 0.8, glasses())
+    )

@@ -92,6 +92,7 @@ import { newsPisPasepAntigoFundoLote26Outubro } from './pis-pasep-antigo-fundo-c
 import { newsBcOfertasCreditoNovasRegras2027 } from './bc-ofertas-de-credito-novas-regras-2027';
 import { newsBancosFinados2Novembro2026 } from './bancos-fecham-no-feriado-de-finados-2-de-novembro-boletos-pagam-3-de-novembro';
 import { newsGasolinaAnpPrimeiraSemanaSemTributos } from './gasolina-na-bomba-quase-nao-cai-anp-mostra-r-6-53-na-1a-semana-sem-tributos-federais';
+import { newsCaeCbs8Dezembro } from './cae-do-senado-analisa-em-8-12-a-aliquota-da-cbs-de-11-3-e-prazo-vai-ate-15-12';
 import { newsDolarFechaAbaixoDeR5 } from './dolar-fecha-a-r-4-993-e-cai-1-58-na-semana-o-que-muda-para-quem-compra-e-viaja';
 import { news13oSalario2026Datas } from './13o-salario-2026-primeira-parcela-ate-30-de-novembro-e-segunda-ate-18-de-dezembro';
 import { newsIpca15Novembro2026 } from './ipca-15-de-novembro-sobe-0-22-inflacao-em-12-meses-vai-a-4-64-tomate-dispara-38-92';
@@ -681,4 +682,5 @@ export const newsFiles = [
   newsStfSumulaPautasBomba,
   newsTemporais6e7DezembroInmet,
   newsFumacaAmazonasRespostaStf,
+  newsCaeCbs8Dezembro,
 ] as const;
