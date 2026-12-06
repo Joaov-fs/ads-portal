@@ -4539,3 +4539,17 @@ def _():
         + g(1390, 740, 0, 1, plant(130))
         + g(600, 790, 0, 0.8, glasses())
     )
+
+
+@scene('dosimetria-maioria-6a0-6-12', '#2f4a4f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Pela validade', '6'), ('Contra', '0'), ('Sem voto', '4'), ('Relator', 'Moraes'), ('Fim previsto', '15/12')], 46, 170, 408, 64, 21, hl=(0, '#dcefee'))
+    gavel = ('<rect x="-170" y="-70" width="340" height="140" rx="30" fill="#8d5524"/><rect x="-120" y="-70" width="26" height="140" fill="#e9b949"/>'
+             '<rect x="94" y="-70" width="26" height="140" fill="#e9b949"/><rect x="-25" y="70" width="50" height="280" rx="20" fill="#a86b32"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PLACAR NO STF: 6 A 0', '#17313a', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(6, 15), accent='#17313a', mark_color='#e8590c'))
+        + g(1330, 330, 35, 1, gavel)
+        + g(1330, 760, 0, 1, glasses())
+        + g(610, 790, -4, 1, pen(300))
+    )

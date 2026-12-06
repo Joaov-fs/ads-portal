@@ -346,6 +346,7 @@ import { newsFeiraoLimpaNomeUltimoDia } from './feirao-limpa-nome-ultimo-dia-6-1
 import { newsStfSumulaPautasBomba } from './stf-julga-de-11-a-18-12-sumula-contra-pautas-bomba-no-congresso';
 import { newsFumacaAmazonasRespostaStf } from './fumaca-no-amazonas-estado-responde-ao-stf-36-municipios-em-emergencia';
 import { newsTemporais6e7DezembroInmet } from './temporais-6-e-7-de-dezembro-alerta-laranja-do-inmet-em-6-estados';
+import { newsDosimetriaMaioria6a0 } from './lei-da-dosimetria-dino-vota-e-stf-forma-maioria-6-a-0-faltam-4-votos';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -687,4 +688,5 @@ export const newsFiles = [
   newsCaeCbs8Dezembro,
   newsMaisMedicosEspecialistas2036,
   newsPeDeMeiaParcelaDezembro21a28,
+  newsDosimetriaMaioria6a0,
 ] as const;
