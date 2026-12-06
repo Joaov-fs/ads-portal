@@ -4553,3 +4553,14 @@ def _():
         + g(1330, 760, 0, 1, glasses())
         + g(610, 790, -4, 1, pen(300))
     )
+
+
+@scene('ipva-sp-2027-calendario', '#2b5d7a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Desconto', '3%'), ('Final 1', '11/01'), ('Final 0', '22/01'), ('Parcelas', 'até 5')], 46, 170, 408, 64, 21, hl=(0, '#d9edf7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'IPVA 2027 SÃO PAULO', '#1d3f55', rows))
+        + g(720, 140, 4, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(11, 22), accent='#1d3f55', mark_color='#e8590c'))
+        + g(1330, 300, 20, 1, keys())
+        + g(1230, 700, -4, 1, tag('3% À VISTA', 300, '#e8590c'))
+    )
