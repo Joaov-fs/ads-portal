@@ -2509,6 +2509,18 @@ def _():
     )
 
 
+@scene('pe-de-meia-parcela-21-12', '#3f6f8f', (50, 100, 740))
+def _():
+    rows = label_rows([('Parcela', 'R$ 200'), ('Parcela do ano', '9ª de 9'), ('Mínimo de presença', '80%'), ('Depósitos', '21 a 28/12')], 46, 170, 408, 64, 21, hl=(3, '#dcebf5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PÉ-DE-MEIA', '#2a526b', rows))
+        + g(690, 120, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(21, 24, 28), w=520, h=520, accent='#2a526b', mark_color='#e8590c'))
+        + g(1270, 110, 6, 1, tag('21 a 28/12', 300, '#e8590c'))
+        + g(1300, 480, 5, 1, coins_stack(4), 'sh')
+        + g(1180, 700, -4, 1, pen(300))
+    )
+
+
 @scene('restituicao-ir-lote-residual-30-11', '#2f6f6a', (50, 100, 740))
 def _():
     rows = label_rows([('Restituições', '223.793'), ('Valor total', 'R$ 666,3 mi'), ('Consulta', 'desde 23/11'), ('Crédito', '30/11')], 46, 170, 408, 64, 21, hl=(3, '#d4ebe8'))

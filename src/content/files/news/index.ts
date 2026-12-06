@@ -221,6 +221,7 @@ import { newsInssDezembro2026Calendario } from './inss-dezembro-2026-calendario-
 import { newsEscolasFerias2027CopaFeminina } from './escolas-ferias-2027-copa-feminina-pl-3481-senado-aprova-e-vai-a-sancao';
 import { newsSenadoEstatutoAprendiz24Novembro2026 } from './senado-vota-estatuto-do-aprendiz-24-11-pl-6461-2019';
 import { newsSenadoPl4186Prazo20AnosReparacao } from './senado-aprova-pl-4186-prazo-de-20-anos-reparacao-crime-sexual-infancia';
+import { newsPeDeMeiaParcelaDezembro21a28 } from './pe-de-meia-parcela-de-r-200-sai-de-21-a-28-12-nona-e-ultima-do-ano';
 import { newsPeDeMeiaParcelaFrequenciaSetembro23Novembro2026 } from './pe-de-meia-parcela-de-r-200-comeca-em-23-11-frequencia-de-setembro-vai-ate-30-11';
 import { newsPetrobrasPlano2027a2031 } from './petrobras-plano-us-122-bi-2027-2031-dividendo-extra-r-15-6-bi-data-com-7-12';
 import { newsFechamento24Novembro2026 } from './dolar-fecha-a-r-5-91-ibovespa-cai-0-43-a-164-mil-pontos-e-vale-despenca-5-5-em-24-11';
@@ -685,4 +686,5 @@ export const newsFiles = [
   newsFumacaAmazonasRespostaStf,
   newsCaeCbs8Dezembro,
   newsMaisMedicosEspecialistas2036,
+  newsPeDeMeiaParcelaDezembro21a28,
 ] as const;
