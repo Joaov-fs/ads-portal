@@ -4564,3 +4564,22 @@ def _():
         + g(1330, 300, 20, 1, keys())
         + g(1230, 700, -4, 1, tag('3% À VISTA', 300, '#e8590c'))
     )
+
+
+@scene('ans-consulta-publica-18-12', '#5b4a7a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Serviços em consulta', '4'), ('Prazo', '18/12'), ('Quem pode', 'qualquer pessoa'), ('Participação', 'voluntária')], 46, 170, 408, 64, 21, hl=(1, '#ece6f7'))
+    form = ('<rect x="30" y="80" width="190" height="60" rx="12" fill="#ece6f7"/>'
+            '<circle cx="62" cy="110" r="14" fill="#6741d9"/><path d="M55 110 L60 116 L70 103" stroke="#fff" stroke-width="4" fill="none"/>'
+            + lines(86, 104, 120, 2, seed=2)
+            + '<rect x="30" y="160" width="190" height="60" rx="12" fill="#ece6f7"/>'
+            '<circle cx="62" cy="190" r="14" fill="#6741d9"/><path d="M55 190 L60 196 L70 183" stroke="#fff" stroke-width="4" fill="none"/>'
+            + lines(86, 184, 120, 2, seed=4)
+            + '<rect x="40" y="260" width="170" height="54" rx="27" fill="#6741d9"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'CONSULTA PÚBLICA ANS', '#3b2a63', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(18,), accent='#3b2a63', mark_color='#e8590c'))
+        + g(1300, 130, 8, 1, phone(250, 500, form))
+        + g(1000, 740, 0, 1, magnifier(110))
+        + g(650, 790, -4, 1, pen(300))
+    )

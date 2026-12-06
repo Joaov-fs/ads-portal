@@ -348,6 +348,7 @@ import { newsFumacaAmazonasRespostaStf } from './fumaca-no-amazonas-estado-respo
 import { newsTemporais6e7DezembroInmet } from './temporais-6-e-7-de-dezembro-alerta-laranja-do-inmet-em-6-estados';
 import { newsDosimetriaMaioria6a0 } from './lei-da-dosimetria-dino-vota-e-stf-forma-maioria-6-a-0-faltam-4-votos';
 import { newsIpva2027SpCalendario } from './ipva-2027-sp-desconto-de-3-de-11-a-22-1-e-parcelamento-em-ate-5-vezes';
+import { newsAnsConsultaPublica1812 } from './ans-consulta-publica-ate-18-12-quem-pode-opinar';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -691,4 +692,5 @@ export const newsFiles = [
   newsPeDeMeiaParcelaDezembro21a28,
   newsDosimetriaMaioria6a0,
   newsIpva2027SpCalendario,
+  newsAnsConsultaPublica1812,
 ] as const;
