@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pec-fiscal-governo-detalha-teto-de-1-8-corte-de-30-em-emendas-inss-e-bpc':
+    'PEC fiscal: teto de 1,8% e corte nas emendas',
   'ventania-em-sp-imoveis-sem-luz-como-pedir-ressarcimento':
     'Falta de luz em SP: como pedir ressarcimento',
   'contas-bancarias-de-politicos-senado-vota-em-8-12-pl-2720':

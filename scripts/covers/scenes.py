@@ -4720,3 +4720,17 @@ def _():
         + g(1290, 690, 5, 1, tag('SEM LUZ', 220, '#e8590c'))
         + g(300, 750, -4, 1, pen(300))
     )
+
+
+@scene('pec-fiscal-anuncio-teto-18', '#3b2f63', (50, 90, 900))
+def _():
+    rows = label_rows([('Alta real dos gastos', 'até 1,8%'), ('Emendas e fundos', 'corte de 30%'), ('CSLL dos bancos', '20% para 25%'), ('Regras do INSS e BPC', 'sem mudança'), ('Efeito estimado 2027', 'R$ 100 bi')], 46, 170, 488, 66, 22, hl=(0, '#e4ddf5'))
+    return (
+        g(80, 100, -3, 1, doc(580, 560, 'PEC DO AJUSTE FISCAL', '#241b45', rows))
+        + g(740, 140, 3, 1, chart_paper(470, 360, bars=[(0.62, '#c7b9ea'), (0.67, '#a995de'), (0.72, '#8a71d1'), (0.77, '#6c4fc4')], title='GASTOS COM FREIO'))
+        + g(1270, 110, 8, 1, calculator())
+        + g(760, 720, -8, 1, pen(360, '#c0392b'))
+        + g(1240, 720, 0, 1, coins_stack(5), 'sh')
+        + g(1390, 740, 0, 1, coins_stack(3), 'sh')
+        + g(900, 530, 4, 1, tag('SENADO', 220, '#e9b949'))
+    )

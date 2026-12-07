@@ -359,6 +359,7 @@ import { newsSenaiMapaTrabalhoIndustrial2030 } from './industria-precisa-qualifi
 import { newsSenadoContasPoliticosPl2720 } from './contas-bancarias-de-politicos-senado-vota-em-8-12-pl-2720';
 import { newsFeiraoCorreiosProrrogado1812 } from './feirao-limpa-nome-prorrogado-ate-18-12-nas-agencias-dos-correios';
 import { newsVentaniaSpSemLuzRessarcimento } from './ventania-em-sp-imoveis-sem-luz-como-pedir-ressarcimento';
+import { newsPecFiscalDetalhada7Dezembro } from './pec-fiscal-governo-detalha-teto-de-1-8-corte-de-30-em-emendas-inss-e-bpc';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -713,4 +714,5 @@ export const newsFiles = [
   newsSenadoContasPoliticosPl2720,
   newsFeiraoCorreiosProrrogado1812,
   newsVentaniaSpSemLuzRessarcimento,
+  newsPecFiscalDetalhada7Dezembro,
 ] as const;
