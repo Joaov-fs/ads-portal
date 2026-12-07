@@ -4687,3 +4687,16 @@ def _():
         + g(1250, 470, -6, 1, card(label='CRÉDITO'))
         + g(760, 760, -5, 1, pen(300))
     )
+
+
+@scene('feirao-correios-ate-18-12', '#1f5c45', (60, 90, 760))
+def _():
+    rows = label_rows([('Prazo nas agências', '18/12'), ('Desconto máximo', 'até 99%'), ('Agências', '7 mil+'), ('Taxa', 'sem custo')], 46, 170, 408, 64, 22, hl=(0, '#d8efe3'))
+    return (
+        g(90, 110, -4, 1, doc(500, 540, 'ACORDO DE DÍVIDA', '#12402f', rows))
+        + g(700, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(18,), accent='#12402f', mark_color='#e8590c'))
+        + g(1240, 140, 6, 1, envelope())
+        + g(1370, 600, 0, 1, magnifier(110))
+        + g(760, 730, 0, 1, coins_stack(4), 'sh')
+        + g(920, 750, 0, 1, coins_stack(2), 'sh')
+    )

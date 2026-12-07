@@ -357,6 +357,7 @@ import { newsIgpDiNovembro2026 } from './igp-di-novembro-1-70-alimentos-sobem-e-
 import { newsPixRecorde4Dezembro2026 } from './pix-bate-recorde-330-5-milhoes-de-transacoes-em-um-dia-4-12';
 import { newsSenaiMapaTrabalhoIndustrial2030 } from './industria-precisa-qualificar-20-3-milhoes-de-trabalhadores-ate-2030-senai';
 import { newsSenadoContasPoliticosPl2720 } from './contas-bancarias-de-politicos-senado-vota-em-8-12-pl-2720';
+import { newsFeiraoCorreiosProrrogado1812 } from './feirao-limpa-nome-prorrogado-ate-18-12-nas-agencias-dos-correios';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -709,4 +710,5 @@ export const newsFiles = [
   newsPixRecorde4Dezembro2026,
   newsSenaiMapaTrabalhoIndustrial2030,
   newsSenadoContasPoliticosPl2720,
+  newsFeiraoCorreiosProrrogado1812,
 ] as const;
