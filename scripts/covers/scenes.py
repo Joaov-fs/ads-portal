@@ -4610,3 +4610,27 @@ def _():
         + g(1000, 740, 0, 1, magnifier(110))
         + g(650, 790, -4, 1, pen(300))
     )
+
+
+@scene('focus-7-dezembro-2026', '#2f5a3d', (50, 100, 740))
+def _():
+    rows = label_rows([('IPCA 2026', '5,18%'), ('IPCA 2027', '5,32%'), ('PIB 2027', '0,71%'), ('Selic fim de 2026', '13,75%')], 46, 170, 408, 64, 21, hl=(1, '#dcefe2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BOLETIM FOCUS 7/12', '#1f4a31', rows))
+        + g(690, 120, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7, 9), w=520, h=520, accent='#1f4a31', mark_color='#e8590c'))
+        + g(1320, 110, 6, 1, tag('5,32%', 200, '#e8590c'))
+        + g(1300, 480, 5, 1, coins_stack(5), 'sh')
+        + g(1180, 700, -4, 1, pen(300))
+    )
+
+
+@scene('anvisa-semaglutida-ozivy-glinovy', '#3a5f7a', (90, 100, 760))
+def _():
+    rows = label_rows([('Ozivy', 'controle de peso'), ('Glinovy', 'diabetes tipo 2'), ('Princípio ativo', 'semaglutida'), ('Resoluções-RE', '4.779 e 4.793')], 46, 170, 408, 64, 21, hl=(0, '#d9e8f2'))
+    return (
+        g(120, 120, -4, 1, doc(500, 540, 'NOVOS REGISTROS', '#1f3f57', rows))
+        + g(760, 170, 6, 1, injector_pen())
+        + g(800, 380, -5, 1, injector_pen())
+        + g(1240, 130, 6, 1, tag('Com prescrição', 280, '#e8590c'))
+        + g(1230, 440, 4, 1, phone(250, 500, phone_screen('Anvisa', 'novos registros', 'siga a bula', '#1f3f57')))
+    )

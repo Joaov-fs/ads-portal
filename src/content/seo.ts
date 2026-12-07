@@ -618,6 +618,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'PEC da maioridade penal: comissão vota em 2/12',
   'hpv-resgate-vacinal-vai-ate-31-12-jovens-de-15-a-19-anos-sem-registro-podem-se-vacinar-no-sus':
     'Vacina HPV: resgate de 15 a 19 anos vai até 31/12',
+  'focus-7-dezembro-ipca-2027-sobe-a-5-32-pib-de-2027-cai-a-0-71-e-selic-fica-em-13-75':
+    'Focus: IPCA de 2027 a 5,32% e PIB a 0,71%',
   'focus-30-novembro-ipca-2027-sobe-a-5-19-pib-de-2027-cai-a-0-90-e-dolar-vai-a-r-5-60':
     'Focus: IPCA de 2027 a 5,19% e dólar a R$ 5,60',
   'focus-23-novembro-ipca-2027-sobe-a-5-12-selic-de-2027-vai-a-13-e-dolar-a-r-5-55':

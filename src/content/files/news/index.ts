@@ -193,6 +193,7 @@ import { newsBbLucro3T2026 } from './bb-lucro-cai-66-5-3t26-inadimplencia-agro-p
 import { newsIbcBr3T2026 } from './ibc-br-atividade-economica-cai-0-9-no-3o-trimestre-e-setembro-recua-0-2';
 import { newsBoletimMacrofiscalNovembro2026 } from './boletim-macrofiscal-fazenda-corta-pib-de-2027-a-1-8-e-eleva-ipca-a-4-5';
 import { newsPib3oTrimestreAgendaSemana2026 } from './pib-3o-trimestre-sai-em-2-12-as-9h-bradesco-projeta-queda-de-0-2';
+import { newsFocus7Dezembro2026 } from './focus-7-dezembro-ipca-2027-sobe-a-5-32-pib-de-2027-cai-a-0-71-e-selic-fica-em-13-75';
 import { newsFocus30Novembro2026 } from './focus-30-novembro-ipca-2027-sobe-a-5-19-pib-de-2027-cai-a-0-90-e-dolar-vai-a-r-5-60';
 import { newsFocus23Novembro2026 } from './focus-23-novembro-ipca-2027-sobe-a-5-12-selic-de-2027-vai-a-13-e-dolar-a-r-5-55';
 import { newsFocus16Novembro2026 } from './focus-16-novembro-ipca-2026-cai-a-5-11-ipca-2027-sobe-a-5-00-e-dolar-vai-a-r-5-40';
@@ -697,4 +698,5 @@ export const newsFiles = [
   newsAnsConsultaPublica1812,
   newsStreamingSenadoPauta9Dezembro,
   newsMaioridadeComissaoVota8Dezembro,
+  newsFocus7Dezembro2026,
 ] as const;
