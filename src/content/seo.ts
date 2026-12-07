@@ -620,6 +620,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Vacina HPV: resgate de 15 a 19 anos vai até 31/12',
   'igp-di-novembro-1-70-alimentos-sobem-e-indice-chega-a-6-80-em-12-meses':
     'IGP-DI sobe 1,70% em novembro, 6,80% em 12 meses',
+  'pix-bate-recorde-330-5-milhoes-de-transacoes-em-um-dia-4-12':
+    'Pix bate recorde: 330,5 milhões em um dia',
   'focus-7-dezembro-ipca-2027-sobe-a-5-32-pib-de-2027-cai-a-0-71-e-selic-fica-em-13-75':
     'Focus: IPCA de 2027 a 5,32% e PIB a 0,71%',
   'anvisa-aprova-ozivy-e-glinovy-duas-novas-canetas-de-semaglutida':

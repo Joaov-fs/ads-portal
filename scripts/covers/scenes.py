@@ -4646,3 +4646,15 @@ def _():
         + g(1300, 130, 7, 1, tag('6,80%', 200, '#e8590c'))
         + g(800, 700, -6, 1, pen(300))
     )
+
+
+@scene('pix-recorde-4-dezembro-2026', '#1f6f6a', (540, 90, 1020))
+def _():
+    rows = label_rows([('6/11', '319,7 milhões'), ('4/12', '330,5 milhões'), ('Valor em 4/12', 'R$ 188,2 bi')], 46, 170, 348, 70, 22, hl=(1, '#d5efec'))
+    return (
+        g(110, 140, -6, 1, phone(250, 500, phone_screen('Pix em 4/12', '330,5 mi', 'transações', '#14504c')))
+        + g(580, 130, -3, 1, doc(440, 420, 'RECORDE DO PIX', '#14504c', rows))
+        + g(1080, 150, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(4,), w=440, h=500, accent='#14504c', mark_color='#e8590c'))
+        + g(760, 720, 0, 1, coins_stack(5), 'sh')
+        + g(920, 740, 0, 1, coins_stack(3), 'sh')
+    )

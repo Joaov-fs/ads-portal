@@ -354,6 +354,7 @@ import { newsAnsConsultaPublica1812 } from './ans-consulta-publica-ate-18-12-que
 import { newsStreamingSenadoPauta9Dezembro } from './streaming-senado-vota-em-9-12-condecine-de-0-1-a-4-e-cotas-de-conteudo-brasileiro';
 import { newsMaioridadeComissaoVota8Dezembro } from './maioridade-penal-comissao-vota-em-8-12-parecer-de-16-anos-pode-ir-ao-plenario';
 import { newsIgpDiNovembro2026 } from './igp-di-novembro-1-70-alimentos-sobem-e-indice-chega-a-6-80-em-12-meses';
+import { newsPixRecorde4Dezembro2026 } from './pix-bate-recorde-330-5-milhoes-de-transacoes-em-um-dia-4-12';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -703,4 +704,5 @@ export const newsFiles = [
   newsFocus7Dezembro2026,
   newsAnvisaOzivyGlinovySemaglutida,
   newsIgpDiNovembro2026,
+  newsPixRecorde4Dezembro2026,
 ] as const;
