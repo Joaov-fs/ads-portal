@@ -4734,3 +4734,17 @@ def _():
         + g(1390, 740, 0, 1, coins_stack(3), 'sh')
         + g(900, 530, 4, 1, tag('SENADO', 220, '#e9b949'))
     )
+
+
+@scene('dolar-fecha-569-pacote-fiscal-7-12', '#123f57', (40, 90, 920))
+def _():
+    rows = label_rows([('Fechamento 7/12', 'R$ 5,6914'), ('Variação no dia', '-0,30%'), ('Mínima do dia', 'R$ 5,6340'), ('Fechamento 4/12', 'R$ 5,7084')], 46, 170, 468, 70, 24, hl=(0, '#d5ecf5'))
+    return (
+        g(80, 120, -3, 1, doc(560, 500, 'DÓLAR À VISTA', '#0d2c3d', rows))
+        + g(730, 130, 3, 1, chart_paper(500, 370, pts=[0.7, 0.68, 0.3, 0.2, 0.45, 0.55], title='PREGÃO DE 7/12', color='#1c7ed6'))
+        + g(1230, 120, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7, 9), w=355, h=500, accent='#0d2c3d', mark_color='#e8590c'))
+        + g(780, 600, -10, 1, banknote(value='US$'))
+        + g(980, 650, 7, 1, banknote(c1='#e9b949', c2='#b8862b', value='R$'))
+        + g(1420, 730, 0, 1, coins_stack(4), 'sh')
+        + g(260, 740, -5, 1, pen(300))
+    )
