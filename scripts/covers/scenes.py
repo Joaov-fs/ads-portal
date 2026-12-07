@@ -4675,3 +4675,15 @@ def _():
         + g(1330, 130, 8, 1, pen(330, '#c0392b'), 'shs')
         + g(1440, 640, 0, 1, cup(), 'sh')
     )
+
+
+@scene('senado-contas-politicos-8-12', '#3d3a6b', (50, 90, 760))
+def _():
+    rows = label_rows([('Votação prevista', '8/12'), ('Pena no texto', '2 a 4 anos'), ('Justificativa', '5 dias úteis'), ('Multa por dia', 'R$ 10 mil')], 46, 170, 408, 64, 22, hl=(2, '#e4e2f4'))
+    return (
+        g(80, 100, -3, 1, doc(500, 560, 'PL 2.720/2023', '#25234a', rows))
+        + g(690, 130, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), accent='#25234a', mark_color='#e8590c'))
+        + g(1230, 180, 7, 1, card(label='CONTA', c1='#5b8def', c2='#2f5fc4'))
+        + g(1250, 470, -6, 1, card(label='CRÉDITO'))
+        + g(760, 760, -5, 1, pen(300))
+    )

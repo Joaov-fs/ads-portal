@@ -356,6 +356,7 @@ import { newsMaioridadeComissaoVota8Dezembro } from './maioridade-penal-comissao
 import { newsIgpDiNovembro2026 } from './igp-di-novembro-1-70-alimentos-sobem-e-indice-chega-a-6-80-em-12-meses';
 import { newsPixRecorde4Dezembro2026 } from './pix-bate-recorde-330-5-milhoes-de-transacoes-em-um-dia-4-12';
 import { newsSenaiMapaTrabalhoIndustrial2030 } from './industria-precisa-qualificar-20-3-milhoes-de-trabalhadores-ate-2030-senai';
+import { newsSenadoContasPoliticosPl2720 } from './contas-bancarias-de-politicos-senado-vota-em-8-12-pl-2720';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -707,4 +708,5 @@ export const newsFiles = [
   newsIgpDiNovembro2026,
   newsPixRecorde4Dezembro2026,
   newsSenaiMapaTrabalhoIndustrial2030,
+  newsSenadoContasPoliticosPl2720,
 ] as const;

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'contas-bancarias-de-politicos-senado-vota-em-8-12-pl-2720':
+    'Senado: conta e crédito a políticos em 8/12',
   'streaming-senado-vota-em-9-12-condecine-de-0-1-a-4-e-cotas-de-conteudo-brasileiro':
     'Streaming no Senado: pauta de 9/12',
   'maioridade-penal-comissao-vota-em-8-12-parecer-de-16-anos-pode-ir-ao-plenario':
