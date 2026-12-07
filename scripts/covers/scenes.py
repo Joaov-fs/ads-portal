@@ -4700,3 +4700,23 @@ def _():
         + g(760, 730, 0, 1, coins_stack(4), 'sh')
         + g(920, 750, 0, 1, coins_stack(2), 'sh')
     )
+
+
+@scene('ventania-sp-falta-de-luz', '#27374d', (30, 90, 960))
+def _():
+    rows = label_rows([('Prazo para pedir', '5 anos'), ('Vistoria geladeira', '1 dia útil'), ('Demais aparelhos', '10 dias'), ('Resposta', '15 dias'), ('Pagamento', '20 dias')], 46, 170, 448, 66, 22, hl=(0, '#dde6f3'))
+    bulb = ('<circle cx="0" cy="0" r="120" fill="#dfe6ee"/><circle cx="-38" cy="-42" r="26" fill="#fff" opacity=".8"/>'
+            '<path d="M-36 20 L-14 -22 L2 22 L18 -22 L38 20" stroke="#6b7685" stroke-width="7" fill="none" stroke-linejoin="round"/>'
+            '<rect x="-52" y="108" width="104" height="92" rx="14" fill="#9aa4b1"/>'
+            '<path d="M-52 134 H52 M-52 160 H52" stroke="#6b7685" stroke-width="8"/><rect x="-24" y="198" width="48" height="24" rx="10" fill="#4d5663"/>')
+    plug = ('<path d="M-70 0 C-200 20 -190 170 -330 150" stroke="#1b1f27" stroke-width="22" fill="none" stroke-linecap="round"/>'
+            '<rect x="-80" y="-55" width="130" height="110" rx="28" fill="#2f343d"/>'
+            '<rect x="50" y="-34" width="66" height="18" rx="9" fill="#c9ced6"/><rect x="50" y="16" width="66" height="18" rx="9" fill="#c9ced6"/>')
+    return (
+        g(70, 100, -3, 1, doc(540, 560, 'RESSARCIMENTO', '#16263f', rows))
+        + g(790, 230, -12, 1, bulb)
+        + g(1010, 120, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7,), w=480, h=500, accent='#16263f', mark_color='#e8590c'))
+        + g(1090, 725, -6, 1, plug)
+        + g(1290, 690, 5, 1, tag('SEM LUZ', 220, '#e8590c'))
+        + g(300, 750, -4, 1, pen(300))
+    )
