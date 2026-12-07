@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'iof-em-lci-e-lca-quem-paga-o-que-muda-e-quando-comeca':
+    'IOF em LCI e LCA: quem paga e o que muda',
   'concurso-transpetro-gabarito-liberado-recurso-ate-8-12':
     'Concurso Transpetro: recurso do gabarito até 8/12',
   'dolar-fecha-a-r-5-69-em-7-12-apos-pacote-fiscal-bolsa-perde-os-170-mil':
