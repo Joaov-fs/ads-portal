@@ -4600,3 +4600,13 @@ def _():
         + g(650, 790, -4, 1, pen(300))
     )
 
+
+@scene('maioridade-comissao-8-12', '#4f3a2f', (30, 80, 1180))
+def _():
+    rows = label_rows([('Votação na comissão', '8/12'), ('Idade no parecer', '16 anos'), ('Votos no plenário', '308'), ('Votos no Senado', '49')], 46, 170, 408, 64, 21, hl=(0, '#f3e6dc'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PEC 32/2015 NA CÂMARA', '#4a2f20', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), accent='#4a2f20', mark_color='#e8590c'))
+        + g(1000, 740, 0, 1, magnifier(110))
+        + g(650, 790, -4, 1, pen(300))
+    )

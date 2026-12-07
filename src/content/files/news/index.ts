@@ -350,6 +350,7 @@ import { newsDosimetriaMaioria6a0 } from './lei-da-dosimetria-dino-vota-e-stf-fo
 import { newsIpva2027SpCalendario } from './ipva-2027-sp-desconto-de-3-de-11-a-22-1-e-parcelamento-em-ate-5-vezes';
 import { newsAnsConsultaPublica1812 } from './ans-consulta-publica-ate-18-12-quem-pode-opinar';
 import { newsStreamingSenadoPauta9Dezembro } from './streaming-senado-vota-em-9-12-condecine-de-0-1-a-4-e-cotas-de-conteudo-brasileiro';
+import { newsMaioridadeComissaoVota8Dezembro } from './maioridade-penal-comissao-vota-em-8-12-parecer-de-16-anos-pode-ir-ao-plenario';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -695,4 +696,5 @@ export const newsFiles = [
   newsIpva2027SpCalendario,
   newsAnsConsultaPublica1812,
   newsStreamingSenadoPauta9Dezembro,
+  newsMaioridadeComissaoVota8Dezembro,
 ] as const;
