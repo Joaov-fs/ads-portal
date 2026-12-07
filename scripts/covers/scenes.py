@@ -4748,3 +4748,38 @@ def _():
         + g(1420, 730, 0, 1, coins_stack(4), 'sh')
         + g(260, 740, -5, 1, pen(300))
     )
+
+
+@scene('iof-lci-lca-novas-aplicacoes', '#0f5257', (40, 90, 920))
+def _():
+    rows = label_rows([('Novas aplicações', 'com IOF'), ('Já aplicado', 'fica fora'), ('Peso anunciado', '5% do IR'), ('Data de início', 'sem data'), ('Decreto', 'a publicar')], 46, 170, 468, 66, 22, hl=(2, '#d3efee'))
+    return (
+        g(80, 100, -3, 1, doc(560, 560, 'LCI E LCA', '#093538', rows))
+        + g(730, 140, 3, 1, chart_paper(470, 360, bars=[(0.45, '#bfe3e0'), (0.56, '#8fcfca'), (0.67, '#4fb0aa'), (0.78, '#1f8c86')], title='RENDIMENTO'))
+        + g(1270, 110, 7, 1, calculator().replace('1.621,00', '10.000,00'))
+        + g(760, 600, -9, 1, banknote(value='R$'))
+        + g(1040, 700, 0, 1, coins_stack(3), 'sh')
+        + g(1200, 700, 0, 1, coins_stack(5), 'sh')
+        + g(1360, 730, -6, 1, tag('IOF', 160, '#e8590c'))
+        + g(240, 750, -5, 1, pen(300))
+    )
+
+
+@scene('transpetro-gabarito-recurso-8-12', '#5a3d2b', (40, 90, 920))
+def _():
+    rows = label_rows([('Prova', '6/12'), ('Recurso', 'até 8/12'), ('Notas previstas', '14/1/2027'), ('Vagas imediatas', '281')], 46, 170, 448, 70, 24, hl=(1, '#f6e2d3'))
+    answers = '<rect width="360" height="500" rx="14" fill="#fff"/><text x="180" y="52" font-size="26" font-weight="800" text-anchor="middle" fill="#2b2f36">CARTÃO DE RESPOSTAS</text>'
+    for r in range(8):
+        y = 108 + r * 48
+        answers += f'<text x="42" y="{y + 7}" font-size="20" font-weight="700" fill="#6b7280">{r + 1}</text>'
+        for c in range(5):
+            fill = '#2b2f36' if c == (r * 3 + 1) % 5 else '#fff'
+            answers += f'<circle cx="{100 + c * 52}" cy="{y}" r="15" fill="{fill}" stroke="#9aa19d" stroke-width="3"/>'
+    return (
+        g(80, 120, -3, 1, doc(540, 500, 'CONCURSO TRANSPETRO', '#3b2418', rows))
+        + g(700, 140, 5, 1, answers)
+        + g(1130, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=420, h=500, accent='#3b2418', mark_color='#e8590c'))
+        + g(1010, 700, -14, 1, pen(340, '#1d4e89'), 'shs')
+        + g(1440, 660, 0, 1, cup(), 'sh')
+        + g(250, 700, -4, 1, tag('RECURSO', 220, '#e8590c'))
+    )

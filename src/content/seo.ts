@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'concurso-transpetro-gabarito-liberado-recurso-ate-8-12':
+    'Concurso Transpetro: recurso do gabarito até 8/12',
   'dolar-fecha-a-r-5-69-em-7-12-apos-pacote-fiscal-bolsa-perde-os-170-mil':
     'Dólar hoje: R$ 5,69 após o pacote fiscal (7/12)',
   'pec-fiscal-governo-detalha-teto-de-1-8-corte-de-30-em-emendas-inss-e-bpc':

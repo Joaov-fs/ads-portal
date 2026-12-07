@@ -361,6 +361,7 @@ import { newsFeiraoCorreiosProrrogado1812 } from './feirao-limpa-nome-prorrogado
 import { newsVentaniaSpSemLuzRessarcimento } from './ventania-em-sp-imoveis-sem-luz-como-pedir-ressarcimento';
 import { newsPecFiscalDetalhada7Dezembro } from './pec-fiscal-governo-detalha-teto-de-1-8-corte-de-30-em-emendas-inss-e-bpc';
 import { newsDolarPacoteFiscal7Dezembro } from './dolar-fecha-a-r-5-69-em-7-12-apos-pacote-fiscal-bolsa-perde-os-170-mil';
+import { newsTranspetroGabaritoRecurso812 } from './concurso-transpetro-gabarito-liberado-recurso-ate-8-12';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -717,4 +718,5 @@ export const newsFiles = [
   newsVentaniaSpSemLuzRessarcimento,
   newsPecFiscalDetalhada7Dezembro,
   newsDolarPacoteFiscal7Dezembro,
+  newsTranspetroGabaritoRecurso812,
 ] as const;
