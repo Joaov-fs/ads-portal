@@ -353,6 +353,7 @@ import { newsIpva2027SpCalendario } from './ipva-2027-sp-desconto-de-3-de-11-a-2
 import { newsAnsConsultaPublica1812 } from './ans-consulta-publica-ate-18-12-quem-pode-opinar';
 import { newsStreamingSenadoPauta9Dezembro } from './streaming-senado-vota-em-9-12-condecine-de-0-1-a-4-e-cotas-de-conteudo-brasileiro';
 import { newsMaioridadeComissaoVota8Dezembro } from './maioridade-penal-comissao-vota-em-8-12-parecer-de-16-anos-pode-ir-ao-plenario';
+import { newsIgpDiNovembro2026 } from './igp-di-novembro-1-70-alimentos-sobem-e-indice-chega-a-6-80-em-12-meses';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -701,4 +702,5 @@ export const newsFiles = [
   newsMaioridadeComissaoVota8Dezembro,
   newsFocus7Dezembro2026,
   newsAnvisaOzivyGlinovySemaglutida,
+  newsIgpDiNovembro2026,
 ] as const;

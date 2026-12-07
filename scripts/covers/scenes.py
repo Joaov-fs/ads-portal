@@ -4634,3 +4634,15 @@ def _():
         + g(1240, 130, 6, 1, tag('Com prescrição', 280, '#e8590c'))
         + g(1230, 440, 4, 1, phone(250, 500, phone_screen('Anvisa', 'novos registros', 'siga a bula', '#1f3f57')))
     )
+
+
+@scene('igp-di-novembro-2026', '#7a3f2c', (60, 100, 740))
+def _():
+    rows = label_rows([('IGP-DI', '1,70%'), ('IPA (produtor)', '2,28%'), ('IPC (consumidor)', '0,48%'), ('INCC (obra)', '0,19%'), ('12 meses', '6,80%')], 46, 170, 408, 64, 21, hl=(0, '#f6e0d6'))
+    return (
+        g(80, 110, -3, 1, doc(500, 570, 'IGP-DI NOVEMBRO', '#5a2a1b', rows))
+        + g(700, 150, 4, 1, chart_paper(480, 360, title='OUTUBRO E NOVEMBRO', bars=((0.6, '#c9a28f'), (0.9, '#e8590c'))))
+        + g(1260, 470, 5, 1, house(1.1))
+        + g(1300, 130, 7, 1, tag('6,80%', 200, '#e8590c'))
+        + g(800, 700, -6, 1, pen(300))
+    )
