@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'streaming-senado-vota-em-9-12-condecine-de-0-1-a-4-e-cotas-de-conteudo-brasileiro':
+    'Streaming no Senado: pauta de 9/12',
   'ans-consulta-publica-ate-18-12-quem-pode-opinar':
     'ANS: consulta pública vai até 18/12',
   'mais-medicos-especialistas-superam-meta-2-036-medicos-atuam-em-425-municipios':

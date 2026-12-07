@@ -4583,3 +4583,20 @@ def _():
         + g(1000, 740, 0, 1, magnifier(110))
         + g(650, 790, -4, 1, pen(300))
     )
+
+
+@scene('streaming-senado-9-12', '#3a3f6b', (30, 80, 1180))
+def _():
+    rows = label_rows([('Votação no Plenário', '9/12'), ('Condecine', '0,1% a 4%'), ('Isenção até', 'R$ 4,8 mi'), ('Janela do cinema', '9 semanas')], 46, 170, 408, 64, 21, hl=(0, '#e3e6fb'))
+    screen = ('<rect x="30" y="90" width="190" height="130" rx="14" fill="#1b1f3a"/>'
+              '<path d="M105 125 L105 185 L160 155 Z" fill="#fff"/>'
+              '<rect x="30" y="245" width="190" height="14" rx="7" fill="#e3e6fb"/>'
+              '<rect x="30" y="245" width="90" height="14" rx="7" fill="#e8590c"/>'
+              + lines(30, 290, 190, 2, seed=5))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'STREAMING NO SENADO', '#23284f', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), accent='#23284f', mark_color='#e8590c'))
+        + g(1300, 130, 8, 1, phone(250, 500, screen))
+        + g(650, 790, -4, 1, pen(300))
+    )
+
