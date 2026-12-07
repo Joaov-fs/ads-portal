@@ -622,6 +622,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'IGP-DI sobe 1,70% em novembro, 6,80% em 12 meses',
   'pix-bate-recorde-330-5-milhoes-de-transacoes-em-um-dia-4-12':
     'Pix bate recorde: 330,5 milhões em um dia',
+  'industria-precisa-qualificar-20-3-milhoes-de-trabalhadores-ate-2030-senai':
+    'Indústria: 20,3 milhões a qualificar até 2030',
   'focus-7-dezembro-ipca-2027-sobe-a-5-32-pib-de-2027-cai-a-0-71-e-selic-fica-em-13-75':
     'Focus: IPCA de 2027 a 5,32% e PIB a 0,71%',
   'anvisa-aprova-ozivy-e-glinovy-duas-novas-canetas-de-semaglutida':

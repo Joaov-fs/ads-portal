@@ -4658,3 +4658,20 @@ def _():
         + g(760, 720, 0, 1, coins_stack(5), 'sh')
         + g(920, 740, 0, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('senai-mapa-trabalho-industrial-2030', '#34495e', (530, 110, 1000))
+def _():
+    helmet = ('<ellipse cx="0" cy="20" rx="190" ry="165" fill="#e0a100"/><ellipse cx="0" cy="0" rx="150" ry="132" fill="#ffc21a"/>'
+              '<rect x="-26" y="-135" width="52" height="265" rx="24" fill="#ffd65c"/>')
+    badge = ('<rect width="300" height="190" rx="18" fill="#fff"/><rect width="300" height="54" rx="18" fill="#e8590c"/>'
+             '<text x="150" y="37" font-size="24" font-weight="800" text-anchor="middle" fill="#fff">CURSO TÉCNICO</text>'
+             '<circle cx="62" cy="120" r="34" fill="#9aa8b5"/>' + lines(120, 100, 150, 3, seed=4))
+    rows = label_rows([('Logística e transporte', '5,2 mi'), ('Construção', '2,1 mi'), ('Operação industrial', '1,9 mi'), ('Metalmecânica', '1,7 mi'), ('Alimentos e bebidas', '1,3 mi')], 46, 170, 448, 66, 22, hl=(0, '#fdeccb'))
+    return (
+        g(300, 300, -12, 1, helmet)
+        + g(130, 570, 7, 1, badge)
+        + g(760, 130, 3, 1, doc(540, 560, 'QUALIFICAÇÃO ATÉ 2030', '#26384a', rows))
+        + g(1330, 130, 8, 1, pen(330, '#c0392b'), 'shs')
+        + g(1440, 640, 0, 1, cup(), 'sh')
+    )
