@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'varejo-outubro-2026-vendas-sobem-0-1-so-supermercados-crescem':
+    'Varejo sobe 0,1% em outubro, aponta o IBGE',
   'lei-15577-dividas-rurais-sancionada-com-3-vetos-juros-de-5-a-12':
     'Dívidas rurais: lei sancionada com juros de 5% a 12%',
   'superquarta-9-12-fed-deve-subir-juros-e-copom-manter-selic-em-13-75':

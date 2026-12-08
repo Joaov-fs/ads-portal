@@ -369,6 +369,7 @@ import { newsAnvisaLotesAmoxicilinaHytamicina } from './anvisa-recolhe-lotes-de-
 import { newsEnemReaplicacaoCartaoLiberado } from './enem-2026-reaplicacao-cartao-de-confirmacao-liberado-provas-15-e-16-12';
 import { newsSuperquarta9Dezembro2026 } from './superquarta-9-12-fed-deve-subir-juros-e-copom-manter-selic-em-13-75';
 import { newsLei15577DividasRurais } from './lei-15577-dividas-rurais-sancionada-com-3-vetos-juros-de-5-a-12';
+import { newsVarejoOutubro2026 } from './varejo-outubro-2026-vendas-sobem-0-1-so-supermercados-crescem';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -733,4 +734,5 @@ export const newsFiles = [
   newsEnemReaplicacaoCartaoLiberado,
   newsSuperquarta9Dezembro2026,
   newsLei15577DividasRurais,
+  newsVarejoOutubro2026,
 ] as const;
