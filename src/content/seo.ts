@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ipc-s-dezembro-0-66-alimentos-sobem-2-25-tomate-e-luz-puxam':
+    'Inflação IPC-S sobe 0,66% no início de dezembro',
   'pix-contestacoes-por-golpe-dobram-em-2026-31-7-milhoes-como-pedir':
     'Golpe no Pix: contestações dobram; veja como pedir',
   'varejo-outubro-2026-vendas-sobem-0-1-so-supermercados-crescem':

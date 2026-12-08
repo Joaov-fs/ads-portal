@@ -4915,3 +4915,36 @@ def _():
         + g(200, 660, -6, 1, banknote(value='R$'))
         + g(1250, 700, -4, 1, tag('GOLPE', 240, '#d63031'))
     )
+
+
+@scene('ipc-s-feira-dezembro', '#3d6b35', (60, 90, 1000))
+def _():
+    rows = label_rows([('IPC-S', '0,66%'), ('Alimentação', '2,25%'), ('Tomate', '42,48%'), ('Energia', '3,23%')], 46, 170, 408, 70, 26, hl=(1, '#e5f0dc'))
+    tomato = ('<circle r="78" fill="#e03131"/><circle cx="-24" cy="-24" r="18" fill="#ff8787" opacity=".7"/>'
+              '<path d="M0 -70 L-34 -88 L-6 -84 L0 -112 L8 -84 L36 -90 Z" fill="#2b8a3e"/>')
+    onion = ('<path d="M0 -92 C20 -60 76 -40 70 14 C64 70 -64 70 -70 14 C-76 -40 -20 -60 0 -92 Z" fill="#c98a4b"/>'
+             '<path d="M0 -80 C-30 -30 -30 30 -8 54 M0 -80 C30 -30 30 30 8 54" stroke="#a86b32" stroke-width="5" fill="none"/>')
+    return (
+        g(90, 130, -3, 1, doc(500, 450, 'PRÉVIA DE DEZEMBRO', '#24401f', rows))
+        + g(760, 260, 0, 1.25, tomato)
+        + g(930, 390, 12, 1.05, tomato)
+        + g(760, 500, -8, 1.15, onion)
+        + g(1060, 150, 4, 1, boleto(480, 230, 'CONTA DE LUZ', '#1d4e89', 'R$ 200,00'))
+        + g(1250, 570, 0, 1, magnifier(125))
+        + g(300, 640, -5, 1, banknote(value='R$'))
+        + g(1000, 700, 0, 1, coins_stack(4), 'sh')
+    )
+
+
+@scene('receita-contrato-fgv', '#4a3a78', (50, 80, 1000))
+def _():
+    rows = label_rows([('Banca', 'FGV'), ('Analista', '116 vagas'), ('Auditor', '30 vagas'), ('Edital', 'a publicar')], 46, 170, 408, 70, 26, hl=(0, '#e7e0f7'))
+    sign = '<path d="M60 430 C90 390 100 450 130 420 S170 395 190 425 S250 440 300 405" stroke="#1d4ed8" stroke-width="6" fill="none"/>'
+    return (
+        g(90, 120, -3, 1, doc(500, 480, 'CONTRATO 34/2026', '#2c2150', rows + sign))
+        + g(300, 740, -8, 1, pen(360))
+        + g(680, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7,), w=440, h=500, accent='#2c2150', mark_color='#e8590c'))
+        + g(1230, 70, 6, 1, booklet(270, 370, '#c2410c', 'DIREITO', 'TRIBUTÁRIO'))
+        + g(1180, 500, -7, 1, booklet(260, 340, '#0f766e', 'CONTABI-', 'LIDADE'))
+        + g(900, 730, 0, 1, tag('146 VAGAS', 300, '#f4a261'))
+    )
