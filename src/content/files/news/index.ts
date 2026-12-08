@@ -367,6 +367,7 @@ import { newsIofLciLcaNovasAplicacoes } from './iof-em-lci-e-lca-quem-paga-o-que
 import { newsDesenrolaMp1393Comissao8Dezembro } from './desenrola-3-0-comissao-vota-mp-1393-em-8-12-dividas-de-ate-r-10-mil';
 import { newsAnvisaLotesAmoxicilinaHytamicina } from './anvisa-recolhe-lotes-de-amoxicilina-hytamicina-e-dobutamina';
 import { newsEnemReaplicacaoCartaoLiberado } from './enem-2026-reaplicacao-cartao-de-confirmacao-liberado-provas-15-e-16-12';
+import { newsSuperquarta9Dezembro2026 } from './superquarta-9-12-fed-deve-subir-juros-e-copom-manter-selic-em-13-75';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -729,4 +730,5 @@ export const newsFiles = [
   newsAnvisaLotesAmoxicilinaHytamicina,
   newsDesenrolaMp1393Comissao8Dezembro,
   newsEnemReaplicacaoCartaoLiberado,
+  newsSuperquarta9Dezembro2026,
 ] as const;
