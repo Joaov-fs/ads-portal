@@ -379,6 +379,7 @@ import { newsCnhVencidaProrrogacaoTermina912 } from './cnh-vencida-prorrogacao-t
 import { newsDinheiroEsquecido63Bilhoes } from './dinheiro-esquecido-r-6-3-bilhoes-em-bancos-dezembro-2026';
 import { newsHoteisDecreto13197 } from './hoteis-e-pousadas-decreto-13197-precos-taxas-e-horarios-visiveis';
 import { newsTemporaisSul9a13Dezembro } from './temporais-no-sul-de-9-a-13-12-inmet-granizo-ventania-rs-sc-pr';
+import { newsCapacitacaoTiCaeIncentivoIr } from './capacitacao-em-ti-cae-aprova-ate-5-do-ir-para-empresa-que-treina-jovens';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -753,4 +754,5 @@ export const newsFiles = [
   newsDinheiroEsquecido63Bilhoes,
   newsHoteisDecreto13197,
   newsTemporaisSul9a13Dezembro,
+  newsCapacitacaoTiCaeIncentivoIr,
 ] as const;

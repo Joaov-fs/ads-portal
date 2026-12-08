@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'capacitacao-em-ti-cae-aprova-ate-5-do-ir-para-empresa-que-treina-jovens':
+    'Curso de TI para jovens: CAE aprova dedução no IR',
   'temporais-no-sul-de-9-a-13-12-inmet-granizo-ventania-rs-sc-pr':
     'Temporais no Sul até 13/12: veja dia a dia',
   'hoteis-e-pousadas-decreto-13197-precos-taxas-e-horarios-visiveis':
