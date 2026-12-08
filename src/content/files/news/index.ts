@@ -370,6 +370,7 @@ import { newsEnemReaplicacaoCartaoLiberado } from './enem-2026-reaplicacao-carta
 import { newsSuperquarta9Dezembro2026 } from './superquarta-9-12-fed-deve-subir-juros-e-copom-manter-selic-em-13-75';
 import { newsLei15577DividasRurais } from './lei-15577-dividas-rurais-sancionada-com-3-vetos-juros-de-5-a-12';
 import { newsVarejoOutubro2026 } from './varejo-outubro-2026-vendas-sobem-0-1-so-supermercados-crescem';
+import { newsPixContestacoesDobram2026 } from './pix-contestacoes-por-golpe-dobram-em-2026-31-7-milhoes-como-pedir';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -735,4 +736,5 @@ export const newsFiles = [
   newsSuperquarta9Dezembro2026,
   newsLei15577DividasRurais,
   newsVarejoOutubro2026,
+  newsPixContestacoesDobram2026,
 ] as const;
