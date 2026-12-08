@@ -375,6 +375,7 @@ import { newsTemporaisSul9a13Dezembro } from './temporais-no-sul-de-9-a-13-12-in
 import { newsCapacitacaoTiCaeIncentivoIr } from './capacitacao-em-ti-cae-aprova-ate-5-do-ir-para-empresa-que-treina-jovens';
 import { newsDolarVesperaCopom8Dezembro } from './dolar-sobe-a-r-5-72-em-8-12-vespera-do-copom-e-do-fed';
 import { newsVetoTouretteDeficiencia } from './vetado-sindrome-de-tourette-deficiencia-lula-veto-pl-4767';
+import { newsMotoristasPadraoFabricantePl1134 } from './motoristas-profissionais-padrao-do-fabricante-pl-1134-vai-a-sancao';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -752,4 +753,5 @@ export const newsFiles = [
   newsCapacitacaoTiCaeIncentivoIr,
   newsDolarVesperaCopom8Dezembro,
   newsVetoTouretteDeficiencia,
+  newsMotoristasPadraoFabricantePl1134,
 ] as const;
