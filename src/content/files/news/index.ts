@@ -1,3 +1,4 @@
+import { newsLeiDosPostes15570 } from './lei-dos-postes-15570-publicada-teto-no-aluguel-e-prazo-para-regularizar-fios';
 import { newsGasDoPovoUltimoLote2026 } from './gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12';
 import { newsPetrobrasDataCom7Dezembro } from './petrobras-dividendo-extra-data-com-segunda-7-12-pagamento-23-12';
 import { newsCibercrimePib578Bilhoes } from './cibercrime-custa-ate-r-57-8-bilhoes-ao-pib-golpe-leva-r-1-287-por-vitima';
@@ -721,4 +722,5 @@ export const newsFiles = [
   newsDolarPacoteFiscal7Dezembro,
   newsTranspetroGabaritoRecurso812,
   newsIofLciLcaNovasAplicacoes,
+  newsLeiDosPostes15570,
 ] as const;

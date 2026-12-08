@@ -4783,3 +4783,14 @@ def _():
         + g(1440, 660, 0, 1, cup(), 'sh')
         + g(250, 700, -4, 1, tag('RECURSO', 220, '#e8590c'))
     )
+
+
+@scene('lei-dos-postes-15570', '#8a4b2a', (60, 90, 920))
+def _():
+    rows = label_rows([('Publicação no DOU', '7/12/2026'), ('Passa a valer em', '180 dias'), ('Teto na área rural', 'metade'), ('Regularização', 'até 5 anos')], 46, 170, 448, 70, 24, hl=(1, '#f3dccd'))
+    return (
+        g(90, 120, -3, 1, doc(540, 500, 'LEI 15.570/2026', '#4a2412', rows))
+        + g(1330, 90, 3, 0.8, utility_pole())
+        + g(660, 150, 4, 1, calendar_month('JUNHO 2027', 2, 30, marks=(5,), w=420, h=500, accent='#4a2412', mark_color='#e8590c'))
+        + g(300, 700, -4, 1, tag('POSTES', 220, '#e8590c'))
+    )
