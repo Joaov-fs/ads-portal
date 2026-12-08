@@ -4948,3 +4948,31 @@ def _():
         + g(1180, 500, -7, 1, booklet(260, 340, '#0f766e', 'CONTABI-', 'LIDADE'))
         + g(900, 730, 0, 1, tag('146 VAGAS', 300, '#f4a261'))
     )
+
+
+@scene('panda-bonds-yuan', '#9b2226', (40, 80, 1000))
+def _():
+    rows = label_rows([('Moeda', 'yuan'), ('Até', '5 bilhões'), ('Prazos', '3 e 5 anos'), ('Liquidação', '17/12')], 46, 170, 408, 70, 26, hl=(1, '#fbe3d6'))
+    return (
+        g(90, 130, -3, 1, doc(500, 460, 'TÍTULO PÚBLICO', '#5f0f12', rows))
+        + g(680, 100, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10, 17), w=440, h=500, accent='#5f0f12', mark_color='#e8590c'))
+        + g(1290, 230, 0, 1.7, coin(60, mark='¥'))
+        + g(1420, 430, 0, 1.4, coin(60, mark='R$'))
+        + g(1160, 520, -9, 1.2, banknote(c1='#e8908a', c2='#b5443f', value='¥'))
+        + g(420, 690, -8, 1, pen(360))
+        + g(1000, 710, 0, 1, coins_stack(4), 'sh')
+    )
+
+
+@scene('cbs-relatorio-adiado', '#1f5673', (40, 80, 1000))
+def _():
+    rows = label_rows([('Tributo', 'CBS'), ('Cálculo do TCU', '11,3%'), ('Relatório', '9/12, 12h'), ('Votação', 'pendente')], 46, 170, 408, 70, 26, hl=(2, '#dcecf5'))
+    return (
+        g(90, 130, 3, 1, doc(500, 460, 'ALÍQUOTA DA CBS', '#123a50', rows))
+        + g(680, 110, -3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9, 22), w=440, h=500, accent='#123a50', mark_color='#e8590c'))
+        + g(1240, 190, 6, 1, boleto(300, 200, 'NOTA FISCAL', '#123a50', 'CBS'))
+        + g(1400, 520, 0, 1, coins_stack(5), 'sh')
+        + g(1130, 620, 0, 1, clock(120, 12, 0))
+        + g(250, 680, -4, 1, tag('ADIADO', 260, '#f4a261'))
+        + g(640, 720, -12, 1, pen(340, '#c0392b'))
+    )

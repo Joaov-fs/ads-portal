@@ -373,6 +373,7 @@ import { newsVarejoOutubro2026 } from './varejo-outubro-2026-vendas-sobem-0-1-so
 import { newsPixContestacoesDobram2026 } from './pix-contestacoes-por-golpe-dobram-em-2026-31-7-milhoes-como-pedir';
 import { newsIpcSPrimeiraPreviaDezembro2026 } from './ipc-s-dezembro-0-66-alimentos-sobem-2-25-tomate-e-luz-puxam';
 import { newsConcursoReceitaContratoFgv } from './concurso-receita-federal-contrato-com-a-fgv-assinado-edital-e-a-proxima-etapa';
+import { newsPandaBondsTesouroChina } from './panda-bonds-tesouro-oferta-titulos-na-china-ate-r-4-25-bilhoes';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -741,4 +742,5 @@ export const newsFiles = [
   newsPixContestacoesDobram2026,
   newsIpcSPrimeiraPreviaDezembro2026,
   newsConcursoReceitaContratoFgv,
+  newsPandaBondsTesouroChina,
 ] as const;

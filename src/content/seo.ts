@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'panda-bonds-tesouro-oferta-titulos-na-china-ate-r-4-25-bilhoes':
+    'Panda bonds: Brasil faz 1ª oferta de título na China',
   'ipc-s-dezembro-0-66-alimentos-sobem-2-25-tomate-e-luz-puxam':
     'Inflação IPC-S sobe 0,66% no início de dezembro',
   'concurso-receita-federal-contrato-com-a-fgv-assinado-edital-e-a-proxima-etapa':
