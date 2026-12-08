@@ -4826,10 +4826,10 @@ def _():
     rows = label_rows([('Dívida original', 'até R$ 10 mil'), ('Atraso', '720 a 1.645 dias'), ('Desconto na compra', 'mínimo 90%'), ('Limite da União', 'R$ 15 bi')], 46, 170, 488, 70, 24, hl=(2, '#e0defa'))
     return (
         g(80, 120, -3, 1, doc(580, 500, 'MP 1.393/2026', '#222052', rows))
-        + g(740, 130, 3, 1, boleto(500, 230, 'DÍVIDA ANTIGA', '#2d3436', 'R$ 5.000,00'))
-        + g(1280, 120, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=355, h=500, accent='#222052', mark_color='#e8590c'))
+        + g(720, 130, 3, 1, boleto(450, 230, 'DÍVIDA ANTIGA', '#2d3436', 'R$ 5.000,00'))
+        + g(1225, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=355, h=500, accent='#222052', mark_color='#e8590c'))
         + g(760, 460, -7, 1, calculator().replace('1.621,00', '500,00'))
         + g(1060, 520, 8, 1, banknote(value='R$'))
         + g(1130, 700, 0, 1, coins_stack(4), 'sh')
-        + g(290, 710, -4, 1, tag('DESENROLA', 250, '#e8590c'))
+        + g(290, 710, -4, 1, tag('DESENROLA', 310, '#e8590c'))
     )

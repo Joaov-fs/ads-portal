@@ -364,6 +364,7 @@ import { newsPecFiscalDetalhada7Dezembro } from './pec-fiscal-governo-detalha-te
 import { newsDolarPacoteFiscal7Dezembro } from './dolar-fecha-a-r-5-69-em-7-12-apos-pacote-fiscal-bolsa-perde-os-170-mil';
 import { newsTranspetroGabaritoRecurso812 } from './concurso-transpetro-gabarito-liberado-recurso-ate-8-12';
 import { newsIofLciLcaNovasAplicacoes } from './iof-em-lci-e-lca-quem-paga-o-que-muda-e-quando-comeca';
+import { newsDesenrolaMp1393Comissao8Dezembro } from './desenrola-3-0-comissao-vota-mp-1393-em-8-12-dividas-de-ate-r-10-mil';
 import { newsAnvisaLotesAmoxicilinaHytamicina } from './anvisa-recolhe-lotes-de-amoxicilina-hytamicina-e-dobutamina';
 
 export const newsFiles = [
@@ -725,4 +726,5 @@ export const newsFiles = [
   newsIofLciLcaNovasAplicacoes,
   newsLeiDosPostes15570,
   newsAnvisaLotesAmoxicilinaHytamicina,
+  newsDesenrolaMp1393Comissao8Dezembro,
 ] as const;
