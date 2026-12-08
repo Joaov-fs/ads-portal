@@ -5065,3 +5065,17 @@ def _():
         + g(1180, 640, -8, 1, banknote(value='R$'))
         + g(330, 730, -5, 1, pen(320))
     )
+
+
+@scene('dolar-8-12-vespera-copom', '#145a4a', (40, 80, 1000))
+def _():
+    rows = label_rows([('Fechamento 8/12', 'R$ 5,7245'), ('Variação', '+0,53%'), ('Máxima', 'R$ 5,8015'), ('Mínima', 'R$ 5,6998'), ('Em 7/12', 'R$ 5,6941')], 46, 160, 408, 60, 24, hl=(0, '#d5efe3'))
+    chart = chart_paper(460, 340, pts=(0.08, 0.45, 0.93, 0.6, 0.42, 0.33, 0.29), color='#e8590c', title='DÓLAR EM 8/12')
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'CÂMBIO', '#0b3b30', rows))
+        + g(660, 110, 3, 1, chart)
+        + g(1170, 120, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), w=380, h=480, accent='#0b3b30', mark_color='#e8590c'))
+        + g(720, 570, -8, 1, banknote(value='US$'))
+        + g(1150, 660, 6, 1, banknote(value='R$'))
+        + g(330, 730, -5, 1, pen(320))
+    )
