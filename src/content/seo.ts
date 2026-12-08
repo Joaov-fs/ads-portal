@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cbs-cae-adia-relatorio-da-aliquota-para-9-12':
+    'CBS: Senado adia relatório da alíquota para 9/12',
   'panda-bonds-tesouro-oferta-titulos-na-china-ate-r-4-25-bilhoes':
     'Panda bonds: Brasil faz 1ª oferta de título na China',
   'ipc-s-dezembro-0-66-alimentos-sobem-2-25-tomate-e-luz-puxam':
