@@ -4867,3 +4867,51 @@ def _():
         + g(1060, 720, 0, 1, coins_stack(4), 'sh')
         + g(1230, 690, -5, 1, tag('SUPERQUARTA', 370, '#f4a261'))
     )
+
+
+@scene('lei-15577-dividas-rurais', '#4b6b2f', (40, 90, 920))
+def _():
+    rows = label_rows([('Pronaf', '5% e 6% ao ano'), ('Pronamp', '8% e 9% ao ano'), ('Demais', '11% e 12% ao ano'), ('Prazo', 'até 10 anos')], 46, 170, 488, 70, 24, hl=(0, '#e3efd3'))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'LEI 15.577/2026', '#2f451c', rows))
+        + g(730, 130, 4, 1, boleto(470, 230, 'DÍVIDA RURAL', '#2f451c', 'R$ 100.000,00'))
+        + g(1420, 220, -3, 1, house(1))
+        + g(830, 460, -7, 1, calculator().replace('1.621,00', '6.000,00'))
+        + g(1280, 570, 0, 1, plant(120), 'sh')
+        + g(1480, 700, 0, 1, coins_stack(5), 'sh')
+        + g(290, 710, -4, 1, tag('SANCIONADA', 330, '#e8590c'))
+    )
+
+
+@scene('varejo-outubro-2026', '#245c73', (40, 90, 1000))
+def _():
+    rows = label_rows([('Mês', '+0,1%'), ('Em um ano', '+1,7%'), ('Supermercados', '+1,1%'), ('Móveis em um ano', '-13,6%')], 46, 170, 408, 70, 24, hl=(2, '#d6ecf3'))
+    chart = chart_paper(520, 380, title='OUTUBRO SOBRE SETEMBRO', bars=[(0.17, '#2a9d8f'), (0.11, '#e76f51'), (0.22, '#e76f51'), (0.34, '#e76f51'), (0.94, '#e76f51')])
+    return (
+        g(70, 130, -3, 1, doc(500, 460, 'COMÉRCIO VAREJISTA', '#143a4a', rows))
+        + g(620, 150, 3, 1, chart)
+        + g(1210, 130, 6, 1, card(340, 214))
+        + g(1190, 440, -8, 1, banknote(value='R$'))
+        + g(700, 650, 0, 1, coins_stack(4), 'sh')
+        + g(1290, 690, -5, 1, tag('VAREJO', 260, '#f4a261'))
+        + g(300, 720, -9, 1, pen(300))
+    )
+
+
+@scene('pix-contestacao-golpe', '#8a3b12', (480, 220, 960))
+def _():
+    screen = ('<rect x="14" y="40" width="262" height="500" rx="14" fill="#f4f7f6"/>'
+              '<text x="145" y="100" font-size="24" font-weight="800" text-anchor="middle" fill="#24302b">Pix enviado</text>'
+              '<text x="145" y="160" font-size="38" font-weight="900" text-anchor="middle" fill="#24302b">R$ 2.270</text>'
+              + lines(40, 200, 210, 5, gap=32, seed=4) +
+              '<rect x="34" y="400" width="222" height="66" rx="14" fill="#d63031"/>'
+              '<text x="145" y="442" font-size="24" font-weight="800" text-anchor="middle" fill="#fff">Contestar</text>')
+    rows = label_rows([('Prazo', '80 dias'), ('Onde pedir', 'app do banco'), ('Cobre', 'golpe e fraude')], 40, 170, 400, 80, 24, hl=(0, '#fbe3d6'))
+    return (
+        g(90, 130, -3, 1, doc(490, 430, 'DEVOLUÇÃO DO PIX', '#5c2408', rows))
+        + g(690, 90, 4, 1, phone(290, 580, screen))
+        + g(1140, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=390, h=500, accent='#5c2408', mark_color='#e8590c'))
+        + g(1060, 680, 0, 1, magnifier(105))
+        + g(200, 660, -6, 1, banknote(value='R$'))
+        + g(1250, 700, -4, 1, tag('GOLPE', 240, '#d63031'))
+    )

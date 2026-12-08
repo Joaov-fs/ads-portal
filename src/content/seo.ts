@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-15577-dividas-rurais-sancionada-com-3-vetos-juros-de-5-a-12':
+    'Dívidas rurais: lei sancionada com juros de 5% a 12%',
   'superquarta-9-12-fed-deve-subir-juros-e-copom-manter-selic-em-13-75':
     'Superquarta 9/12: Fed, Copom e a Selic em 13,75%',
   'enem-2026-reaplicacao-cartao-de-confirmacao-liberado-provas-15-e-16-12':
