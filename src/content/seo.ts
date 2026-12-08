@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'enem-2026-reaplicacao-cartao-de-confirmacao-liberado-provas-15-e-16-12':
+    'Enem: saiu o local de prova da reaplicação',
   'desenrola-3-0-comissao-vota-mp-1393-em-8-12-dividas-de-ate-r-10-mil':
     'Desenrola 3.0: comissão vota a MP em 8/12',
   'anvisa-recolhe-lotes-de-amoxicilina-hytamicina-e-dobutamina':

@@ -4833,3 +4833,37 @@ def _():
         + g(1130, 700, 0, 1, coins_stack(4), 'sh')
         + g(290, 710, -4, 1, tag('DESENROLA', 310, '#e8590c'))
     )
+
+
+@scene('enem-reaplicacao-cartao-15-16-12', '#1f6f8b', (40, 90, 920))
+def _():
+    rows = label_rows([('Provas', '15 e 16/12'), ('Local e horário', 'no cartão'), ('Acesso', 'conta gov.br'), ('Liberado em', '7/12/2026')], 46, 170, 488, 70, 24, hl=(0, '#d6edf5'))
+    answers = '<rect width="330" height="420" rx="12" fill="url(#paper)"/><rect x="26" y="24" width="278" height="46" rx="6" fill="#1f6f8b" opacity=".15"/><text x="165" y="55" font-size="20" font-weight="800" text-anchor="middle" fill="#154c60">FOLHA DE RESPOSTAS</text>'
+    for r in range(9):
+        answers += f'<text x="46" y="{112 + r * 34}" font-size="17" font-weight="700" fill="#46504c">{r + 1}</text>'
+        for c in range(5):
+            fill = '#2b2f36' if c == (r * 3) % 5 else 'none'
+            answers += f'<circle cx="{92 + c * 44}" cy="{106 + r * 34}" r="12" fill="{fill}" stroke="#9aa19d" stroke-width="3"/>'
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'CARTÃO DE CONFIRMAÇÃO', '#154c60', rows))
+        + g(720, 110, 5, 1, answers)
+        + g(1150, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15, 16), w=390, h=500, accent='#154c60', mark_color='#e8590c'))
+        + g(560, 720, -9, 1, pen(320, '#1c1c1c'))
+        + g(1020, 690, 0, 1, clock(95, 13, 0), 'sh')
+        + g(290, 710, -4, 1, tag('ENEM 2026', 300, '#f4a261'))
+    )
+
+
+@scene('superquarta-fed-copom-9-12', '#7a2e3b', (40, 90, 1050))
+def _():
+    eua = label_rows([('Faixa atual', '3,75% a 4%'), ('Esperado', '+0,25 ponto'), ('Anúncio', '9/12, 16h')], 40, 170, 420, 80, 24, hl=(1, '#f6dde1'))
+    br = label_rows([('Selic atual', '13,75%'), ('Esperado', 'manutenção'), ('Anúncio', '9/12, 18h30')], 40, 170, 420, 80, 24, hl=(0, '#d9f0e2'))
+    return (
+        g(70, 130, -3, 1, doc(500, 440, 'JUROS NOS EUA', '#541a24', eua))
+        + g(610, 150, 3, 1, doc(500, 440, 'JUROS NO BRASIL', '#14503a', br))
+        + g(1180, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), w=370, h=500, accent='#541a24', mark_color='#e8590c'))
+        + g(180, 640, -6, 1, banknote(value='US$'))
+        + g(620, 660, 5, 1, banknote(c1='#6c9bd1', c2='#3f6ea8', value='R$'))
+        + g(1060, 720, 0, 1, coins_stack(4), 'sh')
+        + g(1230, 690, -5, 1, tag('SUPERQUARTA', 370, '#f4a261'))
+    )
