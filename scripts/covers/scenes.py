@@ -5028,3 +5028,40 @@ def _():
         + g(800, 700, -5, 1, tag('DECRETO 13.197', 380, '#f4a261'))
         + g(250, 700, -6, 1, banknote(value='R$'))
     )
+
+
+@scene('temporais-sul-9-a-13-12', '#33475f', (40, 80, 1000))
+def _():
+    rows = label_rows([('Quarta 9', 'granizo e vento'), ('Quinta 10', 'PR e SC'), ('Sexta 11', 'RS e oeste'), ('Sábado 12', 'três estados'), ('Domingo 13', 'mais no RS')], 46, 160, 408, 60, 24, hl=(0, '#ffe3c9'))
+    storm = ('<path d="M70 170 q-70 0 -70 -60 q0 -55 62 -58 q10 -52 80 -52 q58 0 78 40 q80 -14 92 52 q8 78 -66 78z" fill="#dfe7ef"/>'
+             '<path d="M150 180 l-45 80 h38 l-24 76 l92 -104 h-42 l30 -52z" fill="#ffd43b"/>'
+             '<path d="M60 200 l-18 44 M100 270 l-18 44 M240 200 l-18 44 M290 250 l-18 44" stroke="#8ec5ff" stroke-width="12" stroke-linecap="round"/>')
+    screen = ('<rect x="14" y="40" width="262" height="500" rx="14" fill="#f4f7f6"/>'
+              '<text x="145" y="120" font-size="25" font-weight="800" text-anchor="middle" fill="#24302b">SMS</text>'
+              '<rect x="34" y="150" width="222" height="70" rx="14" fill="#fff" stroke="#c9cfcc"/><text x="145" y="194" font-size="26" font-weight="800" text-anchor="middle" fill="#33475f">Para: 40199</text>'
+              '<rect x="64" y="260" width="192" height="64" rx="18" fill="#2f9e44"/><text x="160" y="301" font-size="23" font-weight="800" text-anchor="middle" fill="#fff">seu CEP</text>'
+              + lines(40, 370, 210, 5, gap=28, seed=5))
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'TEMPORAIS NO SUL', '#1b2a44', rows))
+        + g(680, 80, 0, 1.1, storm)
+        + g(1150, 130, 5, 1, phone(290, 580, screen))
+        + g(680, 520, -4, 1, tag('ATÉ 13/12', 300, '#e8590c'))
+        + g(1000, 700, -12, 1, pen(300))
+        + g(330, 700, 0, 0.9, cup(), 'sh')
+    )
+
+
+@scene('capacitacao-ti-incentivo-ir', '#4b3b8f', (40, 80, 1000))
+def _():
+    rows = label_rows([('Idade', '18 a 29 anos'), ('Dedução', 'até 5% do IR'), ('Empresa', 'lucro real'), ('Teto anual', 'R$ 100 mi'), ('Próximo passo', 'Câmara')], 46, 160, 408, 60, 24, hl=(1, '#e5dbff'))
+    laptop = ('<rect width="470" height="300" rx="20" fill="#2b2f36"/><rect x="20" y="20" width="430" height="260" rx="8" fill="#10151c"/>'
+              + ''.join(f'<rect x="{44 + (i % 3) * 28}" y="{50 + i * 30}" width="{150 + (i * 47) % 180}" height="12" rx="6" fill="{c}"/>' for i, c in enumerate(['#74c0fc', '#8ce99a', '#ffd43b', '#e599f7', '#74c0fc', '#8ce99a', '#ffd43b']))
+              + '<path d="M-50 304 H520 L496 340 H-26 Z" fill="#aeb4ba"/>')
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'CAPACITAÇÃO EM TI', '#2b2059', rows))
+        + g(720, 140, 3, 1, laptop)
+        + g(1400, 290, 0, 1.1, cup(), 'sh')
+        + g(720, 600, -6, 1, tag('PL 3.040/2025', 380, '#e8590c'))
+        + g(1180, 640, -8, 1, banknote(value='R$'))
+        + g(330, 730, -5, 1, pen(320))
+    )
