@@ -375,6 +375,7 @@ import { newsIpcSPrimeiraPreviaDezembro2026 } from './ipc-s-dezembro-0-66-alimen
 import { newsConcursoReceitaContratoFgv } from './concurso-receita-federal-contrato-com-a-fgv-assinado-edital-e-a-proxima-etapa';
 import { newsPandaBondsTesouroChina } from './panda-bonds-tesouro-oferta-titulos-na-china-ate-r-4-25-bilhoes';
 import { newsCbsCaeAdiaPara9Dezembro } from './cbs-cae-adia-relatorio-da-aliquota-para-9-12';
+import { newsCnhVencidaProrrogacaoTermina912 } from './cnh-vencida-prorrogacao-termina-9-12-30-dias-para-renovar';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -745,4 +746,5 @@ export const newsFiles = [
   newsConcursoReceitaContratoFgv,
   newsPandaBondsTesouroChina,
   newsCbsCaeAdiaPara9Dezembro,
+  newsCnhVencidaProrrogacaoTermina912,
 ] as const;

@@ -4976,3 +4976,20 @@ def _():
         + g(250, 680, -4, 1, tag('ADIADO', 260, '#f4a261'))
         + g(640, 720, -12, 1, pen(340, '#c0392b'))
     )
+
+
+@scene('cnh-prorrogacao-9-dezembro', '#2d4a8a', (40, 80, 1000))
+def _():
+    rows = label_rows([('Venceu de', '5/6 a 8/12'), ('Vale até', '9/12'), ('Para renovar', '30 dias'), ('Multa', 'R$ 293,47')], 46, 170, 408, 70, 26, hl=(1, '#dde6fa'))
+    license_card = ('<rect width="420" height="270" rx="22" fill="#e9f2ea"/><rect width="420" height="62" rx="22" fill="#2f6d55"/><rect y="40" width="420" height="22" fill="#2f6d55"/>'
+                    '<text x="210" y="43" font-size="24" font-weight="800" text-anchor="middle" fill="#fff">HABILITAÇÃO</text>'
+                    '<rect x="28" y="88" width="110" height="140" rx="10" fill="#b9c9c0"/><circle cx="83" cy="135" r="28" fill="#7d958a"/><path d="M42 228 q41 -80 82 0z" fill="#7d958a"/>'
+                    + lines(162, 100, 220, 4, gap=34, h=11, color='#a9bcb1', seed=6))
+    return (
+        g(90, 130, -3, 1, doc(500, 460, 'PRORROGAÇÃO DA CNH', '#1b2f5e', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), w=440, h=500, accent='#1b2f5e', mark_color='#e8590c'))
+        + g(1130, 160, 7, 1, license_card)
+        + g(1330, 590, 0, 1.3, keys())
+        + g(820, 690, -5, 1, tag('RENOVE', 260, '#f4a261'))
+        + g(300, 720, -9, 1, pen(320))
+    )

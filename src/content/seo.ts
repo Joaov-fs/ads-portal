@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cnh-vencida-prorrogacao-termina-9-12-30-dias-para-renovar':
+    'CNH vencida: prazo extra acaba em 9/12',
   'cbs-cae-adia-relatorio-da-aliquota-para-9-12':
     'CBS: Senado adia relatório da alíquota para 9/12',
   'panda-bonds-tesouro-oferta-titulos-na-china-ate-r-4-25-bilhoes':
