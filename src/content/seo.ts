@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'dinheiro-esquecido-r-6-3-bilhoes-em-bancos-dezembro-2026':
+    'Dinheiro esquecido: R$ 6,3 bi para resgatar',
   'cnh-vencida-prorrogacao-termina-9-12-30-dias-para-renovar':
     'CNH vencida: prazo extra acaba em 9/12',
   'cbs-cae-adia-relatorio-da-aliquota-para-9-12':

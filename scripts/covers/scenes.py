@@ -4993,3 +4993,22 @@ def _():
         + g(820, 690, -5, 1, tag('RENOVE', 260, '#f4a261'))
         + g(300, 720, -9, 1, pen(320))
     )
+
+
+@scene('valores-a-receber-dezembro', '#0f6b5c', (40, 80, 1000))
+def _():
+    rows = label_rows([('Total', 'R$ 6,3 bi'), ('Pessoas', 'R$ 4,62 bi'), ('Empresas', 'R$ 1,68 bi'), ('Já devolvido', 'R$ 17,04 bi')], 46, 170, 408, 70, 26, hl=(0, '#d5efe9'))
+    screen = ('<rect x="14" y="40" width="262" height="500" rx="14" fill="#f4f7f6"/>'
+              '<text x="145" y="110" font-size="23" font-weight="800" text-anchor="middle" fill="#24302b">Valores a Receber</text>'
+              '<rect x="34" y="150" width="222" height="60" rx="12" fill="#fff" stroke="#c9cfcc"/><text x="54" y="188" font-size="22" font-weight="700" fill="#7b8581">CPF</text>'
+              '<rect x="34" y="230" width="222" height="60" rx="12" fill="#fff" stroke="#c9cfcc"/><text x="54" y="268" font-size="22" font-weight="700" fill="#7b8581">Nascimento</text>'
+              '<rect x="34" y="330" width="222" height="66" rx="14" fill="#0f6b5c"/><text x="145" y="372" font-size="24" font-weight="800" text-anchor="middle" fill="#fff">Consultar</text>'
+              + lines(40, 440, 210, 3, gap=28, seed=7))
+    return (
+        g(90, 130, -3, 1, doc(500, 460, 'VALORES A RECEBER', '#08453b', rows))
+        + g(690, 90, 4, 1, phone(290, 580, screen))
+        + g(1180, 200, 0, 1, jar(250, 330, 0.7))
+        + g(1080, 620, -8, 1, banknote(value='R$'))
+        + g(250, 680, -4, 1, tag('GRÁTIS', 240, '#f4a261'))
+        + g(1480, 700, 0, 1, coins_stack(5), 'sh')
+    )
