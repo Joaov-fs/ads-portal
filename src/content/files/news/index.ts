@@ -372,6 +372,7 @@ import { newsLei15577DividasRurais } from './lei-15577-dividas-rurais-sancionada
 import { newsVarejoOutubro2026 } from './varejo-outubro-2026-vendas-sobem-0-1-so-supermercados-crescem';
 import { newsPixContestacoesDobram2026 } from './pix-contestacoes-por-golpe-dobram-em-2026-31-7-milhoes-como-pedir';
 import { newsIpcSPrimeiraPreviaDezembro2026 } from './ipc-s-dezembro-0-66-alimentos-sobem-2-25-tomate-e-luz-puxam';
+import { newsConcursoReceitaContratoFgv } from './concurso-receita-federal-contrato-com-a-fgv-assinado-edital-e-a-proxima-etapa';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -739,4 +740,5 @@ export const newsFiles = [
   newsVarejoOutubro2026,
   newsPixContestacoesDobram2026,
   newsIpcSPrimeiraPreviaDezembro2026,
+  newsConcursoReceitaContratoFgv,
 ] as const;
