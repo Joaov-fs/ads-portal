@@ -144,12 +144,10 @@ import { newsAbonoSalarialLoteComplementar2026 } from './abono-salarial-lote-com
 /** Para publicar uma nova notícia: crie o arquivo e acrescente uma linha aqui. */
 import { newsAposentadoriaAgentesSaudeEc140 } from './aposentadoria-especial-de-agentes-de-saude-ec-140-idade-minima-de-57-e-60-anos';
 import { newsGasolinaAnpSegundaSemanaSemTributos } from './gasolina-cai-a-r-6-49-na-2a-semana-sem-tributos-federais-etanol-a-r-4-11';
-
 import { newsMpBetsStfAudiencia } from './mp-das-bets-stf-audiencia-3-de-novembro-saldo-devolvido-ate-14-de-outubro';
 import { newsJuroRealRanking2026 } from './brasil-tem-o-maior-juro-real-do-mundo-9-05-contra-media-de-1-27-e-selic-esta-em-13-75';
 import { newsGasolinaVence9Novembro2026 } from './gasolina-sem-tributos-vence-9-11-r-0-89-por-litro-prorrogacao-nao-confirmada';
 import { newsPecSegurancaSenado } from './pec-da-seguranca-publica-aprovada-no-senado-por-75-a-0-falta-a-promulgacao';
-
 import { newsFuxSuspendeAcoesMpBets } from './fux-suspende-acoes-contra-a-mp-das-bets-ate-o-stf-julgar-adi-8027';
 import { newsSuperavitComercialOutubro2026 } from './superavit-comercial-de-outubro-e-recorde-us-9-32-bi';
 import { newsDolarIbovespa10Novembro2026 } from './dolar-fecha-a-r-5-586-ibovespa-cai-0-52-dolar-no-maior-valor-desde-julho-de-2025';
@@ -186,7 +184,6 @@ import { newsDecreto5x2DivisorHoraExtra19Novembro2026 } from './decreto-5x2-assi
 import { newsDinoEscala5x2Transicao8h24 } from './dino-escala-5x2-transicao-8h24-liminar-adi-8041-e-8042';
 import { newsBlackFridayInmetroEletrodomesticos2026 } from './black-friday-inmetro-5-erros-compra-de-eletrodomesticos-etiqueta-ence';
 import { newsStfPlanosEconomicosAdesao2027 } from './stf-encerra-processo-dos-planos-economicos-e-mantem-adesao-ao-acordo-ate-junho-de-2027';
-
 import { newsDolarIbovespaSemana13Novembro2026 } from './dolar-fecha-a-r-5-657-sobe-2-63-na-semana-e-ibovespa-vai-a-172-mil-pontos-13-11';
 import { newsDieese13o399Bilhoes2026 } from './dieese-13o-r-399-bilhoes-99-7-milhoes-de-pessoas-media-r-3-720';
 import { newsEnemAbstencao36 } from './enem-2026-abstencao-de-36-no-2o-dia-gabarito-sai-em-18-de-novembro';
@@ -219,7 +216,6 @@ import { newsEnemGabaritoOficial2026 } from './enem-2026-gabarito-oficial-libera
 import { newsSarampoBrasilLivre2026 } from './sarampo-brasil-mantem-status-livre-70-casos-em-2026-vacina-gratis-ate-59-anos';
 import { newsCovidDosesAdicionaisEstados2026 } from './covid-19-saude-envia-doses-extras-sp-500-mil-rj-350-mil-e-mg-290-mil';
 import { newsOrcamento2027EmendasComissoes } from './orcamento-2027-comissoes-propoem-r-85-9-bi-em-emendas-calendario-ate-17-12';
-
 import { newsInssDezembro2026Calendario } from './inss-dezembro-2026-calendario-22-de-dezembro-a-8-de-janeiro';
 import { newsEscolasFerias2027CopaFeminina } from './escolas-ferias-2027-copa-feminina-pl-3481-senado-aprova-e-vai-a-sancao';
 import { newsSenadoEstatutoAprendiz24Novembro2026 } from './senado-vota-estatuto-do-aprendiz-24-11-pl-6461-2019';
@@ -252,7 +248,6 @@ import { newsGovernoRenovaSubvencaoDiesel25Novembro2026 } from './governo-deve-r
 import { newsForcaNacionalSusPl351Senado26Novembro2026 } from './forca-nacional-do-sus-senado-aprova-pl-351-2019-e-texto-vai-a-sancao';
 import { newsInssProvaDeVidaEleicoes26Novembro2026 } from './inss-22-4-milhoes-de-beneficios-comprovaram-vida-ao-votar-nas-eleicoes-de-2026';
 import { newsTrf1DerrubaSuspensaoVrVa26Novembro2026 } from './trf1-derruba-suspensao-regras-do-vr-e-va-em-qualquer-maquininha-voltam-a-valer';
-
 import { newsCmoOrcamento2027Corte209Bilhoes } from './cmo-aprova-relatorio-do-orcamento-de-2027-com-corte-de-r-2-09-bilhoes';
 import { newsBbGoogleBloqueiamFalsaCentral4004 } from './bb-e-google-bloqueiam-77-mil-chamadas-do-golpe-da-falsa-central-4004-0001';
 import { newsFechamento26Novembro2026 } from './dolar-fecha-a-r-5-74-ibovespa-dispara-6-07-a-176-8-mil-pontos-em-26-11';
@@ -276,7 +271,6 @@ import { newsPecFundoConstitucionalDf } from './pec-1-2025-fundo-constitucional-
 import { newsStfEleicaoRioPlenarioVirtual2026 } from './stf-julgamento-4-12-pedido-do-psd-por-segundo-turno-no-rio-vai-a-plenario-virtual-ate-15-12';
 import { newsCamaraMaioridadePenalComissao2Dez2026 } from './camara-adia-votacao-da-pec-da-maioridade-penal-para-2-12-comissao-especial-reune-as-14h30';
 import { newsHpvResgateVacinal31Dez2026 } from './hpv-resgate-vacinal-vai-ate-31-12-jovens-de-15-a-19-anos-sem-registro-podem-se-vacinar-no-sus';
-
 import { newsCagedOutubro2026 } from './caged-outubro-2026-saldo-de-3-271-vagas-acumulado-de-1-26-milhao-e-salario-de-admissao-de-r-2-420';
 import { newsFechamento30Novembro2026 } from './ibovespa-fecha-novembro-a-178-3-mil-pontos-com-alta-de-6-21-no-mes-e-dolar-sobe-1-a-r-5-57-em-30-11';
 import { newsAlckminMinisterioSegurancaPublica } from './lula-convida-alckmin-para-comandar-o-ministerio-da-seguranca-publica-a-partir-de-5-de-janeiro';
@@ -284,7 +278,6 @@ import { newsIbgeNovaCestaIpca2027 } from './ibge-muda-cesta-do-ipca-em-2027-pla
 import { newsConfazPmpfCombustiveis1Dezembro2026 } from './confaz-atualiza-precos-de-referencia-de-combustiveis-para-o-icms-a-partir-de-1-12';
 import { newsEsocialPrazoJornadas15Janeiro2026 } from './esocial-prazo-15-de-janeiro-atualizar-jornadas-regras-de-42-horas-valem-desde-16-12';
 import { newsBiometriaCinPrazo31Dez2026 } from './biometria-cin-prazo-31-12-beneficios-sociais-quem-precisa-e-como-agendar';
-
 import { newsFechamento1Dezembro2026 } from './ibovespa-fecha-1-12-com-queda-de-2-08-a-174-6-mil-pontos-e-dolar-sobe-a-r-5-58';
 import { newsSenadoPauta2Dez } from './senado-pauta-2-12-quarentena-estatais-estatuto-do-aprendiz-pec-do-fundo-do-df-e-tres-mps';
 import { newsInmetAvisoVermelhoSul1Dezembro2026 } from './inmet-aviso-vermelho-tempestade-sul-rs-sc-pr-1-12-como-receber-alerta-da-defesa-civil';
@@ -381,6 +374,7 @@ import { newsHoteisDecreto13197 } from './hoteis-e-pousadas-decreto-13197-precos
 import { newsTemporaisSul9a13Dezembro } from './temporais-no-sul-de-9-a-13-12-inmet-granizo-ventania-rs-sc-pr';
 import { newsCapacitacaoTiCaeIncentivoIr } from './capacitacao-em-ti-cae-aprova-ate-5-do-ir-para-empresa-que-treina-jovens';
 import { newsDolarVesperaCopom8Dezembro } from './dolar-sobe-a-r-5-72-em-8-12-vespera-do-copom-e-do-fed';
+import { newsVetoTouretteDeficiencia } from './vetado-sindrome-de-tourette-deficiencia-lula-veto-pl-4767';
 
 export const newsFiles = [
   newsGasDoPovoUltimoLote2026,
@@ -757,4 +751,5 @@ export const newsFiles = [
   newsTemporaisSul9a13Dezembro,
   newsCapacitacaoTiCaeIncentivoIr,
   newsDolarVesperaCopom8Dezembro,
+  newsVetoTouretteDeficiencia,
 ] as const;

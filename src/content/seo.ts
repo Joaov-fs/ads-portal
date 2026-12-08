@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'vetado-sindrome-de-tourette-deficiencia-lula-veto-pl-4767':
+    'Tourette: veto ao reconhecimento como deficiência',
   'dolar-sobe-a-r-5-72-em-8-12-vespera-do-copom-e-do-fed':
     'Dólar sobe a R$ 5,72 na véspera do Copom',
   'capacitacao-em-ti-cae-aprova-ate-5-do-ir-para-empresa-que-treina-jovens':

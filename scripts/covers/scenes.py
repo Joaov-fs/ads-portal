@@ -5079,3 +5079,35 @@ def _():
         + g(1150, 660, 6, 1, banknote(value='R$'))
         + g(330, 730, -5, 1, pen(320))
     )
+
+
+@scene('veto-tourette-deficiencia', '#1f5f7a', (40, 80, 1000))
+def _():
+    rows = label_rows([('Projeto', 'PL 4.767/2020'), ('Veto', 'integral'), ('Lei em vigor', '15.492/2026'), ('Avaliação', 'biopsicossocial'), ('Próximo passo', 'Congresso')], 46, 160, 408, 60, 24, hl=(1, '#ffe3c9'))
+    law = label_rows([('Escola', 'matrícula'), ('Trabalho', 'adaptação'), ('Saúde', 'atendimento')], 40, 160, 340, 74, 25, hl=(1, '#d7ebf5'))
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'VETO PRESIDENCIAL', '#123d52', rows))
+        + g(700, 150, 3, 1, doc(420, 420, 'O QUE JÁ VALE', '#2b6b4f', law))
+        + g(1170, 130, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=380, h=480, accent='#123d52', mark_color='#e8590c'))
+        + g(720, 640, -5, 1, tag('VETADO', 260, '#e8590c'))
+        + g(1150, 690, -10, 1, pen(320))
+        + g(330, 730, 0, 0.9, cup(), 'sh')
+    )
+
+
+@scene('motoristas-profissionais-padrao-fabricante', '#8a5a12', (40, 80, 1000))
+def _():
+    rows = label_rows([('Projeto', 'PL 1.134/2025'), ('Parâmetro', 'fabricante'), ('Exigência', 'homologação'), ('Normas do trabalho', 'continuam'), ('Próximo passo', 'sanção')], 46, 160, 408, 60, 24, hl=(1, '#ffe8bd'))
+    truck = ('<rect width="360" height="230" rx="18" fill="#2f6f8f"/>'
+             + ''.join(f'<rect x="{24 + i * 66}" y="20" width="10" height="190" rx="5" fill="#4d8aa8"/>' for i in range(6))
+             + '<path d="M376 60 h90 q50 6 66 60 l14 50 v60 h-170z" fill="#e8590c"/><path d="M398 80 h66 q30 4 42 40 l4 16 h-112z" fill="#cfe8f5"/>'
+             '<rect y="230" width="546" height="22" fill="#2b2f36"/>'
+             + ''.join(f'<circle cx="{x}" cy="262" r="46" fill="#1d2025"/><circle cx="{x}" cy="262" r="18" fill="#aeb4ba"/>' for x in (80, 190, 470)))
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'SEGURANÇA AO VOLANTE', '#4f3206', rows))
+        + g(720, 190, 2, 1.15, truck)
+        + g(1380, 600, 0, 1.2, keys())
+        + g(720, 630, -5, 1, tag('VAI À SANÇÃO', 340, '#1e7d55'))
+        + g(1140, 700, -10, 1, pen(320))
+        + g(330, 730, 0, 0.9, cup(), 'sh')
+    )
