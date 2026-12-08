@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'hoteis-e-pousadas-decreto-13197-precos-taxas-e-horarios-visiveis':
+    'Hotéis: decreto exige preços e taxas visíveis',
   'dinheiro-esquecido-r-6-3-bilhoes-em-bancos-dezembro-2026':
     'Dinheiro esquecido: R$ 6,3 bi para resgatar',
   'cnh-vencida-prorrogacao-termina-9-12-30-dias-para-renovar':

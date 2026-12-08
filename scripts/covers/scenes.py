@@ -5012,3 +5012,19 @@ def _():
         + g(250, 680, -4, 1, tag('GRÁTIS', 240, '#f4a261'))
         + g(1480, 700, 0, 1, coins_stack(5), 'sh')
     )
+
+
+@scene('hotel-decreto-turismo', '#7a4a2b', (40, 80, 1000))
+def _():
+    rows = label_rows([('Preços', 'visíveis'), ('Taxas', 'informadas'), ('Entrada e saída', 'horário claro'), ('Diária', '24 horas')], 46, 170, 408, 70, 26, hl=(0, '#f6e4d4'))
+    bed = ('<rect width="360" height="240" rx="24" fill="#5b3a24"/><rect x="18" y="18" width="324" height="204" rx="16" fill="#fff"/>'
+           '<rect x="36" y="40" width="80" height="70" rx="18" fill="#e7ecef"/><rect x="36" y="130" width="80" height="70" rx="18" fill="#e7ecef"/>'
+           '<rect x="140" y="18" width="202" height="204" rx="16" fill="#4a7fa8"/><rect x="140" y="18" width="36" height="204" fill="#86b0cf"/>')
+    return (
+        g(90, 130, -3, 1, doc(500, 460, 'HOSPEDAGEM', '#4a2a16', rows))
+        + g(660, 140, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(7,), w=420, h=500, accent='#4a2a16', mark_color='#e8590c'))
+        + g(1150, 130, 5, 1, bed)
+        + g(1230, 540, 0, 1.2, keys())
+        + g(800, 700, -5, 1, tag('DECRETO 13.197', 380, '#f4a261'))
+        + g(250, 700, -6, 1, banknote(value='R$'))
+    )
