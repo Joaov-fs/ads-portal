@@ -4794,3 +4794,42 @@ def _():
         + g(660, 150, 4, 1, calendar_month('JUNHO 2027', 2, 30, marks=(5,), w=420, h=500, accent='#4a2412', mark_color='#e8590c'))
         + g(300, 700, -4, 1, tag('POSTES', 220, '#e8590c'))
     )
+
+
+@scene('anvisa-lotes-antibioticos', '#1f6f78', (40, 90, 920))
+def _():
+    rows = label_rows([('Amoxicilina + clav.', 'DFF4088A'), ('Hytamicina', '4 lotes'), ('Dobutamina', '26081432'), ('Publicação', '7/12/2026')], 46, 170, 468, 70, 24, hl=(0, '#d3efee'))
+    medbox = ('<rect width="360" height="230" rx="14" fill="#fff"/><rect width="360" height="58" rx="14" fill="#c0392b"/>'
+              '<text x="180" y="39" font-size="24" font-weight="800" text-anchor="middle" fill="#fff">ANTIBIÓTICO</text>'
+              + lines(30, 90, 300, 3, seed=4)
+              + '<text x="30" y="200" font-size="24" font-weight="800" fill="#2b2f36">LOTE DFF4088A</text>')
+    blister = '<rect width="300" height="150" rx="18" fill="#cfd6da"/>'
+    for r in range(2):
+        for c in range(5):
+            blister += f'<ellipse cx="{38 + c * 56}" cy="{42 + r * 66}" rx="22" ry="27" fill="#f6f1e6" stroke="#aab3b8" stroke-width="3"/>'
+    vial = ('<rect x="18" y="0" width="34" height="46" rx="8" fill="#d9edf5"/><rect y="40" width="70" height="190" rx="22" fill="#e3f4fa"/>'
+            '<rect y="100" width="70" height="80" fill="#fff"/>' + lines(10, 120, 50, 3, gap=18, h=6, seed=2))
+    return (
+        g(80, 120, -3, 1, doc(560, 500, 'LOTES RECOLHIDOS', '#10393e', rows))
+        + g(740, 130, 4, 1, medbox)
+        + g(780, 450, -7, 1, blister)
+        + g(1190, 130, 5, 1, vial)
+        + g(1320, 150, -4, 1, vial)
+        + g(1250, 600, 0, 1, magnifier(120))
+        + g(300, 710, -4, 1, tag('ANVISA', 220, '#e8590c'))
+        + g(860, 720, -8, 1, pen(300))
+    )
+
+
+@scene('desenrola-mp-1393-comissao-8-12', '#3d3a7c', (40, 90, 920))
+def _():
+    rows = label_rows([('Dívida original', 'até R$ 10 mil'), ('Atraso', '720 a 1.645 dias'), ('Desconto na compra', 'mínimo 90%'), ('Limite da União', 'R$ 15 bi')], 46, 170, 488, 70, 24, hl=(2, '#e0defa'))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'MP 1.393/2026', '#222052', rows))
+        + g(740, 130, 3, 1, boleto(500, 230, 'DÍVIDA ANTIGA', '#2d3436', 'R$ 5.000,00'))
+        + g(1280, 120, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=355, h=500, accent='#222052', mark_color='#e8590c'))
+        + g(760, 460, -7, 1, calculator().replace('1.621,00', '500,00'))
+        + g(1060, 520, 8, 1, banknote(value='R$'))
+        + g(1130, 700, 0, 1, coins_stack(4), 'sh')
+        + g(290, 710, -4, 1, tag('DESENROLA', 250, '#e8590c'))
+    )

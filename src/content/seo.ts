@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'anvisa-recolhe-lotes-de-amoxicilina-hytamicina-e-dobutamina':
+    'Anvisa recolhe lotes de amoxicilina e injetáveis',
   'lei-dos-postes-15570-publicada-teto-no-aluguel-e-prazo-para-regularizar-fios':
     'Lei dos Postes: o que muda para os fios na rua',
   'iof-em-lci-e-lca-quem-paga-o-que-muda-e-quando-comeca':
