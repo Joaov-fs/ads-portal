@@ -5141,3 +5141,14 @@ def _():
         + g(640, 740, -5, 1, tag('VOLTA AO SENADO', 380, '#e8590c'))
         + g(330, 730, 0, 0.9, cup(), 'sh')
     )
+
+
+@scene('maioridade-comissao-aprova-22-a-7', '#3f3a52', (30, 80, 1180))
+def _():
+    rows = label_rows([('Comissão especial', 'aprovou'), ('A favor', '22'), ('Contra', '7'), ('Idade no parecer', '16 anos'), ('Próximo passo', 'destaques')], 46, 160, 408, 60, 22, hl=(1, '#e6e1f0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PEC 32/2015 NA CÂMARA', '#2e2a40', rows))
+        + g(720, 140, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), accent='#2e2a40', mark_color='#e8590c'))
+        + g(1000, 740, 0, 1, tag('22 A 7', 260, '#1e7d55'))
+        + g(650, 790, -4, 1, pen(300))
+    )
