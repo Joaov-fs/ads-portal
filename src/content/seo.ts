@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'pacote-fiscal-relator-ir-5-lci-lca-retira-taxacao-do-agro':
     'IR de 5% em LCI e LCA: o que muda no pacote',
+  'mec-13-522-vagas-professor-tecnico-universidades-federais':
+    'Federais ganham 13,5 mil vagas: o que muda',
   'copom-mantem-selic-em-13-75-em-9-12-quanto-rende-r-10-mil':
     'Selic fica em 13,75%: quanto rendem R$ 10 mil',
   'dolar-fecha-a-r-5-68-em-9-12-apos-fed-subir-juros-para-4-a-4-25':
