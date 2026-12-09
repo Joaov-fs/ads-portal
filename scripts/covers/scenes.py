@@ -5222,3 +5222,33 @@ def _():
         + g(1370, 220, -6, 1.1, vial)
         + g(900, 640, -4, 1, tag('9 a 25 anos', 300, '#2f9e8f'), 'shs')
     )
+
+
+@scene('cbs-cae-aliquota-10-5', '#14595c', (50, 100, 740))
+def _():
+    rows = label_rows([('Aprovada na CAE', '10,5%'), ('Cálculo do TCU', '11,3%'), ('Próxima etapa', 'Plenário'), ('Prazo', '22/12')], 46, 170, 408, 64, 21, hl=(0, '#d4ecec'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PARECER DA CBS', '#0b3b3d', rows))
+        + g(660, 150, 5, 1, boleto(480, 240, 'NOTA FISCAL', '#2d3436', 'R$ 100,00'))
+        + g(1190, 130, 6, 1.1, calculator().replace('1.621,00', '10,50'))
+        + g(760, 500, -6, 1, banknote(value='R$'))
+        + g(1310, 700, 0, 1, coins_stack(4), 'sh')
+        + g(920, 720, -4, 1, tag('CBS 10,5%', 260, '#e8590c'), 'shs')
+        + g(560, 740, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('professor-secretaria-pl-2709', '#9a4d62', (50, 100, 740))
+def _():
+    rows = label_rows([('Função', 'pedagógica'), ('Local', 'secretaria'), ('Comissão', 'aprovou'), ('Próxima etapa', 'Plenário')], 46, 170, 408, 64, 21, hl=(0, '#f6dde4'))
+    apple = ('<path d="M0 -70 C-50 -110 -125 -70 -115 10 C-105 90 -45 130 0 105 C45 130 105 90 115 10 C125 -70 50 -110 0 -70Z" fill="#d63031"/>'
+             '<path d="M0 -70 Q4 -110 22 -128" stroke="#5a3a22" stroke-width="10" fill="none" stroke-linecap="round"/>'
+             '<ellipse cx="52" cy="-118" rx="34" ry="16" transform="rotate(-25 52 -118)" fill="#2f8f5b"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 2.709/2022', '#5c2437', rows))
+        + g(700, 130, 5, 1.1, booklet(300, 400, '#2b3a6b', 'DIÁRIO DE', 'CLASSE'))
+        + g(1230, 280, 0, 1.2, apple)
+        + g(1130, 690, -8, 0.8, glasses())
+        + g(620, 730, -6, 1, pen(300), 'shs')
+        + g(1440, 640, 0, 1, cup(), 'sh')
+    )

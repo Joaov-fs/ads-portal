@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cbs-cae-aprova-aliquota-de-10-5-para-2027':
+    'CBS de 10,5% em 2027: Senado aprova na comissão',
   'mp-1398-defesa-civil-senado-aprova-credito-de-r-300-milhoes':
     'MP da defesa civil: R$ 300 mi aprovados no Senado',
   'senado-aprova-9-emprestimos-externos-us-585-milhoes-ao-amazonas-e-us-500-milhoes-a-caixa':
