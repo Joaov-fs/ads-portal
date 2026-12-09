@@ -540,6 +540,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Pacote fiscal de até R$ 60 bi: o que muda em 2027',
   'mp-1376-comissao-amplia-renegociacao-de-dividas-rurais-prazo-vai-a-31-10-plv-16-2026':
     'MP das dívidas rurais: prazo vai a 31/10 (PLV 16)',
+  'poupanca-maior-saque-liquido-para-novembro-desde-1995-r-14-74-bilhoes':
+    'Poupança: saque recorde de R$ 14,74 bi em novembro',
   'saques-da-poupanca-superam-depositos-em-r-8-88-bilhoes-em-outubro-e-saida-no-ano-vai-a-r-75-3-bi':
     'Saques da poupança: saída de R$ 8,88 bi em outubro',
   'cbs-regra-de-transicao-opcional-primeira-apuracao-em-fevereiro-de-2027':

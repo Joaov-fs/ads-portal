@@ -5196,3 +5196,15 @@ def _():
         + g(1300, 230, 6, 1, phone(250, 500, phone_screen('Consulta', 'até 13/12', 'Brasil Participativo', '#5b4b7a', check=False)))
         + g(1000, 690, 3, 1, pen(300))
     )
+
+
+@scene('poupanca-saques-novembro-2026', '#5b3a8c', (60, 100, 760))
+def _():
+    rows = label_rows([('Depósitos', 'R$ 344,43 bi'), ('Saques', 'R$ 359,17 bi'), ('Saída líquida', 'R$ 14,74 bi'), ('Acumulado 2026', 'R$ 90,05 bi')], 46, 170, 408, 64, 21, hl=(2, '#e4d8f3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'POUPANÇA EM NOVEMBRO', '#3f2466', rows))
+        + g(1000, 400, 4, 1, piggy())
+        + g(1260, 100, 6, 1, tag('-R$ 14,74 bi', 300, '#e8590c'))
+        + g(700, 130, -3, 1, coins_stack(5), 'sh')
+        + g(1230, 690, -5, 1, stamp('RECORDE', 240, '#d63031', -6))
+    )

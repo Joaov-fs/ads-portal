@@ -1,3 +1,4 @@
+import { newsPoupancaSaquesNovembro2026 } from './poupanca-maior-saque-liquido-para-novembro-desde-1995-r-14-74-bilhoes';
 import { newsInssCalendario2027 } from './inss-calendario-2027-janeiro-comeca-em-25-1-e-vai-ate-5-2';
 import { newsReceitaConsultaAltasRendas } from './receita-consulta-publica-altas-rendas-e-dividendos-vai-ate-13-12';
 import { newsMp1398DefesaCivilCredito } from './mp-1398-defesa-civil-senado-aprova-credito-de-r-300-milhoes';
@@ -768,4 +769,5 @@ export const newsFiles = [
   newsSenadoNoveEmprestimosExternos,
   newsInssCalendario2027,
   newsReceitaConsultaAltasRendas,
+  newsPoupancaSaquesNovembro2026,
 ] as const;
