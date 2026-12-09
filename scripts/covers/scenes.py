@@ -5303,3 +5303,34 @@ def _():
         + g(1330, 700, 0, 1, coins_stack(5), 'sh')
         + g(600, 740, -5, 1, tag('Selic 13,75%', 300, '#e8590c'), 'shs')
     )
+
+
+@scene('pacote-relator-lci-lca-9-12', '#3d2f63', (50, 100, 740))
+def _():
+    rows = label_rows([('IR em LCI e LCA', '5%'), ('Agro', 'fora do texto'), ('CSLL bancos', '25%'), ('Big techs', '5%')], 46, 170, 408, 64, 21, hl=(0, '#ebe3f8'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 6.155: PARECER', '#33254f', rows))
+        + g(700, 130, 5, 1, sheet(440, 520, 'LCI E LCA NOVAS', '#2b5d3a', seed=5))
+        + g(1250, 190, 6, 1.1, calculator().replace('1.621,00', '5%'))
+        + g(760, 650, -6, 1, banknote(value='R$'))
+        + g(1000, 700, 5, 1, banknote(value='R$', c1='#7fae8c', c2='#4c7c5c'))
+        + g(1420, 700, 0, 1, coins_stack(5), 'sh')
+        + g(520, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('mec-vagas-federais-9-12', '#0f5c5a', (50, 100, 740))
+def _():
+    rows = label_rows([('Total', '13.522 vagas'), ('Professor', '3.531'), ('Técnico', '9,9 mil'), ('Edital', 'sem data')], 46, 170, 408, 64, 21, hl=(0, '#d8f0ec'))
+    cap = ('<path d="M0 -110 L220 -30 L0 50 L-220 -30 Z" fill="#23272b"/>'
+           '<path d="M-120 12 L-120 100 C-60 150 60 150 120 100 L120 12 L0 56 Z" fill="#343a40"/>'
+           '<path d="M0 -30 L170 6 L170 110" stroke="#f6c945" stroke-width="9" fill="none"/>'
+           '<rect x="156" y="104" width="28" height="56" rx="8" fill="#f6c945"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MEC: FEDERAIS', '#0b3f3e', rows))
+        + g(660, 160, 6, 1.1, booklet(240, 340, '#7a2e3a', 'EDITAL DE', 'CONCURSO'))
+        + g(1190, 330, -4, 1.2, cap)
+        + g(960, 520, -5, 1, booklet(300, 220, '#2b3a6b', 'APOSTILA', ''))
+        + g(1330, 640, 5, 1, cup(), 'sh')
+        + g(640, 740, -5, 1, pen(300), 'shs')
+    )

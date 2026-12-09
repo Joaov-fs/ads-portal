@@ -390,6 +390,7 @@ import { newsCapacitacaoTiCaeIncentivoIr } from './capacitacao-em-ti-cae-aprova-
 import { newsDolarVesperaCopom8Dezembro } from './dolar-sobe-a-r-5-72-em-8-12-vespera-do-copom-e-do-fed';
 import { newsVetoTouretteDeficiencia } from './vetado-sindrome-de-tourette-deficiencia-lula-veto-pl-4767';
 import { newsMotoristasPadraoFabricantePl1134 } from './motoristas-profissionais-padrao-do-fabricante-pl-1134-vai-a-sancao';
+import { newsPacoteFiscalRelatorLciLca } from './pacote-fiscal-relator-ir-5-lci-lca-retira-taxacao-do-agro';
 
 export const newsFiles = [
   newsCopomSelic9Dezembro2026,
@@ -782,4 +783,5 @@ export const newsFiles = [
   newsHpvPl4829Ate25Anos,
   newsCbsCaeAprova105,
   newsProfessorSecretariaPl2709,
+  newsPacoteFiscalRelatorLciLca,
 ] as const;
