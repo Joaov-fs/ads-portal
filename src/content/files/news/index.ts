@@ -1,3 +1,4 @@
+import { newsPacoteFiscalPl6155Urgencia } from './pacote-fiscal-pl-6155-camara-aprova-urgencia-bancos-big-techs';
 import { newsLeiDosPostes15570 } from './lei-dos-postes-15570-publicada-teto-no-aluguel-e-prazo-para-regularizar-fios';
 import { newsGasDoPovoUltimoLote2026 } from './gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12';
 import { newsPetrobrasDataCom7Dezembro } from './petrobras-dividendo-extra-data-com-segunda-7-12-pagamento-23-12';
@@ -754,4 +755,5 @@ export const newsFiles = [
   newsDolarVesperaCopom8Dezembro,
   newsVetoTouretteDeficiencia,
   newsMotoristasPadraoFabricantePl1134,
+  newsPacoteFiscalPl6155Urgencia,
 ] as const;

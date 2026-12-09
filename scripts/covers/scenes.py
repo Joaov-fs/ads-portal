@@ -5111,3 +5111,33 @@ def _():
         + g(1140, 700, -10, 1, pen(320))
         + g(330, 730, 0, 0.9, cup(), 'sh')
     )
+
+
+@scene('pacote-fiscal-pl-6155-urgencia', '#2f3e75', (40, 80, 1000))
+def _():
+    rows = label_rows([('Projeto', 'PL 6.155/2026'), ('Urgência', '318 a 153'), ('CSLL bancos', '20% > 25%'), ('Cide big techs', '5%'), ('Mérito', 'a votar')], 46, 160, 408, 60, 24, hl=(2, '#ffe8bd'))
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'PACOTE FISCAL', '#1b2550', rows))
+        + g(700, 160, 4, 1, calculator().replace('1.621,00', '25%'))
+        + g(1170, 130, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), w=380, h=480, accent='#1b2550', mark_color='#e8590c'))
+        + g(650, 640, -7, 1, banknote(value='R$'))
+        + g(1080, 690, 8, 1, banknote(value='R$'))
+        + g(1010, 330, 0, 1.4, coin())
+        + g(330, 730, -5, 1, pen(320))
+    )
+
+
+@scene('rede-dados-saude-pl-5875', '#14706b', (40, 80, 1000))
+def _():
+    rows = label_rows([('Projeto', 'PL 5.875/2013'), ('Cópia dos dados', 'gratuita'), ('Acessos', 'rastreáveis'), ('Venda de dados', 'proibida'), ('Próximo passo', 'Senado')], 46, 160, 408, 60, 24, hl=(1, '#d3f0e6'))
+    screen = ('<rect width="250" height="110" fill="#14706b"/>'
+              '<rect x="114" y="44" width="22" height="54" rx="5" fill="#fff"/><rect x="98" y="60" width="54" height="22" rx="5" fill="#fff"/>'
+              + ''.join(f'<rect x="24" y="{150 + i * 80}" width="202" height="58" rx="10" fill="#e7f2ef"/><circle cx="52" cy="{179 + i * 80}" r="13" fill="#14706b"/><rect x="76" y="{167 + i * 80}" width="126" height="9" rx="4" fill="#8aa39e"/><rect x="76" y="{185 + i * 80}" width="90" height="9" rx="4" fill="#c3d3cf"/>' for i in range(4)))
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'DADOS DE SAÚDE', '#0b4440', rows))
+        + g(750, 150, 4, 1.15, phone(screen=screen))
+        + g(1130, 150, 4, 1, doc(420, 420, 'PRONTUÁRIO', '#1d4e89', lines(40, 150, 340, 7, seed=4)))
+        + g(1150, 690, -10, 1, pen(320))
+        + g(640, 740, -5, 1, tag('VOLTA AO SENADO', 380, '#e8590c'))
+        + g(330, 730, 0, 0.9, cup(), 'sh')
+    )
