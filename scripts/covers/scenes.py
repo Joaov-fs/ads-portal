@@ -5208,3 +5208,17 @@ def _():
         + g(700, 130, -3, 1, coins_stack(5), 'sh')
         + g(1230, 690, -5, 1, stamp('RECORDE', 240, '#d63031', -6))
     )
+
+
+@scene('hpv-pl-4829-ate-25-anos', '#44558a', (50, 100, 740))
+def _():
+    rows = label_rows([('Hoje no SUS', '9 a 14 anos'), ('Proposta', '9 a 25 anos'), ('Comissão', 'aprovou'), ('Próxima etapa', 'Câmara')], 46, 170, 408, 64, 21, hl=(1, '#dfe6fb'))
+    vial = ('<rect x="20" y="0" width="90" height="44" rx="8" fill="#e8590c"/><rect x="0" y="38" width="130" height="190" rx="22" fill="#eef8fa" stroke="#a9ccd4" stroke-width="5"/>'
+            '<rect x="0" y="90" width="130" height="86" fill="#fff"/><text x="65" y="145" font-size="30" font-weight="900" text-anchor="middle" fill="#2b3a6b">HPV</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PROJETO DE LEI', '#2b3a6b', rows))
+        + g(700, 160, 5, 1.05, booklet(280, 390, '#2b3a6b', 'CADERNETA DE', 'VACINAÇÃO'))
+        + g(1130, 170, 8, 1.15, vial)
+        + g(1370, 220, -6, 1.1, vial)
+        + g(900, 640, -4, 1, tag('9 a 25 anos', 300, '#2f9e8f'), 'shs')
+    )

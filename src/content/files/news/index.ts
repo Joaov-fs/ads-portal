@@ -1,3 +1,4 @@
+import { newsHpvPl4829Ate25Anos } from './hpv-cas-aprova-vacina-gratis-de-9-a-25-anos-pl-4829-vai-a-camara';
 import { newsPoupancaSaquesNovembro2026 } from './poupanca-maior-saque-liquido-para-novembro-desde-1995-r-14-74-bilhoes';
 import { newsInssCalendario2027 } from './inss-calendario-2027-janeiro-comeca-em-25-1-e-vai-ate-5-2';
 import { newsReceitaConsultaAltasRendas } from './receita-consulta-publica-altas-rendas-e-dividendos-vai-ate-13-12';
@@ -770,4 +771,5 @@ export const newsFiles = [
   newsInssCalendario2027,
   newsReceitaConsultaAltasRendas,
   newsPoupancaSaquesNovembro2026,
+  newsHpvPl4829Ate25Anos,
 ] as const;

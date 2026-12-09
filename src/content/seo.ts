@@ -686,6 +686,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'STF julga em 4/12 pedido de 2º turno no Rio',
   'camara-adia-votacao-da-pec-da-maioridade-penal-para-2-12-comissao-especial-reune-as-14h30':
     'PEC da maioridade penal: comissão vota em 2/12',
+  'hpv-cas-aprova-vacina-gratis-de-9-a-25-anos-pl-4829-vai-a-camara':
+    'HPV: vacina no SUS até 25 anos passa em comissão',
   'hpv-resgate-vacinal-vai-ate-31-12-jovens-de-15-a-19-anos-sem-registro-podem-se-vacinar-no-sus':
     'Vacina HPV: resgate de 15 a 19 anos vai até 31/12',
   'igp-di-novembro-1-70-alimentos-sobem-e-indice-chega-a-6-80-em-12-meses':
