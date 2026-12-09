@@ -5276,3 +5276,17 @@ def _():
         + g(1330, 700, -6, 1, pen(250), 'shs')
         + g(620, 730, -4, 1, tag('Lanche saudável', 330, '#e8590c'), 'shs')
     )
+
+
+@scene('fed-4-a-4-25-dolar-9-12', '#1f3f66', (50, 100, 740))
+def _():
+    rows = label_rows([('Juros nos EUA', '4% a 4,25%'), ('Alta', '0,25 ponto'), ('Votação', '12 a 0'), ('Previsto para 2027', '4,6%')], 46, 170, 408, 64, 21, hl=(0, '#dbe7f7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'FED: DECISÃO DE 9/12', '#13294a', rows))
+        + g(660, 130, 4, 1, chart_paper(480, 340, pts=(.25, .4, .55, .75, .85, .72), title='DÓLAR EM DEZEMBRO'))
+        + g(1210, 220, 6, 1, phone(260, 520, phone_screen('Dólar 9/12', 'R$ 5,68', 'fechamento', '#1f3f66', check=False)))
+        + g(720, 540, -6, 1, banknote(value='US$', c1='#7fae8c', c2='#4c7c5c'))
+        + g(920, 640, 5, 1, banknote(value='R$'))
+        + g(1470, 700, 0, 1, coins_stack(4), 'sh')
+        + g(540, 740, -5, 1, pen(300), 'shs')
+    )
