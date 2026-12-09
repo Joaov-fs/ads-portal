@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'prontuario-do-sus-camara-aprova-lei-da-rede-nacional-de-dados-em-saude':
+    'Dados de saúde: Câmara aprova direitos do SUS',
   'pacote-fiscal-pl-6155-camara-aprova-urgencia-bancos-big-techs':
     'Pacote fiscal: urgência para taxar bancos',
   'motoristas-profissionais-padrao-do-fabricante-pl-1134-vai-a-sancao':

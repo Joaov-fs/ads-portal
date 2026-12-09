@@ -1,3 +1,4 @@
+import { newsRedeNacionalDadosSaudePl5875 } from './prontuario-do-sus-camara-aprova-lei-da-rede-nacional-de-dados-em-saude';
 import { newsPacoteFiscalPl6155Urgencia } from './pacote-fiscal-pl-6155-camara-aprova-urgencia-bancos-big-techs';
 import { newsLeiDosPostes15570 } from './lei-dos-postes-15570-publicada-teto-no-aluguel-e-prazo-para-regularizar-fios';
 import { newsGasDoPovoUltimoLote2026 } from './gas-do-povo-dezembro-ultimo-lote-do-ano-sai-em-10-12';
@@ -756,4 +757,5 @@ export const newsFiles = [
   newsVetoTouretteDeficiencia,
   newsMotoristasPadraoFabricantePl1134,
   newsPacoteFiscalPl6155Urgencia,
+  newsRedeNacionalDadosSaudePl5875,
 ] as const;
