@@ -1,3 +1,5 @@
+import { newsMp1398DefesaCivilCredito } from './mp-1398-defesa-civil-senado-aprova-credito-de-r-300-milhoes';
+import { newsSenadoNoveEmprestimosExternos } from './senado-aprova-9-emprestimos-externos-us-585-milhoes-ao-amazonas-e-us-500-milhoes-a-caixa';
 import { newsRedeNacionalDadosSaudePl5875 } from './prontuario-do-sus-camara-aprova-lei-da-rede-nacional-de-dados-em-saude';
 import { newsPacoteFiscalPl6155Urgencia } from './pacote-fiscal-pl-6155-camara-aprova-urgencia-bancos-big-techs';
 import { newsLeiDosPostes15570 } from './lei-dos-postes-15570-publicada-teto-no-aluguel-e-prazo-para-regularizar-fios';
@@ -760,4 +762,6 @@ export const newsFiles = [
   newsMotoristasPadraoFabricantePl1134,
   newsPacoteFiscalPl6155Urgencia,
   newsRedeNacionalDadosSaudePl5875,
+  newsMp1398DefesaCivilCredito,
+  newsSenadoNoveEmprestimosExternos,
 ] as const;

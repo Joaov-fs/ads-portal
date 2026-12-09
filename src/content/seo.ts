@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mp-1398-defesa-civil-senado-aprova-credito-de-r-300-milhoes':
+    'MP da defesa civil: R$ 300 mi aprovados no Senado',
+  'senado-aprova-9-emprestimos-externos-us-585-milhoes-ao-amazonas-e-us-500-milhoes-a-caixa':
+    'Senado aprova 9 empréstimos externos',
   'prontuario-do-sus-camara-aprova-lei-da-rede-nacional-de-dados-em-saude':
     'Dados de saúde: Câmara aprova direitos do SUS',
   'pacote-fiscal-pl-6155-camara-aprova-urgencia-bancos-big-techs':

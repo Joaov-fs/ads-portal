@@ -5152,3 +5152,25 @@ def _():
         + g(1000, 740, 0, 1, tag('22 A 7', 260, '#1e7d55'))
         + g(650, 790, -4, 1, pen(300))
     )
+
+
+@scene('mp-defesa-civil-1398', '#2b5f8a', (80, 100, 860))
+def _():
+    rows = label_rows([('Crédito extraordinário', 'R$ 300 mi'), ('Já reservado', 'R$ 129 mi'), ('Medida provisória', '1.398/2026'), ('Próximo passo', 'promulgação')], 46, 170, 408, 64, 20, hl=(0, '#d9e8f5'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'DEFESA CIVIL', '#2b5f8a', rows + '<g transform="translate(30 450)">' + chart_paper(440, 100, bars=((0.43, '#e8590c'), (1.0, '#9cbbd8'))) + '</g>'))
+        + g(700, 110, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=460, h=500, accent='#2b5f8a', mark_color='#e8590c'))
+        + g(1300, 230, 6, 1, phone(250, 500, phone_screen('Defesa Civil', 'R$ 300 mi', 'chuva e seca', '#2b5f8a', check=False)))
+        + g(1000, 690, 3, 1, coins_stack(3), 'sh')
+    )
+
+
+@scene('senado-nove-emprestimos-2026', '#3f5f45', (80, 100, 860))
+def _():
+    rows = label_rows([('Projetos aprovados', '9'), ('Maior valor', 'US$ 585 mi'), ('Caixa e Bird', 'US$ 500 mi'), ('Próximo passo', 'promulgação')], 46, 170, 408, 64, 20, hl=(0, '#dcebdf'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'EMPRÉSTIMOS EXTERNOS', '#3f5f45', rows + '<g transform="translate(30 450)">' + chart_paper(440, 100, bars=((0.4, '#a9c9b0'), (0.6, '#6f9c79'), (1.0, '#3f5f45'))) + '</g>'))
+        + g(700, 110, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), w=460, h=500, accent='#3f5f45', mark_color='#e8590c'))
+        + g(1300, 230, 6, 1, phone(250, 500, phone_screen('Senado', '9 projetos', 'crédito externo', '#3f5f45')))
+        + g(1000, 690, 3, 1, coins_stack(4), 'sh')
+    )
