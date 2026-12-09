@@ -460,6 +460,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'STF julga Lei da Dosimetria em 4/12 no virtual',
   'receita-657-mil-pedidos-simples-nacional-1-milhao-ibs-cbs-cancelamento-ate-20-de-dezembro':
     'Simples 2027: 657 mil pedidos, cancelar até 20/12',
+  'inss-calendario-2027-janeiro-comeca-em-25-1-e-vai-ate-5-2':
+    'INSS 2027: pagamentos começam em 25/1',
   'inss-dezembro-2026-calendario-22-de-dezembro-a-8-de-janeiro':
     'INSS dezembro 2026: pagamentos de 22/12 a 8/1',
   'comissao-aprova-pl-7195-empresas-avisar-candidatos-resultado-em-30-dias':

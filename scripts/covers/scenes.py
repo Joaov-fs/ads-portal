@@ -5174,3 +5174,25 @@ def _():
         + g(1300, 230, 6, 1, phone(250, 500, phone_screen('Senado', '9 projetos', 'crédito externo', '#3f5f45')))
         + g(1000, 690, 3, 1, coins_stack(4), 'sh')
     )
+
+
+@scene('inss-calendario-2027', '#35607a', (80, 100, 860))
+def _():
+    rows = label_rows([('Primeiro pagamento', '25/01'), ('Até 1 mínimo', '25/01 a 5/02'), ('Acima do mínimo', '1º a 5/02'), ('Final do benefício', 'antes do traço')], 46, 170, 408, 64, 20, hl=(0, '#d9e8f2'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'INSS: CALENDÁRIO 2027', '#35607a', rows + lines(40, 450, 420, 4, seed=5)))
+        + g(700, 110, 5, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(25,), w=460, h=500, accent='#35607a', mark_color='#e8590c'))
+        + g(1300, 230, 6, 1, phone(250, 500, phone_screen('Meu INSS', '25/01', 'primeiro dia', '#35607a')))
+        + g(1000, 690, 3, 1, coins_stack(3), 'sh')
+    )
+
+
+@scene('receita-consulta-altas-rendas-dividendos', '#5b4b7a', (80, 100, 860))
+def _():
+    rows = label_rows([('Consulta pública', 'IRPF mínimo'), ('Também trata de', 'dividendos'), ('Novo prazo', '13/12'), ('Prazo anterior', '9/12')], 46, 170, 408, 64, 20, hl=(2, '#e6e0f0'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'MINUTA DE INSTRUÇÃO NORMATIVA', '#5b4b7a', rows + lines(40, 450, 420, 4, seed=7)))
+        + g(700, 110, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(13,), w=460, h=500, accent='#5b4b7a', mark_color='#e8590c'))
+        + g(1300, 230, 6, 1, phone(250, 500, phone_screen('Consulta', 'até 13/12', 'Brasil Participativo', '#5b4b7a', check=False)))
+        + g(1000, 690, 3, 1, pen(300))
+    )

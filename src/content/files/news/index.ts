@@ -1,3 +1,4 @@
+import { newsInssCalendario2027 } from './inss-calendario-2027-janeiro-comeca-em-25-1-e-vai-ate-5-2';
 import { newsMp1398DefesaCivilCredito } from './mp-1398-defesa-civil-senado-aprova-credito-de-r-300-milhoes';
 import { newsSenadoNoveEmprestimosExternos } from './senado-aprova-9-emprestimos-externos-us-585-milhoes-ao-amazonas-e-us-500-milhoes-a-caixa';
 import { newsRedeNacionalDadosSaudePl5875 } from './prontuario-do-sus-camara-aprova-lei-da-rede-nacional-de-dados-em-saude';
@@ -764,4 +765,5 @@ export const newsFiles = [
   newsRedeNacionalDadosSaudePl5875,
   newsMp1398DefesaCivilCredito,
   newsSenadoNoveEmprestimosExternos,
+  newsInssCalendario2027,
 ] as const;
