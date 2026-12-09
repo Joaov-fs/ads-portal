@@ -5290,3 +5290,16 @@ def _():
         + g(1470, 700, 0, 1, coins_stack(4), 'sh')
         + g(540, 740, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('copom-selic-13-75-dezembro', '#6b3324', (50, 100, 740))
+def _():
+    rows = label_rows([('Selic', '13,75% ao ano'), ('Decisão', 'mantida'), ('Seguidas', '2ª vez'), ('Próxima reunião', '26 e 27/1')], 46, 170, 408, 64, 21, hl=(0, '#f7e1d8'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'COPOM: 9 DE DEZEMBRO', '#4a2016', rows))
+        + g(700, 110, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), w=460, h=500, accent='#a5482f', mark_color='#1e7d55'))
+        + g(1300, 220, 6, 1.1, calculator().replace('1.621,00', '13,75'))
+        + g(900, 640, -4, 1, banknote(value='R$'))
+        + g(1330, 700, 0, 1, coins_stack(5), 'sh')
+        + g(600, 740, -5, 1, tag('Selic 13,75%', 300, '#e8590c'), 'shs')
+    )

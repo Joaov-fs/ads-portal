@@ -1,3 +1,4 @@
+import { newsCopomSelic9Dezembro2026 } from './copom-mantem-selic-em-13-75-em-9-12-quanto-rende-r-10-mil';
 import { newsFedAltaDolar9Dezembro } from './dolar-fecha-a-r-5-68-em-9-12-apos-fed-subir-juros-para-4-a-4-25';
 import { newsCantinasUltraprocessadosPl4501 } from './cantinas-escolares-senado-aprova-proibicao-de-ultraprocessados-pl-4501';
 import { newsProfessorSecretariaPl2709 } from './aposentadoria-professor-secretaria-de-educacao-pl-2709-senado';
@@ -391,6 +392,7 @@ import { newsVetoTouretteDeficiencia } from './vetado-sindrome-de-tourette-defic
 import { newsMotoristasPadraoFabricantePl1134 } from './motoristas-profissionais-padrao-do-fabricante-pl-1134-vai-a-sancao';
 
 export const newsFiles = [
+  newsCopomSelic9Dezembro2026,
   newsFedAltaDolar9Dezembro,
   newsCantinasUltraprocessadosPl4501,
   newsGasDoPovoUltimoLote2026,

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'copom-mantem-selic-em-13-75-em-9-12-quanto-rende-r-10-mil':
+    'Selic fica em 13,75%: quanto rendem R$ 10 mil',
   'dolar-fecha-a-r-5-68-em-9-12-apos-fed-subir-juros-para-4-a-4-25':
     'Dólar a R$ 5,68 após Fed subir juros nos EUA',
   'cantinas-escolares-senado-aprova-proibicao-de-ultraprocessados-pl-4501':
