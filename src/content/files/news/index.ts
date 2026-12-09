@@ -1,3 +1,4 @@
+import { newsCantinasUltraprocessadosPl4501 } from './cantinas-escolares-senado-aprova-proibicao-de-ultraprocessados-pl-4501';
 import { newsProfessorSecretariaPl2709 } from './aposentadoria-professor-secretaria-de-educacao-pl-2709-senado';
 import { newsCbsCaeAprova105 } from './cbs-cae-aprova-aliquota-de-10-5-para-2027';
 import { newsHpvPl4829Ate25Anos } from './hpv-cas-aprova-vacina-gratis-de-9-a-25-anos-pl-4829-vai-a-camara';
@@ -389,6 +390,7 @@ import { newsVetoTouretteDeficiencia } from './vetado-sindrome-de-tourette-defic
 import { newsMotoristasPadraoFabricantePl1134 } from './motoristas-profissionais-padrao-do-fabricante-pl-1134-vai-a-sancao';
 
 export const newsFiles = [
+  newsCantinasUltraprocessadosPl4501,
   newsGasDoPovoUltimoLote2026,
   newsPetrobrasDataCom7Dezembro,
   newsDolarFecha3Dezembro2026,

@@ -5252,3 +5252,27 @@ def _():
         + g(620, 730, -6, 1, pen(300), 'shs')
         + g(1440, 640, 0, 1, cup(), 'sh')
     )
+
+
+@scene('cantinas-sem-ultraprocessados-pl-4501', '#2f7d5c', (50, 100, 740))
+def _():
+    rows = label_rows([('Comissão', 'aprovou'), ('Alcance', 'educação básica'), ('Adaptação', '12 meses'), ('Próxima etapa', 'Câmara')], 46, 170, 408, 64, 21, hl=(0, '#dcf1e4'))
+    apple = ('<path d="M0 -70 C-50 -110 -125 -70 -115 10 C-105 90 -45 130 0 105 C45 130 105 90 115 10 C125 -70 50 -110 0 -70Z" fill="#d63031"/>'
+             '<path d="M0 -70 Q4 -110 22 -128" stroke="#5a3a22" stroke-width="10" fill="none" stroke-linecap="round"/>'
+             '<ellipse cx="52" cy="-118" rx="34" ry="16" transform="rotate(-25 52 -118)" fill="#7ac74f"/>')
+    banana = ('<path d="M-130 -40 C-90 90 70 110 150 10 C70 55 -50 40 -100 -55 Z" fill="#f6c945" stroke="#c99a1d" stroke-width="6" stroke-linejoin="round"/>'
+              '<rect x="-132" y="-62" width="26" height="30" rx="6" fill="#6b4a22" transform="rotate(-20 -119 -47)"/>')
+    sandwich = ('<path d="M-150 60 L150 60 L0 -110 Z" fill="#f1d29a" stroke="#b9863f" stroke-width="10" stroke-linejoin="round"/>'
+                '<rect x="-158" y="58" width="316" height="26" rx="13" fill="#4f9d45"/><rect x="-150" y="82" width="300" height="22" rx="11" fill="#e0533d"/>'
+                '<rect x="-150" y="102" width="300" height="34" rx="12" fill="#e9bf7c" stroke="#b9863f" stroke-width="6"/>')
+    tray = '<rect width="600" height="520" rx="54" fill="#e7ecea" stroke="#b9c3bf" stroke-width="10"/><circle cx="170" cy="170" r="130" fill="#fff"/>'
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 4.501/2020', '#1d5a41', rows))
+        + g(660, 150, 4, 1, tray)
+        + g(840, 330, 0, 1, apple)
+        + g(1100, 300, 8, 1, banana)
+        + g(960, 540, -3, 1, sandwich)
+        + g(1330, 250, 6, 1.1, booklet(220, 320, '#2b3a6b', 'CADERNO', 'ESCOLAR'))
+        + g(1330, 700, -6, 1, pen(250), 'shs')
+        + g(620, 730, -4, 1, tag('Lanche saudável', 330, '#e8590c'), 'shs')
+    )

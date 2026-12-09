@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cantinas-escolares-senado-aprova-proibicao-de-ultraprocessados-pl-4501':
+    'Ultraprocessados nas cantinas: Senado aprova veto',
   'aposentadoria-professor-secretaria-de-educacao-pl-2709-senado':
     'Aposentadoria do professor: tempo em secretaria',
   'cbs-cae-aprova-aliquota-de-10-5-para-2027':
