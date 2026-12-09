@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'aposentadoria-professor-secretaria-de-educacao-pl-2709-senado':
+    'Aposentadoria do professor: tempo em secretaria',
   'cbs-cae-aprova-aliquota-de-10-5-para-2027':
     'CBS de 10,5% em 2027: Senado aprova na comissão',
   'mp-1398-defesa-civil-senado-aprova-credito-de-r-300-milhoes':

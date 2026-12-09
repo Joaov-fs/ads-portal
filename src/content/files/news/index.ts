@@ -1,3 +1,4 @@
+import { newsProfessorSecretariaPl2709 } from './aposentadoria-professor-secretaria-de-educacao-pl-2709-senado';
 import { newsCbsCaeAprova105 } from './cbs-cae-aprova-aliquota-de-10-5-para-2027';
 import { newsHpvPl4829Ate25Anos } from './hpv-cas-aprova-vacina-gratis-de-9-a-25-anos-pl-4829-vai-a-camara';
 import { newsPoupancaSaquesNovembro2026 } from './poupanca-maior-saque-liquido-para-novembro-desde-1995-r-14-74-bilhoes';
@@ -774,4 +775,5 @@ export const newsFiles = [
   newsPoupancaSaquesNovembro2026,
   newsHpvPl4829Ate25Anos,
   newsCbsCaeAprova105,
+  newsProfessorSecretariaPl2709,
 ] as const;
