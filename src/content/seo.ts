@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao':
+    'Streaming: Senado aprova taxa de até 3%',
   'endividamento-81-8-das-familias-novembro-inadimplencia-cai-29-2':
     'Endividamento sobe a 81,8% das famílias',
   'abono-salarial-2027-calendario-pis-pasep-15-de-fevereiro-a-16-de-agosto':
