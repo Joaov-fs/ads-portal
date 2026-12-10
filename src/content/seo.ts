@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'gasolina-sem-tributos-prorrogada-ate-31-12-decreto-13200':
+    'Gasolina sem tributos federais até 31/12',
   'streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao':
     'Streaming: Senado aprova taxa de até 3%',
   'endividamento-81-8-das-familias-novembro-inadimplencia-cai-29-2':

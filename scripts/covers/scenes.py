@@ -5441,3 +5441,17 @@ def _():
         + g(1080, 650, -5, 1, banknote(value='R$'))
         + g(540, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('gasolina-ate-31-dezembro-2026', '#1f5c46', (50, 100, 740))
+def _():
+    rows = label_rows([('Gasolina A', 'R$ 0,89/L'), ('Etanol (subsídio)', 'R$ 0,428/L'), ('Decreto', '13.200'), ('Vale até', '31/12')], 46, 170, 408, 64, 21, hl=(3, '#daf1e5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'GASOLINA E ETANOL', '#123f30', rows))
+        + g(700, 190, 4, 1.15, fuel_pump())
+        + g(1110, 100, 5, 0.95, calendar_month('DEZEMBRO 2026', 2, 31, marks=(31,), accent='#123f30', mark_color='#e8590c'))
+        + g(780, 720, -6, 1, banknote(value='R$'))
+        + g(1280, 700, 0, 1, coins_stack(5), 'sh')
+        + g(1480, 690, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

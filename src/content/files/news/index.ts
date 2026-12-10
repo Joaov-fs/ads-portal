@@ -1,3 +1,4 @@
+import { newsGasolinaDesoneracaoAte31Dezembro } from './gasolina-sem-tributos-prorrogada-ate-31-12-decreto-13200';
 import { newsStreamingAprovadoSenado } from './streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao';
 import { newsEndividamentoPeicNovembro2026 } from './endividamento-81-8-das-familias-novembro-inadimplencia-cai-29-2';
 import { newsAbonoSalarial2027Calendario } from './abono-salarial-2027-calendario-pis-pasep-15-de-fevereiro-a-16-de-agosto';
@@ -401,6 +402,7 @@ import { newsVoosMenorAssentoPl624 } from './voos-menores-de-16-anos-assento-ao-
 import { newsBpcRendaCuidadorSug26 } from './bpc-renda-do-cuidador-familiar-pode-ficar-fora-do-calculo';
 
 export const newsFiles = [
+  newsGasolinaDesoneracaoAte31Dezembro,
   newsStreamingAprovadoSenado,
   newsEndividamentoPeicNovembro2026,
   newsAbonoSalarial2027Calendario,
