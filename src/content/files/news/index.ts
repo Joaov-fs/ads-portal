@@ -392,6 +392,7 @@ import { newsVetoTouretteDeficiencia } from './vetado-sindrome-de-tourette-defic
 import { newsMotoristasPadraoFabricantePl1134 } from './motoristas-profissionais-padrao-do-fabricante-pl-1134-vai-a-sancao';
 import { newsPacoteFiscalRelatorLciLca } from './pacote-fiscal-relator-ir-5-lci-lca-retira-taxacao-do-agro';
 import { newsMec13522VagasFederais } from './mec-13-522-vagas-professor-tecnico-universidades-federais';
+import { newsSenadoCbsPlenario105 } from './senado-aprova-cbs-10-5-em-2027-plenario';
 
 export const newsFiles = [
   newsCopomSelic9Dezembro2026,
@@ -786,4 +787,5 @@ export const newsFiles = [
   newsProfessorSecretariaPl2709,
   newsPacoteFiscalRelatorLciLca,
   newsMec13522VagasFederais,
+  newsSenadoCbsPlenario105,
 ] as const;

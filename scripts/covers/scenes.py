@@ -5334,3 +5334,50 @@ def _():
         + g(1330, 640, 5, 1, cup(), 'sh')
         + g(640, 740, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('cbs-plenario-10-5-9-12', '#1d5a63', (50, 100, 740))
+def _():
+    rows = label_rows([('Teto em 2027', '10,5%'), ('Alíquota-padrão', '10,4%'), ('IBS', '0,1%'), ('Votação', 'simbólica')], 46, 170, 408, 64, 21, hl=(0, '#d9eef0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PRS 76/2026', '#123f46', rows))
+        + g(700, 120, 5, 1, sheet(440, 520, 'NOTA FISCAL 2027', '#1d4e89', seed=6))
+        + g(1250, 180, 6, 1.1, calculator().replace('1.621,00', '10,5%'))
+        + g(760, 660, -6, 1, banknote(value='R$'))
+        + g(1050, 700, 5, 1, banknote(value='R$', c1='#7fae8c', c2='#4c7c5c'))
+        + g(1430, 700, 0, 1, coins_stack(5), 'sh')
+        + g(520, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('assento-menor-voo-pl-624', '#2b6ca3', (50, 100, 740))
+def _():
+    rows = label_rows([('Idade', 'menos de 16'), ('Assento', 'ao lado'), ('Taxa extra', 'proibida'), ('Próxima etapa', 'comissão')], 46, 170, 408, 64, 21, hl=(0, '#dcebf8'))
+    seat = ('<rect x="0" y="0" width="210" height="250" rx="60" fill="#25344d"/>'
+            '<rect x="45" y="22" width="120" height="70" rx="30" fill="#e9eef5"/>'
+            '<rect x="-12" y="230" width="234" height="130" rx="34" fill="#34476a"/>'
+            '<rect x="-34" y="190" width="30" height="150" rx="15" fill="#18233a"/><rect x="214" y="190" width="30" height="150" rx="15" fill="#18233a"/>'
+            '<rect x="55" y="262" width="100" height="22" rx="11" fill="#c9d2de"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 624/2025', '#16456b', rows))
+        + g(690, 220, 0, 1, seat)
+        + g(960, 220, 0, 1, seat)
+        + g(1240, 130, 8, 1, booklet(230, 320, '#7a2e3a', 'PASSA', 'PORTE'))
+        + g(700, 660, -5, 1, tag('Assentos juntos', 340, '#e8590c'), 'shs')
+        + g(1350, 640, 0, 1, cup(), 'sh')
+        + g(1100, 740, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('bpc-renda-cuidador-sug-26', '#6a4b86', (50, 100, 740))
+def _():
+    rows = label_rows([('Comissão', 'aprovou'), ('Fora da renda', 'até 1 mínimo'), ('Idoso', '65 anos ou mais'), ('Em vigor', 'ainda não')], 46, 170, 408, 64, 21, hl=(0, '#ece2f5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SUG 26/2026: BPC', '#432d59', rows))
+        + g(700, 130, 5, 1, sheet(440, 520, 'RENDA DA FAMÍLIA', '#2b5d3a', seed=8))
+        + g(1280, 190, 6, 1.1, calculator().replace('1.621,00', '405,25'))
+        + g(960, 640, -6, 0.9, glasses())
+        + g(700, 700, -6, 1, banknote(value='R$'))
+        + g(1420, 700, 0, 1, cup(), 'sh')
+        + g(520, 750, -5, 1, pen(300), 'shs')
+    )

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'senado-aprova-cbs-10-5-em-2027-plenario':
+    'CBS em 2027: Senado aprova teto de 10,5%',
   'pacote-fiscal-relator-ir-5-lci-lca-retira-taxacao-do-agro':
     'IR de 5% em LCI e LCA: o que muda no pacote',
   'mec-13-522-vagas-professor-tecnico-universidades-federais':
