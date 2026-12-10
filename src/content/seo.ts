@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'leite-e-iogurte-nome-so-para-lacteos-pl-1030-comissao-do-senado':
+    'Bebida vegetal sem nome de leite: o que muda',
   'inss-alerta-golpes-prova-de-vida-sem-ligacao-nem-link':
     'Golpe da prova de vida: o alerta do INSS',
   'dolar-fecha-a-r-5-78-e-ibovespa-cai-1-51-em-10-12':
