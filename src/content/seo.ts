@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'servicos-outubro-2026-queda-de-0-3-ibge-bets-e-menos-dias-uteis':
+    'Serviços caem 0,3% em outubro, diz IBGE',
   'chuvas-sp-emergencia-em-10-cidades-auxilio-de-r-1-000-por-familia':
     'Chuvas em SP: 10 cidades em emergência',
   'pec-26-ajuste-fiscal-senado-vota-10-12-emendas-corte-10':
