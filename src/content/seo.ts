@@ -138,6 +138,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Senado aprova taxa de big techs e IR em LCI e LCA',
   'lula-e-alckmin-diplomados-no-tse-posse-em-5-de-janeiro':
     'Lula e Alckmin são diplomados; posse em 5/1',
+  'bolsa-familia-dezembro-19-02-milhoes-de-familias-media-r-782-99':
+    'Bolsa Família: média de R$ 782,99 em dezembro',
   'turismo-2025-brasileiros-gastaram-r-25-8-bilhoes-ibge':
     'Turismo 2025: recorde de R$ 25,8 bi em viagens',
   'cancelar-assinatura-camara-aprova-pl-4734-vai-ao-senado':

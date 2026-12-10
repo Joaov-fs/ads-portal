@@ -5684,3 +5684,20 @@ def _():
         + g(1480, 120, 0, 1, cup(), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('bolsa-familia-dezembro-numeros', '#c2571f', (50, 100, 740))
+def _():
+    rows = label_rows([('Famílias', '19,02 milhões'), ('Valor médio', 'R$ 782,99'), ('Pagamento', '10/12'), ('Total', 'R$ 14,8 bi')], 46, 170, 408, 64, 21, hl=(1, '#fde8da'))
+    screen = ('<text x="115" y="80" font-size="26" font-weight="800" text-anchor="middle" fill="#6b2c0c">BENEFÍCIO</text>'
+              '<text x="115" y="180" font-size="34" font-weight="800" text-anchor="middle" fill="#1e7d55">R$ 782,99</text>'
+              '<text x="115" y="215" font-size="20" text-anchor="middle" fill="#7a6a60">média</text>'
+              + lines(30, 290, 170, 4, gap=30, h=10, color='#ecd9cc', seed=8))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'BOLSA FAMÍLIA', '#6b2c0c', rows))
+        + g(720, 140, 6, 1, phone(270, 540, screen))
+        + g(1130, 130, 5, 0.9, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#6b2c0c', mark_color='#1e7d55'))
+        + g(1070, 680, -7, 1, banknote(value='R$'))
+        + g(1450, 600, 0, 1, coins_stack(5), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
