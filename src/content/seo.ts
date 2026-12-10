@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ministerio-da-saude-759-vagas-temporarias-inscricao-ate-14-12':
+    'Saúde: 759 vagas, inscrição até 14/12',
   'bolsa-familia-trabalho-temporario-fim-de-ano-regra-de-protecao':
     'Bolsa Família e emprego temporário: regras',
   'stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497':

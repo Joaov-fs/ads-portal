@@ -5562,3 +5562,23 @@ def _():
         + g(1470, 700, 0, 1, coins_stack(4), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('saude-759-vagas-temporarias', '#1d6a73', (50, 100, 740))
+def _():
+    rows = label_rows([('Imediatas', '300'), ('Reserva', '459'), ('Maior salário', 'R$ 10.354,29'), ('Inscrição até', '14/12')], 46, 170, 408, 64, 21, hl=(3, '#d8f0f2'))
+    stet = ('<path d="M-130 -190 C-150 -20 -110 70 0 70 C110 70 150 -20 130 -190 M0 70 C0 220 150 240 190 140" stroke="#20242b" stroke-width="20" fill="none" stroke-linecap="round"/>'
+            '<circle cx="-130" cy="-195" r="20" fill="#9aa0a8"/><circle cx="130" cy="-195" r="20" fill="#9aa0a8"/>'
+            '<circle cx="190" cy="120" r="55" fill="#cfd4da"/><circle cx="190" cy="120" r="30" fill="#8b939c"/>')
+    badge = ('<rect width="230" height="320" rx="20" fill="#fff"/><rect width="230" height="80" rx="20" fill="#0f4147"/>'
+             '<text x="115" y="52" font-size="28" font-weight="800" text-anchor="middle" fill="#fff">CANDIDATO</text>'
+             '<circle cx="115" cy="155" r="45" fill="#c9d6d8"/><path d="M45 270 Q115 180 185 270 Z" fill="#c9d6d8"/>' + lines(40, 286, 150, 1, seed=4))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SELEÇÃO MS 2026', '#0f4147', rows))
+        + g(850, 330, -8, 1, stet)
+        + g(1140, 110, 6, 1, badge)
+        + g(1100, 480, -3, 0.68, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14,), accent='#0f4147', mark_color='#e8590c'))
+        + g(740, 720, -6, 1, banknote(value='R$'))
+        + g(1470, 700, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

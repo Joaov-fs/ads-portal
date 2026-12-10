@@ -407,6 +407,7 @@ import { newsLdo2027ComissaoAprova } from './ldo-2027-comissao-aprova-meta-de-su
 import { newsTesouroDireto1012Prefixado } from './tesouro-direto-10-12-prefixado-paga-14-53-apos-copom';
 import { newsStfAposentadoriaPcdTema1497 } from './stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497';
 import { newsBolsaFamiliaTrabalhoTemporario } from './bolsa-familia-trabalho-temporario-fim-de-ano-regra-de-protecao';
+import { newsSaude759VagasTemporarias } from './ministerio-da-saude-759-vagas-temporarias-inscricao-ate-14-12';
 
 export const newsFiles = [
   newsPec26AjusteFiscalSenado,
@@ -816,4 +817,5 @@ export const newsFiles = [
   newsTesouroDireto1012Prefixado,
   newsStfAposentadoriaPcdTema1497,
   newsBolsaFamiliaTrabalhoTemporario,
+  newsSaude759VagasTemporarias,
 ] as const;
