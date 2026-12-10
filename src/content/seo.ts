@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ldo-2027-comissao-aprova-meta-de-superavit-de-r-73-2-bilhoes':
+    'LDO 2027: meta de superávit de R$ 73,2 bilhões',
   'servicos-outubro-2026-queda-de-0-3-ibge-bets-e-menos-dias-uteis':
     'Serviços caem 0,3% em outubro, diz IBGE',
   'chuvas-sp-emergencia-em-10-cidades-auxilio-de-r-1-000-por-familia':
