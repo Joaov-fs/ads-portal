@@ -394,6 +394,7 @@ import { newsPacoteFiscalRelatorLciLca } from './pacote-fiscal-relator-ir-5-lci-
 import { newsMec13522VagasFederais } from './mec-13-522-vagas-professor-tecnico-universidades-federais';
 import { newsSenadoCbsPlenario105 } from './senado-aprova-cbs-10-5-em-2027-plenario';
 import { newsVoosMenorAssentoPl624 } from './voos-menores-de-16-anos-assento-ao-lado-sem-taxa-pl-624';
+import { newsBpcRendaCuidadorSug26 } from './bpc-renda-do-cuidador-familiar-pode-ficar-fora-do-calculo';
 
 export const newsFiles = [
   newsCopomSelic9Dezembro2026,
@@ -790,4 +791,5 @@ export const newsFiles = [
   newsMec13522VagasFederais,
   newsSenadoCbsPlenario105,
   newsVoosMenorAssentoPl624,
+  newsBpcRendaCuidadorSug26,
 ] as const;

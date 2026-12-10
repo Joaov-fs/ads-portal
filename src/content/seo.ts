@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bpc-renda-do-cuidador-familiar-pode-ficar-fora-do-calculo':
+    'BPC: renda do cuidador pode sair do cálculo',
   'voos-menores-de-16-anos-assento-ao-lado-sem-taxa-pl-624':
     'Criança no avião: assento ao lado sem taxa',
   'senado-aprova-cbs-10-5-em-2027-plenario':
