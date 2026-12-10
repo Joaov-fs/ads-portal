@@ -5610,3 +5610,44 @@ def _():
         + g(1190, 700, 0, 1, coins_stack(4), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('turismo-viagens-2025', '#0f6e8c', (50, 100, 740))
+def _():
+    rows = label_rows([('Viagens', '21,5 milhões'), ('Gasto total', 'R$ 25,8 bi'), ('Média por viagem', 'R$ 1.964'), ('Ano', '2025')], 46, 170, 408, 64, 21, hl=(2, '#d9eef5'))
+    suitcase = ('<path d="M150 0 v-50 q0 -30 30 -30 h100 q30 0 30 30 v50" stroke="#5a3a22" stroke-width="22" fill="none"/>'
+                '<rect width="460" height="330" rx="42" fill="#d9822b"/>'
+                '<rect x="80" width="34" height="330" fill="#8a5526"/><rect x="346" width="34" height="330" fill="#8a5526"/>'
+                '<rect x="150" y="110" width="160" height="96" rx="14" fill="#fff7e8"/>'
+                '<text x="230" y="170" font-size="34" font-weight="800" text-anchor="middle" fill="#5a3a22">BRASIL</text>')
+    camera = ('<rect width="270" height="180" rx="26" fill="#2b2f36"/><rect x="30" y="-24" width="80" height="34" rx="8" fill="#2b2f36"/>'
+              '<circle cx="150" cy="94" r="62" fill="#cfd4da"/><circle cx="150" cy="94" r="42" fill="#1d3a4a"/><circle cx="134" cy="78" r="11" fill="#9fd3ea"/>'
+              '<rect x="22" y="24" width="48" height="24" rx="6" fill="#f1c40f"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'IBGE: TURISMO', '#0a4558', rows))
+        + g(720, 230, 5, 1, suitcase)
+        + g(1250, 130, 10, 1, camera)
+        + g(1260, 420, -7, 1.5, keys())
+        + g(750, 690, -6, 1, banknote(value='R$'))
+        + g(1190, 700, 0, 1, coins_stack(5), 'sh')
+        + g(1470, 700, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('cancelamento-assinaturas', '#4b3a8f', (50, 100, 740))
+def _():
+    rows = label_rows([('Cancelamento', 'imediato'), ('Aviso de renovação', '30 dias antes'), ('Fim do teste grátis', 'aviso 3 dias'), ('Próximo passo', 'Senado')], 46, 170, 408, 64, 21, hl=(0, '#e8e3fa'))
+    screen = ('<text x="115" y="70" font-size="26" font-weight="800" text-anchor="middle" fill="#2d2458">ASSINATURA</text>'
+              '<text x="115" y="150" font-size="40" font-weight="800" text-anchor="middle" fill="#2d2458">R$ 39,90</text>'
+              '<text x="115" y="185" font-size="20" text-anchor="middle" fill="#6b6785">por mês</text>'
+              '<rect x="20" y="300" width="190" height="64" rx="32" fill="#e03131"/>'
+              '<text x="115" y="342" font-size="26" font-weight="800" text-anchor="middle" fill="#fff">CANCELAR</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 4734/2024', '#2d2458', rows))
+        + g(720, 140, 6, 1, phone(270, 540, screen))
+        + g(1110, 170, 10, 1, card(340, 214, '#ff8a4c', '#d9480f', 'CARTÃO'))
+        + g(1100, 480, -4, 0.7, calendar_month('DEZEMBRO 2026', 2, 31, marks=(8,), accent='#2d2458', mark_color='#e8590c'))
+        + g(1480, 620, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
