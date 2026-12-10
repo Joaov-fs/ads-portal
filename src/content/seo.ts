@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497':
+    'STF julgará cálculo da aposentadoria PcD',
   'tesouro-direto-10-12-prefixado-paga-14-53-apos-copom':
     'Tesouro Direto paga até 14,53% após Copom',
   'ldo-2027-comissao-aprova-meta-de-superavit-de-r-73-2-bilhoes':

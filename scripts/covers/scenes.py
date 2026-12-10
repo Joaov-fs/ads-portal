@@ -5530,3 +5530,21 @@ def _():
         + g(1430, 680, 0, 1, cup(), 'sh')
         + g(450, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('stf-aposentadoria-pcd-tema-1497', '#4a3b6b', (50, 100, 740))
+def _():
+    rows = label_rows([('Tese do TRF4', '80% maiores'), ('Tese do INSS', '100%'), ('Mérito', 'sem data'), ('Recurso', 'RE 1.597.638')], 46, 170, 408, 64, 21, hl=(0, '#e8e1f6'))
+    scales = ('<rect width="400" height="400" rx="20" fill="#fbf7ee"/>'
+              '<path d="M200 70 L200 320 M90 110 L310 110 M130 330 L270 330" stroke="#6b5420" stroke-width="14" stroke-linecap="round" fill="none"/>'
+              '<path d="M90 110 L50 210 M90 110 L130 210 M310 110 L270 210 M310 110 L350 210" stroke="#6b5420" stroke-width="5" fill="none"/>'
+              '<path d="M40 210 Q90 265 140 210 Z" fill="#e9b949"/><path d="M260 210 Q310 265 360 210 Z" fill="#e9b949"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'STF: TEMA 1.497', '#2b2145', rows))
+        + g(680, 120, 4, 1, scales)
+        + g(1200, 130, 7, 1.05, booklet(240, 340, '#1f4e99', 'CARTEIRA DE', 'TRABALHO'))
+        + g(760, 500, -4, 0.85, calculator().replace('1.621,00', '3.400'))
+        + g(1180, 680, -6, 1, banknote(value='R$'))
+        + g(1470, 690, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
