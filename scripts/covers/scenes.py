@@ -5469,3 +5469,50 @@ def _():
         + g(1450, 690, 0, 1, cup(), 'sh')
         + g(450, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('chuvas-sp-emergencia-10-cidades', '#2b4c6f', (50, 100, 740))
+def _():
+    rows = label_rows([('Cidades', '10'), ('Por família', 'R$ 1.000'), ('Crédito', 'R$ 100 mi'), ('Validade', '180 dias')], 46, 170, 408, 64, 21, hl=(1, '#dbe8f6'))
+    alert = ('<rect x="30" y="90" width="200" height="130" rx="14" fill="#fff0d9"/>'
+             '<text x="130" y="140" font-size="24" font-weight="800" text-anchor="middle" fill="#a8560a">TEMPORAL</text>'
+             '<text x="130" y="188" font-size="34" font-weight="800" text-anchor="middle" fill="#1d3557">40199</text>' + lines(36, 260, 188, 6, seed=21))
+    umbrella = ('<path d="M-210 0 A210 190 0 0 1 210 0 Q158 -34 105 0 Q52 -34 0 0 Q-52 -34 -105 0 Q-158 -34 -210 0 Z" fill="#f4a261"/>'
+                '<path d="M0 -4 L0 190 Q0 232 -42 222" stroke="#2b2e36" stroke-width="16" fill="none" stroke-linecap="round"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'EMERGÊNCIA EM SP', '#1b3553', rows))
+        + g(690, 150, 5, 1.05, phone(260, 500, alert))
+        + g(1230, 330, 12, 1.1, umbrella)
+        + g(1060, 650, -6, 1, banknote(value='R$'))
+        + g(1450, 690, 0, 1, coins_stack(4), 'sh')
+        + g(1020, 120, 4, 0.8, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), accent='#1b3553', mark_color='#e8590c'))
+        + g(530, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('servicos-outubro-2026-ibge', '#5b3a7a', (50, 100, 740))
+def _():
+    rows = label_rows([('Total do setor', '-0,3%'), ('Famílias', '-1,7%'), ('Informação', '-1,2%'), ('Profissionais', '-1,1%')], 46, 170, 408, 64, 21, hl=(0, '#ece3f7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SERVIÇOS: OUTUBRO', '#3d2456', rows))
+        + g(690, 130, 4, 1, chart_paper(480, 360, pts=(0.8, 0.78, 0.72, 0.7, 0.62, 0.55), color='#e03131', title='VOLUME DE SERVIÇOS'))
+        + g(1230, 120, 6, 0.9, calendar_month('OUTUBRO 2026', 4, 31, accent='#3d2456'))
+        + g(800, 660, -6, 1, banknote(value='R$'))
+        + g(1180, 700, 0, 1, coins_stack(5), 'sh')
+        + g(1450, 690, 0, 1, cup(), 'sh')
+        + g(450, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('ldo-2027-comissao-aprova', '#3d5a3a', (50, 100, 740))
+def _():
+    rows = label_rows([('Meta (superávit)', 'R$ 73,2 bi'), ('Margem', 'R$ 36,6 bi'), ('Limite de gasto', 'R$ 2,56 tri'), ('Comissão', 'aprovada 9/12')], 46, 170, 408, 64, 21, hl=(0, '#e2f0de'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'LDO 2027', '#243b22', rows))
+        + g(690, 140, 4, 1.15, calculator().replace('1.621,00', '73,2'))
+        + g(1060, 110, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(9,), accent='#243b22', mark_color='#e8590c'))
+        + g(760, 680, -6, 1, banknote(value='R$'))
+        + g(1230, 720, 0, 1, coins_stack(5), 'sh')
+        + g(1460, 700, 0, 1, cup(), 'sh')
+        + g(440, 750, -5, 1, pen(300), 'shs')
+    )

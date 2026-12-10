@@ -401,6 +401,7 @@ import { newsMec13522VagasFederais } from './mec-13-522-vagas-professor-tecnico-
 import { newsSenadoCbsPlenario105 } from './senado-aprova-cbs-10-5-em-2027-plenario';
 import { newsVoosMenorAssentoPl624 } from './voos-menores-de-16-anos-assento-ao-lado-sem-taxa-pl-624';
 import { newsBpcRendaCuidadorSug26 } from './bpc-renda-do-cuidador-familiar-pode-ficar-fora-do-calculo';
+import { newsChuvasSpEmergencia10Cidades } from './chuvas-sp-emergencia-em-10-cidades-auxilio-de-r-1-000-por-familia';
 
 export const newsFiles = [
   newsPec26AjusteFiscalSenado,
@@ -804,4 +805,5 @@ export const newsFiles = [
   newsSenadoCbsPlenario105,
   newsVoosMenorAssentoPl624,
   newsBpcRendaCuidadorSug26,
+  newsChuvasSpEmergencia10Cidades,
 ] as const;
