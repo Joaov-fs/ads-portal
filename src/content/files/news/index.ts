@@ -1,4 +1,5 @@
 import { newsSenadoPl6155VoltaCamara } from './senado-aprova-big-techs-lci-lca-pl-6155-volta-a-camara';
+import { newsDiplomacaoLulaAlckmin2026 } from './lula-e-alckmin-diplomados-no-tse-posse-em-5-de-janeiro';
 import { newsPec26AjusteFiscalSenado } from './pec-26-ajuste-fiscal-senado-vota-10-12-emendas-corte-10';
 import { newsGasolinaDesoneracaoAte31Dezembro } from './gasolina-sem-tributos-prorrogada-ate-31-12-decreto-13200';
 import { newsStreamingAprovadoSenado } from './streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao';
@@ -416,6 +417,7 @@ import { newsCancelarAssinaturaPl4734 } from './cancelar-assinatura-camara-aprov
 
 export const newsFiles = [
   newsSenadoPl6155VoltaCamara,
+  newsDiplomacaoLulaAlckmin2026,
   newsPec26AjusteFiscalSenado,
   newsGasolinaDesoneracaoAte31Dezembro,
   newsStreamingAprovadoSenado,

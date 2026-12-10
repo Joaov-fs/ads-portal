@@ -5668,3 +5668,19 @@ def _():
         + g(1450, 560, 0, 1, coins_stack(5), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('diplomacao-posse-2027', '#6b3b24', (50, 100, 740))
+def _():
+    rows = label_rows([('Diplomação', '10/12'), ('Posse', '5/1/2027'), ('2º turno', '51,79%'), ('Local', 'TSE')], 46, 170, 408, 64, 21, hl=(1, '#f4e5da'))
+    diploma = ('<rect width="520" height="110" rx="55" fill="#f6ecd4"/><ellipse cx="465" cy="55" rx="40" ry="55" fill="#e6d6b0"/>'
+               '<rect x="230" width="60" height="110" fill="#b02a37"/><path d="M240 110 l-30 80 l35 -20 l20 30 l10 -90z" fill="#b02a37"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'ELEIÇÕES 2026', '#4a2616', rows))
+        + g(760, 130, 8, 1, diploma)
+        + g(720, 380, -6, 1, diploma)
+        + g(1130, 360, 4, 0.8, calendar_month('JANEIRO 2027', 5, 31, marks=(5,), accent='#4a2616', mark_color='#e8590c'))
+        + g(1050, 720, -8, 1, glasses(1))
+        + g(1480, 120, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
