@@ -5548,3 +5548,17 @@ def _():
         + g(1470, 690, 0, 1, cup(), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('bolsa-familia-trabalho-temporario', '#9a5a12', (50, 100, 740))
+def _():
+    rows = label_rows([('Salário temporário', 'R$ 1.621'), ('Pessoas', '4'), ('Por pessoa', 'R$ 405,25'), ('Teto da regra', 'R$ 706')], 46, 170, 408, 64, 21, hl=(2, '#fdebd0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'RENDA DA FAMÍLIA', '#5f3608', rows))
+        + g(690, 140, 5, 1.2, booklet(240, 340, '#1f4e99', 'CARTEIRA DE', 'TRABALHO'))
+        + g(1040, 200, -6, 1.3, card(c1='#2b8a3e', c2='#1b5e2a', label='BENEFÍCIO'))
+        + g(1070, 440, 4, 0.7, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#5f3608', mark_color='#2b8a3e'))
+        + g(720, 700, -6, 1, banknote(value='R$'))
+        + g(1470, 700, 0, 1, coins_stack(4), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
