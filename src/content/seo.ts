@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'turismo-2025-brasileiros-gastaram-r-25-8-bilhoes-ibge':
     'Turismo 2025: recorde de R$ 25,8 bi em viagens',
+  'cancelar-assinatura-camara-aprova-pl-4734-vai-ao-senado':
+    'Cancelar assinatura na hora: o que a Câmara votou',
   'ipva-2027-parana-desconto-de-6-e-parcelas-de-janeiro-a-maio':
     'IPVA 2027 no Paraná: datas e desconto de 6%',
   'senado-aprova-pec-26-por-68-a-7-ajuste-fiscal-vai-a-camara':
