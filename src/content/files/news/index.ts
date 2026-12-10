@@ -1,3 +1,4 @@
+import { newsInssAlertaGolpesProvaDeVida } from './inss-alerta-golpes-prova-de-vida-sem-ligacao-nem-link';
 import { newsDolar578Ibovespa10Dezembro } from './dolar-fecha-a-r-5-78-e-ibovespa-cai-1-51-em-10-12';
 import { newsSenadoPl6155VoltaCamara } from './senado-aprova-big-techs-lci-lca-pl-6155-volta-a-camara';
 import { newsDiplomacaoLulaAlckmin2026 } from './lula-e-alckmin-diplomados-no-tse-posse-em-5-de-janeiro';
@@ -418,6 +419,7 @@ import { newsTurismo2025Ibge } from './turismo-2025-brasileiros-gastaram-r-25-8-
 import { newsCancelarAssinaturaPl4734 } from './cancelar-assinatura-camara-aprova-pl-4734-vai-ao-senado';
 
 export const newsFiles = [
+  newsInssAlertaGolpesProvaDeVida,
   newsDolar578Ibovespa10Dezembro,
   newsSenadoPl6155VoltaCamara,
   newsDiplomacaoLulaAlckmin2026,
