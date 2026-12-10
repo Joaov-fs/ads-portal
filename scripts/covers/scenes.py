@@ -5455,3 +5455,17 @@ def _():
         + g(1480, 690, 0, 1, cup(), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('pec-26-ajuste-fiscal-10-12', '#7a2f4f', (50, 100, 740))
+def _():
+    rows = label_rows([('Emendas', 'corte de 10%'), ('Fundo eleitoral', 'corte de 30%'), ('Despesa real', 'até 1,8%'), ('Votação', '10/12')], 46, 170, 408, 64, 21, hl=(0, '#f6dde7'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PEC 26/2026', '#4f1c32', rows))
+        + g(690, 130, 4, 1, chart_paper(480, 360, pts=(0.35, 0.45, 0.55, 0.68, 0.8, 0.9), color='#e03131', title='DÍVIDA E PIB'))
+        + g(1230, 120, 6, 0.9, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#4f1c32', mark_color='#e8590c'))
+        + g(800, 660, -6, 1, banknote(value='R$'))
+        + g(1180, 700, 0, 1, coins_stack(5), 'sh')
+        + g(1450, 690, 0, 1, cup(), 'sh')
+        + g(450, 750, -5, 1, pen(300), 'shs')
+    )
