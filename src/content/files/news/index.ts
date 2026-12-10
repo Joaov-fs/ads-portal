@@ -409,6 +409,7 @@ import { newsStfAposentadoriaPcdTema1497 } from './stf-aposentadoria-pessoa-com-
 import { newsBolsaFamiliaTrabalhoTemporario } from './bolsa-familia-trabalho-temporario-fim-de-ano-regra-de-protecao';
 import { newsSaude759VagasTemporarias } from './ministerio-da-saude-759-vagas-temporarias-inscricao-ate-14-12';
 import { newsSenadoAprovaPec26 } from './senado-aprova-pec-26-por-68-a-7-ajuste-fiscal-vai-a-camara';
+import { newsIpva2027ParanaCalendario } from './ipva-2027-parana-desconto-de-6-e-parcelas-de-janeiro-a-maio';
 
 export const newsFiles = [
   newsPec26AjusteFiscalSenado,
@@ -820,4 +821,5 @@ export const newsFiles = [
   newsBolsaFamiliaTrabalhoTemporario,
   newsSaude759VagasTemporarias,
   newsSenadoAprovaPec26,
+  newsIpva2027ParanaCalendario,
 ] as const;

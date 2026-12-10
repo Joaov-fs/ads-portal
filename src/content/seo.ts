@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ipva-2027-parana-desconto-de-6-e-parcelas-de-janeiro-a-maio':
+    'IPVA 2027 no Paraná: datas e desconto de 6%',
   'senado-aprova-pec-26-por-68-a-7-ajuste-fiscal-vai-a-camara':
     'PEC do ajuste fiscal passa no Senado por 68 a 7',
   'ministerio-da-saude-759-vagas-temporarias-inscricao-ate-14-12':
