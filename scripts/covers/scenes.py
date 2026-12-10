@@ -5582,3 +5582,31 @@ def _():
         + g(1470, 700, 0, 1, cup(), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('senado-pec-26-aprovada', '#7b2d3a', (50, 100, 740))
+def _():
+    rows = label_rows([('1º turno', '68 a 7'), ('2º turno', '66 a 8'), ('Emendas', 'corte de 10%'), ('Próximo passo', 'Câmara')], 46, 170, 408, 64, 21, hl=(0, '#f6e1e4'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PEC 26/2026', '#5a1a26', rows))
+        + g(690, 130, 4, 1, chart_paper(480, 360, pts=(0.35, 0.42, 0.5, 0.6, 0.7, 0.8), color='#c92a2a', title='DÍVIDA E PIB'))
+        + g(1130, 130, 5, 0.9, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#5a1a26', mark_color='#e8590c'))
+        + g(780, 560, -4, 0.7, calculator().replace('1.621,00', '90,00'))
+        + g(1180, 680, -6, 1, banknote(value='R$'))
+        + g(1470, 690, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('ipva-2027-parana', '#2f6b45', (50, 100, 740))
+def _():
+    rows = label_rows([('Alíquota', '1,9%'), ('Desconto à vista', '6%'), ('Cota única', '12 a 18/01'), ('Parcelas', 'até 5')], 46, 170, 408, 64, 21, hl=(1, '#dcefe2'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'IPVA 2027: PARANÁ', '#1d4a2e', rows))
+        + g(690, 120, 4, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(12, 13, 14, 15, 18), accent='#1d4a2e', mark_color='#e8590c'))
+        + g(1340, 250, -10, 1.5, keys())
+        + g(1280, 420, 6, 0.8, calculator().replace('1.621,00', '893,00'))
+        + g(780, 720, -6, 1, banknote(value='R$'))
+        + g(1190, 700, 0, 1, coins_stack(4), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

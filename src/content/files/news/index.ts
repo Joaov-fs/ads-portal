@@ -408,6 +408,7 @@ import { newsTesouroDireto1012Prefixado } from './tesouro-direto-10-12-prefixado
 import { newsStfAposentadoriaPcdTema1497 } from './stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497';
 import { newsBolsaFamiliaTrabalhoTemporario } from './bolsa-familia-trabalho-temporario-fim-de-ano-regra-de-protecao';
 import { newsSaude759VagasTemporarias } from './ministerio-da-saude-759-vagas-temporarias-inscricao-ate-14-12';
+import { newsSenadoAprovaPec26 } from './senado-aprova-pec-26-por-68-a-7-ajuste-fiscal-vai-a-camara';
 
 export const newsFiles = [
   newsPec26AjusteFiscalSenado,
@@ -818,4 +819,5 @@ export const newsFiles = [
   newsStfAposentadoriaPcdTema1497,
   newsBolsaFamiliaTrabalhoTemporario,
   newsSaude759VagasTemporarias,
+  newsSenadoAprovaPec26,
 ] as const;
