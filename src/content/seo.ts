@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'endividamento-81-8-das-familias-novembro-inadimplencia-cai-29-2':
+    'Endividamento sobe a 81,8% das famílias',
   'abono-salarial-2027-calendario-pis-pasep-15-de-fevereiro-a-16-de-agosto':
     'Abono PIS/Pasep 2027: veja o calendário',
   'camara-aprova-pacote-fiscal-ir-5-lci-lca-big-techs-vai-ao-senado':

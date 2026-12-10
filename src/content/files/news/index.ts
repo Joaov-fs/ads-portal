@@ -1,3 +1,4 @@
+import { newsEndividamentoPeicNovembro2026 } from './endividamento-81-8-das-familias-novembro-inadimplencia-cai-29-2';
 import { newsAbonoSalarial2027Calendario } from './abono-salarial-2027-calendario-pis-pasep-15-de-fevereiro-a-16-de-agosto';
 import { newsPacoteFiscalCamaraAprova } from './camara-aprova-pacote-fiscal-ir-5-lci-lca-big-techs-vai-ao-senado';
 import { newsCopomSelic9Dezembro2026 } from './copom-mantem-selic-em-13-75-em-9-12-quanto-rende-r-10-mil';
@@ -399,6 +400,7 @@ import { newsVoosMenorAssentoPl624 } from './voos-menores-de-16-anos-assento-ao-
 import { newsBpcRendaCuidadorSug26 } from './bpc-renda-do-cuidador-familiar-pode-ficar-fora-do-calculo';
 
 export const newsFiles = [
+  newsEndividamentoPeicNovembro2026,
   newsAbonoSalarial2027Calendario,
   newsPacoteFiscalCamaraAprova,
   newsCopomSelic9Dezembro2026,
