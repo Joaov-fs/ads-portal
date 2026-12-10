@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'senado-aprova-big-techs-lci-lca-pl-6155-volta-a-camara':
+    'Senado aprova taxa de big techs e IR em LCI e LCA',
   'turismo-2025-brasileiros-gastaram-r-25-8-bilhoes-ibge':
     'Turismo 2025: recorde de R$ 25,8 bi em viagens',
   'cancelar-assinatura-camara-aprova-pl-4734-vai-ao-senado':

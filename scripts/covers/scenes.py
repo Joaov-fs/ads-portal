@@ -5651,3 +5651,20 @@ def _():
         + g(1480, 620, 0, 1, cup(), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('senado-pl-6155-volta-camara', '#24505e', (50, 100, 740))
+def _():
+    rows = label_rows([('Senado', '47 a 25'), ('LCI e LCA', 'IR de 5%'), ('Bancos (CSLL)', '25%'), ('Próximo passo', 'Câmara')], 46, 170, 408, 64, 21, hl=(0, '#d9edf2'))
+    screen = ('<text x="115" y="80" font-size="26" font-weight="800" text-anchor="middle" fill="#123540">PLATAFORMA</text>'
+              '<text x="115" y="180" font-size="54" font-weight="800" text-anchor="middle" fill="#123540">5%</text>'
+              '<text x="115" y="220" font-size="20" text-anchor="middle" fill="#5a747c">Cide-Digital</text>'
+              + lines(30, 290, 170, 4, gap=30, h=10, color='#c8dadf', seed=7))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 6155/2026', '#123540', rows))
+        + g(720, 140, 6, 1, phone(270, 540, screen))
+        + g(1110, 180, 8, 0.8, calculator().replace('1.621,00', '150,00'))
+        + g(1070, 650, -7, 1, banknote(value='R$'))
+        + g(1450, 560, 0, 1, coins_stack(5), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
