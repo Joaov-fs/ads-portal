@@ -5516,3 +5516,17 @@ def _():
         + g(1460, 700, 0, 1, cup(), 'sh')
         + g(440, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('tesouro-direto-10-12', '#14505c', (50, 100, 740))
+def _():
+    rows = label_rows([('Prefixado 2029', '13,86%'), ('Prefixado 2032', '14,41%'), ('Juros sem. 2037', '14,53%'), ('IPCA+ 2032', '7,53% + IPCA')], 46, 170, 408, 64, 21, hl=(2, '#d9eef0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'TAXAS EM 10/12', '#0c3239', rows))
+        + g(690, 130, 4, 1, chart_paper(480, 360, pts=(0.4, 0.45, 0.43, 0.55, 0.62, 0.78), color='#2b8a3e', title='PREFIXADOS'))
+        + g(1080, 100, 5, 0.9, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), accent='#0c3239', mark_color='#e8590c'))
+        + g(800, 540, -5, 1, jar(200, 260, 0.65, 'RESERVA'))
+        + g(1180, 690, 0, 1, coins_stack(5), 'sh')
+        + g(1430, 680, 0, 1, cup(), 'sh')
+        + g(450, 750, -5, 1, pen(300), 'shs')
+    )
