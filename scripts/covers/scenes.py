@@ -5701,3 +5701,61 @@ def _():
         + g(1450, 600, 0, 1, coins_stack(5), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('mercado-dolar-578-bolsa', '#143d36', (50, 100, 740))
+def _():
+    rows = label_rows([('Dólar em 10/12', 'R$ 5,782'), ('Alta no dia', '1,69%'), ('Ibovespa', '165.566'), ('Variação', '-1,51%')], 46, 170, 408, 64, 21, hl=(0, '#dcefe8'))
+    screen = ('<text x="115" y="80" font-size="26" font-weight="800" text-anchor="middle" fill="#0f2f29">DÓLAR</text>'
+              '<text x="115" y="170" font-size="46" font-weight="800" text-anchor="middle" fill="#0f2f29">R$ 5,78</text>'
+              '<path d="M30 340 L70 320 L105 330 L140 280 L170 295 L200 230" fill="none" stroke="#e03131" stroke-width="9" stroke-linecap="round"/>'
+              + lines(30, 380, 170, 3, gap=28, h=10, color='#cfe0da', seed=4))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'FECHAMENTO', '#0f2f29', rows))
+        + g(720, 140, 6, 1, phone(270, 540, screen))
+        + g(1070, 150, 5, 1, chart_paper(430, 320, pts=(0.9, 0.82, 0.86, 0.58, 0.46, 0.2), title='IBOVESPA'))
+        + g(1060, 600, -8, 1, banknote(value='US$'))
+        + g(1190, 660, 6, 1, banknote(value='R$'))
+        + g(1490, 570, 0, 1, coins_stack(5), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('inss-golpe-prova-de-vida', '#35406b', (50, 100, 740))
+def _():
+    rows = label_rows([('Ligação do INSS?', 'Não faz'), ('Link por SMS?', 'Não envia'), ('Visita para senha?', 'Não faz'), ('Dúvida', 'Central 135')], 46, 170, 408, 64, 21, hl=(3, '#e2e6f6'))
+    screen = ('<text x="115" y="80" font-size="19" font-weight="800" text-anchor="middle" fill="#8f1d1d">MENSAGEM FALSA</text>'
+              '<rect x="20" y="120" width="190" height="200" rx="18" fill="#fdeaea"/>'
+              + lines(36, 150, 158, 5, gap=26, h=10, color='#d9a3a3', seed=6)
+              + '<rect x="36" y="280" width="158" height="22" rx="6" fill="#4c6ef5"/>'
+              '<circle cx="115" cy="400" r="52" fill="#e03131"/>'
+              '<path d="M92 377 L138 423 M138 377 L92 423" stroke="#fff" stroke-width="12" stroke-linecap="round"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PROVA DE VIDA', '#232b52', rows))
+        + g(720, 130, 7, 1, phone(270, 540, screen))
+        + g(1110, 180, -6, 1, card(340, 214, '#4c6ef5', '#364fc7', 'BENEFÍCIO'))
+        + g(1230, 530, 0, 1, magnifier(120))
+        + g(1050, 700, -8, 1, glasses(0.9))
+        + g(1480, 130, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('rotulo-leite-iogurte', '#2f6f8f', (50, 100, 740))
+def _():
+    rows = label_rows([('Leite', 'só lácteo'), ('Iogurte', 'só lácteo'), ('Leite de coco', 'liberado'), ('Prazo', '180 dias')], 46, 170, 408, 64, 21, hl=(3, '#dcecf3'))
+    carton = ('<path d="M0 90 L60 0 L190 0 L250 90 Z" fill="#dfeaf0"/><rect y="90" width="250" height="330" rx="8" fill="#ffffff"/>'
+              '<rect y="190" width="250" height="120" fill="#2b8ac0"/>'
+              '<text x="125" y="268" font-size="52" font-weight="800" text-anchor="middle" fill="#fff">LEITE</text>')
+    cup_y = ('<path d="M10 40 L210 40 L185 250 Q110 275 35 250 Z" fill="#fff"/><rect width="220" height="46" rx="20" fill="#c9d6dd"/>'
+             '<rect x="26" y="105" width="168" height="80" rx="10" fill="#e8590c"/>'
+             '<text x="110" y="157" font-size="34" font-weight="800" text-anchor="middle" fill="#fff">IOGURTE</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 1.030/2026', '#173f55', rows))
+        + g(700, 170, 4, 1, carton)
+        + g(1010, 330, -5, 1, cup_y)
+        + g(1250, 130, 6, 0.9, sheet(300, 380, 'RÓTULO', '#173f55', seed=12))
+        + g(1350, 640, 0, 1, magnifier(100))
+        + g(1050, 720, -8, 1, glasses(0.8))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
