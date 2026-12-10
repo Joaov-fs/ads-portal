@@ -393,6 +393,7 @@ import { newsMotoristasPadraoFabricantePl1134 } from './motoristas-profissionais
 import { newsPacoteFiscalRelatorLciLca } from './pacote-fiscal-relator-ir-5-lci-lca-retira-taxacao-do-agro';
 import { newsMec13522VagasFederais } from './mec-13-522-vagas-professor-tecnico-universidades-federais';
 import { newsSenadoCbsPlenario105 } from './senado-aprova-cbs-10-5-em-2027-plenario';
+import { newsVoosMenorAssentoPl624 } from './voos-menores-de-16-anos-assento-ao-lado-sem-taxa-pl-624';
 
 export const newsFiles = [
   newsCopomSelic9Dezembro2026,
@@ -788,4 +789,5 @@ export const newsFiles = [
   newsPacoteFiscalRelatorLciLca,
   newsMec13522VagasFederais,
   newsSenadoCbsPlenario105,
+  newsVoosMenorAssentoPl624,
 ] as const;
