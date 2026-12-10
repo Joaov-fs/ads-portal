@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'camara-aprova-pacote-fiscal-ir-5-lci-lca-big-techs-vai-ao-senado':
+    'Câmara aprova IR de 5% em LCI e LCA',
   'bpc-renda-do-cuidador-familiar-pode-ficar-fora-do-calculo':
     'BPC: renda do cuidador pode sair do cálculo',
   'voos-menores-de-16-anos-assento-ao-lado-sem-taxa-pl-624':

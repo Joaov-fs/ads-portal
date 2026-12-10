@@ -5381,3 +5381,63 @@ def _():
         + g(1420, 700, 0, 1, cup(), 'sh')
         + g(520, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('pacote-camara-aprova-10-12', '#274690', (50, 100, 740))
+def _():
+    rows = label_rows([('IR em LCI e LCA', '5%'), ('Big techs', '5%'), ('CSLL bancos', '25%'), ('Próxima etapa', 'Senado')], 46, 170, 408, 64, 21, hl=(0, '#dde6fb'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 6.155: APROVADO', '#1b2f63', rows))
+        + g(700, 150, 5, 1.05, phone(260, 500, '<rect x="30" y="80" width="200" height="90" rx="14" fill="#e8eefc"/>' + lines(36, 200, 188, 8, seed=11)))
+        + g(1060, 130, -4, 1, sheet(420, 500, 'LCI E LCA NOVAS', '#2b5d3a', seed=12))
+        + g(980, 660, -6, 1, banknote(value='R$'))
+        + g(1420, 690, 0, 1, coins_stack(5), 'sh')
+        + g(1480, 220, 0, 1, cup(), 'sh')
+        + g(540, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('abono-2027-calendario', '#1f6f50', (600, 110, 760))
+def _():
+    rows = label_rows([('Início', '15/2/2027'), ('Último lote', '16/8/2027'), ('Consulta', '5/2/2027'), ('Ano-base', '2025')], 46, 170, 408, 64, 21, hl=(0, '#daf1e5'))
+    return (
+        g(80, 110, -4, 1, calendar_month('FEVEREIRO 2027', 1, 28, marks=(15,), w=520, h=500, accent='#145239', mark_color='#e8590c'))
+        + g(670, 110, 4, 1, doc(500, 580, 'ABONO 2027', '#145239', rows))
+        + g(1260, 130, 7, 1.05, booklet(240, 340, '#1f4e99', 'CARTEIRA DE', 'TRABALHO'))
+        + g(1190, 610, -6, 1, banknote(value='R$'))
+        + g(1430, 700, 0, 1, coins_stack(5), 'sh')
+        + g(430, 720, -5, 1, tag('PIS/Pasep', 280, '#e8590c'), 'shs')
+    )
+
+
+@scene('endividamento-81-8-novembro', '#8a3b2e', (60, 90, 760))
+def _():
+    rows = label_rows([('Endividadas', '81,8%'), ('Com atraso', '29,2%'), ('Sem como pagar', '12%'), ('No cartão', '85,7%')], 46, 170, 408, 64, 21, hl=(0, '#f8e0da'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'FAMÍLIAS: NOVEMBRO', '#5d2419', rows))
+        + g(660, 120, 5, 1, boleto(520, 230, 'BOLETO', '#2d3436', 'VENCE EM BREVE'))
+        + g(690, 420, -7, 1.25, card(c1='#4263eb', c2='#243a9a', label='CRÉDITO'))
+        + g(1260, 150, 6, 1.1, calculator().replace('1.621,00', '81,8'))
+        + g(1160, 650, -5, 1, banknote(value='R$'))
+        + g(1460, 720, 0, 1, coins_stack(4), 'sh')
+        + g(520, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('streaming-aprovado-senado-9-12', '#201b3a', (60, 90, 760))
+def _():
+    rows = label_rows([('Taxa no streaming', 'até 3%'), ('Vídeos', 'até 0,8%'), ('Cota nacional', '10%'), ('Próxima etapa', 'sanção')], 46, 170, 408, 64, 21, hl=(0, '#e4e0f7'))
+    tv = ('<rect width="640" height="390" rx="22" fill="#111319"/><rect x="18" y="18" width="604" height="354" rx="10" fill="#3b2f77"/>'
+          '<circle cx="320" cy="195" r="70" fill="#fff" opacity=".92"/><path d="M296 155 L368 195 L296 235 Z" fill="#e8590c"/>'
+          '<rect x="260" y="390" width="120" height="34" fill="#2b2e36"/><rect x="200" y="420" width="240" height="18" rx="9" fill="#2b2e36"/>')
+    remote = ('<rect width="90" height="320" rx="40" fill="#2b2e36"/><circle cx="45" cy="55" r="18" fill="#e63946"/>'
+              '<circle cx="45" cy="125" r="30" fill="#555b66"/><rect x="24" y="180" width="42" height="18" rx="9" fill="#9aa0a8"/>'
+              '<rect x="24" y="215" width="42" height="18" rx="9" fill="#9aa0a8"/><rect x="24" y="250" width="42" height="18" rx="9" fill="#9aa0a8"/>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PL 2.331/2022', '#2e2560', rows))
+        + g(680, 110, 3, 1, tv)
+        + g(1390, 300, 12, 1, remote)
+        + g(850, 670, 0, 0.85, cup())
+        + g(1080, 650, -5, 1, banknote(value='R$'))
+        + g(540, 750, -5, 1, pen(300), 'shs')
+    )
