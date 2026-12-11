@@ -428,6 +428,7 @@ import { newsInssPericiaExternaPortaria1678 } from './inss-pericia-em-casa-ou-no
 import { newsTitulosChinaResultado } from './titulos-do-brasil-na-china-4-5-bilhoes-de-yuans-juro-2-6';
 import { newsCpnu1Nomeados409 } from './cpnu-1-409-nomeados-posse-em-ate-30-dias';
 import { newsIpcaNovembro2026Sobe036 } from './ipca-de-novembro-sobe-0-36-inflacao-em-12-meses-vai-a-4-82';
+import { newsSalarioMinimo2027Inpc489 } from './salario-minimo-2027-inpc-de-4-89-leva-conta-a-r-1-743';
 
 export const newsFiles = [
   newsMpoxDosesChegamAoSus,
@@ -858,4 +859,5 @@ export const newsFiles = [
   newsCamaraPec26PrimeiroTurno,
   newsGasDoPovo46MilhoesVales,
   newsIpcaNovembro2026Sobe036,
+  newsSalarioMinimo2027Inpc489,
 ] as const;
