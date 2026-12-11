@@ -5971,3 +5971,16 @@ def _():
         + g(1210, 640, -8, 1, magnifier(110))
         + g(290, 710, -4, 1, tag('CONFIRA O LOTE', 380, '#f4a261'))
     )
+
+
+@scene('pec-26-segundo-turno-promulgacao', '#7c2d12', (40, 90, 920))
+def _():
+    rows = label_rows([('2º turno', '362 a 121'), ('Trava de gastos', '1,8% real'), ('Emendas', 'corte de 10%'), ('Próximo passo', 'promulgação')], 46, 170, 488, 70, 24, hl=(0, '#fbe9dc'))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'PEC 26/2026', '#431407', rows))
+        + g(720, 150, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(11,), w=520, h=520, accent='#431407', mark_color='#e8590c'))
+        + g(1390, 470, 0, 1, magnifier(110))
+        + g(1220, 90, 6, 0.9, banknote())
+        + g(760, 720, -6, 1, pen(360, '#1f4e99'))
+        + g(290, 710, -4, 1, tag('APROVADA', 320, '#f4a261'))
+    )

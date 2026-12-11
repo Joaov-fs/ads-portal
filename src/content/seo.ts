@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'camara-aprova-pec-26-em-2-turno-o-que-muda':
+    'PEC do ajuste passa em 2º turno: o que muda',
   'anvisa-proibe-lote-de-coxinha-tutti-quitute-e-suplementos-tomix':
     'Anvisa proíbe lote de coxinha e suplementos Tomix',
   'stf-julga-escala-5x2-no-plenario-virtual-em-14-e-15-12':
