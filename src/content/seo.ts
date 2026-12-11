@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'onda-de-calor-alerta-vermelho-ate-14-12-em-5-estados':
+    'Onda de calor: alerta vermelho vai até 14/12',
   'salario-minimo-2027-inpc-de-4-89-leva-conta-a-r-1-743':
     'Salário mínimo 2027: INPC leva conta a R$ 1.743',
   'ipca-de-novembro-sobe-0-36-inflacao-em-12-meses-vai-a-4-82':

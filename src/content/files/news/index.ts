@@ -429,6 +429,7 @@ import { newsTitulosChinaResultado } from './titulos-do-brasil-na-china-4-5-bilh
 import { newsCpnu1Nomeados409 } from './cpnu-1-409-nomeados-posse-em-ate-30-dias';
 import { newsIpcaNovembro2026Sobe036 } from './ipca-de-novembro-sobe-0-36-inflacao-em-12-meses-vai-a-4-82';
 import { newsSalarioMinimo2027Inpc489 } from './salario-minimo-2027-inpc-de-4-89-leva-conta-a-r-1-743';
+import { newsOndaDeCalorAlertaVermelho1412 } from './onda-de-calor-alerta-vermelho-ate-14-12-em-5-estados';
 
 export const newsFiles = [
   newsMpoxDosesChegamAoSus,
@@ -860,4 +861,5 @@ export const newsFiles = [
   newsGasDoPovo46MilhoesVales,
   newsIpcaNovembro2026Sobe036,
   newsSalarioMinimo2027Inpc489,
+  newsOndaDeCalorAlertaVermelho1412,
 ] as const;
