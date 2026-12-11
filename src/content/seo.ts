@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lci-lca-ir-5-aprovado-vai-a-sancao-isencao-ate-31-12':
+    'LCI e LCA com IR de 5%: isenção vai até 31/12',
   'mpox-25-mil-doses-chegam-ao-sus-2604-casos':
     'Mpox: 25 mil doses de vacina chegam ao SUS',
   'supersalarios-lula-anuncia-projeto-teto-r-46-366':

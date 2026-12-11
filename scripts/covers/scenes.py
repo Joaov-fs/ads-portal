@@ -5840,3 +5840,31 @@ def _():
         + g(1450, 720, 0, 1, cup(), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('pl-6155-sancao-lci-lca', '#14532d', (40, 90, 920))
+def _():
+    rows = label_rows([('IR em LCI e LCA', '5%'), ('Isentos', 'emitidos até 31/12'), ('CSLL dos bancos', '25% em abril/2027'), ('Próximo passo', 'sanção')], 46, 170, 488, 70, 24, hl=(0, '#dcefe0'))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'PL 6.155/2026', '#0c3a1f', rows))
+        + g(730, 130, 4, 1, boleto(470, 230, 'LCI DE UM ANO', '#0c3a1f', 'R$ 10.000,00'))
+        + g(1245, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(31,), w=350, h=500, accent='#0c3a1f', mark_color='#e8590c'))
+        + g(760, 450, -7, 1, calculator().replace('1.621,00', '55,00'))
+        + g(1070, 560, 8, 1, banknote(value='R$'))
+        + g(1130, 710, 0, 1, coins_stack(4), 'sh')
+        + g(290, 710, -4, 1, tag('VAI À SANÇÃO', 360, '#f4a261'))
+    )
+
+
+@scene('pec-26-camara-1-turno', '#1e3a8a', (40, 90, 920))
+def _():
+    rows = label_rows([('A favor', '356'), ('Contra', '116'), ('Abstenções', '3'), ('Mínimo exigido', '308')], 46, 170, 488, 70, 24, hl=(0, '#dde4fa'))
+    chart = chart_paper(520, 380, title='PLACAR NO 1º TURNO', bars=[(0.89, '#2a9d8f'), (0.29, '#e76f51'), (0.03, '#9aa19d')])
+    return (
+        g(70, 120, -3, 1, doc(580, 500, 'PEC 26/2026', '#13265e', rows))
+        + g(700, 140, 3, 1, chart)
+        + g(1245, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10, 11), w=350, h=500, accent='#13265e', mark_color='#e8590c'))
+        + g(780, 590, -8, 1, pen(340, '#c0392b'))
+        + g(1180, 710, 0, 1, coins_stack(4), 'sh')
+        + g(290, 710, -4, 1, tag('1º TURNO', 300, '#f4a261'))
+    )

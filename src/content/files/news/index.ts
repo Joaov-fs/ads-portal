@@ -1,3 +1,4 @@
+import { newsLciLcaIr5VaiASancao } from './lci-lca-ir-5-aprovado-vai-a-sancao-isencao-ate-31-12';
 import { newsMpoxDosesChegamAoSus } from './mpox-25-mil-doses-chegam-ao-sus-2604-casos';
 import { newsSupersalariosAnuncioProjeto } from './supersalarios-lula-anuncia-projeto-teto-r-46-366';
 import { newsDesenrolaVotacaoAdiada14Dezembro } from './desenrola-3-0-votacao-da-mp-1393-adiada-para-14-12';
@@ -850,4 +851,5 @@ export const newsFiles = [
   newsInssPericiaExternaPortaria1678,
   newsTitulosChinaResultado,
   newsCpnu1Nomeados409,
+  newsLciLcaIr5VaiASancao,
 ] as const;
