@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'camara-aprova-pec-26-em-1-turno-por-356-a-116':
+    'PEC do ajuste passa na Câmara em 1º turno',
   'lci-lca-ir-5-aprovado-vai-a-sancao-isencao-ate-31-12':
     'LCI e LCA com IR de 5%: isenção vai até 31/12',
   'mpox-25-mil-doses-chegam-ao-sus-2604-casos':

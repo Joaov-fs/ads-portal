@@ -1,3 +1,4 @@
+import { newsCamaraPec26PrimeiroTurno } from './camara-aprova-pec-26-em-1-turno-por-356-a-116';
 import { newsLciLcaIr5VaiASancao } from './lci-lca-ir-5-aprovado-vai-a-sancao-isencao-ate-31-12';
 import { newsMpoxDosesChegamAoSus } from './mpox-25-mil-doses-chegam-ao-sus-2604-casos';
 import { newsSupersalariosAnuncioProjeto } from './supersalarios-lula-anuncia-projeto-teto-r-46-366';
@@ -852,4 +853,5 @@ export const newsFiles = [
   newsTitulosChinaResultado,
   newsCpnu1Nomeados409,
   newsLciLcaIr5VaiASancao,
+  newsCamaraPec26PrimeiroTurno,
 ] as const;
