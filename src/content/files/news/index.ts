@@ -1,4 +1,5 @@
 import { newsCamaraPec26SegundoTurno } from './camara-aprova-pec-26-em-2-turno-o-que-muda';
+import { newsCovidAlertaQuatroEstados } from './covid-19-alerta-em-4-estados-quem-deve-tomar-a-vacina';
 import { newsGasDoPovo46MilhoesVales } from './gas-do-povo-4-6-milhoes-de-vales-131-mil-familias-novas';
 import { newsCamaraPec26PrimeiroTurno } from './camara-aprova-pec-26-em-1-turno-por-356-a-116';
 import { newsLciLcaIr5VaiASancao } from './lci-lca-ir-5-aprovado-vai-a-sancao-isencao-ate-31-12';
@@ -436,6 +437,7 @@ import { newsAnvisaCoxinhaTuttiQuituteTomix } from './anvisa-proibe-lote-de-coxi
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
+  newsCovidAlertaQuatroEstados,
   newsAnvisaCoxinhaTuttiQuituteTomix,
   newsStfEscala5x2SessaoVirtual14Dezembro,
   newsMpoxDosesChegamAoSus,

@@ -5984,3 +5984,22 @@ def _():
         + g(760, 720, -6, 1, pen(360, '#1f4e99'))
         + g(290, 710, -4, 1, tag('APROVADA', 320, '#f4a261'))
     )
+
+
+@scene('covid-alerta-dezembro-reforco', '#0e7490', (40, 90, 920))
+def _():
+    rows = label_rows([('60 anos ou mais', '1 por ano'), ('Imunocomprometidos', 'a cada 6 meses'), ('Gestantes', 'por gestação'), ('6 meses a 4 anos', '2 ou 3 doses')], 46, 170, 488, 70, 24, hl=(0, '#d8f0f5'))
+    frasco = ('<rect x="40" y="0" width="100" height="46" rx="8" fill="#64748b"/><rect x="0" y="40" width="180" height="270" rx="30" fill="#eef7fb"/>'
+              '<rect x="0" y="120" width="180" height="110" fill="#0e7490"/><text x="90" y="188" font-size="32" font-weight="900" text-anchor="middle" fill="#fff">VACINA</text>')
+    seringa = ('<rect x="0" y="0" width="330" height="70" rx="10" fill="#fff"/><rect x="0" y="0" width="190" height="70" rx="10" fill="#9fd8e6"/>'
+               '<rect x="-80" y="26" width="90" height="18" fill="#94a3b8"/><rect x="-92" y="-6" width="22" height="82" rx="8" fill="#475569"/>'
+               '<rect x="330" y="22" width="34" height="26" fill="#475569"/><rect x="362" y="32" width="120" height="6" fill="#cbd5e1"/>'
+               + ''.join(f'<rect x="{x}" y="0" width="5" height="26" fill="#475569"/>' for x in range(50, 310, 40)))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'VACINA COVID-19 NO SUS', '#083344', rows))
+        + g(750, 130, 4, 1, frasco)
+        + g(960, 150, -5, 1, frasco)
+        + g(790, 700, -9, 1, seringa)
+        + g(1200, 120, 4, 0.85, calendar_month('DEZEMBRO 2026', 2, 31, marks=(), w=420, h=520, accent='#083344'))
+        + g(290, 710, -4, 1, tag('EM DIA?', 300, '#f4a261'))
+    )
