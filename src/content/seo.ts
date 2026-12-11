@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'supersalarios-lula-anuncia-projeto-teto-r-46-366':
+    'Supersalários: Lula anuncia projeto sobre o teto',
   'desenrola-3-0-votacao-da-mp-1393-adiada-para-14-12':
     'Desenrola 3.0: votação da MP fica para 14/12',
   'cpnu-1-409-nomeados-posse-em-ate-30-dias':
