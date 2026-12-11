@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cpnu-1-409-nomeados-posse-em-ate-30-dias':
+    'CPNU 1: 409 nomeados e prazo de posse',
   'titulos-do-brasil-na-china-4-5-bilhoes-de-yuans-juro-2-6':
     'Brasil capta 4,5 bi de yuans na China',
   'inss-pericia-em-casa-ou-no-hospital-portaria-1678':

@@ -420,6 +420,7 @@ import { newsTurismo2025Ibge } from './turismo-2025-brasileiros-gastaram-r-25-8-
 import { newsCancelarAssinaturaPl4734 } from './cancelar-assinatura-camara-aprova-pl-4734-vai-ao-senado';
 import { newsInssPericiaExternaPortaria1678 } from './inss-pericia-em-casa-ou-no-hospital-portaria-1678';
 import { newsTitulosChinaResultado } from './titulos-do-brasil-na-china-4-5-bilhoes-de-yuans-juro-2-6';
+import { newsCpnu1Nomeados409 } from './cpnu-1-409-nomeados-posse-em-ate-30-dias';
 
 export const newsFiles = [
   newsLeiteIogurteSoLacteosPl1030,
@@ -842,4 +843,5 @@ export const newsFiles = [
   newsCancelarAssinaturaPl4734,
   newsInssPericiaExternaPortaria1678,
   newsTitulosChinaResultado,
+  newsCpnu1Nomeados409,
 ] as const;
