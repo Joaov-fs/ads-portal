@@ -5939,3 +5939,35 @@ def _():
         + g(1290, 700, 0, 1, glasses(0.9), 'shs')
         + g(290, 710, -4, 1, tag('ATÉ 14/12', 320, '#f4a261'))
     )
+
+
+@scene('stf-5x2-sessao-virtual-14-15', '#312e81', (40, 90, 920))
+def _():
+    rows = label_rows([('Plenário virtual', '14 e 15/12'), ('Jornada em 16/12', '42h'), ('Dias de folga', '2'), ('Limite diário', '8h24')], 46, 170, 488, 70, 24, hl=(0, '#e4e3fb'))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'ESCALA 5X2 NO STF', '#1e1b4b', rows))
+        + g(720, 140, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 16), w=520, h=520, accent='#1e1b4b', mark_color='#e8590c'))
+        + g(1420, 300, 0, 0.9, clock(r=150, h=5, m=24))
+        + g(1290, 560, 6, 1, sheet(260, 320, 'MINHA ESCALA', '#1e1b4b', seed=7))
+        + g(760, 720, -6, 1, pen(360, '#c0392b'))
+        + g(290, 710, -4, 1, tag('14 E 15/12', 320, '#f4a261'))
+    )
+
+
+@scene('anvisa-coxinha-lote-e-suplementos', '#065f46', (40, 90, 920))
+def _():
+    rows = label_rows([('Lote', 'L02102026'), ('Validade', '2/1/2027'), ('Problema', 'bactérias'), ('Medida', 'não consumir')], 46, 170, 488, 70, 24, hl=(0, '#d9efe9'))
+    coxinha = ('<path d="M0 -140 C30 -95 105 -30 105 40 C105 105 55 135 0 135 C-55 135 -105 105 -105 40 C-105 -30 -30 -95 0 -140 Z" fill="#d98c2b"/>'
+               + ''.join(f'<circle cx="{x}" cy="{y}" r="7" fill="#b86d17"/>' for x, y in ((-40, -20), (25, -45), (50, 30), (-55, 55), (5, 75), (-5, 15), (55, 80))))
+    prato = '<circle r="250" fill="#fff"/><circle r="205" fill="none" stroke="#d7dedb" stroke-width="8"/>'
+    pote = ('<rect x="30" y="0" width="180" height="56" rx="12" fill="#2d3436"/><rect x="0" y="56" width="240" height="300" rx="34" fill="#f4efe4"/>'
+            '<rect x="0" y="140" width="240" height="120" fill="#7c3aed"/><text x="120" y="212" font-size="34" font-weight="900" text-anchor="middle" fill="#fff">SUPLEMENTO</text>')
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'RECOLHIMENTO', '#043d2d', rows))
+        + g(960, 390, 0, 1, prato)
+        + g(895, 400, -18, 1, coxinha, 'shs')
+        + g(1050, 395, 20, 0.9, coxinha, 'shs')
+        + g(1270, 190, 5, 1, pote)
+        + g(1210, 640, -8, 1, magnifier(110))
+        + g(290, 710, -4, 1, tag('CONFIRA O LOTE', 380, '#f4a261'))
+    )

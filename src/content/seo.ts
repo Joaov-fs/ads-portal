@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-julga-escala-5x2-no-plenario-virtual-em-14-e-15-12':
+    'STF julga escala 5x2 em 14 e 15/12',
   'onda-de-calor-alerta-vermelho-ate-14-12-em-5-estados':
     'Onda de calor: alerta vermelho vai até 14/12',
   'salario-minimo-2027-inpc-de-4-89-leva-conta-a-r-1-743':
