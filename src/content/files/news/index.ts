@@ -1,3 +1,4 @@
+import { newsDesenrolaVotacaoAdiada14Dezembro } from './desenrola-3-0-votacao-da-mp-1393-adiada-para-14-12';
 import { newsLeiteIogurteSoLacteosPl1030 } from './leite-e-iogurte-nome-so-para-lacteos-pl-1030-comissao-do-senado';
 import { newsInssAlertaGolpesProvaDeVida } from './inss-alerta-golpes-prova-de-vida-sem-ligacao-nem-link';
 import { newsDolar578Ibovespa10Dezembro } from './dolar-fecha-a-r-5-78-e-ibovespa-cai-1-51-em-10-12';
@@ -423,6 +424,7 @@ import { newsTitulosChinaResultado } from './titulos-do-brasil-na-china-4-5-bilh
 import { newsCpnu1Nomeados409 } from './cpnu-1-409-nomeados-posse-em-ate-30-dias';
 
 export const newsFiles = [
+  newsDesenrolaVotacaoAdiada14Dezembro,
   newsLeiteIogurteSoLacteosPl1030,
   newsInssAlertaGolpesProvaDeVida,
   newsDolar578Ibovespa10Dezembro,

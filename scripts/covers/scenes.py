@@ -5795,3 +5795,48 @@ def _():
         + g(1240, 170, 6, 0.95, phone(250, 500, phone_screen('Posse digital', '30 dias', 'conta gov.br prata ou ouro', '#34507a', check=True)))
         + g(1300, 740, -22, 1, pen(300), 'shs')
     )
+
+
+@scene('desenrola-mp-1393-votacao-14-12', '#7a4a1f', (50, 90, 1110))
+def _():
+    rows = label_rows([('Nova data', '14/12'), ('Horário', '14h30'), ('Dívida original', 'até R$ 10 mil'), ('Desconto mínimo', '90%'), ('Compra', 'até R$ 15 bi')], 46, 170, 408, 64, 21, hl=(0, '#f6e6d3'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'DESENROLA 3.0', '#4f2f12', rows))
+        + g(700, 110, 5, 0.95, calendar_month('DEZ 2026', 2, 31, marks=(14,), accent='#4f2f12', mark_color='#e8590c'))
+        + g(720, 600, -4, 1, boleto(520, 230, 'BOLETO EM ATRASO', '#4f2f12', 'R$ 3.000,00'))
+        + g(1300, 130, 7, 1, calculator() + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">300,00</text>')
+        + g(1330, 640, -20, 1, pen(320), 'shs')
+    )
+
+
+@scene('supersalarios-projeto-teto', '#3d4452', (50, 90, 1110))
+def _():
+    rows = label_rows([('Teto mensal', 'R$ 46.366,19'), ('Referência', 'ministro do STF'), ('Alvo', 'verbas extras'), ('Anúncio', '10/12'), ('Próximo passo', 'Congresso')], 46, 170, 408, 64, 21, hl=(0, '#e3e6ee'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'SUPERSALÁRIOS', '#262b36', rows))
+        + g(700, 130, 5, 1, sheet(380, 500, 'CONTRACHEQUE', '#262b36', seed=7))
+        + g(1130, 150, -6, 1, calculator() + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">46.366,19</text>')
+        + g(1130, 620, 8, 1, banknote())
+        + g(1440, 360, 0, 1, coins_stack(6), 'sh')
+        + g(900, 660, 0, 1, magnifier(110))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('mpox-doses-chegam-sus', '#1f6b5c', (50, 90, 1110))
+def _():
+    rows = label_rows([('Doses recebidas', '25 mil'), ('Pessoas', 'mais de 60 mil'), ('Esquema', '2 doses'), ('Intervalo', '28 dias'), ('Público', 'grupos de risco')], 46, 170, 408, 64, 21, hl=(0, '#d9eee8'))
+    vial = ('<rect x="30" width="90" height="46" rx="10" fill="#8a949c"/><rect x="44" y="40" width="62" height="40" fill="#cfe3ec"/>'
+            '<rect y="76" width="150" height="260" rx="26" fill="#e6f4fa" opacity=".95"/>'
+            '<rect y="150" width="150" height="110" fill="#fff"/>'
+            '<text x="75" y="198" font-size="30" font-weight="800" text-anchor="middle" fill="#134a40">VACINA</text>'
+            '<text x="75" y="236" font-size="26" font-weight="700" text-anchor="middle" fill="#134a40">mpox</text>')
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'VACINA CONTRA MPOX', '#134a40', rows))
+        + g(700, 190, -6, 1, vial)
+        + g(890, 230, 7, 0.9, vial)
+        + g(1120, 110, 5, 0.95, calendar_month('DEZ 2026', 2, 31, marks=(15,), accent='#134a40', mark_color='#e8590c'))
+        + g(740, 640, -5, 1, box(420, 220))
+        + g(1450, 720, 0, 1, cup(), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
