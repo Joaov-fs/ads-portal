@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mpox-25-mil-doses-chegam-ao-sus-2604-casos':
+    'Mpox: 25 mil doses de vacina chegam ao SUS',
   'supersalarios-lula-anuncia-projeto-teto-r-46-366':
     'Supersalários: Lula anuncia projeto sobre o teto',
   'desenrola-3-0-votacao-da-mp-1393-adiada-para-14-12':

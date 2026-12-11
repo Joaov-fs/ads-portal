@@ -1,3 +1,4 @@
+import { newsMpoxDosesChegamAoSus } from './mpox-25-mil-doses-chegam-ao-sus-2604-casos';
 import { newsSupersalariosAnuncioProjeto } from './supersalarios-lula-anuncia-projeto-teto-r-46-366';
 import { newsDesenrolaVotacaoAdiada14Dezembro } from './desenrola-3-0-votacao-da-mp-1393-adiada-para-14-12';
 import { newsLeiteIogurteSoLacteosPl1030 } from './leite-e-iogurte-nome-so-para-lacteos-pl-1030-comissao-do-senado';
@@ -425,6 +426,7 @@ import { newsTitulosChinaResultado } from './titulos-do-brasil-na-china-4-5-bilh
 import { newsCpnu1Nomeados409 } from './cpnu-1-409-nomeados-posse-em-ate-30-dias';
 
 export const newsFiles = [
+  newsMpoxDosesChegamAoSus,
   newsSupersalariosAnuncioProjeto,
   newsDesenrolaVotacaoAdiada14Dezembro,
   newsLeiteIogurteSoLacteosPl1030,
