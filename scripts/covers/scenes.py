@@ -6039,3 +6039,34 @@ def _():
         + g(1050, 560, 4, 1, coins_stack(3), 'sh')
         + g(1000, 730, -4, 1, stamp('SITES FORA DO AR', 420, '#f4e3c3', -4))
     )
+
+
+@scene('inss-mutirao-12-13-12', '#2f6f6a', (30, 80, 1180))
+def _():
+    rows = label_rows([('Datas', '12 e 13/12'), ('Vagas de perícia', '7.522'), ('Ainda livres', '4.352'), ('Estados', '11'), ('Telefone', '135')], 46, 170, 408, 64, 21, hl=(1, '#dcefed'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'MUTIRÃO DO INSS', '#1d4a46', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(12, 13), accent='#1d4a46', mark_color='#e8590c'))
+        + g(1280, 130, 5, 0.9, phone(250, 500, phone_screen('MEU INSS', 'Central 135', 'agende a perícia', '#2f6f6a')))
+        + g(790, 770, -4, 1, pen(340))
+        + g(1450, 720, 0, 0.9, glasses())
+        + g(1190, 750, 0, 0.7, cup())
+    )
+
+
+@scene('mercado-dolar-575-semana-11-12', '#3a3f63', (50, 100, 740))
+def _():
+    rows = label_rows([('Dólar em 11/12', 'R$ 5,75'), ('Queda no dia', '0,54%'), ('Ibovespa', '165.174'), ('Na semana', '-3,00%')], 46, 170, 408, 64, 21, hl=(0, '#e0e3f4'))
+    screen = ('<text x="115" y="80" font-size="26" font-weight="800" text-anchor="middle" fill="#23264a">DÓLAR</text>'
+              '<text x="115" y="170" font-size="46" font-weight="800" text-anchor="middle" fill="#23264a">R$ 5,75</text>'
+              '<path d="M30 230 L70 250 L105 240 L140 290 L170 280 L200 330" fill="none" stroke="#2f9e44" stroke-width="9" stroke-linecap="round"/>'
+              + lines(30, 380, 170, 3, gap=28, h=10, color='#d3d6ea', seed=4))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'FECHAMENTO DA SEMANA', '#23264a', rows))
+        + g(720, 140, 6, 1, phone(270, 540, screen))
+        + g(1070, 150, 5, 1, chart_paper(430, 320, pts=(0.75, 0.7, 0.66, 0.5, 0.4, 0.3), title='IBOVESPA'))
+        + g(1060, 600, -8, 1, banknote(value='US$'))
+        + g(1190, 660, 6, 1, banknote(value='R$'))
+        + g(1490, 570, 0, 1, coins_stack(5), 'sh')
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
