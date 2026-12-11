@@ -6003,3 +6003,15 @@ def _():
         + g(1200, 120, 4, 0.85, calendar_month('DEZEMBRO 2026', 2, 31, marks=(), w=420, h=520, accent='#083344'))
         + g(290, 710, -4, 1, tag('EM DIA?', 300, '#f4a261'))
     )
+
+
+@scene('ibc-br-outubro-2026', '#4a3f6b', (60, 100, 760))
+def _():
+    rows = label_rows([('Outubro', '+0,1%'), ('Em 12 meses', '+1,3%'), ('No ano', '+1,2%'), ('Ago a out', '-0,4%')], 46, 170, 408, 64, 21, hl=(0, '#e4def2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'IBC-BR: OUTUBRO', '#2f2750', rows))
+        + g(690, 120, 4, 1, chart_paper(520, 360, pts=(0.4, 0.5, 0.45, 0.35, 0.5, 0.52), color='#2f9e44', title='OUTUBRO'))
+        + g(1290, 110, 6, 1, tag('+0,1%', 260, '#2f9e44'))
+        + g(1200, 480, 4, 1, coins_stack(3), 'sh')
+        + g(1000, 720, -4, 1, stamp('ATIVIDADE ESTÁVEL', 440, '#f4e3c3', -4))
+    )

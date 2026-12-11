@@ -600,6 +600,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Escala 5x2 será julgada no mérito pelo STF',
   'stf-motta-e-alcolumbre-pedem-pauta-da-lei-da-dosimetria-moraes-promete-resposta':
     'Lei da Dosimetria: Congresso pede pauta no STF',
+  'ibc-br-outubro-2026-atividade-sobe-0-1-e-acumula-1-2-no-ano':
+    'IBC-Br sobe 0,1% em outubro e 1,2% no ano',
   'ibc-br-atividade-economica-cai-0-9-no-3o-trimestre-e-setembro-recua-0-2':
     'IBC-Br cai 0,9% no 3º trimestre e setembro, 0,2%',
   'decreto-5x2-assinado-divisor-da-hora-extra-cai-de-220-para-210-em-16-12':
