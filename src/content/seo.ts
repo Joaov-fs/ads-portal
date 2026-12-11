@@ -602,6 +602,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Lei da Dosimetria: Congresso pede pauta no STF',
   'ibc-br-outubro-2026-atividade-sobe-0-1-e-acumula-1-2-no-ano':
     'IBC-Br sobe 0,1% em outubro e 1,2% no ano',
+  'industria-confianca-icei-dezembro-2026-sobe-para-42-2-e-segue-abaixo-de-50':
+    'Confiança da indústria sobe a 42,2 em dezembro',
   'ibc-br-atividade-economica-cai-0-9-no-3o-trimestre-e-setembro-recua-0-2':
     'IBC-Br cai 0,9% no 3º trimestre e setembro, 0,2%',
   'decreto-5x2-assinado-divisor-da-hora-extra-cai-de-220-para-210-em-16-12':

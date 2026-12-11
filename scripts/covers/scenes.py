@@ -6015,3 +6015,27 @@ def _():
         + g(1200, 480, 4, 1, coins_stack(3), 'sh')
         + g(1000, 720, -4, 1, stamp('ATIVIDADE ESTÁVEL', 440, '#f4e3c3', -4))
     )
+
+
+@scene('icei-dezembro-2026', '#2f5d62', (60, 100, 760))
+def _():
+    rows = label_rows([('Dezembro', '42,2'), ('Novembro', '40,2'), ('Linha de confiança', '50,0'), ('Último otimismo', '50,1')], 46, 170, 408, 64, 21, hl=(0, '#d8ece9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CONFIANÇA DA INDÚSTRIA', '#1f3f43', rows))
+        + g(690, 120, 4, 1, chart_paper(520, 360, pts=(0.3, 0.28, 0.3, 0.27, 0.33, 0.36), color='#e8590c', title='ICEI'))
+        + g(1290, 110, 6, 1, tag('42,2', 260, '#e8590c'))
+        + g(1180, 470, 4, 1, gauge(170, 0.42, 'ICEI'))
+        + g(1000, 720, -4, 1, stamp('ABAIXO DE 50', 400, '#f4e3c3', -4))
+    )
+
+
+@scene('bets-sites-bloqueados-2026', '#3b3355', (60, 100, 760))
+def _():
+    rows = label_rows([('Sites bloqueados', '126 mil'), ('Aplicativos', '383'), ('Notificações a bancos', '1,6 mil'), ('MP', '1.394/2026')], 46, 170, 408, 64, 21, hl=(0, '#e4def2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'APOSTAS ILEGAIS: BALANÇO', '#2a2347', rows))
+        + g(690, 130, 4, 1, phone(250, 500, lines(30, 120, 190, 6, seed=4)))
+        + g(1290, 110, 6, 1, tag('126 MIL', 280, '#d63031'))
+        + g(1050, 560, 4, 1, coins_stack(3), 'sh')
+        + g(1000, 730, -4, 1, stamp('SITES FORA DO AR', 420, '#f4e3c3', -4))
+    )
