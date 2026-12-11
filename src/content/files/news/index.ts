@@ -224,6 +224,7 @@ import { newsBbLucro3T2026 } from './bb-lucro-cai-66-5-3t26-inadimplencia-agro-p
 import { newsIbcBrOutubro2026 } from './ibc-br-outubro-2026-atividade-sobe-0-1-e-acumula-1-2-no-ano';
 import { newsIceiDezembro2026 } from './industria-confianca-icei-dezembro-2026-sobe-para-42-2-e-segue-abaixo-de-50';
 import { newsInssMutirao1213Dezembro2026 } from './inss-mutirao-12-e-13-de-dezembro-7-522-vagas-de-pericia-medica';
+import { newsDolar575Ibovespa11Dezembro } from './dolar-fecha-a-r-5-75-e-ibovespa-cai-3-na-semana-em-11-12';
 import { newsBetsSitesBloqueados2026 } from './governo-bloqueou-126-mil-sites-de-apostas-ilegais-e-removeu-383-apps-em-2026';
 import { newsIbcBr3T2026 } from './ibc-br-atividade-economica-cai-0-9-no-3o-trimestre-e-setembro-recua-0-2';
 import { newsBoletimMacrofiscalNovembro2026 } from './boletim-macrofiscal-fazenda-corta-pib-de-2027-a-1-8-e-eleva-ipca-a-4-5';
@@ -878,4 +879,5 @@ export const newsFiles = [
   newsIceiDezembro2026,
   newsBetsSitesBloqueados2026,
   newsInssMutirao1213Dezembro2026,
+  newsDolar575Ibovespa11Dezembro,
 ] as const;
