@@ -604,6 +604,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'IBC-Br sobe 0,1% em outubro e 1,2% no ano',
   'industria-confianca-icei-dezembro-2026-sobe-para-42-2-e-segue-abaixo-de-50':
     'Confiança da indústria sobe a 42,2 em dezembro',
+  'governo-bloqueou-126-mil-sites-de-apostas-ilegais-e-removeu-383-apps-em-2026':
+    'Governo bloqueia 126 mil sites de apostas',
   'ibc-br-atividade-economica-cai-0-9-no-3o-trimestre-e-setembro-recua-0-2':
     'IBC-Br cai 0,9% no 3º trimestre e setembro, 0,2%',
   'decreto-5x2-assinado-divisor-da-hora-extra-cai-de-220-para-210-em-16-12':
