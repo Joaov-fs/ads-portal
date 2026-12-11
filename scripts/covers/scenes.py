@@ -5868,3 +5868,22 @@ def _():
         + g(1180, 710, 0, 1, coins_stack(4), 'sh')
         + g(290, 710, -4, 1, tag('1º TURNO', 300, '#f4a261'))
     )
+
+
+@scene('gas-do-povo-4-6-milhoes-vales', '#9a3412', (40, 90, 920))
+def _():
+    rows = label_rows([('Vales liberados', '4,6 milhões'), ('Famílias novas', '131,6 mil'), ('2 ou 3 pessoas', 'validade 3 meses'), ('4 pessoas ou mais', 'validade 2 meses')], 46, 170, 488, 70, 24, hl=(0, '#fbe3d6'))
+    botijao = ('<rect x="55" y="0" width="150" height="50" rx="14" fill="none" stroke="#2b2f36" stroke-width="18"/>'
+               '<rect x="115" y="22" width="30" height="40" rx="6" fill="#8a918e"/>'
+               '<rect x="0" y="55" width="260" height="310" rx="90" fill="#2563eb"/>'
+               '<rect x="35" y="360" width="190" height="34" rx="12" fill="#1e3a8a"/>'
+               '<rect x="40" y="170" width="180" height="76" rx="12" fill="#fff"/>'
+               '<text x="130" y="221" font-size="38" font-weight="900" text-anchor="middle" fill="#1e3a8a">13 kg</text>')
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'GÁS DO POVO', '#6b240d', rows))
+        + g(780, 150, 0, 1, botijao)
+        + g(1170, 120, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(10,), w=390, h=500, accent='#6b240d', mark_color='#1e7d55'))
+        + g(700, 660, -7, 1, banknote(value='R$'))
+        + g(1130, 710, 0, 1, coins_stack(4), 'sh')
+        + g(290, 710, -4, 1, tag('RECARGA', 300, '#f4a261'))
+    )

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'gas-do-povo-4-6-milhoes-de-vales-131-mil-familias-novas':
+    'Gás do Povo: 4,6 milhões de vales liberados',
   'camara-aprova-pec-26-em-1-turno-por-356-a-116':
     'PEC do ajuste passa na Câmara em 1º turno',
   'lci-lca-ir-5-aprovado-vai-a-sancao-isencao-ate-31-12':
