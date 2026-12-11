@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'inss-pericia-em-casa-ou-no-hospital-portaria-1678':
+    'Perícia do INSS em casa ou no hospital',
   'leite-e-iogurte-nome-so-para-lacteos-pl-1030-comissao-do-senado':
     'Bebida vegetal sem nome de leite: o que muda',
   'inss-alerta-golpes-prova-de-vida-sem-ligacao-nem-link':

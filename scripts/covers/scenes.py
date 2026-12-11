@@ -5759,3 +5759,39 @@ def _():
         + g(1050, 720, -8, 1, glasses(0.8))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('inss-pericia-externa-casa-hospital', '#2d6a73', (50, 90, 1110))
+def _():
+    rows = label_rows([('Regra', 'Portaria 1.678'), ('Onde', 'Casa ou hospital'), ('Para quem', 'Locomoção difícil'), ('Acamado?', 'Não é exigido'), ('Decide', 'Médico perito')], 46, 170, 408, 64, 21, hl=(1, '#d6edf0'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PERÍCIA EXTERNA', '#1f4d54', rows))
+        + g(700, 130, 4, 1, house(0.9))
+        + g(1140, 100, 6, 0.95, phone(250, 500, phone_screen('INSS', '135', 'central de atendimento', '#2d6a73', check=False)))
+        + g(760, 650, -5, 1, tag('Peça com laudos', 360, '#e8590c'), 'shs')
+        + g(1450, 720, 0, 1, cup(), 'sh')
+    )
+
+
+@scene('titulos-china-resultado-10-12', '#8a2f3a', (50, 90, 1110))
+def _():
+    rows = label_rows([('Prazo', '3 e 5 anos'), ('Em 3 anos', '3,9 bi de yuans'), ('Em 5 anos', '600 mi de yuans'), ('Juro (3 anos)', '2,60% ao ano'), ('Juro (5 anos)', '2,99% ao ano')], 46, 170, 408, 64, 21, hl=(3, '#f7dcdf'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'TÍTULOS EM YUAN', '#5e1d26', rows))
+        + g(690, 120, 6, 1, banknote(400, 200, '#c9606b', '#a53c48', '¥'))
+        + g(780, 400, -5, 1, calculator(260, 360) + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">2,60%</text>')
+        + g(1160, 330, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(17,), accent='#5e1d26', mark_color='#e8590c'))
+        + g(1130, 130, -4, 1, tag('Liquidação 17/12', 340, '#e8a317'), 'shs')
+    )
+
+
+@scene('cpnu-409-nomeados-posse', '#34507a', (50, 90, 1110))
+def _():
+    rows = label_rows([('Nomeados', '409'), ('Diário Oficial', '9/12'), ('Gestão (MGI)', '139'), ('AGU', '117'), ('Posse', 'em até 30 dias')], 46, 170, 408, 64, 21, hl=(4, '#dbe5f6'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'NOMEAÇÕES CPNU 1', '#233859', rows))
+        + g(700, 120, 5, 0.95, calendar_month('DEZ 2026', 2, 31, marks=(9,), accent='#233859', mark_color='#e8590c'))
+        + g(760, 660, -5, 1, id_card(420, 265, '#34507a'))
+        + g(1240, 170, 6, 0.95, phone(250, 500, phone_screen('Posse digital', '30 dias', 'conta gov.br prata ou ouro', '#34507a', check=True)))
+        + g(1300, 740, -22, 1, pen(300), 'shs')
+    )
