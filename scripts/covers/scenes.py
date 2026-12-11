@@ -5887,3 +5887,55 @@ def _():
         + g(1130, 710, 0, 1, coins_stack(4), 'sh')
         + g(290, 710, -4, 1, tag('RECARGA', 300, '#f4a261'))
     )
+
+
+@scene('ipca-novembro-0-36', '#7c2d12', (40, 90, 920))
+def _():
+    rows = label_rows([('No mês', '0,36%'), ('Em 12 meses', '4,82%'), ('No ano', '4,47%'), ('Alimentação', '1,70%')], 46, 170, 488, 70, 24, hl=(1, '#fbe3d6'))
+    tomate = ('<circle r="120" fill="#dc2626"/><circle cx="-40" cy="-42" r="26" fill="#fff" opacity=".28"/>'
+              '<path d="M0 -112 L22 -150 L18 -112 L66 -122 L30 -96 L52 -72 L6 -92 L-28 -66 L-22 -96 L-66 -108 L-18 -114 L-20 -150 Z" fill="#2f7d32"/>')
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'IPCA DE NOVEMBRO', '#5a1f0c', rows))
+        + g(880, 270, -8, 1, tomate)
+        + g(1120, 340, 10, 0.8, tomate)
+        + g(1230, 130, 4, 1, sheet(320, 420, 'LISTA DE COMPRAS', '#5a1f0c', seed=5))
+        + g(740, 520, -4, 1, chart_paper(460, 300, title='12 MESES: 4,82%', pts=(0.35, 0.45, 0.5, 0.72)))
+        + g(1270, 610, 8, 1, banknote(value='R$'))
+        + g(1340, 760, 0, 1, coins_stack(4), 'sh')
+        + g(290, 710, -4, 1, tag('+0,36%', 300, '#f4a261'))
+    )
+
+
+@scene('salario-minimo-2027-inpc-4-89', '#0f5e56', (40, 90, 920))
+def _():
+    rows = label_rows([('Piso em 2026', 'R$ 1.621'), ('INPC em 12 meses', '4,89%'), ('Ganho real', '2,5%'), ('Conta para 2027', 'R$ 1.743')], 46, 170, 488, 70, 24, hl=(3, '#d9efe9'))
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'SALÁRIO MÍNIMO 2027', '#0a403a', rows))
+        + g(720, 140, 4, 1, calculator().replace('1.621,00', '1.743,00'))
+        + g(1080, 120, 3, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(1,), w=440, h=500, accent='#0a403a', mark_color='#e8590c'))
+        + g(720, 590, -7, 1, banknote(value='R$'))
+        + g(960, 650, 6, 1, banknote(value='R$', c1='#e9c46a', c2='#c99a2e'))
+        + g(1420, 700, 0, 1, coins_stack(6), 'sh')
+        + g(290, 710, -4, 1, tag('+ R$ 122', 320, '#f4a261'))
+    )
+
+
+@scene('onda-de-calor-nordeste', '#c2410c', (40, 90, 920))
+def _():
+    rows = label_rows([('Nível', 'vermelho'), ('Início', '9/12'), ('Pelo menos até', '14/12'), ('Acima da média', '5 °C')], 46, 170, 488, 70, 24, hl=(0, '#fde2e1'))
+    sol = ('<circle r="105" fill="#fde047"/>' + ''.join(
+        f'<rect x="130" y="-11" width="70" height="22" rx="11" fill="#fde047" transform="rotate({a})"/>' for a in range(0, 360, 45)))
+    termometro = ('<rect x="0" y="0" width="90" height="360" rx="45" fill="#fff"/><circle cx="45" cy="380" r="78" fill="#fff"/>'
+                  '<rect x="28" y="70" width="34" height="300" rx="17" fill="#dc2626"/><circle cx="45" cy="380" r="52" fill="#dc2626"/>'
+                  + ''.join(f'<rect x="70" y="{y}" width="34" height="7" rx="3" fill="#7c2d12"/>' for y in range(60, 300, 40)))
+    garrafa = ('<rect x="42" y="0" width="76" height="46" rx="10" fill="#1d4ed8"/><rect x="0" y="46" width="160" height="300" rx="44" fill="#bfe3ff"/>'
+               '<rect x="0" y="150" width="160" height="90" fill="#fff"/><text x="80" y="208" font-size="38" font-weight="900" text-anchor="middle" fill="#1d4ed8">ÁGUA</text>')
+    return (
+        g(80, 120, -3, 1, doc(580, 500, 'ALERTA DE CALOR', '#7c2208', rows))
+        + g(880, 260, 0, 1, sol)
+        + g(1170, 130, 6, 1, termometro)
+        + g(1340, 200, 8, 1, garrafa)
+        + g(730, 520, -6, 1, calendar_month('DEZ 2026', 2, 31, marks=(9, 10, 11, 12, 13, 14), w=380, h=480, accent='#7c2208', mark_color='#dc2626'))
+        + g(1290, 700, 0, 1, glasses(0.9), 'shs')
+        + g(290, 710, -4, 1, tag('ATÉ 14/12', 320, '#f4a261'))
+    )
