@@ -6197,3 +6197,16 @@ def _():
         + g(430, 750, -5, 1, pen(300), 'shs')
         + g(990, 740, 0, 0.8, cup())
     )
+
+
+@scene('pgr-escala-5x2-adiamento', '#6b2d5c', (60, 100, 760))
+def _():
+    rows = label_rows([('Pedido da PGR', 'adiar'), ('Início previsto', '16/12'), ('Nova data', 'não fixada'), ('40 horas', '16/12/2027'), ('STF julga', '14 e 15/12')], 46, 170, 408, 64, 21, hl=(0, '#f4ddee'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PARECER: ESCALA 5X2', '#461c3c', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 16), accent='#461c3c', mark_color='#e8590c'))
+        + g(1430, 300, 0, 0.9, clock(r=150, h=10, m=10))
+        + g(1270, 530, 6, 1, sheet(260, 320, 'MINHA ESCALA', '#461c3c', seed=8))
+        + g(1000, 750, -4, 1, tag('ADIAR?', 280, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

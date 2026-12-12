@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'escala-5x2-pgr-pede-ao-stf-adiar-inicio-de-16-12':
+    'Escala 5x2: PGR pede ao STF adiar início de 16/12',
   'transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas':
     'Dívida na Receita: desconto até 30/12',
   'ata-do-copom-15-12-e-relatorio-do-bc-17-12-o-que-observar':
