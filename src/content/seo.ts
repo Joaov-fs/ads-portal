@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos':
+    'LDO 2027: Congresso vota em 15/12 com 34 vetos',
   'cesta-basica-novembro-2026-sobe-nas-27-capitais-sp-r-1-018':
     'Cesta básica sobe nas 27 capitais em novembro',
   'emenda-143-promulgada-ajuste-fiscal-o-que-ja-vale':

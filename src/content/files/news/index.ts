@@ -443,6 +443,7 @@ import { newsPortaria2184HoristaPecista } from './escala-5x2-portaria-2184-horis
 import { newsGasolinaAnpSegundaSemanaDezembro2026 } from './gasolina-r-6-46-diesel-r-7-11-gas-r-115-62-anp-2a-semana-dezembro';
 import { newsEmenda143Promulgada } from './emenda-143-promulgada-ajuste-fiscal-o-que-ja-vale';
 import { newsCestaBasicaNovembro2026 } from './cesta-basica-novembro-2026-sobe-nas-27-capitais-sp-r-1-018';
+import { newsLdo2027Vetos1512 } from './ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos';
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
@@ -888,4 +889,5 @@ export const newsFiles = [
   newsGasolinaAnpSegundaSemanaDezembro2026,
   newsEmenda143Promulgada,
   newsCestaBasicaNovembro2026,
+  newsLdo2027Vetos1512,
 ] as const;
