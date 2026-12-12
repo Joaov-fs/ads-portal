@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'escala-5x2-portaria-2184-horista-e-pecista-mantem-salario':
+    'Escala 5x2: horista não pode ganhar menos',
   'camara-aprova-pec-26-em-2-turno-o-que-muda':
     'PEC do ajuste passa em 2º turno: o que muda',
   'covid-19-alerta-em-4-estados-quem-deve-tomar-a-vacina':

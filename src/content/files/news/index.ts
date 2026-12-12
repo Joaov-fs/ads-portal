@@ -439,6 +439,7 @@ import { newsSalarioMinimo2027Inpc489 } from './salario-minimo-2027-inpc-de-4-89
 import { newsOndaDeCalorAlertaVermelho1412 } from './onda-de-calor-alerta-vermelho-ate-14-12-em-5-estados';
 import { newsStfEscala5x2SessaoVirtual14Dezembro } from './stf-julga-escala-5x2-no-plenario-virtual-em-14-e-15-12';
 import { newsAnvisaCoxinhaTuttiQuituteTomix } from './anvisa-proibe-lote-de-coxinha-tutti-quitute-e-suplementos-tomix';
+import { newsPortaria2184HoristaPecista } from './escala-5x2-portaria-2184-horista-e-pecista-mantem-salario';
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
@@ -880,4 +881,5 @@ export const newsFiles = [
   newsBetsSitesBloqueados2026,
   newsInssMutirao1213Dezembro2026,
   newsDolar575Ibovespa11Dezembro,
+  newsPortaria2184HoristaPecista,
 ] as const;

@@ -6070,3 +6070,50 @@ def _():
         + g(1490, 570, 0, 1, coins_stack(5), 'sh')
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('portaria-2184-horista', '#8a4b2d', (60, 100, 760))
+def _():
+    rows = label_rows([('42 horas', '16/12'), ('Hora de R$ 15', 'R$ 15,72'), ('Diária e peça', 'ajustadas'), ('Salário do mês', 'mantido')], 46, 170, 408, 64, 21, hl=(1, '#f6e1d3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PORTARIA 2.184', '#5a2f1c', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#5a2f1c', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, calculator().replace('1.621,00', '15,72'))
+        + g(1000, 750, -4, 1, stamp('SEM PERDA NO SALÁRIO', 520, '#f4e3c3', -4))
+        + g(420, 760, -5, 1, pen(300), 'shs')
+        + g(1480, 700, 0, 0.8, cup())
+    )
+
+
+@scene('anp-2a-semana-dezembro-2026', '#1f5b4c', (60, 100, 760))
+def _():
+    rows = label_rows([('Gasolina', 'R$ 6,46'), ('Diesel S-10', 'R$ 7,11'), ('Gás 13 kg', 'R$ 115,62'), ('Semana', '6 a 12/12')], 46, 170, 408, 64, 21, hl=(0, '#dcefe6'))
+    pump = ('<rect width="330" height="520" rx="28" fill="#d63031"/><rect x="34" y="40" width="262" height="160" rx="14" fill="#fff"/>'
+            '<text x="165" y="92" font-size="26" font-weight="800" text-anchor="middle" fill="#46504c">GASOLINA</text>'
+            '<text x="165" y="170" font-size="66" font-weight="800" text-anchor="middle" fill="#1f3f36">6,46</text>'
+            '<path d="M330 120 Q410 130 400 260 L396 400" fill="none" stroke="#222" stroke-width="20" stroke-linecap="round"/>'
+            '<rect x="370" y="380" width="54" height="100" rx="12" fill="#2b2b2b"/>')
+    gas = ('<rect x="60" y="0" width="140" height="60" rx="18" fill="none" stroke="#2c5aa0" stroke-width="18"/>'
+           '<rect x="0" y="50" width="260" height="310" rx="80" fill="#3773c4"/><rect x="20" y="360" width="220" height="30" rx="10" fill="#2c5aa0"/>'
+           '<text x="130" y="220" font-size="40" font-weight="800" text-anchor="middle" fill="#fff">13 kg</text>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PREÇOS MÉDIOS: ANP', '#163f35', rows))
+        + g(700, 130, 3, 1, pump)
+        + g(1220, 260, 4, 1, gas)
+        + g(1180, 100, 6, 1, tag('R$ 6,46', 300, '#e8590c'))
+        + g(1100, 700, -4, 1, coins_stack(4), 'sh')
+        + g(420, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('emenda-143-promulgada', '#2b3a67', (60, 100, 760))
+def _():
+    rows = label_rows([('Teto da despesa', '1,8%'), ('Custeio', '-30%'), ('Fundo Eleitoral', '-30%'), ('Incentivos fiscais', '-20%'), ('Emendas', '-10%')], 46, 170, 408, 64, 21, hl=(0, '#e0e5f6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'EMENDA CONSTITUCIONAL 143', '#1d2747', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(11,), accent='#1d2747', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, calculator().replace('1.621,00', '1,8%'))
+        + g(1000, 750, -4, 1, stamp('PROMULGADA', 420, '#f4e3c3', -4))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+        + g(1490, 680, 0, 1, coins_stack(4), 'sh')
+    )
