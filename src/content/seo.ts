@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cesta-basica-novembro-2026-sobe-nas-27-capitais-sp-r-1-018':
+    'Cesta básica sobe nas 27 capitais em novembro',
   'emenda-143-promulgada-ajuste-fiscal-o-que-ja-vale':
     'Emenda 143 promulgada: o que muda',
   'gasolina-r-6-46-diesel-r-7-11-gas-r-115-62-anp-2a-semana-dezembro':

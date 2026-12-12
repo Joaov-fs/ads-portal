@@ -6117,3 +6117,57 @@ def _():
         + g(430, 750, -5, 1, pen(300), 'shs')
         + g(1490, 680, 0, 1, coins_stack(4), 'sh')
     )
+
+
+@scene('cesta-basica-novembro-2026', '#7a3440', (60, 100, 760))
+def _():
+    rows = label_rows([('São Paulo', 'R$ 1.018,49'), ('Rio de Janeiro', 'R$ 1.003,66'), ('Florianópolis', 'R$ 998,47'), ('Aracaju', 'R$ 682,73'), ('Alta', '27 capitais')], 46, 170, 408, 64, 21, hl=(0, '#f6dfe2'))
+    tomato = ('<circle r="95" fill="#e03131"/><ellipse cx="-32" cy="-34" rx="26" ry="17" fill="#fff" opacity=".35"/>'
+              '<path d="M0 -78 L18 -110 L22 -82 L58 -88 L30 -66 L48 -42 L8 -60 L-24 -38 L-16 -66 L-52 -76 L-16 -84 L-20 -112 Z" fill="#2f7d32"/>')
+    bag = ('<path d="M110 90 Q180 -20 250 90" fill="none" stroke="#8a6a3f" stroke-width="20"/>'
+           '<path d="M20 80 H340 L310 430 H50 Z" fill="#d9b67c"/><path d="M20 80 H340 L334 140 H26 Z" fill="#c79f62"/>'
+           '<text x="180" y="270" font-size="40" font-weight="800" text-anchor="middle" fill="#5a3d1c">CESTA</text>'
+           '<text x="180" y="320" font-size="40" font-weight="800" text-anchor="middle" fill="#5a3d1c">BÁSICA</text>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CESTA BÁSICA: NOVEMBRO', '#4d1d26', rows))
+        + g(690, 200, 3, 1, bag)
+        + g(1190, 560, 0, 1, tomato, 'sh')
+        + g(1345, 650, 14, 0.85, tomato, 'sh')
+        + g(1130, 140, 5, 1, calculator().replace('1.621,00', '1.018,49'))
+        + g(640, 700, -4, 1, coins_stack(4), 'sh')
+        + g(820, 665, 4, 1, banknote(value='R$'))
+        + g(380, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('ldo-2027-congresso-15-12', '#2e5560', (60, 100, 760))
+def _():
+    rows = label_rows([('Sessão', '15/12, 10h'), ('Meta de superávit', 'R$ 73,22 bi'), ('Limite de despesa', 'R$ 2,56 tri'), ('Vetos na pauta', '34')], 46, 170, 408, 64, 21, hl=(0, '#d9ecef'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'LDO 2027: PLN 2/2026', '#173840', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#173840', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, doc(280, 380, 'VETOS', '#8c2f39', lines(30, 120, 220, 7, gap=30, h=10, color='#d9d4cc', seed=6)))
+        + g(1010, 750, -4, 1, stamp('34 VETOS NA PAUTA', 440, '#f4e3c3', -4))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+        + g(1450, 640, 0, 1, glasses())
+    )
+
+
+@scene('onibus-fim-de-ano-2026-direitos', '#b5651d', (640, 90, 900))
+def _():
+    rows = label_rows([('Validade', '1 ano'), ('Atraso', 'mais de 1 h'), ('Bagageiro', 'até 30 kg'), ('Porta-embrulhos', 'até 5 kg'), ('Reclamação', '166')], 46, 170, 408, 64, 21, hl=(1, '#fbe6d2'))
+    bus = ('<rect width="720" height="300" rx="46" fill="#1f4e79"/><rect y="190" width="720" height="34" fill="#f2c14e"/>'
+           + ''.join(f'<rect x="{40 + i * 100}" y="44" width="80" height="110" rx="14" fill="#cfe8ff"/>' for i in range(5))
+           + '<rect x="560" y="44" width="120" height="220" rx="16" fill="#cfe8ff"/><rect x="618" y="44" width="5" height="220" fill="#1f4e79"/>'
+           + ''.join(f'<circle cx="{x}" cy="300" r="58" fill="#222"/><circle cx="{x}" cy="300" r="24" fill="#c9d1d6"/>' for x in (150, 500))
+           + '<rect x="690" y="232" width="30" height="34" rx="8" fill="#ffe66d"/>')
+    case = ('<path d="M70 40 V10 Q70 -10 90 -10 H170 Q190 -10 190 10 V40" fill="none" stroke="#3b2a20" stroke-width="18"/>'
+            '<rect y="30" width="260" height="200" rx="28" fill="#2f7d5b"/><rect x="50" y="30" width="24" height="200" fill="#256448"/><rect x="186" y="30" width="24" height="200" fill="#256448"/>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PASSAGEM DE ÔNIBUS', '#5e3210', rows))
+        + g(690, 200, 2, 1, bus, 'sh')
+        + g(1160, 570, 5, 1, case, 'sh')
+        + g(720, 640, -5, 1, tag('1 ANO', 260, '#2b8a3e'))
+        + g(420, 760, -5, 1, pen(300), 'shs')
+        + g(1480, 700, 0, 0.8, cup())
+    )
