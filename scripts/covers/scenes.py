@@ -6309,3 +6309,24 @@ def _():
         + g(1560, 640, 0, 1, magnifier(105, '<text y="22" font-size="66" font-weight="800" text-anchor="middle" fill="#8c2f39">?</text>'))
         + g(520, 770, -4, 1, pen(300), 'shs')
     )
+
+
+@scene('baterias-custo-conta-de-luz-pl-3716', '#1d5c4a', (60, 100, 760))
+def _():
+    rows = label_rows([('Projeto', 'PL 3.716'), ('Hoje quem paga', 'geradoras'), ('Proposta', 'ratear'), ('Leilões', '2 e 4/12'), ('Fornecimento', 'ago/2028')], 46, 170, 408, 64, 21, hl=(2, '#d9efe5'))
+    cell = ('<rect x="55" y="-28" width="70" height="30" rx="8" fill="#9aa3ab"/><rect width="180" height="330" rx="28" fill="#eef2f4"/>'
+            '<rect x="22" y="232" width="136" height="74" rx="12" fill="#2ecc71"/><rect x="22" y="146" width="136" height="74" rx="12" fill="#2ecc71"/>'
+            '<rect x="22" y="60" width="136" height="74" rx="12" fill="#f4a261"/>'
+            '<path d="M100 22 l-32 46 h24 l-10 36 l40 -54 h-24 l14 -28z" fill="#ffd43b"/>')
+    lamp = ('<circle r="100" fill="#ffd54a"/><circle r="145" fill="#ffd54a" opacity=".22"/>'
+            '<path d="M-32 16 Q-16 -32 0 16 Q16 -32 32 16" fill="none" stroke="#b9770e" stroke-width="9"/>'
+            '<rect x="-48" y="94" width="96" height="62" rx="12" fill="#9aa3ab"/>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CONTA DE LUZ: BATERIAS', '#10392d', rows))
+        + g(660, 150, 4, 1, cell)
+        + g(880, 190, -5, 0.9, cell)
+        + g(1130, 110, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 16, 17), accent='#10392d', mark_color='#e8590c'))
+        + g(1400, 670, 0, 0.9, lamp)
+        + g(720, 650, -4, 1, tag('QUEM PAGA?', 360, '#e8590c'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

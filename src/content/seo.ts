@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo':
+    'Baterias: projeto pode levar custo à conta de luz',
   'golpes-de-natal-2026-compras-online-como-evitar-fraude':
     'Golpes de Natal: como evitar fraude nas compras',
   'escala-5x2-governo-pede-ao-stf-que-rejeite-acao-da-cni':

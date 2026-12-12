@@ -1,3 +1,4 @@
+import { newsBateriasCustoContaDeLuz } from './baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo';
 import { newsReceitaTransacaoAte30Dezembro } from './transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas';
 import { newsAtaCopom15Dezembro } from './ata-do-copom-15-12-e-relatorio-do-bc-17-12-o-que-observar';
 import { newsCamaraPec26SegundoTurno } from './camara-aprova-pec-26-em-2-turno-o-que-muda';
@@ -912,4 +913,5 @@ export const newsFiles = [
   newsTemporaisSpSul13e14Dezembro,
   newsEscala5x2AguRejeitarAcaoCni,
   newsGolpesComprasNatal2026,
+  newsBateriasCustoContaDeLuz,
 ] as const;
