@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'gasolina-r-6-46-diesel-r-7-11-gas-r-115-62-anp-2a-semana-dezembro':
+    'Gasolina a R$ 6,46 e gás a R$ 115,62, diz ANP',
   'escala-5x2-portaria-2184-horista-e-pecista-mantem-salario':
     'Escala 5x2: horista não pode ganhar menos',
   'camara-aprova-pec-26-em-2-turno-o-que-muda':
