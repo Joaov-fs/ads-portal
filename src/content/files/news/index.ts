@@ -451,6 +451,7 @@ import { newsEscala5x2ParecerPgrAdiamento } from './escala-5x2-pgr-pede-ao-stf-a
 import { newsAposentadoriaRegras2027 } from './aposentadoria-2027-pontos-e-idade-minima-o-que-muda';
 import { newsAneelTarifaHoraCerta } from './conta-de-luz-por-horario-aneel-aprova-regra-para-2028';
 
+import { newsStfPautasBombaTresVotos } from './stf-sumula-pautas-bomba-3-votos-dino-amplia-regra';
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
   newsCovidAlertaQuatroEstados,
@@ -902,4 +903,5 @@ export const newsFiles = [
   newsEscala5x2ParecerPgrAdiamento,
   newsAposentadoriaRegras2027,
   newsAneelTarifaHoraCerta,
+  newsStfPautasBombaTresVotos,
 ] as const;

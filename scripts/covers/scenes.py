@@ -6240,3 +6240,29 @@ def _():
         + g(690, 700, -5, 1, coins_stack(4), 'sh')
         + g(420, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('stf-psv150-placar-3-votos', '#4a3b63', (60, 100, 760))
+def _():
+    rows = label_rows([('Proposta', 'PSV 150'), ('Votos a favor', '3'), ('Para aprovar', '8'), ('Início', '11/12'), ('Fim dos votos', '18/12')], 46, 170, 408, 64, 21, hl=(1, '#e8e0f5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'SÚMULA: IMPACTO FISCAL', '#30244a', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(11, 18), accent='#30244a', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, calculator().replace('1.621,00', '111,00'))
+        + g(1000, 750, -4, 1, tag('3 DE 8', 300, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+        + g(1450, 640, 0, 1, glasses())
+    )
+
+
+@scene('pix-marcacao-fraude-revisao', '#0f6b63', (60, 100, 760))
+def _():
+    rows = label_rows([('Resposta', 'até 7 dias'), ('Aviso obrigatório', '1/2/2027'), ('Registro fica', '5 anos'), ('Revisão', 'já vale'), ('Canal', 'do seu banco')], 46, 170, 408, 64, 21, hl=(0, '#d8f0ec'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CHAVE PIX MARCADA', '#0a4640', rows))
+        + g(690, 130, 4, 1.05, calendar_month('FEVEREIRO 2027', 1, 28, marks=(1,), accent='#0a4640', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, sheet(280, 360, 'PEDIDO DE REVISÃO', '#0a4640', seed=5))
+        + g(1330, 640, 0, 1, magnifier(110, '<text y="20" font-size="60" font-weight="800" text-anchor="middle" fill="#0a4640">7</text>'))
+        + g(1000, 750, -4, 1, tag('REVISAR', 290, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

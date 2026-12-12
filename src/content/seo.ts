@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-sumula-pautas-bomba-3-votos-dino-amplia-regra':
+    'STF: pautas-bomba têm 3 votos por súmula',
   'conta-de-luz-por-horario-aneel-aprova-regra-para-2028':
     'Luz por horário: Aneel aprova regra para 2028',
   'aposentadoria-2027-pontos-e-idade-minima-o-que-muda':
