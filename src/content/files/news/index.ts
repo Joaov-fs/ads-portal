@@ -449,6 +449,7 @@ import { newsLdo2027Vetos1512 } from './ldo-2027-congresso-vota-em-15-12-junto-c
 import { newsOnibusFimDeAno2026 } from './onibus-no-fim-de-ano-2026-atraso-reembolso-bagagem-e-gratuidade';
 import { newsEscala5x2ParecerPgrAdiamento } from './escala-5x2-pgr-pede-ao-stf-adiar-inicio-de-16-12';
 import { newsAposentadoriaRegras2027 } from './aposentadoria-2027-pontos-e-idade-minima-o-que-muda';
+import { newsAneelTarifaHoraCerta } from './conta-de-luz-por-horario-aneel-aprova-regra-para-2028';
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
@@ -900,4 +901,5 @@ export const newsFiles = [
   newsAtaCopom15Dezembro,
   newsEscala5x2ParecerPgrAdiamento,
   newsAposentadoriaRegras2027,
+  newsAneelTarifaHoraCerta,
 ] as const;

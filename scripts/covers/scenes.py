@@ -6223,3 +6223,20 @@ def _():
         + g(430, 750, -5, 1, pen(300), 'shs')
         + g(1450, 640, 0, 1, glasses())
     )
+
+
+@scene('aneel-tarifa-hora-certa', '#233b4d', (60, 100, 760))
+def _():
+    rows = label_rows([('Fora de ponta', 'R$ 0,75'), ('Na ponta', 'R$ 1,73'), ('Convencional', 'R$ 0,90'), ('Consumo', '500 kWh ou mais'), ('Começa', 'abril/2028')], 46, 170, 408, 64, 21, hl=(1, '#fde8cf'))
+    lamp = ('<circle r="130" fill="#ffd54a"/><circle r="185" fill="#ffd54a" opacity=".22"/>'
+            '<path d="M-40 20 Q-20 -40 0 20 Q20 -40 40 20" fill="none" stroke="#b9770e" stroke-width="10"/>'
+            '<rect x="-60" y="120" width="120" height="80" rx="14" fill="#9aa3ab"/>'
+            '<rect x="-60" y="140" width="120" height="10" fill="#6c757d"/><rect x="-60" y="168" width="120" height="10" fill="#6c757d"/>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CONTA DE LUZ: POR HORÁRIO', '#152733', rows))
+        + g(860, 330, 8, 1, lamp)
+        + g(1250, 300, 0, 0.9, clock(r=150, h=7, m=0))
+        + g(1090, 520, 4, 0.8, calendar_month('ABRIL 2028', 6, 30, accent='#152733', w=420, h=480))
+        + g(690, 700, -5, 1, coins_stack(4), 'sh')
+        + g(420, 760, -5, 1, pen(300), 'shs')
+    )

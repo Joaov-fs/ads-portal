@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'conta-de-luz-por-horario-aneel-aprova-regra-para-2028':
+    'Luz por horário: Aneel aprova regra para 2028',
   'aposentadoria-2027-pontos-e-idade-minima-o-que-muda':
     'Aposentadoria 2027: novos pontos e idade mínima',
   'escala-5x2-pgr-pede-ao-stf-adiar-inicio-de-16-12':
