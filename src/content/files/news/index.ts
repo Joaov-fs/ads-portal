@@ -441,6 +441,7 @@ import { newsStfEscala5x2SessaoVirtual14Dezembro } from './stf-julga-escala-5x2-
 import { newsAnvisaCoxinhaTuttiQuituteTomix } from './anvisa-proibe-lote-de-coxinha-tutti-quitute-e-suplementos-tomix';
 import { newsPortaria2184HoristaPecista } from './escala-5x2-portaria-2184-horista-e-pecista-mantem-salario';
 import { newsGasolinaAnpSegundaSemanaDezembro2026 } from './gasolina-r-6-46-diesel-r-7-11-gas-r-115-62-anp-2a-semana-dezembro';
+import { newsEmenda143Promulgada } from './emenda-143-promulgada-ajuste-fiscal-o-que-ja-vale';
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
@@ -884,4 +885,5 @@ export const newsFiles = [
   newsDolar575Ibovespa11Dezembro,
   newsPortaria2184HoristaPecista,
   newsGasolinaAnpSegundaSemanaDezembro2026,
+  newsEmenda143Promulgada,
 ] as const;
