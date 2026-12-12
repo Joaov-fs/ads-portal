@@ -453,6 +453,7 @@ import { newsAneelTarifaHoraCerta } from './conta-de-luz-por-horario-aneel-aprov
 
 import { newsStfPautasBombaTresVotos } from './stf-sumula-pautas-bomba-3-votos-dino-amplia-regra';
 import { newsPixChaveMarcadaRevisao } from './pix-chave-marcada-por-fraude-revisao-em-7-dias-aviso-2027';
+import { newsTemporaisSpSul13e14Dezembro } from './temporais-sp-ate-13-12-e-alerta-laranja-no-sul-em-14-12';
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
   newsCovidAlertaQuatroEstados,
@@ -906,4 +907,5 @@ export const newsFiles = [
   newsAneelTarifaHoraCerta,
   newsStfPautasBombaTresVotos,
   newsPixChaveMarcadaRevisao,
+  newsTemporaisSpSul13e14Dezembro,
 ] as const;

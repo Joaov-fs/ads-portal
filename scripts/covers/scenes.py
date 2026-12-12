@@ -6266,3 +6266,32 @@ def _():
         + g(1000, 750, -4, 1, tag('REVISAR', 290, '#f4a261'))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('temporais-sp-e-sul-13-14-12', '#263b5e', (40, 80, 1000))
+def _():
+    rows = label_rows([('São Paulo', 'até 13/12'), ('Capital e litoral', '40 a 60 mm'), ('Sul: aviso laranja', '14/12'), ('Horário no Sul', '0h às 12h'), ('Vento no Sul', '60 a 100 km/h')], 46, 160, 408, 60, 21, hl=(2, '#ffe3c9'))
+    storm = ('<path d="M70 170 q-70 0 -70 -60 q0 -55 62 -58 q10 -52 80 -52 q58 0 78 40 q80 -14 92 52 q8 78 -66 78z" fill="#dfe7ef"/>'
+             '<path d="M150 180 l-45 80 h38 l-24 76 l92 -104 h-42 l30 -52z" fill="#ffd43b"/>'
+             '<path d="M60 200 l-18 44 M100 270 l-18 44 M240 200 l-18 44 M290 250 l-18 44" stroke="#8ec5ff" stroke-width="12" stroke-linecap="round"/>')
+    return (
+        g(90, 130, -3, 1, doc(500, 480, 'ALERTA DE TEMPORAIS', '#1b2a44', rows))
+        + g(680, 90, 0, 1.1, storm)
+        + g(1150, 130, 5, 1, phone(290, 580, phone_screen('Defesa Civil', '199', 'em emergência', '#263b5e', check=False)))
+        + g(700, 520, -4, 1, tag('BOMBEIROS 193', 360, '#e8590c'))
+        + g(960, 710, -12, 1, pen(300))
+        + g(330, 720, 0, 0.9, cup(), 'sh')
+    )
+
+
+@scene('agu-escala-5x2-stf', '#1f5a52', (60, 100, 760))
+def _():
+    rows = label_rows([('Ação da CNI', 'ADI 8.051'), ('Pedido do governo', 'rejeitar'), ('Julgamento', '14 e 15/12'), ('42 horas', '16/12'), ('40 horas', 'dez/2027')], 46, 170, 408, 64, 21, hl=(1, '#d9efe9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'AGU AO STF: ESCALA 5X2', '#133b35', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 16), accent='#133b35', mark_color='#e8590c'))
+        + g(1430, 300, 0, 0.9, clock(r=150, h=10, m=10))
+        + g(1270, 530, 6, 1, sheet(260, 320, 'MINHA ESCALA', '#133b35', seed=11))
+        + g(1000, 750, -4, 1, tag('5 X 2', 240, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )
