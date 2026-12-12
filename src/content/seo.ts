@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pix-chave-marcada-por-fraude-revisao-em-7-dias-aviso-2027':
+    'Chave Pix marcada: banco tem 7 dias para rever',
   'stf-sumula-pautas-bomba-3-votos-dino-amplia-regra':
     'STF: pautas-bomba têm 3 votos por súmula',
   'conta-de-luz-por-horario-aneel-aprova-regra-para-2028':

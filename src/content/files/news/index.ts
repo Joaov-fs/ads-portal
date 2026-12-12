@@ -452,6 +452,7 @@ import { newsAposentadoriaRegras2027 } from './aposentadoria-2027-pontos-e-idade
 import { newsAneelTarifaHoraCerta } from './conta-de-luz-por-horario-aneel-aprova-regra-para-2028';
 
 import { newsStfPautasBombaTresVotos } from './stf-sumula-pautas-bomba-3-votos-dino-amplia-regra';
+import { newsPixChaveMarcadaRevisao } from './pix-chave-marcada-por-fraude-revisao-em-7-dias-aviso-2027';
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
   newsCovidAlertaQuatroEstados,
@@ -904,4 +905,5 @@ export const newsFiles = [
   newsAposentadoriaRegras2027,
   newsAneelTarifaHoraCerta,
   newsStfPautasBombaTresVotos,
+  newsPixChaveMarcadaRevisao,
 ] as const;
