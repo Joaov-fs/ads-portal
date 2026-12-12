@@ -448,6 +448,7 @@ import { newsCestaBasicaNovembro2026 } from './cesta-basica-novembro-2026-sobe-n
 import { newsLdo2027Vetos1512 } from './ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos';
 import { newsOnibusFimDeAno2026 } from './onibus-no-fim-de-ano-2026-atraso-reembolso-bagagem-e-gratuidade';
 import { newsEscala5x2ParecerPgrAdiamento } from './escala-5x2-pgr-pede-ao-stf-adiar-inicio-de-16-12';
+import { newsAposentadoriaRegras2027 } from './aposentadoria-2027-pontos-e-idade-minima-o-que-muda';
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
@@ -898,4 +899,5 @@ export const newsFiles = [
   newsReceitaTransacaoAte30Dezembro,
   newsAtaCopom15Dezembro,
   newsEscala5x2ParecerPgrAdiamento,
+  newsAposentadoriaRegras2027,
 ] as const;

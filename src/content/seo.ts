@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'aposentadoria-2027-pontos-e-idade-minima-o-que-muda':
+    'Aposentadoria 2027: novos pontos e idade mínima',
   'escala-5x2-pgr-pede-ao-stf-adiar-inicio-de-16-12':
     'Escala 5x2: PGR pede ao STF adiar início de 16/12',
   'transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas':

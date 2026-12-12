@@ -6210,3 +6210,16 @@ def _():
         + g(1000, 750, -4, 1, tag('ADIAR?', 280, '#f4a261'))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('aposentadoria-regras-2027', '#1f4f8b', (60, 100, 760))
+def _():
+    rows = label_rows([('Pontos, mulheres', '94'), ('Pontos, homens', '104'), ('Idade, mulheres', '60 anos'), ('Idade, homens', '65 anos'), ('Corte', '31/12')], 46, 170, 408, 64, 21, hl=(0, '#dbe8f8'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'APOSENTADORIA 2027', '#123459', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(31,), accent='#123459', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, calculator().replace('1.621,00', '2.700,00'))
+        + g(1000, 750, -4, 1, tag('94 E 104', 320, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+        + g(1450, 640, 0, 1, glasses())
+    )
