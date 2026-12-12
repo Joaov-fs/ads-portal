@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'escala-5x2-governo-pede-ao-stf-que-rejeite-acao-da-cni':
+    'Escala 5x2: governo pede ao STF para manter regra',
   'temporais-sp-ate-13-12-e-alerta-laranja-no-sul-em-14-12':
     'Temporais: alerta em SP e no Sul até 14/12',
   'pix-chave-marcada-por-fraude-revisao-em-7-dias-aviso-2027':
