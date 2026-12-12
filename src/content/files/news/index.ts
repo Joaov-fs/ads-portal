@@ -1,3 +1,4 @@
+import { newsReceitaTransacaoAte30Dezembro } from './transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas';
 import { newsCamaraPec26SegundoTurno } from './camara-aprova-pec-26-em-2-turno-o-que-muda';
 import { newsCovidAlertaQuatroEstados } from './covid-19-alerta-em-4-estados-quem-deve-tomar-a-vacina';
 import { newsGasDoPovo46MilhoesVales } from './gas-do-povo-4-6-milhoes-de-vales-131-mil-familias-novas';
@@ -892,4 +893,5 @@ export const newsFiles = [
   newsCestaBasicaNovembro2026,
   newsLdo2027Vetos1512,
   newsOnibusFimDeAno2026,
+  newsReceitaTransacaoAte30Dezembro,
 ] as const;

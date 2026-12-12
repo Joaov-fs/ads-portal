@@ -6171,3 +6171,16 @@ def _():
         + g(420, 760, -5, 1, pen(300), 'shs')
         + g(1480, 700, 0, 0.8, cup())
     )
+
+
+@scene('receita-transacao-30-12', '#3d5a3a', (60, 100, 760))
+def _():
+    rows = label_rows([('Prazo', '30/12'), ('Desconto', 'até 50%'), ('Parcelas', 'até 55'), ('Parcela mínima', 'R$ 200'), ('Teto por processo', 'R$ 97.260')], 46, 170, 408, 64, 21, hl=(0, '#dfead9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'RECEITA: EDITAL 10/2026', '#24381f', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(30,), accent='#24381f', mark_color='#e8590c'))
+        + g(1270, 130, 5, 1, calculator().replace('1.621,00', '6.000,00'))
+        + g(1010, 750, -4, 1, tag('-50%', 260, '#e8590c'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+        + g(1450, 660, 0, 1, coins_stack(4), 'sh')
+    )

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas':
+    'Dívida na Receita: desconto até 30/12',
   'onibus-no-fim-de-ano-2026-atraso-reembolso-bagagem-e-gratuidade':
     'Ônibus atrasou? Veja quando há reembolso',
   'ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos':
