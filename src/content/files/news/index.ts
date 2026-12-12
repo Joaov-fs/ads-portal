@@ -444,6 +444,7 @@ import { newsGasolinaAnpSegundaSemanaDezembro2026 } from './gasolina-r-6-46-dies
 import { newsEmenda143Promulgada } from './emenda-143-promulgada-ajuste-fiscal-o-que-ja-vale';
 import { newsCestaBasicaNovembro2026 } from './cesta-basica-novembro-2026-sobe-nas-27-capitais-sp-r-1-018';
 import { newsLdo2027Vetos1512 } from './ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos';
+import { newsOnibusFimDeAno2026 } from './onibus-no-fim-de-ano-2026-atraso-reembolso-bagagem-e-gratuidade';
 
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
@@ -890,4 +891,5 @@ export const newsFiles = [
   newsEmenda143Promulgada,
   newsCestaBasicaNovembro2026,
   newsLdo2027Vetos1512,
+  newsOnibusFimDeAno2026,
 ] as const;

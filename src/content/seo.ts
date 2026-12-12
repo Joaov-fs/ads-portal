@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'onibus-no-fim-de-ano-2026-atraso-reembolso-bagagem-e-gratuidade':
+    'Ônibus atrasou? Veja quando há reembolso',
   'ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos':
     'LDO 2027: Congresso vota em 15/12 com 34 vetos',
   'cesta-basica-novembro-2026-sobe-nas-27-capitais-sp-r-1-018':
