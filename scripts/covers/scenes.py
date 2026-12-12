@@ -6184,3 +6184,16 @@ def _():
         + g(430, 750, -5, 1, pen(300), 'shs')
         + g(1450, 660, 0, 1, coins_stack(4), 'sh')
     )
+
+
+@scene('agenda-copom-ata-15-12', '#35406f', (60, 100, 760))
+def _():
+    rows = label_rows([('Boletim Focus', '14/12'), ('Ata do Copom', '15/12'), ('Relatório do BC', '17/12'), ('Selic', '13,75%'), ('Dólar em 11/12', 'R$ 5,75')], 46, 170, 408, 64, 21, hl=(1, '#e2e5f7'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'AGENDA DO BANCO CENTRAL', '#232b52', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 17), accent='#232b52', mark_color='#e8590c'))
+        + g(1250, 110, 5, 1, chart_paper(320, 260, pts=(0.7, 0.62, 0.66, 0.5, 0.42, 0.3), title='IBOVESPA'))
+        + g(1330, 620, 0, 1, magnifier(110, '<text y="16" font-size="48" font-weight="800" text-anchor="middle" fill="#232b52">13,75</text>'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+        + g(990, 740, 0, 0.8, cup())
+    )
