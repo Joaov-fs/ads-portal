@@ -455,6 +455,7 @@ import { newsStfPautasBombaTresVotos } from './stf-sumula-pautas-bomba-3-votos-d
 import { newsPixChaveMarcadaRevisao } from './pix-chave-marcada-por-fraude-revisao-em-7-dias-aviso-2027';
 import { newsTemporaisSpSul13e14Dezembro } from './temporais-sp-ate-13-12-e-alerta-laranja-no-sul-em-14-12';
 import { newsEscala5x2AguRejeitarAcaoCni } from './escala-5x2-governo-pede-ao-stf-que-rejeite-acao-da-cni';
+import { newsGolpesComprasNatal2026 } from './golpes-de-natal-2026-compras-online-como-evitar-fraude';
 export const newsFiles = [
   newsCamaraPec26SegundoTurno,
   newsCovidAlertaQuatroEstados,
@@ -910,4 +911,5 @@ export const newsFiles = [
   newsPixChaveMarcadaRevisao,
   newsTemporaisSpSul13e14Dezembro,
   newsEscala5x2AguRejeitarAcaoCni,
+  newsGolpesComprasNatal2026,
 ] as const;

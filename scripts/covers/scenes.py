@@ -6295,3 +6295,17 @@ def _():
         + g(1000, 750, -4, 1, tag('5 X 2', 240, '#f4a261'))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('golpes-compras-de-natal', '#8c2f39', (40, 70, 960))
+def _():
+    rows = label_rows([('Link recebido', 'não clicar'), ('Cartão', 'virtual'), ('Pix', 'conferir nome'), ('Loja', 'ver o CNPJ'), ('Desistência', '7 dias')], 46, 170, 408, 64, 21, hl=(0, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ANTES DE PAGAR', '#1f4d3a', rows))
+        + g(660, 110, 5, 1.05, phone(290, 580, phone_screen('Oferta por link', '80% OFF', 'desconfie', '#8c2f39', check=False)))
+        + g(1050, 120, -6, 1.2, gift(260, '#e63946', '#2a9d8f'))
+        + g(1420, 200, 8, 1.1, gift(230, '#f4a261', '#1f4d3a'))
+        + g(1100, 560, -7, 1.15, card(340, 214, '#2b2f36', '#11141a', 'CARTÃO VIRTUAL'))
+        + g(1560, 640, 0, 1, magnifier(105, '<text y="22" font-size="66" font-weight="800" text-anchor="middle" fill="#8c2f39">?</text>'))
+        + g(520, 770, -4, 1, pen(300), 'shs')
+    )
