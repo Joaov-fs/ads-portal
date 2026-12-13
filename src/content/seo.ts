@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ceia-de-natal-2026-cesta-sobe-7-27-cebola-batata-bacalhau':
+    'Ceia de Natal 7,27% mais cara: o que trocar',
   'pgbl-ate-31-12-abate-ate-12-por-cento-no-ir-2027':
     'PGBL no IR 2027: aporte até 31/12 abate 12%',
   'brinquedos-no-natal-2026-selo-do-inmetro-e-troca':
