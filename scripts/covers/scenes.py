@@ -6374,3 +6374,17 @@ def _():
         + g(740, 730, -4, 1, tag('ATÉ 18/12', 300, '#f4a261'))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('b3-fim-de-ano-sem-pregao', '#27466e', (640, 170, 900))
+def _():
+    rows = label_rows([('Venda 21/12', 'paga 23/12'), ('Venda 22/12', 'paga 28/12'), ('Venda 28/12', 'paga 30/12'), ('Venda 29/12', 'paga 4/1'), ('Venda 30/12', 'paga 5/1')], 46, 170, 428, 64, 22, hl=(1, '#ffe3c9'))
+    screen = chart_paper(210, 190, pts=(0.3, 0.55, 0.45, 0.7, 0.62), color='#1e7d55')
+    return (
+        g(70, 110, -3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(24, 25, 31), accent='#132a47', mark_color='#c92a2a'))
+        + g(660, 120, 2, 1.05, doc(520, 540, 'AÇÕES: D+2', '#132a47', rows))
+        + g(1270, 120, 6, 1.05, phone(250, 500, g(20, 120, 0, 1, screen, '')))
+        + g(230, 730, 0, 1, coin(70) + '<g transform="translate(110 20)">' + coin(56) + '</g>')
+        + g(700, 730, -4, 1, tag('TESOURO ATÉ 13H', 430, '#f4a261'))
+        + g(1230, 750, -5, 1, pen(300), 'shs')
+    )
