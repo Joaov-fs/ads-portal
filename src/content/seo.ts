@@ -156,6 +156,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Bolsa e Tesouro no fim do ano: prazos para resgatar',
   'temporal-rs-alerta-vermelho-ate-9h-de-14-12-cinco-regioes':
     'Temporal no RS: alerta vermelho até 9h de 14/12',
+  'cep-digital-portaria-preve-novo-sistema-dos-correios':
+    'CEP Digital: o que muda no seu endereço',
   'temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12':
     'Temporal: aviso amarelo em 11 estados até 15/12',
   '13o-segunda-parcela-ate-18-12-redutor-ir-salario-de-5-mil-a-7350':

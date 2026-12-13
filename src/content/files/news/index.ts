@@ -472,6 +472,7 @@ import { newsDasMeiNovembroVence2112 } from './das-mei-novembro-2026-vence-21-12
 import { newsPeDeMeiaLicenciaturasAte1812 } from './pe-de-meia-licenciaturas-2026-pre-inscricao-ate-18-12';
 import { newsIpva2027MatoGrossoDoSul } from './ipva-2027-mato-grosso-do-sul-15-por-cento-ate-28-12';
 import { newsTemporalRsAlertaVermelho14Dezembro } from './temporal-rs-alerta-vermelho-ate-9h-de-14-12-cinco-regioes';
+import { newsCepDigitalPortaria25468 } from './cep-digital-portaria-preve-novo-sistema-dos-correios';
 export const newsFiles = [
   newsBrinquedosNatalSeloInmetro,
   newsInssAutonomoVence15Dezembro,
@@ -944,4 +945,5 @@ export const newsFiles = [
   newsPeDeMeiaLicenciaturasAte1812,
   newsIpva2027MatoGrossoDoSul,
   newsTemporalRsAlertaVermelho14Dezembro,
+  newsCepDigitalPortaria25468,
 ] as const;
