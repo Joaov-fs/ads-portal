@@ -1,3 +1,4 @@
+import { newsInssAutonomoVence15Dezembro } from './inss-autonomo-competencia-novembro-vence-15-12-quanto-pagar';
 import { newsOrcamento2027Pedido267Bilhoes } from './orcamento-2027-pedido-de-r-26-7-bilhoes-bolsa-familia-e-pix-mei';
 import { newsBateriasCustoContaDeLuz } from './baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo';
 import { newsReceitaTransacaoAte30Dezembro } from './transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas';
@@ -463,6 +464,7 @@ import { news13oSegundaParcelaRedutorIr } from './13o-segunda-parcela-ate-18-12-
 import { newsBolsaTesouroFimDeAno2026 } from './bolsa-e-tesouro-direto-no-fim-de-ano-2026-sem-pregao-24-e-31-12';
 import { newsLulaMinistrosDepoisDoG20 } from './lula-anuncia-ministros-depois-do-g20-em-miami-14-e-15-12';
 export const newsFiles = [
+  newsInssAutonomoVence15Dezembro,
   newsLulaMinistrosDepoisDoG20,
   newsBolsaTesouroFimDeAno2026,
   news13oSegundaParcelaRedutorIr,

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'inss-autonomo-competencia-novembro-vence-15-12-quanto-pagar':
+    'INSS autônomo vence 15/12: valores e códigos',
   'lula-anuncia-ministros-depois-do-g20-em-miami-14-e-15-12':
     'Lula deixa ministros para depois do G20',
   'bolsa-e-tesouro-direto-no-fim-de-ano-2026-sem-pregao-24-e-31-12':

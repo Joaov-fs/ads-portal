@@ -6401,3 +6401,32 @@ def _():
         + g(1420, 730, 0, 0.9, cup(), 'sh')
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('gps-inss-15-dezembro', '#1f6a5b', (40, 90, 1060))
+def _():
+    rows = label_rows([('Código 1007: 20%', 'R$ 324,20'), ('Código 1163: 11%', 'R$ 178,31'), ('Código 1929: 5%', 'R$ 81,05'), ('Competência', '11/2026'), ('Vencimento', '15/12')], 46, 170, 428, 64, 22, hl=(4, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'GUIA DO INSS', '#10392d', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#10392d', mark_color='#e8590c'))
+        + g(1310, 150, 6, 1.2, calculator())
+        + g(1190, 660, -8, 1.2, banknote())
+        + g(720, 720, -4, 1, tag('PAGUE ATÉ 15/12', 430, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('brinquedos-seguros-natal', '#8c2f39', (600, 80, 960))
+def _():
+    rows = label_rows([('Selo do Inmetro', 'conferir'), ('Faixa etária', 'conferir'), ('Peças pequenas', 'atenção'), ('Pilha botão', 'atenção'), ('Nota fiscal', 'guardar')], 46, 170, 428, 64, 22, hl=(0, '#ffe3c9'))
+    blocks = ''.join(f'<rect x="{x}" y="{y}" width="120" height="120" rx="18" fill="{c}"/><text x="{x + 60}" y="{y + 82}" font-size="62" font-weight="800" text-anchor="middle" fill="#fff">{t}</text>'
+                     for x, y, c, t in [(0, 130, '#1d70b8', 'A'), (134, 130, '#2a9d8f', 'B'), (66, 0, '#e8a13b', 'C')])
+    return (
+        g(90, 140, -6, 1.15, gift())
+        + g(120, 500, 5, 1.1, blocks)
+        + g(660, 110, 2, 1.05, doc(520, 580, 'ANTES DE COMPRAR', '#4a1620', rows))
+        + g(1350, 200, 0, 1.2, ornament())
+        + g(1260, 480, 8, 1.1, gift(230, '#ffd166', '#1d70b8'))
+        + g(460, 160, 0, 1, ornament(48, '#ffd166'))
+        + g(700, 750, -3, 1, tag('BRINQUEDO COM SELO', 560, '#f4a261'))
+    )
