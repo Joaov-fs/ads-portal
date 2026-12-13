@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'congresso-mp-das-bets-e-supersalarios-semana-de-14-12':
+    'MP das bets e supersalários na semana de 14/12',
   'empregada-domestica-dae-de-novembro-vence-18-12-com-13o':
     'Doméstica: DAE e 13º vencem em 18/12',
   'ceia-de-natal-2026-cesta-sobe-7-27-cebola-batata-bacalhau':
