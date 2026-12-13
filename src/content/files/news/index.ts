@@ -458,7 +458,9 @@ import { newsPixChaveMarcadaRevisao } from './pix-chave-marcada-por-fraude-revis
 import { newsTemporaisSpSul13e14Dezembro } from './temporais-sp-ate-13-12-e-alerta-laranja-no-sul-em-14-12';
 import { newsEscala5x2AguRejeitarAcaoCni } from './escala-5x2-governo-pede-ao-stf-que-rejeite-acao-da-cni';
 import { newsGolpesComprasNatal2026 } from './golpes-de-natal-2026-compras-online-como-evitar-fraude';
+import { newsTemporalAvisoAmarelo11Estados } from './temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12';
 export const newsFiles = [
+  newsTemporalAvisoAmarelo11Estados,
   newsOrcamento2027Pedido267Bilhoes,
   newsCamaraPec26SegundoTurno,
   newsCovidAlertaQuatroEstados,

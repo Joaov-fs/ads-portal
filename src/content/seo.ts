@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12':
+    'Temporal: aviso amarelo em 11 estados até 15/12',
   'orcamento-2027-pedido-de-r-26-7-bilhoes-bolsa-familia-e-pix-mei':
     'Orçamento 2027: governo pede R$ 26,7 bi a mais',
   'baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo':

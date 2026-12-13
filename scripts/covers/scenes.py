@@ -6344,3 +6344,19 @@ def _():
         + g(940, 740, -4, 1, tag('VOTAÇÃO', 320, '#f4a261'))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('temporal-amarelo-11-estados-15-12', '#2f4a6d', (40, 90, 1080))
+def _():
+    rows = label_rows([('Minas Gerais', '711 cidades'), ('São Paulo', '645 cidades'), ('Rio Grande do Sul', '497 cidades'), ('Paraná', '399 cidades'), ('Outros 7 estados', '747 cidades')], 46, 170, 408, 64, 21, hl=(0, '#fff3bf'))
+    storm = ('<path d="M70 170 q-70 0 -70 -60 q0 -55 62 -58 q10 -52 80 -52 q58 0 78 40 q80 -14 92 52 q8 78 -66 78z" fill="#dfe7ef"/>'
+             '<path d="M150 180 l-45 80 h38 l-24 76 l92 -104 h-42 l30 -52z" fill="#ffd43b"/>'
+             '<circle cx="50" cy="220" r="14" fill="#cfeaff"/><circle cx="90" cy="290" r="11" fill="#cfeaff"/><circle cx="250" cy="220" r="12" fill="#cfeaff"/><circle cx="290" cy="290" r="15" fill="#cfeaff"/>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'AVISO DE TEMPORAL', '#1b2a44', rows))
+        + g(660, 100, 0, 1.1, storm)
+        + g(1110, 120, 5, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(13, 14, 15), accent='#1b2a44', mark_color='#e8a20c'))
+        + g(690, 620, -4, 1, tag('DEFESA CIVIL 199', 420, '#f4a261'))
+        + g(1400, 720, 0, 0.9, cup(), 'sh')
+        + g(420, 750, -5, 1, pen(300), 'shs')
+    )
