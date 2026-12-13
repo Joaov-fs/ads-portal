@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lula-anuncia-ministros-depois-do-g20-em-miami-14-e-15-12':
+    'Lula deixa ministros para depois do G20',
   'bolsa-e-tesouro-direto-no-fim-de-ano-2026-sem-pregao-24-e-31-12':
     'Bolsa e Tesouro no fim do ano: prazos para resgatar',
   'temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12':

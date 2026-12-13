@@ -461,7 +461,10 @@ import { newsGolpesComprasNatal2026 } from './golpes-de-natal-2026-compras-onlin
 import { newsTemporalAvisoAmarelo11Estados } from './temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12';
 import { news13oSegundaParcelaRedutorIr } from './13o-segunda-parcela-ate-18-12-redutor-ir-salario-de-5-mil-a-7350';
 import { newsBolsaTesouroFimDeAno2026 } from './bolsa-e-tesouro-direto-no-fim-de-ano-2026-sem-pregao-24-e-31-12';
+import { newsLulaMinistrosDepoisDoG20 } from './lula-anuncia-ministros-depois-do-g20-em-miami-14-e-15-12';
 export const newsFiles = [
+  newsLulaMinistrosDepoisDoG20,
+  newsBolsaTesouroFimDeAno2026,
   news13oSegundaParcelaRedutorIr,
   newsTemporalAvisoAmarelo11Estados,
   newsOrcamento2027Pedido267Bilhoes,
@@ -921,5 +924,4 @@ export const newsFiles = [
   newsEscala5x2AguRejeitarAcaoCni,
   newsGolpesComprasNatal2026,
   newsBateriasCustoContaDeLuz,
-  newsBolsaTesouroFimDeAno2026,
 ] as const;

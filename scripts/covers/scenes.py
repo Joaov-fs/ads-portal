@@ -6388,3 +6388,16 @@ def _():
         + g(700, 730, -4, 1, tag('TESOURO ATÉ 13H', 430, '#f4a261'))
         + g(1230, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('ministros-depois-do-g20', '#5a2f4e', (40, 90, 1060))
+def _():
+    rows = label_rows([('Fazenda', 'Trabuco'), ('Segurança Pública', 'Alckmin'), ('Saúde', 'a anunciar'), ('Educação', 'a anunciar'), ('Trabalho', 'a anunciar')], 46, 170, 428, 64, 22, hl=(0, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'NOVO GOVERNO', '#3b1d33', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15), accent='#3b1d33', mark_color='#e8590c'))
+        + g(1280, 160, 6, 1, doc(270, 420, 'EMBARQUE', '#1b2a44', label_rows([('Destino', 'Miami'), ('Data', '13/12')], 24, 170, 222, 80, 22)))
+        + g(720, 720, -4, 1, tag('G20: 14 E 15/12', 420, '#f4a261'))
+        + g(1420, 730, 0, 0.9, cup(), 'sh')
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
