@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12':
     'Temporal: aviso amarelo em 11 estados até 15/12',
+  '13o-segunda-parcela-ate-18-12-redutor-ir-salario-de-5-mil-a-7350':
+    '13º até 18/12: redutor do IR acima de R$ 5 mil',
   'orcamento-2027-pedido-de-r-26-7-bilhoes-bolsa-familia-e-pix-mei':
     'Orçamento 2027: governo pede R$ 26,7 bi a mais',
   'baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo':

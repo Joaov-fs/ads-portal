@@ -6360,3 +6360,17 @@ def _():
         + g(1400, 720, 0, 0.9, cup(), 'sh')
         + g(420, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('13o-segunda-parcela-redutor-ir', '#1e6b55', (40, 90, 1080))
+def _():
+    rows = label_rows([('Salário R$ 5.000', 'R$ 1.998,49'), ('Salário R$ 5.500', 'R$ 1.978,20'), ('Salário R$ 6.000', 'R$ 1.973,37'), ('Salário R$ 6.500', 'R$ 1.968,55'), ('Salário R$ 7.350', 'R$ 1.960,35')], 46, 170, 408, 64, 21, hl=(2, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, '13º: 2ª PARCELA', '#10392d', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(18,), accent='#10392d', mark_color='#e8590c'))
+        + g(1420, 250, 0, 1.3, coin(78) + '<g transform="translate(90 120)">' + coin(62) + '</g>')
+        + g(1180, 640, -8, 1.2, banknote())
+        + g(1240, 700, 6, 1.2, banknote())
+        + g(740, 730, -4, 1, tag('ATÉ 18/12', 300, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

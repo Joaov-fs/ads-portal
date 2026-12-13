@@ -459,7 +459,9 @@ import { newsTemporaisSpSul13e14Dezembro } from './temporais-sp-ate-13-12-e-aler
 import { newsEscala5x2AguRejeitarAcaoCni } from './escala-5x2-governo-pede-ao-stf-que-rejeite-acao-da-cni';
 import { newsGolpesComprasNatal2026 } from './golpes-de-natal-2026-compras-online-como-evitar-fraude';
 import { newsTemporalAvisoAmarelo11Estados } from './temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12';
+import { news13oSegundaParcelaRedutorIr } from './13o-segunda-parcela-ate-18-12-redutor-ir-salario-de-5-mil-a-7350';
 export const newsFiles = [
+  news13oSegundaParcelaRedutorIr,
   newsTemporalAvisoAmarelo11Estados,
   newsOrcamento2027Pedido267Bilhoes,
   newsCamaraPec26SegundoTurno,
