@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'brinquedos-no-natal-2026-selo-do-inmetro-e-troca':
+    'Brinquedo no Natal: selo Inmetro e devolução',
   'inss-autonomo-competencia-novembro-vence-15-12-quanto-pagar':
     'INSS autônomo vence 15/12: valores e códigos',
   'lula-anuncia-ministros-depois-do-g20-em-miami-14-e-15-12':
