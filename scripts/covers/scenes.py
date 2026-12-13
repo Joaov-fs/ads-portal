@@ -6430,3 +6430,30 @@ def _():
         + g(460, 160, 0, 1, ornament(48, '#ffd166'))
         + g(700, 750, -3, 1, tag('BRINQUEDO COM SELO', 560, '#f4a261'))
     )
+
+
+@scene('pgbl-ir-2027', '#1f3a5f', (40, 90, 1060))
+def _():
+    rows = label_rows([('Renda tributável', 'R$ 120.000'), ('Limite do PGBL', '12%'), ('Aporte', 'R$ 14.400'), ('Imposto a menos', 'R$ 3.960'), ('Modelo', 'completo')], 46, 170, 428, 64, 22, hl=(3, '#d9f2df'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PGBL NO IR 2027', '#14263f', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(31,), accent='#14263f', mark_color='#e8590c'))
+        + g(1300, 170, 4, 1.25, jar(200, 260, 0.6, 'PGBL'))
+        + g(1200, 620, -8, 1.2, banknote())
+        + g(720, 720, -4, 1, tag('APORTE EM 2026', 430, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('ceia-de-natal-precos', '#1e5b43', (40, 90, 1060))
+def _():
+    rows = label_rows([('Cebola', '+108,21%'), ('Batata-inglesa', '+54,48%'), ('Bacalhau', '+12,7%'), ('Frango inteiro', '-3,01%'), ('Azeite de oliva', '-13,71%')], 46, 170, 428, 64, 22, hl=(4, '#d9f2df'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'LISTA DA CEIA', '#7a1f2b', rows))
+        + g(650, 130, 3, 1.1, chart_paper(560, 400, color='#e03131', title='CEBOLA, BATATA, CENOURA, BACALHAU', bars=((1.0, '#e03131'), (0.5, '#f4a261'), (0.19, '#e9b949'), (0.12, '#1d70b8'))))
+        + g(1340, 180, 0, 1.3, ornament())
+        + g(1250, 470, 8, 1.15, gift(230, '#ffd166', '#8c2f39'))
+        + g(1110, 720, -6, 1.2, banknote())
+        + g(690, 700, -3, 1, tag('12 MESES', 320, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
