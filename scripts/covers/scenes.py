@@ -6330,3 +6330,17 @@ def _():
         + g(720, 650, -4, 1, tag('QUEM PAGA?', 360, '#e8590c'))
         + g(430, 750, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('orcamento-2027-pedido-26-7-bi', '#43356b', (30, 110, 900))
+def _():
+    rows = label_rows([('Bolsa Família', 'R$ 16,7 bi'), ('Desenrola 3.0', 'R$ 5 bi'), ('Pé-de-Meia Univ.', 'R$ 3,75 bi'), ('Pix MEI', 'R$ 1,25 bi'), ('Total a mais', 'R$ 26,7 bi')], 46, 170, 408, 64, 21, hl=(4, '#e8e2f6'))
+    money = coin(78) + '<g transform="translate(130 40)">' + coin(62) + '</g><g transform="translate(40 135)">' + coin(54) + '</g>'
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ORÇAMENTO 2027: PEDIDO', '#2b1f4d', rows))
+        + g(690, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16, 17), accent='#2b1f4d', mark_color='#e8590c'))
+        + g(1430, 250, 0, 1.3, money)
+        + g(1420, 660, 0, 1, glasses())
+        + g(940, 740, -4, 1, tag('VOTAÇÃO', 320, '#f4a261'))
+        + g(430, 750, -5, 1, pen(300), 'shs')
+    )

@@ -1,3 +1,4 @@
+import { newsOrcamento2027Pedido267Bilhoes } from './orcamento-2027-pedido-de-r-26-7-bilhoes-bolsa-familia-e-pix-mei';
 import { newsBateriasCustoContaDeLuz } from './baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo';
 import { newsReceitaTransacaoAte30Dezembro } from './transacao-receita-ate-30-12-desconto-de-ate-50-em-dividas';
 import { newsAtaCopom15Dezembro } from './ata-do-copom-15-12-e-relatorio-do-bc-17-12-o-que-observar';
@@ -458,6 +459,7 @@ import { newsTemporaisSpSul13e14Dezembro } from './temporais-sp-ate-13-12-e-aler
 import { newsEscala5x2AguRejeitarAcaoCni } from './escala-5x2-governo-pede-ao-stf-que-rejeite-acao-da-cni';
 import { newsGolpesComprasNatal2026 } from './golpes-de-natal-2026-compras-online-como-evitar-fraude';
 export const newsFiles = [
+  newsOrcamento2027Pedido267Bilhoes,
   newsCamaraPec26SegundoTurno,
   newsCovidAlertaQuatroEstados,
   newsAnvisaCoxinhaTuttiQuituteTomix,

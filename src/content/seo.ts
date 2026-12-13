@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'orcamento-2027-pedido-de-r-26-7-bilhoes-bolsa-familia-e-pix-mei':
+    'Orçamento 2027: governo pede R$ 26,7 bi a mais',
   'baterias-na-conta-de-luz-pl-3716-quem-paga-o-custo':
     'Baterias: projeto pode levar custo à conta de luz',
   'golpes-de-natal-2026-compras-online-como-evitar-fraude':
