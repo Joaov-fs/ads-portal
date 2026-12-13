@@ -6457,3 +6457,29 @@ def _():
         + g(690, 700, -3, 1, tag('12 MESES', 320, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('domestica-dae-18-dezembro', '#4b3f72', (40, 90, 1060))
+def _():
+    rows = label_rows([('Patrão: INSS', 'R$ 142,65'), ('FGTS + reserva', 'R$ 181,55'), ('INSS empregado', 'R$ 121,58'), ('Sobre o 13º', 'R$ 90,78'), ('Total', 'R$ 536,56')], 46, 170, 428, 64, 22, hl=(4, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'GUIA DAE: NOVEMBRO', '#2b2350', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(18,), accent='#2b2350', mark_color='#e8590c'))
+        + g(1400, 260, 14, 1.3, keys())
+        + g(1190, 660, -8, 1.2, banknote())
+        + g(720, 720, -4, 1, tag('PAGUE ATÉ 18/12', 430, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('congresso-semana-14-dezembro', '#7a4a12', (40, 90, 1060))
+def _():
+    rows = label_rows([('MP das bets', 'quer votar'), ('Supersalários', 'quer votar'), ('LDO 2027', '15/12'), ('Orçamento', '17/12'), ('Recesso', '22/12')], 46, 170, 428, 64, 22, hl=(0, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PAUTA DA SEMANA', '#3d2508', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15, 16, 17), accent='#3d2508', mark_color='#1d70b8'))
+        + g(1320, 130, 8, 1.05, phone())
+        + g(1190, 660, -8, 1.2, banknote())
+        + g(720, 720, -4, 1, tag('ANTES DO RECESSO', 450, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

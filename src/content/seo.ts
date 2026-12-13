@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'empregada-domestica-dae-de-novembro-vence-18-12-com-13o':
+    'Doméstica: DAE e 13º vencem em 18/12',
   'ceia-de-natal-2026-cesta-sobe-7-27-cebola-batata-bacalhau':
     'Ceia de Natal 7,27% mais cara: o que trocar',
   'pgbl-ate-31-12-abate-ate-12-por-cento-no-ir-2027':

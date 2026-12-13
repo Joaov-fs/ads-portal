@@ -466,6 +466,7 @@ import { newsBolsaTesouroFimDeAno2026 } from './bolsa-e-tesouro-direto-no-fim-de
 import { newsLulaMinistrosDepoisDoG20 } from './lula-anuncia-ministros-depois-do-g20-em-miami-14-e-15-12';
 import { newsPgblAte3112Ir2027 } from './pgbl-ate-31-12-abate-ate-12-por-cento-no-ir-2027';
 import { newsCeiaDeNatal2026 } from './ceia-de-natal-2026-cesta-sobe-7-27-cebola-batata-bacalhau';
+import { newsDomesticaDaeNovembroVence1812 } from './empregada-domestica-dae-de-novembro-vence-18-12-com-13o';
 export const newsFiles = [
   newsBrinquedosNatalSeloInmetro,
   newsInssAutonomoVence15Dezembro,
@@ -932,4 +933,5 @@ export const newsFiles = [
   newsBateriasCustoContaDeLuz,
   newsPgblAte3112Ir2027,
   newsCeiaDeNatal2026,
+  newsDomesticaDaeNovembroVence1812,
 ] as const;
