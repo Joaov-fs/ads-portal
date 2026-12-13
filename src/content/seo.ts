@@ -1056,6 +1056,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Escala 5x2: regras do telemarketing e jornalistas',
   'fenabrave-novembro-2026-carros-e-leves-262-mil-alta-de-15-7':
     'Carros: melhor novembro desde 2014, alta de 15,7%',
+  'das-mei-novembro-2026-vence-21-12-valores-e-multa':
+    'DAS do MEI de novembro vence em 21/12: veja valores',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

@@ -6483,3 +6483,16 @@ def _():
         + g(720, 720, -4, 1, tag('ANTES DO RECESSO', 450, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('das-mei-novembro-21-dezembro', '#135e63', (40, 90, 1060))
+def _():
+    rows = label_rows([('Comércio e indústria', 'R$ 82,05'), ('Serviços', 'R$ 86,05'), ('Comércio e serviços', 'R$ 87,05'), ('Vencimento', '21/12'), ('Multa por dia', '0,33%')], 46, 170, 428, 64, 22, hl=(3, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'DAS-MEI: NOVEMBRO', '#0b3b3f', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(21,), accent='#0b3b3f', mark_color='#e8590c'))
+        + g(1310, 130, 8, 1.05, phone())
+        + g(1130, 700, -6, 0.95, boleto(title='GUIA DAS', amount='R$ 86,05'))
+        + g(720, 720, -4, 1, tag('PAGUE ATÉ 21/12', 430, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
