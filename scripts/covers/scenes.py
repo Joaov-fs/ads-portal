@@ -6496,3 +6496,16 @@ def _():
         + g(720, 720, -4, 1, tag('PAGUE ATÉ 21/12', 430, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('pe-de-meia-licenciaturas-18-dezembro', '#1f4f8a', (40, 90, 1060))
+def _():
+    rows = label_rows([('Média no Enem', '650 ou mais'), ('Curso', 'presencial'), ('Bolsa por mês', 'R$ 700'), ('Poupança', 'R$ 350'), ('Pré-inscrição', '14 a 18/12')], 46, 170, 428, 64, 22, hl=(4, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'LICENCIATURA', '#10294a', rows))
+        + g(670, 130, 4, 1.05, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 16, 17, 18), accent='#10294a', mark_color='#e8590c'))
+        + g(1300, 130, 8, 1.05, booklet(title='PLANO DE', title2='AULA', color='#8c2f39'))
+        + g(1190, 660, -8, 1.2, banknote())
+        + g(720, 720, -4, 1, tag('ATÉ 18/12', 330, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

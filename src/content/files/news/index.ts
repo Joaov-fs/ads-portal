@@ -469,6 +469,7 @@ import { newsCeiaDeNatal2026 } from './ceia-de-natal-2026-cesta-sobe-7-27-cebola
 import { newsDomesticaDaeNovembroVence1812 } from './empregada-domestica-dae-de-novembro-vence-18-12-com-13o';
 import { newsCongressoBetsSupersalariosSemana1412 } from './congresso-mp-das-bets-e-supersalarios-semana-de-14-12';
 import { newsDasMeiNovembroVence2112 } from './das-mei-novembro-2026-vence-21-12-valores-e-multa';
+import { newsPeDeMeiaLicenciaturasAte1812 } from './pe-de-meia-licenciaturas-2026-pre-inscricao-ate-18-12';
 export const newsFiles = [
   newsBrinquedosNatalSeloInmetro,
   newsInssAutonomoVence15Dezembro,
@@ -938,4 +939,5 @@ export const newsFiles = [
   newsDomesticaDaeNovembroVence1812,
   newsCongressoBetsSupersalariosSemana1412,
   newsDasMeiNovembroVence2112,
+  newsPeDeMeiaLicenciaturasAte1812,
 ] as const;
