@@ -470,6 +470,7 @@ import { newsDomesticaDaeNovembroVence1812 } from './empregada-domestica-dae-de-
 import { newsCongressoBetsSupersalariosSemana1412 } from './congresso-mp-das-bets-e-supersalarios-semana-de-14-12';
 import { newsDasMeiNovembroVence2112 } from './das-mei-novembro-2026-vence-21-12-valores-e-multa';
 import { newsPeDeMeiaLicenciaturasAte1812 } from './pe-de-meia-licenciaturas-2026-pre-inscricao-ate-18-12';
+import { newsIpva2027MatoGrossoDoSul } from './ipva-2027-mato-grosso-do-sul-15-por-cento-ate-28-12';
 export const newsFiles = [
   newsBrinquedosNatalSeloInmetro,
   newsInssAutonomoVence15Dezembro,
@@ -940,4 +941,5 @@ export const newsFiles = [
   newsCongressoBetsSupersalariosSemana1412,
   newsDasMeiNovembroVence2112,
   newsPeDeMeiaLicenciaturasAte1812,
+  newsIpva2027MatoGrossoDoSul,
 ] as const;
