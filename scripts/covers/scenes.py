@@ -6522,3 +6522,37 @@ def _():
         + g(720, 720, -4, 1, tag('15% À VISTA', 360, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('temporal-rs-alerta-vermelho-14-12', '#7a1f1f', (40, 90, 1060))
+def _():
+    rows = label_rows([('Nível', 'vermelho'), ('Início', '13/12, 21h'), ('Fim', '14/12, 9h'), ('Vento', '+100 km/h'), ('Defesa Civil', '199'), ('Bombeiros', '193')], 46, 170, 428, 64, 22, hl=(0, '#ffd6d6'))
+    cloud = ('<circle cx="80" cy="110" r="70" fill="#d5dbe0"/><circle cx="180" cy="80" r="90" fill="#e3e8ec"/>'
+             '<circle cx="290" cy="115" r="68" fill="#d5dbe0"/><rect x="60" y="110" width="250" height="75" rx="36" fill="#d5dbe0"/>'
+             '<path d="M190 170 L140 280 L185 280 L160 370 L250 245 L200 245 L232 170 Z" fill="#ffd43b"/>'
+             + ''.join(f'<circle cx="{x}" cy="{y}" r="14" fill="#cfefff"/>' for x, y in ((80, 240), (110, 310), (290, 240), (320, 320), (60, 350))))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'AVISO DO INMET: RS', '#3b0d0d', rows))
+        + g(680, 100, 3, 1.15, cloud)
+        + g(1250, 130, 8, 1.05, phone())
+        + g(690, 560, 4, 0.75, calendar_month('DEZEMBRO 2026', 2, 31, marks=(13, 14), accent='#3b0d0d', mark_color='#c92a2a'))
+        + g(1180, 720, -4, 1, tag('GRANDE PERIGO', 430, '#f4a261'))
+    )
+
+
+@scene('cep-digital-portaria-25468', '#3b5b92', (40, 90, 1060))
+def _():
+    rows = label_rows([('Portaria', '25.468'), ('No Diário Oficial', '10/12'), ('Quem implanta', 'Correios'), ('Data de início', 'sem data'), ('CEP atual', '8 dígitos')], 46, 170, 428, 64, 22, hl=(3, '#ffe3c9'))
+    pin = ('<path d="M100 0 C45 0 0 43 0 98 C0 170 100 270 100 270 C100 270 200 170 200 98 C200 43 155 0 100 0 Z" fill="#e8590c"/>'
+           '<circle cx="100" cy="98" r="40" fill="#fff"/>')
+    city = ('<rect width="520" height="360" rx="14" fill="#eef1ea"/>'
+            '<path d="M0 110 H520 M0 250 H520 M140 0 V360 M360 0 V360" stroke="#fff" stroke-width="30"/>'
+            '<path d="M0 340 Q200 200 520 40" stroke="#9fd0f0" stroke-width="22" fill="none"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'CEP DIGITAL', '#1b2c4d', rows))
+        + g(680, 110, 3, 1, city)
+        + g(880, 90, 0, 1, pin)
+        + g(1300, 130, 8, 1.05, phone())
+        + g(700, 580, -5, 1, envelope(430, 270, '#fbf8f1', '#e9e1cf'))
+        + g(1190, 720, -4, 1, tag('SEM DATA AINDA', 440, '#f4a261'))
+    )

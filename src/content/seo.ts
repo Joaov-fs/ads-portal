@@ -154,6 +154,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Lula deixa ministros para depois do G20',
   'bolsa-e-tesouro-direto-no-fim-de-ano-2026-sem-pregao-24-e-31-12':
     'Bolsa e Tesouro no fim do ano: prazos para resgatar',
+  'temporal-rs-alerta-vermelho-ate-9h-de-14-12-cinco-regioes':
+    'Temporal no RS: alerta vermelho até 9h de 14/12',
   'temporal-inmet-aviso-amarelo-2999-cidades-11-estados-ate-15-12':
     'Temporal: aviso amarelo em 11 estados até 15/12',
   '13o-segunda-parcela-ate-18-12-redutor-ir-salario-de-5-mil-a-7350':
