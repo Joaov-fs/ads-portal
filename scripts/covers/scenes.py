@@ -6697,3 +6697,25 @@ def _():
         + g(720, 720, -5, 1, banknote(value='R$'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('temporal-laranja-15-12', '#2c3e63', (40, 90, 1100))
+def _():
+    rows = label_rows([('Aviso', 'laranja'), ('Vale em', '15/12'), ('Cidades', '872'), ('Vento', 'até 100 km/h'), ('Chuva', 'até 100 mm')], 46, 170, 428, 64, 22, hl=(0, '#ffd8a8'))
+    cloud = ('<g fill="#dfe6ee"><circle cx="-90" cy="20" r="80"/><circle cx="10" cy="-30" r="110"/><circle cx="120" cy="20" r="85"/>'
+             '<rect x="-150" y="20" width="330" height="85" rx="42"/></g>'
+             '<path d="M10 100 L-45 200 H5 L-30 290 L85 160 H30 L65 100 Z" fill="#ffd43b"/>'
+             + ''.join(f'<path d="M{x} 130 l-22 55" stroke="#9ec5fe" stroke-width="13" stroke-linecap="round"/>' for x in (-120, -75, 110, 155))
+             + ''.join(f'<circle cx="{x}" cy="{y}" r="15" fill="#fff"/>' for x, y in ((-105, 230), (110, 235), (160, 215))))
+    screen = ('<rect x="14" y="60" width="222" height="380" rx="12" fill="#fff4e6"/>'
+              '<text x="125" y="140" font-size="28" font-weight="800" text-anchor="middle" fill="#d9480f">DEFESA CIVIL</text>'
+              '<text x="125" y="260" font-size="96" font-weight="800" text-anchor="middle" fill="#2d3436">199</text>'
+              '<text x="125" y="340" font-size="24" font-weight="700" text-anchor="middle" fill="#46504c">Bombeiros 193</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'AVISO DE TEMPESTADE', '#d9480f', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#d9480f', mark_color='#e8590c'))
+        + g(1400, 230, 0, 1, cloud)
+        + g(1250, 560, 8, 0.72, phone(screen=screen))
+        + g(720, 730, -5, 1, tag('PERIGO', 320, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

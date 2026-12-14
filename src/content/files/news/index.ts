@@ -481,6 +481,7 @@ import { newsItrCalamidadeLei15574 } from './itr-2027-calamidade-publica-lei-155
 import { newsLulaG20MiamiAgenda } from './lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada';
 import { newsTarifaSocialPrazoAbril2027 } from './tarifa-social-prazo-do-cadastro-vai-a-30-4-2027';
 import { newsIpva2027RioGrandeDoSul } from './ipva-2027-rio-grande-do-sul-desconto-ate-26-21';
+import { newsTemporalLaranja15Dezembro } from './temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms';
 export const newsFiles = [
   newsChinaHabilitaSeteFrigorificos,
   newsItrCalamidadeLei15574,
@@ -962,4 +963,5 @@ export const newsFiles = [
   newsFocus14Dezembro2026,
   newsMoraesDinoEscala5x2Placar2a0,
   newsIpva2027RioGrandeDoSul,
+  newsTemporalLaranja15Dezembro,
 ] as const;

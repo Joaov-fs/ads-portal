@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms':
+    'Temporal 15/12: 872 cidades em alerta laranja',
   'ipva-2027-rio-grande-do-sul-desconto-ate-26-21':
     'IPVA 2027 no RS: desconto de até 26,21%',
   'focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana':
