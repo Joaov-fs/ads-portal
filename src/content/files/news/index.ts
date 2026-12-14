@@ -1,3 +1,4 @@
+import { newsDolar577Ibovespa14Dezembro } from './dolar-fecha-a-r-5-77-e-ibovespa-cai-a-163-mil-em-14-12';
 import { newsCaixaNaoVaiComprarBrb } from './caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes';
 import { newsBalancaSegundaSemanaDezembro2026 } from './balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi';
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
@@ -491,6 +492,7 @@ import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-13
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 
 export const newsFiles = [
+  newsDolar577Ibovespa14Dezembro,
   newsCaixaNaoVaiComprarBrb,
   newsBalancaSegundaSemanaDezembro2026,
   newsAnvisaBotoxLetyboFalsificado,

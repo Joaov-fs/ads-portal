@@ -6825,3 +6825,53 @@ def _():
         + g(1080, 720, 0, 1, coin(60))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('dolar-ibovespa-14-12', '#5b1f3d', (40, 90, 1100))
+def _():
+    rows = label_rows([('Dólar', 'R$ 5,7733'), ('No dia', '+0,40%'), ('Ibovespa', '163.550'), ('No dia', '-0,98%'), ('No mês', '-8,30%')], 46, 170, 428, 64, 22, hl=(0, '#ffdeeb'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FECHAMENTO 14/12', '#3a1227', rows))
+        + g(660, 120, 3, 1, chart_paper(500, 360, pts=(0.82, 0.74, 0.78, 0.55, 0.5, 0.34, 0.22), title='Ibovespa em dezembro'))
+        + g(1270, 130, 7, 1, calculator().replace('1.621,00', '5.773,30'))
+        + g(700, 650, -8, 1, banknote(value='US$'))
+        + g(1010, 690, 6, 1, banknote(c1='#74c0fc', c2='#1c7ed6', value='R$'))
+        + g(1420, 690, 0, 1, coin(60))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('passaporte-gov-br', '#1d4a7a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Taxa comum', 'R$ 257,25'), ('Urgência', 'R$ 334,42'), ('Anterior perdido', 'R$ 514,50'), ('Emissão', '6 a 10 dias úteis'), ('Retirada', 'até 90 dias')], 46, 170, 428, 64, 22, hl=(0, '#d0ebff'))
+    passport = ('<rect width="300" height="420" rx="24" fill="#16325c"/><rect x="0" y="0" width="34" height="420" fill="#0f2443"/>'
+                '<text x="168" y="80" font-size="30" font-weight="800" text-anchor="middle" fill="#e8c35a">PASSAPORTE</text>'
+                '<circle cx="168" cy="215" r="72" fill="none" stroke="#e8c35a" stroke-width="9"/>'
+                '<path d="M96 215 H240 M168 143 C125 180 125 250 168 287 C211 250 211 180 168 143" fill="none" stroke="#e8c35a" stroke-width="7"/>'
+                '<rect x="128" y="345" width="80" height="34" rx="8" fill="none" stroke="#e8c35a" stroke-width="6"/>')
+    screen = ('<text x="115" y="70" font-size="24" font-weight="800" text-anchor="middle" fill="#1d4a7a">Entrar com</text>'
+              '<text x="115" y="104" font-size="28" font-weight="800" text-anchor="middle" fill="#1d4a7a">Gov.br</text>'
+              '<rect x="30" y="150" width="170" height="30" rx="8" fill="#dee2e6"/><rect x="30" y="200" width="170" height="30" rx="8" fill="#dee2e6"/>'
+              '<rect x="30" y="270" width="170" height="46" rx="23" fill="#1c7ed6"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PASSAPORTE 2026', '#0f2b4a', rows))
+        + g(690, 130, -7, 1.1, passport)
+        + g(1120, 130, 8, 1, phone(250, 480, screen))
+        + g(760, 720, -5, 1, envelope(300, 190, '#f6f1e6', '#e6dcc6'))
+        + g(1180, 710, -6, 1, banknote(value='R$'))
+        + g(1450, 660, 0, 1, coin(58))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('escala-5x2-3-a-0', '#7a3417', (40, 90, 1100))
+def _():
+    rows = label_rows([('Placar', '3 a 0'), ('Fim da votação', '15/12, 23h59'), ('42 horas', '16/12'), ('Por dia, sem acordo', '8h24'), ('Folgas', '2 por semana')], 46, 170, 428, 64, 22, hl=(3, '#ffd8a8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ESCALA 5X2 NO STF', '#47200e', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15, 16), accent='#1e7d55', mark_color='#e8590c'))
+        + g(1360, 300, 0, 1, clock(150, 18, 24))
+        + g(1150, 520, -5, 1, doc(330, 270, 'ACORDO COLETIVO', '#2b5d4a', lines(30, 90, 270, 6)))
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
