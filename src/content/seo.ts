@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes':
+    'Caixa não vai comprar o BRB: o que muda',
   'balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi':
     'Balança: superávit de US$ 1,459 bi na 2ª semana',
   'anvisa-proibe-botox-letybo-falsificado-lotes-14-12':
