@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf':
+    'Escala 5x2: Moraes segue Dino e STF tem 2 a 0',
   'lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada':
     'Lula no G20 em Miami: agenda de 14 e 15/12',
   'tarifa-social-prazo-do-cadastro-vai-a-30-4-2027':

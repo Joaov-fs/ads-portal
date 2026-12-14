@@ -6653,3 +6653,20 @@ def _():
         + g(700, 730, -5, 1, tag('PRAZO MAIOR', 420, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('stf-5x2-placar-2-a-0', '#5b3a6e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Relator', 'Dino'), ('Acompanhou', 'Moraes'), ('Placar', '2 a 0'), ('Prazo', '15/12, 23h59'), ('Começa', '16/12')], 46, 170, 428, 64, 22, hl=(2, '#ffe3c9'))
+    week = '<rect width="660" height="250" rx="18" fill="#fffdf7"/><text x="330" y="62" font-size="30" font-weight="800" text-anchor="middle" fill="#3b2450">FOLGAS NA MESMA SEMANA</text>'
+    for i, d in enumerate(['SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB', 'DOM']):
+        off = i > 4
+        week += (f'<rect x="{26 + i * 88}" y="100" width="80" height="110" rx="10" fill="{"#2f9e6e" if off else "#e4e8e6"}"/>'
+                 f'<text x="{66 + i * 88}" y="164" font-size="24" font-weight="800" text-anchor="middle" fill="{"#fff" if off else "#46504c"}">{d}</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'VOTAÇÃO NO STF', '#3b2450', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15, 16), accent='#1e7d55', mark_color='#e8590c'))
+        + g(1370, 270, 0, 0.85, clock(r=150, h=8, m=24))
+        + g(770, 655, -1, 0.68, week)
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

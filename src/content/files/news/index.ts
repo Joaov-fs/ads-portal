@@ -1,3 +1,4 @@
+import { newsMoraesDinoEscala5x2Placar2a0 } from './moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf';
 import { newsEnergiaSolarEncargoEcr2027 } from './energia-solar-encargo-ecr-2027-quem-paga-aneel';
 import { newsBrinquedosNatalSeloInmetro } from './brinquedos-no-natal-2026-selo-do-inmetro-e-troca';
 import { newsInssAutonomoVence15Dezembro } from './inss-autonomo-competencia-novembro-vence-15-12-quanto-pagar';
@@ -956,4 +957,5 @@ export const newsFiles = [
   newsEnergiaSolarEncargoEcr2027,
   newsLulaG20MiamiAgenda,
   newsTarifaSocialPrazoAbril2027,
+  newsMoraesDinoEscala5x2Placar2a0,
 ] as const;
