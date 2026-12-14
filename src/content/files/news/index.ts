@@ -1,3 +1,4 @@
+import { newsBalancaSegundaSemanaDezembro2026 } from './balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi';
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
 import { newsInssAtrasadosCorrecaoDezembro } from './inss-atrasados-correcao-0-41-dezembro-2026';
 import { newsFocus14Dezembro2026 } from './focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana';
@@ -489,6 +490,7 @@ import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-13
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 
 export const newsFiles = [
+  newsBalancaSegundaSemanaDezembro2026,
   newsAnvisaBotoxLetyboFalsificado,
   newsInssAtrasadosCorrecaoDezembro,
   newsChinaHabilitaSeteFrigorificos,

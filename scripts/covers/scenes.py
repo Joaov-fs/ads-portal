@@ -6798,3 +6798,30 @@ def _():
         + g(1310, 730, -4, 1, coin(52))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('balanca-2a-semana-dezembro', '#155e6e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Exportações', 'US$ 9,996 bi'), ('Importações', 'US$ 8,537 bi'), ('Saldo', 'US$ 1,459 bi'), ('No mês', 'US$ 2,612 bi'), ('No ano', 'US$ 81,085 bi')], 46, 170, 428, 64, 22, hl=(2, '#c3fae8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'BALANÇA: 2ª SEMANA', '#0b3540', rows))
+        + g(660, 130, 3, 1, chart_paper(480, 360, bars=((0.35, '#74c69d'), (0.55, '#52b788'), (0.48, '#40916c'), (0.78, '#2d6a4f')), title='Dezembro de 2026'))
+        + g(1270, 130, 7, 1, calculator().replace('1.621,00', '1.459'))
+        + g(760, 560, -4, 1, box(360, 260))
+        + g(1190, 580, 6, 1, box(300, 230))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('brb-sem-compra-pela-caixa', '#4a3f7a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Compra pela Caixa', 'descartada'), ('Anúncio', '14/12'), ('Fatia do GDF', 'cerca de 53%'), ('Votação no DF', '21/12'), ('FGC por CPF', 'R$ 250 mil')], 46, 170, 428, 64, 22, hl=(0, '#ffe3e3'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'BRB: O QUE MUDA', '#2b2350', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 21), accent='#1e7d55', mark_color='#e8590c'))
+        + g(1250, 150, 9, 1, card(c1='#4dabf7', c2='#1864ab'))
+        + g(1230, 420, -5, 1, phone(230, 380))
+        + g(720, 720, -5, 1, banknote(value='R$'))
+        + g(1080, 720, 0, 1, coin(60))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
