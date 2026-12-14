@@ -484,6 +484,7 @@ import { newsIpva2027RioGrandeDoSul } from './ipva-2027-rio-grande-do-sul-descon
 import { newsTemporalLaranja15Dezembro } from './temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms';
 import { newsPrismaFiscalDezembro2026 } from './prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi';
 import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12';
+import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 
 export const newsFiles = [
   newsChinaHabilitaSeteFrigorificos,
@@ -969,4 +970,5 @@ export const newsFiles = [
   newsTemporalLaranja15Dezembro,
   newsPrismaFiscalDezembro2026,
   newsDesenrolaVotacao15Dezembro,
+  newsContasPoliticos15DezembroSemPrisao,
 ] as const;
