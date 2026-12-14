@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'passaporte-pelo-gov-br-como-pedir-e-quanto-custa':
+    'Passaporte pelo Gov.br: taxa e passo a passo',
   'dolar-fecha-a-r-5-77-e-ibovespa-cai-a-163-mil-em-14-12':
     'Dólar a R$ 5,77 e Ibovespa a 163 mil em 14/12',
   'caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes':
