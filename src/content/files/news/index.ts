@@ -1,3 +1,4 @@
+import { newsFocus14Dezembro2026 } from './focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana';
 import { newsMoraesDinoEscala5x2Placar2a0 } from './moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf';
 import { newsEnergiaSolarEncargoEcr2027 } from './energia-solar-encargo-ecr-2027-quem-paga-aneel';
 import { newsBrinquedosNatalSeloInmetro } from './brinquedos-no-natal-2026-selo-do-inmetro-e-troca';
@@ -957,5 +958,6 @@ export const newsFiles = [
   newsEnergiaSolarEncargoEcr2027,
   newsLulaG20MiamiAgenda,
   newsTarifaSocialPrazoAbril2027,
+  newsFocus14Dezembro2026,
   newsMoraesDinoEscala5x2Placar2a0,
 ] as const;
