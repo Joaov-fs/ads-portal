@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'anvisa-proibe-botox-letybo-falsificado-lotes-14-12':
     'Anvisa proíbe botox falso: veja os lotes',
+  'inss-atrasados-correcao-0-41-dezembro-2026':
+    'INSS: atrasados têm correção de 0,41% em dezembro',
   'contas-de-politicos-senado-vota-15-12-texto-sem-prisao':
     'Conta para políticos: texto sem prisão',
   'desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12':

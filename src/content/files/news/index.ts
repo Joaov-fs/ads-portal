@@ -1,4 +1,5 @@
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
+import { newsInssAtrasadosCorrecaoDezembro } from './inss-atrasados-correcao-0-41-dezembro-2026';
 import { newsFocus14Dezembro2026 } from './focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana';
 import { newsMoraesDinoEscala5x2Placar2a0 } from './moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf';
 import { newsEnergiaSolarEncargoEcr2027 } from './energia-solar-encargo-ecr-2027-quem-paga-aneel';
@@ -489,6 +490,7 @@ import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-se
 
 export const newsFiles = [
   newsAnvisaBotoxLetyboFalsificado,
+  newsInssAtrasadosCorrecaoDezembro,
   newsChinaHabilitaSeteFrigorificos,
   newsItrCalamidadeLei15574,
   newsBrinquedosNatalSeloInmetro,
