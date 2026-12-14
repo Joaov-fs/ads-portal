@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi':
+    'Prisma Fiscal: déficit de 2027 a R$ 34,7 bi',
   'temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms':
     'Temporal 15/12: 872 cidades em alerta laranja',
   'ipva-2027-rio-grande-do-sul-desconto-ate-26-21':

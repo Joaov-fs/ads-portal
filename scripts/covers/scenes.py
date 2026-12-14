@@ -6719,3 +6719,45 @@ def _():
         + g(720, 730, -5, 1, tag('PERIGO', 320, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('prisma-dezembro-2026', '#3d2f5b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Déficit 2026', 'R$ 52,8 bi'), ('Déficit 2027', 'R$ 34,7 bi'), ('Dívida 2026', '83,55%'), ('Dívida 2027', '87,80%'), ('Pesquisa', '14/12')], 46, 170, 428, 64, 22, hl=(1, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PRISMA FISCAL', '#2b2041', rows))
+        + g(660, 130, 3, 1, chart_paper(560, 400, pts=(0.3, 0.42, 0.55, 0.68, 0.8), title='DÍVIDA / PIB'))
+        + g(1270, 150, 8, 1, calculator().replace('1.621,00', '34,7'))
+        + g(720, 640, -6, 1, banknote(value='R$'))
+        + g(1140, 680, 5, 1, coin(64))
+        + g(1310, 730, -4, 1, coin(52))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('desenrola-15-12', '#8a3b2e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Votação', '15/12'), ('Horário', '14h30'), ('Dívida até', 'R$ 10 mil'), ('Atraso', '720 a 1.645 d'), ('Limite União', 'R$ 15 bi')], 46, 170, 428, 64, 22, hl=(0, '#ffd8a8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'DESENROLA 3.0', '#4f1f17', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#1e7d55', mark_color='#e8590c'))
+        + g(1270, 140, 8, 1, calculator().replace('1.621,00', '500,00'))
+        + g(1230, 660, -10, 1, envelope(330, 210, '#fbf8f1', '#e9e1cf'))
+        + g(720, 720, -5, 1, banknote(value='R$'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('contas-politicos-15-12', '#1f4e5a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Plenário', '15/12'), ('Justificativa', '5 dias úteis'), ('Recurso', '30 dias úteis'), ('Reanálise', '15 dias úteis'), ('Multa diária', 'R$ 10 mil')], 46, 170, 428, 64, 22, hl=(4, '#c5f6fa'))
+    card = lambda c: (f'<rect width="380" height="240" rx="22" fill="{c}"/><rect x="34" y="70" width="66" height="50" rx="8" fill="#e8c35a"/>'
+                      '<text x="34" y="180" font-size="30" font-weight="700" fill="#fff" letter-spacing="4">•••• •••• ••••</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 2.720/2023', '#0f2d35', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#c0392b', mark_color='#1e7d55'))
+        + g(1240, 200, 10, 1, card('#343a40'))
+        + g(1180, 500, -8, 1, card('#5f3dc4'))
+        + g(720, 720, -5, 1, envelope(300, 190, '#f6f1e6', '#e6dcc6'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
