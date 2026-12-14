@@ -476,6 +476,7 @@ import { newsTemporalRsAlertaVermelho14Dezembro } from './temporal-rs-alerta-ver
 import { newsCepDigitalPortaria25468 } from './cep-digital-portaria-preve-novo-sistema-dos-correios';
 import { newsChinaHabilitaSeteFrigorificos } from './china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026';
 import { newsItrCalamidadeLei15574 } from './itr-2027-calamidade-publica-lei-15574-area-considerada-utilizada';
+import { newsLulaG20MiamiAgenda } from './lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada';
 export const newsFiles = [
   newsChinaHabilitaSeteFrigorificos,
   newsItrCalamidadeLei15574,
@@ -952,4 +953,5 @@ export const newsFiles = [
   newsTemporalRsAlertaVermelho14Dezembro,
   newsCepDigitalPortaria25468,
   newsEnergiaSolarEncargoEcr2027,
+  newsLulaG20MiamiAgenda,
 ] as const;

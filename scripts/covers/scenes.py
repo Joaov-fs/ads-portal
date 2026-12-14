@@ -6615,3 +6615,24 @@ def _():
         + g(720, 740, -4, 1, tag('NOVO ENCARGO', 420, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('g20-miami-agenda', '#2b4c7e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Cúpula', 'G20'), ('Sede', 'Miami'), ('Dias', '14 e 15/12'), ('Conversas', 'China'), ('', 'México e Canadá')], 46, 170, 428, 64, 22, hl=(2, '#ffe3c9'))
+    globe = ('<circle r="200" fill="#8ecae6"/><circle r="200" fill="none" stroke="#fff" stroke-width="8"/>'
+             '<path d="M-130 -110 q70 -50 120 -10 q-10 60 -60 70 q-10 60 30 90 q-20 70 -60 30 q-40 -90 -30 -180 z" fill="#74a857"/>'
+             '<path d="M40 -150 q90 10 130 90 q-30 40 -80 20 q-60 -30 -50 -110 z M50 20 q80 -20 110 40 q-30 90 -80 100 q-50 -60 -30 -140 z" fill="#74a857"/>'
+             + ''.join(f'<ellipse rx="{r}" ry="200" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/>' for r in (80, 150))
+             + '<path d="M-200 0 H200 M-175 -95 H175 M-175 95 H175" stroke="#fff" stroke-width="3" opacity=".55" fill="none"/>')
+    ticket = ('<rect width="470" height="200" rx="18" fill="#fffdf7"/><path d="M340 12 V188" stroke="#b8b4a6" stroke-width="4" stroke-dasharray="10 10"/>'
+              '<text x="30" y="62" font-size="26" font-weight="800" fill="#2b4c7e">VOLTA PREVISTA</text>'
+              '<text x="30" y="122" font-size="48" font-weight="800" fill="#2d3436">16/12</text>'
+              '<text x="30" y="166" font-size="24" font-weight="600" fill="#69726e">Miami para o Brasil</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'AGENDA DO G20', '#152a4a', rows))
+        + g(660, 110, 4, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14, 15), accent='#c0392b', mark_color='#c0392b'))
+        + g(1400, 350, 0, 1, globe)
+        + g(760, 660, -5, 1, ticket)
+        + g(1330, 660, -18, 1, pen(330, '#c0392b'), 'shs')
+    )

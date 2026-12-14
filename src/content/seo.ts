@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada':
+    'Lula no G20 em Miami: agenda de 14 e 15/12',
   'energia-solar-encargo-ecr-2027-quem-paga-aneel':
     'Energia solar: novo encargo em 2027 e quem paga',
   'china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026':
