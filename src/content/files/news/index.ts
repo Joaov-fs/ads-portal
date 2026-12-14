@@ -480,6 +480,7 @@ import { newsChinaHabilitaSeteFrigorificos } from './china-habilita-7-frigorific
 import { newsItrCalamidadeLei15574 } from './itr-2027-calamidade-publica-lei-15574-area-considerada-utilizada';
 import { newsLulaG20MiamiAgenda } from './lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada';
 import { newsTarifaSocialPrazoAbril2027 } from './tarifa-social-prazo-do-cadastro-vai-a-30-4-2027';
+import { newsIpva2027RioGrandeDoSul } from './ipva-2027-rio-grande-do-sul-desconto-ate-26-21';
 export const newsFiles = [
   newsChinaHabilitaSeteFrigorificos,
   newsItrCalamidadeLei15574,
@@ -960,4 +961,5 @@ export const newsFiles = [
   newsTarifaSocialPrazoAbril2027,
   newsFocus14Dezembro2026,
   newsMoraesDinoEscala5x2Placar2a0,
+  newsIpva2027RioGrandeDoSul,
 ] as const;
