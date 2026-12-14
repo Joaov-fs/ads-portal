@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12':
+    'Desenrola 3.0: votação da MP em 15/12',
   'prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi':
     'Prisma Fiscal: déficit de 2027 a R$ 34,7 bi',
   'temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms':
