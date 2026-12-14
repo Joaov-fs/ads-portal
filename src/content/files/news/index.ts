@@ -1,3 +1,4 @@
+import { newsEnergiaSolarEncargoEcr2027 } from './energia-solar-encargo-ecr-2027-quem-paga-aneel';
 import { newsBrinquedosNatalSeloInmetro } from './brinquedos-no-natal-2026-selo-do-inmetro-e-troca';
 import { newsInssAutonomoVence15Dezembro } from './inss-autonomo-competencia-novembro-vence-15-12-quanto-pagar';
 import { newsOrcamento2027Pedido267Bilhoes } from './orcamento-2027-pedido-de-r-26-7-bilhoes-bolsa-familia-e-pix-mei';
@@ -950,4 +951,5 @@ export const newsFiles = [
   newsIpva2027MatoGrossoDoSul,
   newsTemporalRsAlertaVermelho14Dezembro,
   newsCepDigitalPortaria25468,
+  newsEnergiaSolarEncargoEcr2027,
 ] as const;

@@ -6593,3 +6593,25 @@ def _():
         + g(1100, 690, -20, 1, pen(330, '#c0392b'), 'shs')
         + g(720, 700, -4, 1, tag('SAFRA PERDIDA', 420, '#f4a261'))
     )
+
+
+@scene('energia-solar-ecr-2027', '#1f6f8b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Encargo', 'ECR'), ('Começa em', 'jan/2027'), ('Previsão', '52,4%'), ('Situação', 'a aprovar'), ('Teto da CDE', 'R$ 48,7 bi')], 46, 170, 428, 64, 22, hl=(2, '#ffe3c9'))
+    panel = ('<rect width="300" height="210" rx="10" fill="#dfe6ea"/><rect x="10" y="10" width="280" height="190" fill="#173a63"/>'
+             + ''.join(f'<path d="M{x} 10 V200" stroke="#7fa6d6" stroke-width="4"/>' for x in range(80, 290, 70))
+             + ''.join(f'<path d="M10 {y} H290" stroke="#7fa6d6" stroke-width="4"/>' for y in (73, 136)))
+    sun = ('<circle r="95" fill="#ffd43b"/>'
+           + ''.join(f'<rect x="-9" y="-160" width="18" height="46" rx="9" fill="#ffd43b" transform="rotate({a})"/>' for a in range(0, 360, 45)))
+    roof = ('<rect width="660" height="500" rx="18" fill="#b5533c"/>'
+            + ''.join(f'<path d="M0 {y} H660" stroke="#9c4430" stroke-width="8"/>' for y in range(60, 500, 60)))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ENERGIA SOLAR 2027', '#0d3442', rows))
+        + g(660, 130, 3, 1, roof)
+        + g(690, 170, 3, 1, panel) + g(1000, 186, 3, 1, panel)
+        + g(682, 395, 3, 1, panel) + g(992, 411, 3, 1, panel)
+        + g(1470, 190, 0, 1, sun)
+        + g(1380, 440, 10, 1, calculator().replace('1.621,00', '47,60'))
+        + g(720, 740, -4, 1, tag('NOVO ENCARGO', 420, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

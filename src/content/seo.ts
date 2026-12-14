@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'energia-solar-encargo-ecr-2027-quem-paga-aneel':
+    'Energia solar: novo encargo em 2027 e quem paga',
   'china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026':
     'China libera mais 7 frigoríficos do Brasil',
   'itr-2027-calamidade-publica-lei-15574-area-considerada-utilizada':
