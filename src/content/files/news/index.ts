@@ -474,8 +474,10 @@ import { newsIpva2027MatoGrossoDoSul } from './ipva-2027-mato-grosso-do-sul-15-p
 import { newsTemporalRsAlertaVermelho14Dezembro } from './temporal-rs-alerta-vermelho-ate-9h-de-14-12-cinco-regioes';
 import { newsCepDigitalPortaria25468 } from './cep-digital-portaria-preve-novo-sistema-dos-correios';
 import { newsChinaHabilitaSeteFrigorificos } from './china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026';
+import { newsItrCalamidadeLei15574 } from './itr-2027-calamidade-publica-lei-15574-area-considerada-utilizada';
 export const newsFiles = [
   newsChinaHabilitaSeteFrigorificos,
+  newsItrCalamidadeLei15574,
   newsBrinquedosNatalSeloInmetro,
   newsInssAutonomoVence15Dezembro,
   newsLulaMinistrosDepoisDoG20,

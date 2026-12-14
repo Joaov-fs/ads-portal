@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026':
     'China libera mais 7 frigoríficos do Brasil',
+  'itr-2027-calamidade-publica-lei-15574-area-considerada-utilizada':
+    'ITR e calamidade: o que muda com a Lei 15.574',
   'ipva-2027-mato-grosso-do-sul-15-por-cento-ate-28-12':
     'IPVA 2027 MS: 15% de desconto até 28/12',
   'pe-de-meia-licenciaturas-2026-pre-inscricao-ate-18-12':
