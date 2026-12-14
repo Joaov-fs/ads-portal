@@ -6636,3 +6636,20 @@ def _():
         + g(760, 660, -5, 1, ticket)
         + g(1330, 660, -18, 1, pen(330, '#c0392b'), 'shs')
     )
+
+
+@scene('tarifa-social-prazo-2027', '#b7791f', (40, 90, 1100))
+def _():
+    rows = label_rows([('Programa', 'Tarifa Social'), ('Sem cobrança', 'até 80 kWh'), ('Desconto', '100%'), ('Novo prazo', '30/4/2027'), ('Fazer', 'regularizar')], 46, 170, 428, 64, 22, hl=(3, '#ffe3c9'))
+    bulb = ('<circle r="120" fill="#ffe066"/><circle r="120" fill="none" stroke="#fff3bf" stroke-width="16"/>'
+            '<path d="M-35 -10 L0 40 L35 -10 M0 40 V110" stroke="#b7791f" stroke-width="12" fill="none" stroke-linecap="round"/>'
+            '<rect x="-55" y="105" width="110" height="90" rx="14" fill="#8a918e"/>'
+            '<path d="M-55 130 H55 M-55 156 H55" stroke="#c5ced6" stroke-width="8"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'CONTA DE LUZ', '#5f370e', rows))
+        + g(660, 110, 3, 1, calendar_month('ABRIL 2027', 4, 30, marks=(30,), accent='#1e7d55', mark_color='#e03131'))
+        + g(1390, 270, 10, 1, bulb)
+        + g(1230, 640, -3, 1, house(1))
+        + g(700, 730, -5, 1, tag('PRAZO MAIOR', 420, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

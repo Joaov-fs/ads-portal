@@ -477,6 +477,7 @@ import { newsCepDigitalPortaria25468 } from './cep-digital-portaria-preve-novo-s
 import { newsChinaHabilitaSeteFrigorificos } from './china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026';
 import { newsItrCalamidadeLei15574 } from './itr-2027-calamidade-publica-lei-15574-area-considerada-utilizada';
 import { newsLulaG20MiamiAgenda } from './lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada';
+import { newsTarifaSocialPrazoAbril2027 } from './tarifa-social-prazo-do-cadastro-vai-a-30-4-2027';
 export const newsFiles = [
   newsChinaHabilitaSeteFrigorificos,
   newsItrCalamidadeLei15574,
@@ -954,4 +955,5 @@ export const newsFiles = [
   newsCepDigitalPortaria25468,
   newsEnergiaSolarEncargoEcr2027,
   newsLulaG20MiamiAgenda,
+  newsTarifaSocialPrazoAbril2027,
 ] as const;
