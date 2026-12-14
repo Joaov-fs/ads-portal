@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'escala-5x2-stf-3-a-0-acordo-coletivo-ate-15-12':
+    'Escala 5x2: STF soma 3 a 0 e sem acordo vale 8h24',
   'passaporte-pelo-gov-br-como-pedir-e-quanto-custa':
     'Passaporte pelo Gov.br: taxa e passo a passo',
   'dolar-fecha-a-r-5-77-e-ibovespa-cai-a-163-mil-em-14-12':

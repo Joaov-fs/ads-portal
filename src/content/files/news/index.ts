@@ -1,3 +1,4 @@
+import { newsStfEscala5x2Placar3a0 } from './escala-5x2-stf-3-a-0-acordo-coletivo-ate-15-12';
 import { newsPassaportePeloGovBr } from './passaporte-pelo-gov-br-como-pedir-e-quanto-custa';
 import { newsDolar577Ibovespa14Dezembro } from './dolar-fecha-a-r-5-77-e-ibovespa-cai-a-163-mil-em-14-12';
 import { newsCaixaNaoVaiComprarBrb } from './caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes';
@@ -493,6 +494,7 @@ import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-13
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 
 export const newsFiles = [
+  newsStfEscala5x2Placar3a0,
   newsPassaportePeloGovBr,
   newsDolar577Ibovespa14Dezembro,
   newsCaixaNaoVaiComprarBrb,
