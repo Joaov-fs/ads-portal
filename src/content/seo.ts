@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026':
+    'China libera mais 7 frigoríficos do Brasil',
   'ipva-2027-mato-grosso-do-sul-15-por-cento-ate-28-12':
     'IPVA 2027 MS: 15% de desconto até 28/12',
   'pe-de-meia-licenciaturas-2026-pre-inscricao-ate-18-12':

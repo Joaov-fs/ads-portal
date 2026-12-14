@@ -6556,3 +6556,40 @@ def _():
         + g(700, 580, -5, 1, envelope(430, 270, '#fbf8f1', '#e9e1cf'))
         + g(1190, 720, -4, 1, tag('SEM DATA AINDA', 440, '#f4a261'))
     )
+
+
+@scene('china-7-frigorificos', '#8c2f39', (40, 90, 1060))
+def _():
+    rows = label_rows([('Carne bovina', '3'), ('Frango', '3'), ('Suína', '1'), ('Estados', '5'), ('Anúncio', '11/12')], 46, 170, 428, 64, 24, hl=(0, '#ffe3c9'))
+    box = lambda c, t: (f'<rect width="230" height="170" rx="14" fill="{c}"/><rect x="95" width="40" height="170" fill="#fff" opacity=".35"/>'
+                        f'<rect x="25" y="95" width="180" height="52" rx="8" fill="#fff"/><text x="115" y="130" font-size="28" font-weight="800" text-anchor="middle" fill="#3b2a20">{t}</text>')
+    container = ('<rect width="640" height="290" rx="14" fill="#e9eef2"/>'
+                 + ''.join(f'<rect x="{x}" y="20" width="18" height="250" rx="6" fill="#c5ced6"/>' for x in range(30, 460, 54))
+                 + '<rect x="490" y="45" width="120" height="200" rx="10" fill="#5c6b78"/>'
+                 '<circle cx="550" cy="105" r="36" fill="#cfefff"/><rect x="510" y="175" width="80" height="12" rx="6" fill="#cfefff"/><rect x="510" y="200" width="80" height="12" rx="6" fill="#cfefff"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'HABILITADOS', '#4a1218', rows))
+        + g(690, 120, 3, 1, container)
+        + g(680, 510, -5, 1, box('#c0704a', 'BOVINA'))
+        + g(960, 560, 4, 1, box('#d9a441', 'FRANGO'))
+        + g(1240, 520, -3, 1, box('#c7797f', 'SUÍNA'))
+        + g(1370, 90, 8, 0.6, phone())
+    )
+
+
+@scene('itr-calamidade-15574', '#4f7942', (40, 90, 1100))
+def _():
+    rows = label_rows([('Lei', '15.574'), ('No Diário Oficial', '7/12'), ('Imposto', 'ITR'), ('Calamidade', 'ano anterior'), ('Efeito', 'área utilizada')], 46, 170, 428, 64, 22, hl=(4, '#dff0d0'))
+    farm = ('<rect width="640" height="480" rx="16" fill="#f4efdd"/>'
+            '<rect x="30" y="30" width="280" height="200" fill="#9cc069"/><rect x="330" y="30" width="280" height="200" fill="#d9bd6a"/>'
+            '<rect x="30" y="250" width="280" height="200" fill="#c99a5b"/><rect x="330" y="250" width="280" height="200" fill="#8fb4d6"/>'
+            + ''.join(f'<path d="M45 {y} H295" stroke="#6f9448" stroke-width="8"/>' for y in range(60, 220, 34))
+            + ''.join(f'<path d="M350 {y} q30 -18 60 0 t60 0 t60 0 t60 0" stroke="#fff" stroke-width="7" fill="none"/>' for y in range(290, 440, 40))
+            + '<rect x="330" y="250" width="280" height="200" fill="none" stroke="#e03131" stroke-width="10" stroke-dasharray="26 16"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'LEI DO ITR', '#24421c', rows))
+        + g(660, 130, 3, 1, farm)
+        + g(1340, 110, 8, 1, calculator().replace('1.621,00', 'ITR'))
+        + g(1100, 690, -20, 1, pen(330, '#c0392b'), 'shs')
+        + g(720, 700, -4, 1, tag('SAFRA PERDIDA', 420, '#f4a261'))
+    )

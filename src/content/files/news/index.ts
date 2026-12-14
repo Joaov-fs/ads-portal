@@ -473,7 +473,9 @@ import { newsPeDeMeiaLicenciaturasAte1812 } from './pe-de-meia-licenciaturas-202
 import { newsIpva2027MatoGrossoDoSul } from './ipva-2027-mato-grosso-do-sul-15-por-cento-ate-28-12';
 import { newsTemporalRsAlertaVermelho14Dezembro } from './temporal-rs-alerta-vermelho-ate-9h-de-14-12-cinco-regioes';
 import { newsCepDigitalPortaria25468 } from './cep-digital-portaria-preve-novo-sistema-dos-correios';
+import { newsChinaHabilitaSeteFrigorificos } from './china-habilita-7-frigorificos-brasileiros-carne-dezembro-2026';
 export const newsFiles = [
+  newsChinaHabilitaSeteFrigorificos,
   newsBrinquedosNatalSeloInmetro,
   newsInssAutonomoVence15Dezembro,
   newsLulaMinistrosDepoisDoG20,
