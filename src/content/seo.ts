@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'anvisa-proibe-botox-letybo-falsificado-lotes-14-12':
+    'Anvisa proíbe botox falso: veja os lotes',
   'contas-de-politicos-senado-vota-15-12-texto-sem-prisao':
     'Conta para políticos: texto sem prisão',
   'desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12':

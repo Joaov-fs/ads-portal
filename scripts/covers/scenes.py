@@ -6761,3 +6761,40 @@ def _():
         + g(720, 720, -5, 1, envelope(300, 190, '#f6f1e6', '#e6dcc6'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('anvisa-botox-falso-14-12', '#1b5e66', (40, 90, 1100))
+def _():
+    rows = label_rows([('Letybo 200 UI', 'falsificado'), ('Lote', 'HGB25045'), ('Lote', 'HGA25094'), ('Diário Oficial', '14/12'), ('Uso', 'proibido')], 46, 170, 428, 64, 22, hl=(4, '#ffc9c9'))
+    vial = lambda cap, lote: (f'<rect x="-62" y="-150" width="124" height="46" rx="10" fill="{cap}"/><rect x="-44" y="-108" width="88" height="34" fill="#cfd8dc"/>'
+                              '<rect x="-80" y="-80" width="160" height="250" rx="30" fill="#e7f5ff" stroke="#9fb8c4" stroke-width="6"/>'
+                              '<rect x="-80" y="-20" width="160" height="130" fill="#fff"/>'
+                              '<text y="20" font-size="26" font-weight="800" text-anchor="middle" fill="#2d3436">200 UI</text>'
+                              f'<text y="72" font-size="21" font-weight="700" text-anchor="middle" fill="#c92a2a">{lote}</text>')
+    syringe = ('<rect x="0" y="-22" width="300" height="44" rx="10" fill="#f1f3f5" stroke="#9fb8c4" stroke-width="5"/>'
+               '<rect x="-90" y="-8" width="90" height="16" fill="#adb5bd"/><rect x="-104" y="-36" width="18" height="72" rx="8" fill="#868e96"/>'
+               '<rect x="300" y="-10" width="36" height="20" fill="#adb5bd"/><rect x="336" y="-3" width="110" height="6" fill="#dee2e6"/>'
+               + ''.join(f'<rect x="{x}" y="-22" width="5" height="22" fill="#868e96"/>' for x in (60, 110, 160, 210)))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ALERTA SANITÁRIO', '#0b3d43', rows))
+        + g(780, 330, -5, 1.15, vial('#e8590c', 'HGB25045'))
+        + g(1030, 350, 6, 1.15, vial('#7048e8', 'HGA25094'))
+        + g(1240, 250, 0, 1, '<g transform="translate(120 0)">' + stamp('PROIBIDO', 280) + '</g>')
+        + g(820, 690, -12, 1, syringe, 'shs')
+        + g(1420, 660, 0, 1, magnifier(125))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('inss-atrasados-dezembro', '#6b4a12', (40, 90, 1100))
+def _():
+    rows = label_rows([('Correção', '0,41%'), ('Fator', '1,004100'), ('R$ 1.000,00', 'R$ 1.004,10'), ('R$ 5.000,00', 'R$ 5.020,50'), ('Publicação', '14/12')], 46, 170, 428, 64, 22, hl=(0, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ATRASADOS DO INSS', '#4a3208', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14,), accent='#1e7d55', mark_color='#e8590c'))
+        + g(1270, 140, 8, 1, calculator().replace('1.621,00', '1.004,10'))
+        + g(720, 690, -6, 1, banknote(value='R$'))
+        + g(1140, 680, 5, 1, coin(64))
+        + g(1310, 730, -4, 1, coin(52))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
