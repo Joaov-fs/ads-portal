@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'orcamento-2027-receita-sobe-r-15-1-bi-cide-digital-csll-bancos':
+    'Orçamento 2027: mais R$ 15,1 bi de receita',
   'congresso-remarca-para-17-12-ldo-orcamento-2027-e-36-vetos':
     'Congresso remarca LDO e vetos para 17/12',
   'escala-5x2-stf-3-a-0-acordo-coletivo-ate-15-12':
