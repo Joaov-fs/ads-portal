@@ -6941,3 +6941,16 @@ def _():
         + g(720, 730, -5, 1, tag('ATENÇÃO', 320, '#74c0fc'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('stf-delegados-gabinetes', '#3d3a5c', (40, 90, 1100))
+def _():
+    rows = label_rows([('Placar', '6 a 1'), ('A favor', '6 ministros'), ('Contra', '1 ministro'), ('Faltam votar', '2 ministros'), ('Pedido de vista', '1 ministro')], 46, 170, 428, 64, 22, hl=(0, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'REGIMENTO INTERNO DO STF', '#2f2a6b', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(14,), accent='#5a3d7a', mark_color='#e8590c'))
+        + g(1240, 150, 6, 1, doc(300, 400, 'PROPOSTA', '#47306b', lines(30, 100, 240, 9)))
+        + g(1160, 590, -6, 1, doc(330, 240, 'GABINETES', '#7a2e2e', lines(30, 90, 270, 5)))
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

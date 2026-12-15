@@ -160,6 +160,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Prisma Fiscal: déficit de 2027 a R$ 34,7 bi',
   'rs-aviso-temporais-cheias-ate-16-12-rio-uruguai-inmet-300-mm':
     'RS: aviso de cheias vale até 16/12',
+  'stf-6-a-1-contra-delegados-e-militares-em-gabinetes-de-ministros':
+    'STF tem 6 a 1 contra delegados em gabinetes',
   'temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms':
     'Temporal 15/12: 872 cidades em alerta laranja',
   'ipva-2027-rio-grande-do-sul-desconto-ate-26-21':
