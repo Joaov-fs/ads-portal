@@ -150,6 +150,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Balança: superávit de US$ 1,459 bi na 2ª semana',
   'anvisa-proibe-botox-letybo-falsificado-lotes-14-12':
     'Anvisa proíbe botox falso: veja os lotes',
+  'calendario-inss-2027-janeiro-paga-de-25-01-a-05-02':
+    'Calendário INSS 2027: janeiro paga de 25/01 a 05/02',
   'inss-atrasados-correcao-0-41-dezembro-2026':
     'INSS: atrasados têm correção de 0,41% em dezembro',
   'contas-de-politicos-senado-vota-15-12-texto-sem-prisao':

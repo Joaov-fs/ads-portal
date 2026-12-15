@@ -6800,6 +6800,19 @@ def _():
     )
 
 
+@scene('inss-calendario-2027', '#1f4d3a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Até 1 salário mínimo', '25/01 a 05/02'), ('Acima do piso', '01/02 a 05/02'), ('Consulta', 'Meu INSS'), ('Central', '135'), ('Ano', '2027')], 46, 170, 428, 64, 22, hl=(0, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'CALENDÁRIO INSS 2027', '#14382a', rows))
+        + g(660, 110, 3, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(25,), accent='#2b7a57', mark_color='#e8590c'))
+        + g(1250, 150, 6, 1, card(label='BENEFÍCIO'))
+        + g(1180, 640, -4, 1, coin(60))
+        + g(720, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
 @scene('balanca-2a-semana-dezembro', '#155e6e', (40, 90, 1100))
 def _():
     rows = label_rows([('Exportações', 'US$ 9,996 bi'), ('Importações', 'US$ 8,537 bi'), ('Saldo', 'US$ 1,459 bi'), ('No mês', 'US$ 2,612 bi'), ('No ano', 'US$ 81,085 bi')], 46, 170, 428, 64, 22, hl=(2, '#c3fae8'))
