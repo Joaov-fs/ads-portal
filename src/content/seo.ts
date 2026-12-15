@@ -336,6 +336,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'CBS em 2027: Senado aprova teto de 10,5%',
   'pacote-fiscal-relator-ir-5-lci-lca-retira-taxacao-do-agro':
     'IR de 5% em LCI e LCA: o que muda no pacote',
+  'prova-nacional-docente-resultado-15-12-como-ver-a-nota':
+    'PND 2026: resultado sai em 15/12, veja a nota',
   'mec-13-522-vagas-professor-tecnico-universidades-federais':
     'Federais ganham 13,5 mil vagas: o que muda',
   'copom-mantem-selic-em-13-75-em-9-12-quanto-rende-r-10-mil':

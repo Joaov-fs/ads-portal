@@ -1,3 +1,4 @@
+import { newsPndResultado15Dezembro } from './prova-nacional-docente-resultado-15-12-como-ver-a-nota';
 import { newsCalendarioInss2027 } from './calendario-inss-2027-janeiro-paga-de-25-01-a-05-02';
 import { newsOrcamento2027Receita151 } from './orcamento-2027-receita-sobe-r-15-1-bi-cide-digital-csll-bancos';
 import { newsCongressoRemarca1712 } from './congresso-remarca-para-17-12-ldo-orcamento-2027-e-36-vetos';
@@ -999,4 +1000,5 @@ export const newsFiles = [
   newsPl2896Senado16DezembroQuarentenaAgencias,
   newsRsAvisoCheias16Dezembro,
   newsStfDelegadosGabinetes6a1,
+  newsPndResultado15Dezembro,
 ] as const;

@@ -6981,3 +6981,20 @@ def _():
         + g(740, 710, -6, 1, cup(95))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('pnd-resultado-15-12', '#5a3b6e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Resultado em', '15/12'), ('Inscritos', '625,9 mil'), ('Cidades', '806'), ('Licenciaturas', '21'), ('Entes aderentes', '2.031')], 46, 170, 428, 64, 22, hl=(0, '#ffec99'))
+    screen = ('<rect x="14" y="60" width="222" height="380" rx="12" fill="#f3e8ff"/>'
+              '<text x="125" y="140" font-size="26" font-weight="800" text-anchor="middle" fill="#5a3b6e">BOLETIM</text>'
+              '<text x="125" y="190" font-size="22" font-weight="700" text-anchor="middle" fill="#5a3b6e">DE DESEMPENHO</text>'
+              '<text x="125" y="300" font-size="90" font-weight="800" text-anchor="middle" fill="#2d3436">15/12</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PROVA NACIONAL DOCENTE', '#5a3b6e', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#7a4fa0', mark_color='#e8590c'))
+        + g(1250, 520, 8, 0.72, phone(screen=screen))
+        + g(1240, 130, 6, 1, doc(300, 300, 'PROFESSOR', '#47306b', lines(30, 100, 240, 7)))
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
