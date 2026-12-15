@@ -312,6 +312,7 @@ import { newsPix2027AgendaFraudeMensagens } from './pix-2027-indicador-de-fraude
 import { newsTrabucoFebrabanPrimeiraFala } from './trabuco-febraban-primeira-fala-metas-fiscais-conter-gastos-e-estabilizar-a-divida';
 import { newsTrabucoMinistroFazenda2027 } from './trabuco-aceita-convite-de-lula-e-sera-ministro-da-fazenda-a-partir-de-2027';
 import { newsIgpmNovembro2026 } from './igp-m-novembro-1-24-acumulado-6-26-aluguel-de-r-2-000-vai-a-r-2-125-20';
+import { newsPl2896Senado16DezembroQuarentenaAgencias } from './pl-2896-2022-senado-retoma-em-16-12-quarentena-de-agencias-reguladoras';
 import { newsSenadoPl2896QuarentenaEstatais } from './pl-2896-2022-senado-analisa-em-1-12-quarentena-de-estatais-de-3-anos-para-1-mes';
 import { newsSuperavitOutubro2026 } from './contas-do-governo-superavit-de-r-52-3-bi-em-outubro-acima-da-projecao-de-r-43-4-bi';
 import { newsDiaDDengue2026 } from './dia-d-contra-dengue-28-11-dez-estados-e-df-e-saude-envia-mensagens-a-30-milhoes';
@@ -989,4 +990,5 @@ export const newsFiles = [
   newsPrismaFiscalDezembro2026,
   newsDesenrolaVotacao15Dezembro,
   newsContasPoliticos15DezembroSemPrisao,
+  newsPl2896Senado16DezembroQuarentenaAgencias,
 ] as const;

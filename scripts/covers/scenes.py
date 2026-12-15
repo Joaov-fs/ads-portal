@@ -6907,3 +6907,16 @@ def _():
         + g(820, 720, 0, 1, coin(48))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('quarentena-agencias-16-12', '#2b5f5b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Sessão', '16/12, 14h'), ('Prazo atual', '36 meses'), ('Texto da Câmara', '30 dias'), ('Em debate', '90 dias'), ('Projeto', 'PL 2.896/2022')], 46, 170, 428, 64, 22, hl=(0, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'QUARENTENA EM AGÊNCIAS', '#1d3b5c', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#7a3e8e', mark_color='#e8590c'))
+        + g(1240, 150, 6, 1, doc(300, 400, 'SUBSTITUTIVO', '#47306b', lines(30, 100, 240, 9)))
+        + g(1160, 590, -6, 1, doc(330, 240, 'AGÊNCIAS', '#7a2e2e', lines(30, 90, 270, 5)))
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

@@ -280,6 +280,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dólar sobe a R$ 5,78 e Bolsa cai 1,51% em 10/12',
   'senado-aprova-big-techs-lci-lca-pl-6155-volta-a-camara':
     'Senado aprova taxa de big techs e IR em LCI e LCA',
+  'pl-2896-2022-senado-retoma-em-16-12-quarentena-de-agencias-reguladoras':
+    'Senado retoma quarentena de agências em 16/12',
   'lula-e-alckmin-diplomados-no-tse-posse-em-5-de-janeiro':
     'Lula e Alckmin são diplomados; posse em 5/1',
   'bolsa-familia-dezembro-19-02-milhoes-de-familias-media-r-782-99':
