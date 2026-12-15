@@ -6920,3 +6920,24 @@ def _():
         + g(740, 710, -6, 1, cup(95))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('rs-aviso-cheias-16-12', '#1f5a73', (40, 90, 1100))
+def _():
+    rows = label_rows([('Aviso nº', '27/2026'), ('Vale até', '16/12'), ('Rio', 'Uruguai'), ('Chuva no dia', '30 a 80 mm'), ('SMS com CEP', '40199')], 46, 170, 428, 64, 22, hl=(1, '#cfe8ff'))
+    cloud = ('<g fill="#dfe6ee"><circle cx="-90" cy="20" r="80"/><circle cx="10" cy="-30" r="110"/><circle cx="120" cy="20" r="85"/>'
+             '<rect x="-150" y="20" width="330" height="85" rx="42"/></g>'
+             + ''.join(f'<path d="M{x} 130 l-22 55" stroke="#74c0fc" stroke-width="13" stroke-linecap="round"/>' for x in (-120, -75, -30, 20, 70, 115, 160))
+             + '<path d="M-150 270 q50 -30 100 0 t100 0 t100 0 t100 0" stroke="#74c0fc" stroke-width="14" fill="none" stroke-linecap="round"/>')
+    screen = ('<rect x="14" y="60" width="222" height="380" rx="12" fill="#e7f5ff"/>'
+              '<text x="125" y="140" font-size="28" font-weight="800" text-anchor="middle" fill="#1864ab">DEFESA CIVIL</text>'
+              '<text x="125" y="260" font-size="96" font-weight="800" text-anchor="middle" fill="#2d3436">199</text>'
+              '<text x="125" y="340" font-size="24" font-weight="700" text-anchor="middle" fill="#46504c">Bombeiros 193</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'AVISO DE CHEIAS NO RS', '#1864ab', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#1864ab', mark_color='#e8590c'))
+        + g(1400, 230, 0, 1, cloud)
+        + g(1250, 560, 8, 0.72, phone(screen=screen))
+        + g(720, 730, -5, 1, tag('ATENÇÃO', 320, '#74c0fc'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

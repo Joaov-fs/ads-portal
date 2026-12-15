@@ -491,6 +491,7 @@ import { newsItrCalamidadeLei15574 } from './itr-2027-calamidade-publica-lei-155
 import { newsLulaG20MiamiAgenda } from './lula-no-g20-em-miami-agenda-14-e-15-12-xi-mexico-canada';
 import { newsTarifaSocialPrazoAbril2027 } from './tarifa-social-prazo-do-cadastro-vai-a-30-4-2027';
 import { newsIpva2027RioGrandeDoSul } from './ipva-2027-rio-grande-do-sul-desconto-ate-26-21';
+import { newsRsAvisoCheias16Dezembro } from './rs-aviso-temporais-cheias-ate-16-12-rio-uruguai-inmet-300-mm';
 import { newsTemporalLaranja15Dezembro } from './temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms';
 import { newsPrismaFiscalDezembro2026 } from './prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi';
 import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12';
@@ -991,4 +992,5 @@ export const newsFiles = [
   newsDesenrolaVotacao15Dezembro,
   newsContasPoliticos15DezembroSemPrisao,
   newsPl2896Senado16DezembroQuarentenaAgencias,
+  newsRsAvisoCheias16Dezembro,
 ] as const;

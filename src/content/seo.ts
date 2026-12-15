@@ -158,6 +158,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Desenrola 3.0: votação da MP em 15/12',
   'prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi':
     'Prisma Fiscal: déficit de 2027 a R$ 34,7 bi',
+  'rs-aviso-temporais-cheias-ate-16-12-rio-uruguai-inmet-300-mm':
+    'RS: aviso de cheias vale até 16/12',
   'temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms':
     'Temporal 15/12: 872 cidades em alerta laranja',
   'ipva-2027-rio-grande-do-sul-desconto-ate-26-21':
