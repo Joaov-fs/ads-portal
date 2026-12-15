@@ -6875,3 +6875,35 @@ def _():
         + g(740, 710, -6, 1, cup(95))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('congresso-17-12-vetos', '#1f5c4a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Sessão', '17/12, 12h'), ('Vetos na pauta', '36'), ('Parciais', '30'), ('Totais', '6'), ('Para derrubar', '257 e 41')], 46, 170, 428, 64, 22, hl=(0, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PAUTA DO CONGRESSO', '#123c30', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(17,), accent='#1d4e89', mark_color='#e8590c'))
+        + g(1240, 140, 6, 1, doc(300, 400, 'LDO 2027', '#47306b', lines(30, 100, 240, 9)))
+        + g(1160, 590, -6, 1, doc(330, 240, 'VETOS', '#7a2e2e', lines(30, 90, 270, 5)))
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('orcamento-receita-15-bi', '#5a3d7a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Cide digital', 'R$ 7 bi'), ('CSLL dos bancos', 'R$ 4 bi'), ('Investimentos', 'R$ 2,5 bi'), ('Sistema S', 'R$ 1,5 bi'), ('Revisão total', 'R$ 15,1 bi')], 46, 170, 428, 64, 22, hl=(4, '#b2f2bb'))
+    screen = ('<text x="115" y="90" font-size="28" font-weight="800" text-anchor="middle" fill="#2f1e45">Cide digital</text>'
+              '<text x="115" y="200" font-size="72" font-weight="800" text-anchor="middle" fill="#2f9e44">5%</text>'
+              '<text x="115" y="260" font-size="22" text-anchor="middle" fill="#555">sobre a receita</text>')
+    bancos = '<text x="165" y="170" font-size="54" font-weight="800" text-anchor="middle" fill="#1d4e89">25%</text>'
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ORÇAMENTO 2027', '#2f1e45', rows))
+        + g(720, 130, 5, 1, phone(250, 480, screen))
+        + g(1100, 150, -7, 1.2, banknote(value='R$'))
+        + g(1160, 330, 8, 1.2, banknote(value='R$'))
+        + g(1120, 560, -4, 1, doc(330, 260, 'BANCOS: CSLL', '#1d4e89', bancos))
+        + g(1500, 650, 0, 1, coin(58))
+        + g(820, 720, 0, 1, coin(48))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

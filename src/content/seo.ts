@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'congresso-remarca-para-17-12-ldo-orcamento-2027-e-36-vetos':
+    'Congresso remarca LDO e vetos para 17/12',
   'escala-5x2-stf-3-a-0-acordo-coletivo-ate-15-12':
     'Escala 5x2: STF soma 3 a 0 e sem acordo vale 8h24',
   'passaporte-pelo-gov-br-como-pedir-e-quanto-custa':
@@ -227,7 +229,7 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'onibus-no-fim-de-ano-2026-atraso-reembolso-bagagem-e-gratuidade':
     'Ônibus atrasou? Veja quando há reembolso',
   'ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos':
-    'LDO 2027: Congresso vota em 15/12 com 34 vetos',
+    'LDO 2027 e vetos: sessão passa para 17/12',
   'cesta-basica-novembro-2026-sobe-nas-27-capitais-sp-r-1-018':
     'Cesta básica sobe nas 27 capitais em novembro',
   'emenda-143-promulgada-ajuste-fiscal-o-que-ja-vale':

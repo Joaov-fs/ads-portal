@@ -4,9 +4,9 @@ export const newsLdo2027Vetos1512 = {
   kind: 'news',
   slug: 'ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos',
   title:
-    'Congresso marca para 15/12 a votação da LDO de 2027 e de 34 vetos presidenciais',
+    'LDO de 2027 e vetos: sessão do Congresso prevista para 15/12 passa a 17/12',
   description:
-    'Sessão do Congresso em 15/12, às 10h, tem a LDO de 2027, com meta de superávit de R$ 73,22 bilhões, e 34 vetos. Entenda o que muda.',
+    'Atualizado: a sessão do Congresso passou para 17/12, às 12h, com a LDO de 2027 e 36 vetos. A meta de superávit é de R$ 73,22 bilhões.',
   category: 'politica',
   coverImage: {
     src: '/images/news/ldo-2027-congresso-vota-em-15-12-junto-com-34-vetos.jpg',
@@ -15,13 +15,13 @@ export const newsLdo2027Vetos1512 = {
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-12',
-  updatedAt: '2026-12-12',
+  updatedAt: '2026-12-14',
   tags: ['ldo', 'orcamento', 'congresso', 'vetos', 'contas-publicas'],
   featuredCalculators: ['porcentagem'],
   highlights: [
     {
-      value: '15/12',
-      label: 'Sessão do Congresso, às 10h',
+      value: '17/12',
+      label: 'Nova data da sessão, às 12h',
       note: 'LDO e vetos na mesma pauta.',
     },
     {
@@ -30,9 +30,9 @@ export const newsLdo2027Vetos1512 = {
       note: 'Equivale a 0,5% do PIB.',
     },
     {
-      value: '34',
+      value: '36',
       label: 'Vetos presidenciais na pauta',
-      note: '29 parciais e 5 totais.',
+      note: '30 parciais e 6 totais.',
     },
     {
       value: 'R$ 2,56 tri',
@@ -44,8 +44,9 @@ export const newsLdo2027Vetos1512 = {
     {
       heading: 'O que o Congresso vai votar',
       paragraphs: [
-        'Deputados e senadores se reúnem em sessão conjunta na terça-feira, 15/12, às 10h. O principal item é o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, o PLN 2/2026. A Comissão Mista de Orçamento aprovou o relatório final em 9/12, e o texto agora depende do plenário do Congresso.',
-        'A mesma pauta traz 34 vetos do presidente da República, além de projetos de crédito e de resolução. Entre os vetos parciais citados estão trechos da Lei Geral do Esporte, do ECA Digital e do marco legal do transporte público coletivo urbano. Entre os vetos totais estão o uso do vale-cultura em atividades esportivas e as idades máximas para ingresso nas polícias militares e nos bombeiros militares estaduais.',
+        'Atualização de 14/12: a sessão foi remarcada para 17/12, às 12h, e a pauta passou a ter 36 vetos, sendo 30 parciais e 6 totais.',
+        'Deputados e senadores se reúnem em sessão conjunta. O principal item é o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, o PLN 2/2026. A Comissão Mista de Orçamento aprovou o relatório final em 9/12, e o texto agora depende do plenário do Congresso.',
+        'A mesma pauta traz os vetos do presidente da República, além de projetos de crédito e de resolução. Entre os vetos parciais citados estão trechos da Lei Geral do Esporte, do ECA Digital e do marco legal do transporte público coletivo urbano. Entre os vetos totais estão o uso do vale-cultura em atividades esportivas e as idades máximas para ingresso nas polícias militares e nos bombeiros militares estaduais.',
         'Para derrubar um veto, a Constituição exige a maioria absoluta nas duas Casas, ou seja, pelo menos 257 deputados e 41 senadores. Sem esses votos, o veto é mantido e o trecho vetado fica fora da lei.',
       ],
     },
@@ -85,7 +86,7 @@ export const newsLdo2027Vetos1512 = {
     {
       heading: 'Como acompanhar',
       paragraphs: [
-        'A sessão pode ser acompanhada pelos canais oficiais do Senado e da Câmara. Se a LDO for aprovada em 15/12, ela segue para sanção do presidente, que ainda pode vetar trechos. Mudanças feitas no plenário podem alterar os números desta reportagem.',
+        'A sessão pode ser acompanhada pelos canais oficiais do Senado e da Câmara. Se a LDO for aprovada, ela segue para sanção do presidente, que ainda pode vetar trechos. Mudanças feitas no plenário podem alterar os números desta reportagem.',
         'Quem tem interesse em um dos vetos deve conferir o resultado item a item: cada um é decidido separadamente, e a derrubada de um não afeta os demais.',
       ],
     },
