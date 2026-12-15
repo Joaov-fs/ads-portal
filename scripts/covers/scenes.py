@@ -6954,3 +6954,17 @@ def _():
         + g(740, 710, -6, 1, cup(95))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('ata-copom-15-12', '#34506b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Selic mantida', '13,75%'), ('Inflação 2026', '5,5%'), ('Inflação 2027', '5,1%'), ('2º tri de 2028', '3,6%'), ('Teto da meta', '4,5%')], 46, 170, 428, 64, 22, hl=(2, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ATA DO COPOM', '#1d3b5c', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#2b5f8a', mark_color='#e8590c'))
+        + g(1240, 150, 6, 1, chart_paper(w=300, h=240, pts=(0.3, 0.45, 0.4, 0.6, 0.55, 0.7), color='#e03131', title='INFLAÇÃO'))
+        + g(1300, 600, 0, 1.2, coin(58))
+        + g(1150, 700, 0, 1, coin(46))
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

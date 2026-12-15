@@ -304,6 +304,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Bolsa Família e emprego temporário: regras',
   'stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497':
     'STF julgará cálculo da aposentadoria PcD',
+  'ata-copom-15-12-inflacao-5-1-em-2027-e-juros-altos-por-mais-tempo':
+    'Ata do Copom: inflação de 5,1% e juros altos',
   'tesouro-direto-10-12-prefixado-paga-14-53-apos-copom':
     'Tesouro Direto paga até 14,53% após Copom',
   'ldo-2027-comissao-aprova-meta-de-superavit-de-r-73-2-bilhoes':

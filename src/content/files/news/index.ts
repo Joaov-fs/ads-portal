@@ -442,6 +442,7 @@ import { newsBpcRendaCuidadorSug26 } from './bpc-renda-do-cuidador-familiar-pode
 import { newsChuvasSpEmergencia10Cidades } from './chuvas-sp-emergencia-em-10-cidades-auxilio-de-r-1-000-por-familia';
 import { newsServicosOutubro2026 } from './servicos-outubro-2026-queda-de-0-3-ibge-bets-e-menos-dias-uteis';
 import { newsLdo2027ComissaoAprova } from './ldo-2027-comissao-aprova-meta-de-superavit-de-r-73-2-bilhoes';
+import { newsAtaCopom1512Inflacao2027 } from './ata-copom-15-12-inflacao-5-1-em-2027-e-juros-altos-por-mais-tempo';
 import { newsTesouroDireto1012Prefixado } from './tesouro-direto-10-12-prefixado-paga-14-53-apos-copom';
 import { newsStfAposentadoriaPcdTema1497 } from './stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497';
 import { newsBolsaFamiliaTrabalhoTemporario } from './bolsa-familia-trabalho-temporario-fim-de-ano-regra-de-protecao';
@@ -935,6 +936,7 @@ export const newsFiles = [
   newsServicosOutubro2026,
   newsLdo2027ComissaoAprova,
   newsTesouroDireto1012Prefixado,
+  newsAtaCopom1512Inflacao2027,
   newsStfAposentadoriaPcdTema1497,
   newsBolsaFamiliaTrabalhoTemporario,
   newsSaude759VagasTemporarias,
