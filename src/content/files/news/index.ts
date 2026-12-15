@@ -1,3 +1,4 @@
+import { newsOrcamento2027Receita151 } from './orcamento-2027-receita-sobe-r-15-1-bi-cide-digital-csll-bancos';
 import { newsCongressoRemarca1712 } from './congresso-remarca-para-17-12-ldo-orcamento-2027-e-36-vetos';
 import { newsStfEscala5x2Placar3a0 } from './escala-5x2-stf-3-a-0-acordo-coletivo-ate-15-12';
 import { newsPassaportePeloGovBr } from './passaporte-pelo-gov-br-como-pedir-e-quanto-custa';
@@ -495,6 +496,7 @@ import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-13
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 
 export const newsFiles = [
+  newsOrcamento2027Receita151,
   newsCongressoRemarca1712,
   newsStfEscala5x2Placar3a0,
   newsPassaportePeloGovBr,
