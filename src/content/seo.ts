@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai':
+    'Sistema S: retenção vai a 7% e corta vagas do Senai',
   'orcamento-2027-receita-sobe-r-15-1-bi-cide-digital-csll-bancos':
     'Orçamento 2027: mais R$ 15,1 bi de receita',
   'congresso-remarca-para-17-12-ldo-orcamento-2027-e-36-vetos':

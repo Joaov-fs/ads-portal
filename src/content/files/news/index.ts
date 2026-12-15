@@ -1,3 +1,4 @@
+import { newsSistemaSRetencao7PorCentoSenai } from './sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai';
 import { newsPndResultado15Dezembro } from './prova-nacional-docente-resultado-15-12-como-ver-a-nota';
 import { newsCalendarioInss2027 } from './calendario-inss-2027-janeiro-paga-de-25-01-a-05-02';
 import { newsOrcamento2027Receita151 } from './orcamento-2027-receita-sobe-r-15-1-bi-cide-digital-csll-bancos';
@@ -1001,4 +1002,5 @@ export const newsFiles = [
   newsRsAvisoCheias16Dezembro,
   newsStfDelegadosGabinetes6a1,
   newsPndResultado15Dezembro,
+  newsSistemaSRetencao7PorCentoSenai,
 ] as const;

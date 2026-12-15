@@ -6998,3 +6998,20 @@ def _():
         + g(740, 710, -6, 1, cup(95))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('sistema-s-senai-vagas', '#8a4b12', (40, 90, 1100))
+def _():
+    rows = label_rows([('Retenção hoje', '3,5%'), ('Retenção em 2027', '7%'), ('Vagas Senai', '300 mil'), ('Impacto 2027', 'R$ 1,5 bi'), ('Perda até 2030', 'R$ 6,4 bi')], 46, 170, 428, 64, 22, hl=(2, '#ffec99'))
+    screen = ('<text x="125" y="110" font-size="28" font-weight="800" text-anchor="middle" fill="#8a4b12">Retenção</text>'
+              '<text x="125" y="230" font-size="84" font-weight="800" text-anchor="middle" fill="#c92a2a">7%</text>'
+              '<text x="125" y="290" font-size="22" text-anchor="middle" fill="#555">a partir de 2027</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'SISTEMA S: 2027', '#6b3a0e', rows))
+        + g(720, 130, 5, 1, phone(250, 480, screen))
+        + g(1100, 150, -7, 1.2, banknote(value='R$'))
+        + g(1120, 400, 6, 1, doc(330, 260, 'CURSOS GRATUITOS', '#1d4e89', '<text x="165" y="170" font-size="54" font-weight="800" text-anchor="middle" fill="#c92a2a">-20%</text>'))
+        + g(1500, 650, 0, 1, coin(58))
+        + g(820, 720, 0, 1, coin(48))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
