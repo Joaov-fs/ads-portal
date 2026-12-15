@@ -1,3 +1,4 @@
+import { newsPixComprovanteMarco2027 } from './pix-comprovante-marco-2027-bancos-sem-propaganda-med-80-dias';
 import { newsSistemaSRetencao7PorCentoSenai } from './sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai';
 import { newsPndResultado15Dezembro } from './prova-nacional-docente-resultado-15-12-como-ver-a-nota';
 import { newsCalendarioInss2027 } from './calendario-inss-2027-janeiro-paga-de-25-01-a-05-02';
@@ -1003,4 +1004,5 @@ export const newsFiles = [
   newsStfDelegadosGabinetes6a1,
   newsPndResultado15Dezembro,
   newsSistemaSRetencao7PorCentoSenai,
+  newsPixComprovanteMarco2027,
 ] as const;

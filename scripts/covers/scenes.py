@@ -7015,3 +7015,14 @@ def _():
         + g(820, 720, 0, 1, coin(48))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('pix-comprovante-marco-2027', '#0b5c73', (50, 100, 740))
+def _():
+    rows = label_rows([('Novas regras do Pix', '1º/03/2027'), ('Prazo para pedir o MED', '80 dias'), ('Resposta do banco', 'até 11 dias'), ('Comprovante', 'sem propaganda')], 46, 170, 408, 64, 21, hl=(0, '#d4eef5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'PIX: REGRAS DE 2027', '#0b5c73', rows))
+        + g(640, 130, 5, 1, calendar_month('MARÇO 2027', 1, 31, (1,), w=470, h=500, accent='#0b5c73', mark_color='#e67e22'))
+        + g(1230, 150, 7, 1, phone(250, 500, phone_screen('Comprovante Pix', '1º/03', 'sem anúncios', '#0b5c73')))
+        + g(1180, 690, 3, 1, coins_stack(3), 'sh')
+    )

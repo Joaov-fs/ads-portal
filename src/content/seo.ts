@@ -148,6 +148,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dólar a R$ 5,77 e Ibovespa a 163 mil em 14/12',
   'caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes':
     'Caixa não vai comprar o BRB: o que muda',
+  'pix-comprovante-marco-2027-bancos-sem-propaganda-med-80-dias':
+    'Pix muda em 1º/03/2027: comprovante sem anúncio',
   'balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi':
     'Balança: superávit de US$ 1,459 bi na 2ª semana',
   'anvisa-proibe-botox-letybo-falsificado-lotes-14-12':
