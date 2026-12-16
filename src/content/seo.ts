@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado':
     'PLP 321: catadores e voo regional vão ao Senado',
+  'trabalho-domestico-mulheres-19-7-horas-semana-ibge':
+    'IBGE: mulheres gastam 19,7 h por semana em casa',
   'sistema-de-pagamentos-marco-legal-pl-2926-vai-a-sancao':
     'Sistema de pagamentos ganha nova regra no Senado',
   'incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao':
