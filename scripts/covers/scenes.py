@@ -7052,3 +7052,59 @@ def _():
         + g(1010, 690, 3, 1, coins_stack(3), 'sh')
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('temporal-laranja-16-12', '#3d4a5c', (40, 90, 1100))
+def _():
+    rows = label_rows([('Nível', 'laranja'), ('Chuva por hora', '30 a 60 mm'), ('Chuva no dia', '50 a 100 mm'), ('Vento', '60 a 100 km/h'), ('Granizo', 'pode cair')], 46, 170, 428, 64, 22, hl=(0, '#ffd8a8'))
+    screen = ('<path d="M55 170 q10-60 70-55 q50-30 80 25 q40 10 20 50 l-170 0 q-20-5 0-20z" fill="#8a97a8"/>'
+              '<path d="M130 195 l-30 60 h30 l-15 55 l60-80 h-32 l18-35z" fill="#f59f00"/>'
+              '<text x="125" y="370" font-size="54" font-weight="800" text-anchor="middle" fill="#e8590c">16/12</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'AVISO DE TEMPESTADE', '#c2500b', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#3d4a5c', mark_color='#e8590c'))
+        + g(1270, 130, 7, 1, phone(250, 500, screen))
+        + g(1010, 690, -10, 1, keys())
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('escala-5x2-comeca-16-12', '#1f5c4a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Jornada semanal', '42 horas'), ('Dias de trabalho', '5'), ('Folgas', '2'), ('Divisor da hora', '210'), ('Salário', 'sem redução')], 46, 170, 428, 64, 22, hl=(0, '#c3fae8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ESCALA 5x2', '#1f5c4a', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#1f5c4a', mark_color='#e8590c'))
+        + g(1420, 300, 0, 0.9, clock(150, 8, 24))
+        + g(1210, 520, 5, 0.85, booklet())
+        + g(740, 710, -6, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('desenrola-camara-365', '#6a2f4f', (40, 90, 1100))
+def _():
+    rows = label_rows([('A favor', '365'), ('Contra', '105'), ('Abstenção', '1'), ('Próximo passo', 'Senado'), ('Prazo da MP', '4/3/2027')], 46, 170, 428, 64, 22, hl=(0, '#ffdeeb'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'MP 1.393: CÂMARA', '#6a2f4f', rows))
+        + g(660, 130, 4, 1, boleto(title='DÍVIDA ATRASADA', accent='#6a2f4f', amount='R$ 5.000,00'))
+        + g(700, 420, -5, 1, boleto(title='CONTA VENCIDA', amount='R$ 1.200,00'))
+        + g(1260, 180, 7, 1, calculator())
+        + g(1280, 690, 0, 1, coins_stack(3), 'sh')
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('politica-industrial-sancao', '#7a5b16', (40, 90, 1100))
+def _():
+    rows = label_rows([('Produto nacional', 'até 20%'), ('Com tecnologia ou', ''), ('sustentabilidade', 'até 30%'), ('Relatórios', 'a cada 2 anos'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(2, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 4.133: PREFERÊNCIA', '#6b4f10', rows))
+        + g(660, 130, 4, 1, box())
+        + g(1180, 140, -6, 1, doc(340, 420, 'EDITAL', '#1d4e89', lines(30, 110, 280, 11)))
+        + g(700, 600, -6, 1, banknote(value='R$'))
+        + g(1150, 680, 0, 1, coin(58))
+        + g(1270, 710, 0, 1, coin(46))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

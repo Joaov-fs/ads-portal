@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'temporal-inmet-alerta-laranja-16-12-sp-mg-rj-pr':
+    'Alerta laranja de temporal em 16/12 no Sudeste',
   'sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai':
     'Sistema S: retenção vai a 7% e corta vagas do Senai',
   'orcamento-2027-receita-sobe-r-15-1-bi-cide-digital-csll-bancos':

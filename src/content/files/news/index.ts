@@ -1,3 +1,4 @@
+import { newsTemporalLaranja16Dezembro } from './temporal-inmet-alerta-laranja-16-12-sp-mg-rj-pr';
 import { newsPixComprovanteMarco2027 } from './pix-comprovante-marco-2027-bancos-sem-propaganda-med-80-dias';
 import { newsSistemaSRetencao7PorCentoSenai } from './sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai';
 import { newsPndResultado15Dezembro } from './prova-nacional-docente-resultado-15-12-como-ver-a-nota';
@@ -1009,4 +1010,5 @@ export const newsFiles = [
   newsPixComprovanteMarco2027,
   newsIbovespa162MilMenorNivel15Dezembro,
   newsInssEspera21DiasConcessoes48,
+  newsTemporalLaranja16Dezembro,
 ] as const;
