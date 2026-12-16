@@ -7,6 +7,7 @@ import { newsCongressoRemarca1712 } from './congresso-remarca-para-17-12-ldo-orc
 import { newsStfEscala5x2Placar3a0 } from './escala-5x2-stf-3-a-0-acordo-coletivo-ate-15-12';
 import { newsPassaportePeloGovBr } from './passaporte-pelo-gov-br-como-pedir-e-quanto-custa';
 import { newsDolar577Ibovespa14Dezembro } from './dolar-fecha-a-r-5-77-e-ibovespa-cai-a-163-mil-em-14-12';
+import { newsIbovespa162MilMenorNivel15Dezembro } from './dolar-ibovespa-15-12-bolsa-menor-nivel-desde-janeiro';
 import { newsCaixaNaoVaiComprarBrb } from './caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes';
 import { newsBalancaSegundaSemanaDezembro2026 } from './balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi';
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
@@ -1005,4 +1006,5 @@ export const newsFiles = [
   newsPndResultado15Dezembro,
   newsSistemaSRetencao7PorCentoSenai,
   newsPixComprovanteMarco2027,
+  newsIbovespa162MilMenorNivel15Dezembro,
 ] as const;
