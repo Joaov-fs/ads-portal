@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cbs-ibs-2027-novos-prazos-de-pagamento':
+    'CBS e IBS: novos prazos de pagamento em 2027',
   'anvisa-suspende-insumos-canetas-manipuladas-270-dias':
     'Anvisa suspende insumo de caneta manipulada',
   'copa-feminina-2027-senado-aprova-isencao-de-r-123-milhoes':

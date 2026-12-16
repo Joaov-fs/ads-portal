@@ -1,3 +1,4 @@
+import { newsCbsIbsPrazosPagamento2027 } from './cbs-ibs-2027-novos-prazos-de-pagamento';
 import { newsAnvisaInsumosCanetas270Dias } from './anvisa-suspende-insumos-canetas-manipuladas-270-dias';
 import { newsCopaFemininaIsencaoFiscal } from './copa-feminina-2027-senado-aprova-isencao-de-r-123-milhoes';
 import { newsIbgeEntornoPorTrecho } from './ibge-ruas-calcada-iluminacao-arvores-por-trecho-censo-2022';
@@ -1037,4 +1038,5 @@ export const newsFiles = [
   newsCamaraPlp321Senado,
   newsTrabalhoDomesticoPnad2025,
   newsAnvisaInsumosCanetas270Dias,
+  newsCbsIbsPrazosPagamento2027,
 ] as const;
