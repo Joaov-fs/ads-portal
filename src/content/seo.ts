@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ultraprocessados-alerta-alto-potencial-cancerigeno-pl-2722':
+    'Ultraprocessados: alerta de câncer no rótulo',
   'fluxo-cambial-2026-superavit-us-25-bi-ate-11-12':
     'Fluxo cambial: US$ 25,3 bi em 2026 até 11/12',
   'cobranca-de-dividas-limite-2-mensagens-por-dia-pl-3221':
