@@ -7090,7 +7090,7 @@ def _():
         g(70, 100, -3, 1, doc(520, 580, 'MP 1.393: CÂMARA', '#6a2f4f', rows))
         + g(660, 130, 4, 1, boleto(title='DÍVIDA ATRASADA', accent='#6a2f4f', amount='R$ 5.000,00'))
         + g(700, 420, -5, 1, boleto(title='CONTA VENCIDA', amount='R$ 1.200,00'))
-        + g(1260, 180, 7, 1, calculator())
+        + g(1260, 180, 7, 1, calculator().replace('1.621,00', '500,00'))
         + g(1280, 690, 0, 1, coins_stack(3), 'sh')
         + g(200, 760, -5, 1, pen(300), 'shs')
     )

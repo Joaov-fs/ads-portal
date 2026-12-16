@@ -1,3 +1,4 @@
+import { newsDesenrolaCamara365Votos } from './desenrola-3-0-camara-aprova-mp-por-365-votos-vai-ao-senado';
 import { newsEscala5x2Comeca16Dezembro } from './escala-5x2-comeca-16-12-stf-maioria-42-horas';
 import { newsTemporalLaranja16Dezembro } from './temporal-inmet-alerta-laranja-16-12-sp-mg-rj-pr';
 import { newsPixComprovanteMarco2027 } from './pix-comprovante-marco-2027-bancos-sem-propaganda-med-80-dias';
@@ -1013,4 +1014,5 @@ export const newsFiles = [
   newsInssEspera21DiasConcessoes48,
   newsTemporalLaranja16Dezembro,
   newsEscala5x2Comeca16Dezembro,
+  newsDesenrolaCamara365Votos,
 ] as const;
