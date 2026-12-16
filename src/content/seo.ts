@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'criptoativos-dinheiro-do-cliente-separado-pl-4932-vai-a-sancao':
+    'Cripto: saldo do cliente separado da corretora',
   'politica-industrial-preferencia-nacional-ate-30-por-cento-sancao':
     'Indústria nacional pode ter preferência de 30%',
   'desenrola-3-0-camara-aprova-mp-por-365-votos-vai-ao-senado':

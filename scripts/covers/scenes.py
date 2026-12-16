@@ -7108,3 +7108,46 @@ def _():
         + g(1270, 710, 0, 1, coin(46))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('cripto-patrimonio-separado', '#3b3066', (40, 90, 1100))
+def _():
+    rows = label_rows([('Saldo do cliente', 'separado'), ('Dívidas da empresa', 'não usa'), ('Na falência', 'devolve'), ('Registro acima de', 'R$ 10 mil'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(0, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 4.932: CRIPTO', '#2b2150', rows))
+        + g(680, 180, 3, 1.4, jar(level=0.6, label='SEU'))
+        + g(1220, 130, 7, 1, phone(250, 500, phone_screen('Carteira', 'R$ 5.000', 'ativos virtuais', '#3b3066')))
+        + g(1060, 660, 0, 1, coin(62, mark='B'))
+        + g(1170, 720, 0, 1, coin(48, mark='R$'))
+        + g(700, 690, -6, 1, banknote(value='R$'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('alerta-desaparecidos-celular', '#1d5a70', (40, 90, 1100))
+def _():
+    rows = label_rows([('Crianças', 'alerta'), ('Idosos', 'alerta'), ('Com deficiência', 'alerta'), ('Custo', 'grátis'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(3, '#c5f6fa'))
+    screen = ('<path d="M125 90 l80 140 h-160 z" fill="#f59f00"/><rect x="118" y="135" width="14" height="50" rx="6" fill="#fff"/><circle cx="125" cy="207" r="9" fill="#fff"/>'
+              '<text x="125" y="290" font-size="30" font-weight="800" text-anchor="middle" fill="#1d5a70">ALERTA PRI</text>'
+              '<text x="125" y="335" font-size="21" text-anchor="middle" fill="#46504c">busca na sua região</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 3.543: ALERTA', '#12414f', rows))
+        + g(660, 100, 4, 1.15, phone(250, 500, screen))
+        + g(1080, 170, -5, 1, doc(420, 420, 'REGIÃO DA BUSCA', '#2b8a3e', '<path d="M40 150 H380 M40 270 H380 M130 110 V390 M290 110 V390" stroke="#c9cfcc" stroke-width="14"/><circle cx="210" cy="220" r="80" fill="#f59f00" opacity=".25"/><circle cx="210" cy="220" r="18" fill="#e8590c"/>'))
+        + g(1100, 690, -10, 1, keys())
+        + g(1420, 690, 0, 1, cup(95))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('conta-politicos-42-30', '#5a2d2d', (40, 90, 1100))
+def _():
+    rows = label_rows([('A favor', '42'), ('Contra', '30'), ('Prisão', 'retirada'), ('Multa por dia', 'R$ 10 mil'), ('Próximo passo', 'Câmara')], 46, 170, 428, 64, 22, hl=(0, '#ffe3e3'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 2.720: PLACAR', '#4a1f1f', rows))
+        + g(660, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(15,), accent='#5a2d2d', mark_color='#e8590c'))
+        + g(1230, 170, 7, 1, card(c1='#4dabf7', c2='#1c7ed6', label='CONTA'))
+        + g(1260, 430, -6, 1, card(label='CRÉDITO'))
+        + g(1010, 690, 3, 1, coins_stack(3), 'sh')
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
