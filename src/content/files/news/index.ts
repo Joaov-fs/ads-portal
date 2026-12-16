@@ -1,3 +1,4 @@
+import { newsAlertaCelularDesaparecidos } from './alerta-por-celular-para-desaparecidos-pl-3543-vai-a-sancao';
 import { newsCriptoativosPatrimonioSeparado } from './criptoativos-dinheiro-do-cliente-separado-pl-4932-vai-a-sancao';
 import { newsPoliticaIndustrialPreferencia30 } from './politica-industrial-preferencia-nacional-ate-30-por-cento-sancao';
 import { newsDesenrolaCamara365Votos } from './desenrola-3-0-camara-aprova-mp-por-365-votos-vai-ao-senado';
@@ -511,6 +512,7 @@ import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-13
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 
 export const newsFiles = [
+  newsAlertaCelularDesaparecidos,
   newsCriptoativosPatrimonioSeparado,
   newsOrcamento2027Receita151,
   newsCongressoRemarca1712,
