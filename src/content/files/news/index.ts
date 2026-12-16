@@ -1,3 +1,4 @@
+import { newsIbgeEntornoPorTrecho } from './ibge-ruas-calcada-iluminacao-arvores-por-trecho-censo-2022';
 import { newsCamaraPlp321Senado } from './camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado';
 import { newsTrabalhoDomesticoPnad2025 } from './trabalho-domestico-mulheres-19-7-horas-semana-ibge';
 import { newsContasPoliticosAprovado42a30 } from './contas-de-politicos-senado-aprova-42-a-30-volta-a-camara';
@@ -517,6 +518,7 @@ import { newsSistemaPagamentosMarcoLegalSancao } from './sistema-de-pagamentos-m
 import { newsIncentivoReciclagemPermanente } from './incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao';
 
 export const newsFiles = [
+  newsIbgeEntornoPorTrecho,
   newsContasPoliticosAprovado42a30,
   newsAlertaCelularDesaparecidos,
   newsCriptoativosPatrimonioSeparado,

@@ -7210,3 +7210,38 @@ def _():
         + g(1430, 650, -8, 1, keys())
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('ibge-entorno-ruas', '#2f7d6d', (40, 90, 1100))
+def _():
+    rows = label_rows([('Iluminação pública', 'por trecho'), ('Calçada', 'por trecho'), ('Rampa', 'por trecho'), ('Arborização', 'por trecho'), ('Base', 'Censo 2022')], 46, 170, 428, 64, 22, hl=(0, '#d3f9d8'))
+    street = ('<rect width="640" height="520" rx="20" fill="#e9ecef"/>'
+              '<rect x="0" y="200" width="640" height="120" fill="#495057"/><rect x="270" y="0" width="110" height="520" fill="#495057"/>'
+              + ''.join(f'<rect x="{x}" y="256" width="46" height="8" fill="#fff"/>' for x in (30, 110, 190, 410, 490, 570))
+              + ''.join(f'<rect x="{x}" y="{y}" width="92" height="120" rx="10" fill="{c}"/>' for x, y, c in [(40, 40, '#f4a261'), (150, 40, '#e9c46a'), (420, 40, '#8ecae6'), (530, 40, '#f28482'), (40, 370, '#90be6d'), (150, 370, '#f4a261'), (420, 370, '#e9c46a'), (530, 370, '#8ecae6')])
+              + ''.join(f'<circle cx="{x}" cy="{y}" r="17" fill="#2b9348"/>' for x, y in [(60, 182), (160, 182), (460, 182), (560, 182), (100, 340), (500, 340)])
+              + ''.join(f'<circle cx="{x}" cy="{y}" r="10" fill="#ffd43b" stroke="#343a40" stroke-width="4"/>' for x, y in [(250, 182), (400, 182), (250, 340), (400, 340)])
+              + '<rect x="36" y="178" width="220" height="26" fill="none" stroke="#e03131" stroke-width="6"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ENTORNO DAS RUAS', '#1b4d43', rows))
+        + g(720, 170, 4, 1, street)
+        + g(1150, 540, 0, 1, magnifier(110))
+        + g(1470, 700, 0, 1, plant(90))
+        + g(830, 720, 3, 1, pen(300), 'shs')
+    )
+
+
+@scene('copa-feminina-isencao', '#5b3b8c', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 5.742/2026'), ('Renúncia', 'R$ 123,97 mi'), ('Período', '2026 a 2028'), ('Votação', 'Senado, 15/12'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(1, '#e5dbff'))
+    ball = ('<circle r="150" fill="#fff"/><path d="M0 -55 L52 -17 L32 45 L-32 45 L-52 -17 Z" fill="#212529"/>'
+            '<path d="M0 -55 L0 -146 M52 -17 L139 -46 M32 45 L86 120 M-32 45 L-86 120 M-52 -17 L-139 -46" stroke="#212529" stroke-width="10"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ISENÇÃO FISCAL', '#3b2462', rows))
+        + g(890, 310, 0, 1, ball)
+        + g(1140, 180, 3, 1.3, jar(level=0.55, label='IR'))
+        + g(1210, 520, -6, 1, banknote(value='R$'))
+        + g(900, 640, 3, 1, coins_stack(3), 'sh')
+        + g(1470, 720, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

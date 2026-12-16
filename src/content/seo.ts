@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibge-ruas-calcada-iluminacao-arvores-por-trecho-censo-2022':
+    'IBGE: veja calçada e luz por trecho de rua',
   'camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado':
     'PLP 321: catadores e voo regional vão ao Senado',
   'trabalho-domestico-mulheres-19-7-horas-semana-ibge':
