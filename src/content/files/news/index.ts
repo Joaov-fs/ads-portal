@@ -1,3 +1,4 @@
+import { newsAnvisaInsumosCanetas270Dias } from './anvisa-suspende-insumos-canetas-manipuladas-270-dias';
 import { newsCopaFemininaIsencaoFiscal } from './copa-feminina-2027-senado-aprova-isencao-de-r-123-milhoes';
 import { newsIbgeEntornoPorTrecho } from './ibge-ruas-calcada-iluminacao-arvores-por-trecho-censo-2022';
 import { newsCamaraPlp321Senado } from './camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado';
@@ -1035,4 +1036,5 @@ export const newsFiles = [
   newsIncentivoReciclagemPermanente,
   newsCamaraPlp321Senado,
   newsTrabalhoDomesticoPnad2025,
+  newsAnvisaInsumosCanetas270Dias,
 ] as const;

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'anvisa-suspende-insumos-canetas-manipuladas-270-dias':
+    'Anvisa suspende insumo de caneta manipulada',
   'copa-feminina-2027-senado-aprova-isencao-de-r-123-milhoes':
     'Copa Feminina: isenção de R$ 123,97 milhões',
   'ibge-ruas-calcada-iluminacao-arvores-por-trecho-censo-2022':

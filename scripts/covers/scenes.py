@@ -7245,3 +7245,35 @@ def _():
         + g(1470, 720, 0, 1, plant(90))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('anvisa-canetas-insumos-270', '#1c5d6b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Importação', 'suspensa'), ('Prazo', '270 dias'), ('Vale para', 'manipulação'), ('Com registro', 'segue venda'), ('Decisão', '16/12')], 46, 170, 428, 64, 22, hl=(1, '#c5f6fa'))
+    pen_inj = ('<rect x="-230" y="-42" width="380" height="84" rx="34" fill="#f1f3f5"/><rect x="-130" y="-42" width="150" height="84" fill="#4dabf7"/>'
+               '<rect x="150" y="-30" width="60" height="60" rx="10" fill="#adb5bd"/><rect x="210" y="-5" width="70" height="10" rx="5" fill="#868e96"/>'
+               '<rect x="-285" y="-30" width="60" height="60" rx="14" fill="#1c7ed6"/>')
+    vial = ('<rect x="-60" y="-90" width="120" height="220" rx="24" fill="#e7f5ff"/><rect x="-60" y="10" width="120" height="120" rx="24" fill="#a5d8ff"/>'
+            '<rect x="-42" y="-130" width="84" height="46" rx="10" fill="#868e96"/><rect x="-48" y="-40" width="96" height="60" rx="6" fill="#fff"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ANVISA: CANETAS', '#0f3d47', rows))
+        + g(960, 270, -18, 1.1, pen_inj)
+        + g(1300, 330, 6, 1.2, vial)
+        + g(1430, 370, -8, 1, vial)
+        + g(750, 500, 3, 0.62, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,), accent='#1c5d6b', mark_color='#e8590c'))
+        + g(1230, 700, 0, 1, magnifier(100))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('cbs-ibs-prazos-2027', '#4a4a8c', (40, 90, 1100))
+def _():
+    rows = label_rows([('Valor estimado', 'mês seguinte'), ('Saldo, jan a mai', '2º mês'), ('Saldo, jun a out', 'dia 15'), ('IBS de jan a mar', '30/04/2027'), ('Alíquotas', 'não mudam')], 46, 170, 428, 64, 22, hl=(0, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'CBS E IBS EM 2027', '#2f2f66', rows))
+        + g(660, 110, 3, 1, calendar_month('ABRIL 2027', 4, 30, marks=(30,), accent='#4a4a8c', mark_color='#e8590c'))
+        + g(1260, 150, 7, 1, calculator().replace('1.621,00', '20.000,00'))
+        + g(1190, 600, -6, 1, boleto(w=360, h=200, title='GUIA', accent='#4a4a8c', amount='R$ 20.000,00'))
+        + g(760, 690, -6, 1, banknote(value='R$'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
