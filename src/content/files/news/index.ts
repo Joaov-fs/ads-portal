@@ -1,3 +1,4 @@
+import { newsPoliticaIndustrialPreferencia30 } from './politica-industrial-preferencia-nacional-ate-30-por-cento-sancao';
 import { newsDesenrolaCamara365Votos } from './desenrola-3-0-camara-aprova-mp-por-365-votos-vai-ao-senado';
 import { newsEscala5x2Comeca16Dezembro } from './escala-5x2-comeca-16-12-stf-maioria-42-horas';
 import { newsTemporalLaranja16Dezembro } from './temporal-inmet-alerta-laranja-16-12-sp-mg-rj-pr';
@@ -1015,4 +1016,5 @@ export const newsFiles = [
   newsTemporalLaranja16Dezembro,
   newsEscala5x2Comeca16Dezembro,
   newsDesenrolaCamara365Votos,
+  newsPoliticaIndustrialPreferencia30,
 ] as const;

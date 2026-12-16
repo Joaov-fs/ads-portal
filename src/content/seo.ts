@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'politica-industrial-preferencia-nacional-ate-30-por-cento-sancao':
+    'Indústria nacional pode ter preferência de 30%',
   'desenrola-3-0-camara-aprova-mp-por-365-votos-vai-ao-senado':
     'Desenrola 3.0 passa na Câmara e vai ao Senado',
   'escala-5x2-comeca-16-12-stf-maioria-42-horas':
