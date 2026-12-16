@@ -1,3 +1,4 @@
+import { newsFluxoCambialAte11Dezembro2026 } from './fluxo-cambial-2026-superavit-us-25-bi-ate-11-12';
 import { newsCobrancaLimiteMensagensPl3221 } from './cobranca-de-dividas-limite-2-mensagens-por-dia-pl-3221';
 import { newsCbsIbsPrazosPagamento2027 } from './cbs-ibs-2027-novos-prazos-de-pagamento';
 import { newsAnvisaInsumosCanetas270Dias } from './anvisa-suspende-insumos-canetas-manipuladas-270-dias';
@@ -522,6 +523,7 @@ import { newsSistemaPagamentosMarcoLegalSancao } from './sistema-de-pagamentos-m
 import { newsIncentivoReciclagemPermanente } from './incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao';
 
 export const newsFiles = [
+  newsFluxoCambialAte11Dezembro2026,
   newsCobrancaLimiteMensagensPl3221,
   newsCopaFemininaIsencaoFiscal,
   newsIbgeEntornoPorTrecho,
