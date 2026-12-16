@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-15588-sancionada-lci-lca-ir-5-o-que-vale-em-2027':
+    'Lei sancionada: IR de 5% em LCI e LCA em 2027',
   'ultraprocessados-alerta-alto-potencial-cancerigeno-pl-2722':
     'Ultraprocessados: alerta de câncer no rótulo',
   'fluxo-cambial-2026-superavit-us-25-bi-ate-11-12':

@@ -7322,3 +7322,58 @@ def _():
         + g(1140, 680, 3, 1, coins_stack(3), 'sh')
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('lei-15588-lci-lca-sancionada', '#155e50', (40, 90, 1100))
+def _():
+    rows = label_rows([('Lei', '15.588'), ('LCI e LCA novas', 'IR de 5%'), ('Isenção', 'até 31/12/2026'), ('CSLL bancos', '20% para 25%'), ('Vetos', 'nenhum')], 46, 170, 428, 64, 22, hl=(1, '#d3f9d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'LEI SANCIONADA', '#0b3d33', rows))
+        + g(690, 110, 3, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(31,), mark_color='#e8590c'))
+        + g(1240, 150, 7, 1, calculator().replace('1.621,00', '2.280,00'))
+        + g(1190, 650, 0, 1, coins_stack(4), 'sh')
+        + g(760, 690, -6, 1.1, banknote(value='R$'))
+        + g(1470, 720, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('mercados-digitais-cade-sancao', '#3b3b98', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 4.675/2025'), ('Senado', '39 a 34'), ('Fiscal', 'Cade'), ('Próximo passo', 'sanção'), ('Vigência', '60 dias após DOU')], 46, 170, 428, 64, 22, hl=(1, '#dbe4ff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'MERCADOS DIGITAIS', '#232366', rows))
+        + g(680, 140, 5, 1.1, phone(250, 500, phone_screen('Apps', 'Escolha', 'seu padrão', '#3b3b98')))
+        + g(1190, 360, 0, 1, magnifier(125))
+        + g(1470, 700, 0, 1, cup(90))
+        + g(1090, 690, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('fechamento-mercado-16-dezembro', '#22313f', (40, 90, 1100))
+def _():
+    rows = label_rows([('Ibovespa', '163.610'), ('No dia', '+0,70%'), ('Dólar', 'R$ 5,777'), ('Volume', 'R$ 64,3 bi'), ('Pregão', '16/12/2026')], 46, 170, 428, 64, 22, hl=(1, '#d3f9d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FECHAMENTO', '#0f1c28', rows))
+        + g(690, 130, 3, 1.1, chart_paper(460, 340, pts=(.8, .65, .5, .3, .2, .45), color='#2b8a3e', title='IBOVESPA'))
+        + g(760, 560, -7, 1.2, banknote(value='US$'))
+        + g(1270, 180, 8, 1, calculator().replace('1.621,00', '5.777,00'))
+        + g(1230, 660, 0, 1, coins_stack(4), 'sh')
+        + g(1480, 720, 0, 1, cup(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('aposentadoria-rural-trabalhadora', '#6b7f2a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 2.047/2023'), ('Comissão CDH', 'aprovou'), ('Próxima etapa', 'CAS'), ('Idade rural, mulher', '55 anos'), ('Atividade no campo', '180 meses')], 46, 170, 428, 64, 22, hl=(1, '#f4fce3'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'MULHER DO CAMPO', '#3d4a14', rows))
+        + g(850, 330, 4, 1.1, house(1))
+        + g(1220, 170, 6, 1, booklet(title='CARTEIRA DE', title2='PRODUTORA'))
+        + g(1130, 600, 0, 1, plant(130))
+        + g(1420, 660, 0, 1, plant(90))
+        + g(760, 680, -5, 1, envelope(360, 220))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
