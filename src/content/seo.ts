@@ -148,6 +148,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dólar a R$ 5,77 e Ibovespa a 163 mil em 14/12',
   'dolar-ibovespa-15-12-bolsa-menor-nivel-desde-janeiro':
     'Ibovespa a 162 mil em 15/12, menor nível do ano',
+  'inss-espera-21-dias-concessoes-sobem-48-por-cento':
+    'INSS: espera de 21 dias e concessões +48%',
   'caixa-nao-vai-comprar-o-brb-o-que-muda-para-clientes':
     'Caixa não vai comprar o BRB: o que muda',
   'pix-comprovante-marco-2027-bancos-sem-propaganda-med-80-dias':
