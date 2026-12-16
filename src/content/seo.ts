@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77':
+    'Ibovespa sobe 0,70% e dólar fica em R$ 5,77',
   'mercados-digitais-pl-4675-senado-aprova-39-a-34-vai-a-sancao':
     'Big techs: Senado aprova regras do Cade',
   'lei-15588-sancionada-lci-lca-ir-5-o-que-vale-em-2027':

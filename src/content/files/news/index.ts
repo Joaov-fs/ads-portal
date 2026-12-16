@@ -524,6 +524,7 @@ import { newsSistemaPagamentosMarcoLegalSancao } from './sistema-de-pagamentos-m
 import { newsIncentivoReciclagemPermanente } from './incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao';
 import { newsLei15588LciLcaSancionada } from './lei-15588-sancionada-lci-lca-ir-5-o-que-vale-em-2027';
 import { newsMercadosDigitaisSenadoSancao } from './mercados-digitais-pl-4675-senado-aprova-39-a-34-vai-a-sancao';
+import { newsIbovespaDolar16Dezembro } from './ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77';
 
 export const newsFiles = [
   newsUltraprocessadosAlertaCancerPl2722,
@@ -1049,4 +1050,5 @@ export const newsFiles = [
   newsCbsIbsPrazosPagamento2027,
   newsLei15588LciLcaSancionada,
   newsMercadosDigitaisSenadoSancao,
+  newsIbovespaDolar16Dezembro,
 ] as const;
