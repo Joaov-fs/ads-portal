@@ -7151,3 +7151,17 @@ def _():
         + g(1010, 690, 3, 1, coins_stack(3), 'sh')
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('sistema-pagamentos-marco', '#14503f', (40, 90, 1100))
+def _():
+    rows = label_rows([('Garantias', 'separadas'), ('Falência', 'não alcança'), ('Plano de crise', 'BC aprova'), ('Lei de 2001', 'revogada'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(0, '#d3f9d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 2.926: PAGAMENTOS', '#0e3a2e', rows))
+        + g(680, 130, 4, 1.1, phone(250, 500, phone_screen('Transferência', 'enviada', 'em liquidação', '#14503f')))
+        + g(1110, 170, 7, 1, card(c1='#4dabf7', c2='#1c7ed6', label='CONTA'))
+        + g(1130, 440, -6, 1, banknote(value='R$'))
+        + g(1060, 690, 3, 1, coins_stack(3), 'sh')
+        + g(1420, 700, 0, 1, cup(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
