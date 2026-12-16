@@ -4,6 +4,15 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   /**
+   * As imagens são servidas direto de /public, sem o otimizador da Vercel: a
+   * cota de otimização do plano acabou e o /_next/image passou a responder 402,
+   * deixando capas e ilustrações quebradas. Os arquivos já saem do
+   * scripts/covers em JPG comprimido, então o ganho do otimizador era pequeno.
+   */
+  images: {
+    unoptimized: true,
+  },
+  /**
    * portalfina.com.br (sem www) vai para www, menos o /ads.txt: o AdSense lê o
    * arquivo no domínio cadastrado e não segue o 308 do redirecionamento de domínio.
    */
