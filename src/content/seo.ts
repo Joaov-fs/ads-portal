@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'contas-de-politicos-senado-aprova-42-a-30-volta-a-camara':
+    'Conta para políticos passa no Senado por 42 a 30',
   'alerta-por-celular-para-desaparecidos-pl-3543-vai-a-sancao':
     'Desaparecidos terão alerta por celular gratuito',
   'criptoativos-dinheiro-do-cliente-separado-pl-4932-vai-a-sancao':
