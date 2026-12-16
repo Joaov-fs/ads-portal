@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cobranca-de-dividas-limite-2-mensagens-por-dia-pl-3221':
+    'Cobrança de dívida: limite de 2 mensagens por dia',
   'cbs-ibs-2027-novos-prazos-de-pagamento':
     'CBS e IBS: novos prazos de pagamento em 2027',
   'anvisa-suspende-insumos-canetas-manipuladas-270-dias':

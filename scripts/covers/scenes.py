@@ -7277,3 +7277,48 @@ def _():
         + g(760, 690, -6, 1, banknote(value='R$'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('cobranca-limite-mensagens', '#8c3f2b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Ligação, dia útil', '8h às 20h'), ('Ligação, sábado', '9h às 16h'), ('Mensagens', '2 por dia, por canal'), ('Intervalo', '4 horas'), ('Próximo passo', 'Câmara')], 46, 170, 428, 64, 22, hl=(2, '#ffe3d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 3.221: COBRANÇA', '#5e2417', rows))
+        + g(680, 140, 5, 1.1, phone(250, 500, phone_screen('Mensagem', 'Cobrança', 'limite diário', '#8c3f2b')))
+        + g(1150, 290, 0, 1, clock(150))
+        + g(1080, 530, -5, 1, boleto(w=360, h=200, title='BOLETO', accent='#8c3f2b', amount='R$ 1.200,00'))
+        + g(1470, 700, 0, 1, cup(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('fluxo-cambial-dezembro', '#1f4f7a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Comercial', '+US$ 61,7 bi'), ('Financeiro', '-US$ 36,5 bi'), ('Total no ano', '+US$ 25,3 bi'), ('Semana 7 a 11/12', '-US$ 1,5 bi'), ('Dados até', '11/12')], 46, 170, 428, 64, 22, hl=(2, '#d0ebff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FLUXO CAMBIAL 2026', '#123553', rows))
+        + g(700, 190, -8, 1.2, banknote(value='US$'))
+        + g(770, 440, 6, 1.2, banknote(c1='#8ecae6', c2='#457b9d', value='R$'))
+        + g(1240, 130, 8, 1, calculator().replace('1.621,00', '5.773,00'))
+        + g(1190, 650, 0, 1, coins_stack(4), 'sh')
+        + g(1470, 720, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('rotulo-ultraprocessados-alerta', '#c77d0e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 2.722/2025'), ('Aviso', 'rótulo frontal'), ('Comissão CTFC', 'aprovou'), ('Próxima etapa', 'CAS'), ('Se virar lei', '180 dias')], 46, 170, 428, 64, 22, hl=(1, '#fff3bf'))
+    pack = ('<path d="M0 30 L20 0 L40 30 L60 0 L80 30 L100 0 L120 30 L140 0 L160 30 L180 0 L200 30 L220 0 L240 30 L260 0 L280 30 L300 0 L320 30 L340 0 L360 30 V520 H0 Z" fill="#c92a2a"/>'
+            '<circle cx="180" cy="180" r="85" fill="#ffd43b"/><circle cx="150" cy="165" r="26" fill="#f08c00"/><circle cx="212" cy="200" r="30" fill="#f08c00"/>'
+            '<rect x="28" y="330" width="304" height="140" rx="12" fill="#111"/>'
+            '<text x="180" y="385" font-size="30" font-weight="900" text-anchor="middle" fill="#fff">ALTO POTENCIAL</text>'
+            '<text x="180" y="435" font-size="30" font-weight="900" text-anchor="middle" fill="#fff">CANCERÍGENO</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PROJETO DE LEI', '#7a4a05', rows))
+        + g(720, 150, 4, 1, pack)
+        + g(1240, 330, 0, 1, magnifier(120))
+        + g(1440, 690, 0, 1, plant(90))
+        + g(1140, 680, 3, 1, coins_stack(3), 'sh')
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
