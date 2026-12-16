@@ -525,6 +525,7 @@ import { newsIncentivoReciclagemPermanente } from './incentivo-a-reciclagem-perm
 import { newsLei15588LciLcaSancionada } from './lei-15588-sancionada-lci-lca-ir-5-o-que-vale-em-2027';
 import { newsMercadosDigitaisSenadoSancao } from './mercados-digitais-pl-4675-senado-aprova-39-a-34-vai-a-sancao';
 import { newsIbovespaDolar16Dezembro } from './ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77';
+import { newsAposentadoriaRuralDonaDeCasa } from './aposentadoria-rural-dona-de-casa-pl-2047-comissao-aprova';
 
 export const newsFiles = [
   newsUltraprocessadosAlertaCancerPl2722,
@@ -1051,4 +1052,5 @@ export const newsFiles = [
   newsLei15588LciLcaSancionada,
   newsMercadosDigitaisSenadoSancao,
   newsIbovespaDolar16Dezembro,
+  newsAposentadoriaRuralDonaDeCasa,
 ] as const;
