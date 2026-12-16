@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado':
+    'PLP 321: catadores e voo regional vão ao Senado',
   'sistema-de-pagamentos-marco-legal-pl-2926-vai-a-sancao':
     'Sistema de pagamentos ganha nova regra no Senado',
   'incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao':

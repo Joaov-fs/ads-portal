@@ -7180,3 +7180,33 @@ def _():
         + g(1130, 690, 0, 1, coin(58))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('camara-plp-321', '#2b3f73', (40, 90, 1100))
+def _():
+    rows = label_rows([('Catadores', 'crédito +30,76%'), ('Aviação regional', 'alíquota -40%'), ('Cultura e esporte', 'sem corte'), ('Votação', 'Câmara, 15/12'), ('Próximo passo', 'Senado')], 46, 170, 428, 64, 22, hl=(0, '#dbe4ff'))
+    plane = ('<path d="M0 -190 C22 -190 30 -150 30 -110 L30 -55 L190 45 L190 85 L30 35 L24 120 L75 160 L75 188 L0 168 '
+             'L-75 188 L-75 160 L-24 120 L-30 35 L-190 85 L-190 45 L-30 -55 L-30 -110 C-30 -150 -22 -190 0 -190 Z" fill="#f1f3f5"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PLP 321/2026', '#1c2c57', rows))
+        + g(880, 300, 35, 1, plane)
+        + g(1150, 130, 5, 0.85, box())
+        + g(1230, 500, -6, 1, banknote(value='R$'))
+        + g(960, 650, 3, 1, coins_stack(3), 'sh')
+        + g(1450, 720, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('trabalho-domestico-pnad', '#8a3b5c', (40, 90, 1100))
+def _():
+    rows = label_rows([('Mulheres', '19,7 h/semana'), ('Homens', '10,9 h/semana'), ('Diferença', '8,8 h'), ('Fizeram tarefas', '79,5%'), ('Ano dos dados', '2025')], 46, 170, 428, 64, 22, hl=(2, '#ffdeeb'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PNAD CONTÍNUA', '#5c2040', rows))
+        + g(850, 280, 0, 1, clock(160))
+        + g(1270, 280, 0, 1.3, house())
+        + g(760, 640, -4, 1, cup(90))
+        + g(1120, 640, 6, 1, calculator())
+        + g(1430, 650, -8, 1, keys())
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

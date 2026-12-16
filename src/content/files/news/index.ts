@@ -1,3 +1,4 @@
+import { newsCamaraPlp321Senado } from './camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado';
 import { newsContasPoliticosAprovado42a30 } from './contas-de-politicos-senado-aprova-42-a-30-volta-a-camara';
 import { newsAlertaCelularDesaparecidos } from './alerta-por-celular-para-desaparecidos-pl-3543-vai-a-sancao';
 import { newsCriptoativosPatrimonioSeparado } from './criptoativos-dinheiro-do-cliente-separado-pl-4932-vai-a-sancao';
@@ -1027,4 +1028,5 @@ export const newsFiles = [
   newsPoliticaIndustrialPreferencia30,
   newsSistemaPagamentosMarcoLegalSancao,
   newsIncentivoReciclagemPermanente,
+  newsCamaraPlp321Senado,
 ] as const;
