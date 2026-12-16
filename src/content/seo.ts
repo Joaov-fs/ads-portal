@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'sistema-de-pagamentos-marco-legal-pl-2926-vai-a-sancao':
     'Sistema de pagamentos ganha nova regra no Senado',
+  'incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao':
+    'Reciclagem: empresas poderão abater 4% do IR',
   'contas-de-politicos-senado-aprova-42-a-30-volta-a-camara':
     'Conta para políticos passa no Senado por 42 a 30',
   'alerta-por-celular-para-desaparecidos-pl-3543-vai-a-sancao':

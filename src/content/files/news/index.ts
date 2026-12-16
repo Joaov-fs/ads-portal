@@ -512,6 +512,7 @@ import { newsPrismaFiscalDezembro2026 } from './prisma-fiscal-dezembro-2026-defi
 import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12';
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
 import { newsSistemaPagamentosMarcoLegalSancao } from './sistema-de-pagamentos-marco-legal-pl-2926-vai-a-sancao';
+import { newsIncentivoReciclagemPermanente } from './incentivo-a-reciclagem-permanente-pl-1361-vai-a-sancao';
 
 export const newsFiles = [
   newsContasPoliticosAprovado42a30,
@@ -1025,4 +1026,5 @@ export const newsFiles = [
   newsDesenrolaCamara365Votos,
   newsPoliticaIndustrialPreferencia30,
   newsSistemaPagamentosMarcoLegalSancao,
+  newsIncentivoReciclagemPermanente,
 ] as const;

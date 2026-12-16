@@ -7165,3 +7165,18 @@ def _():
         + g(1420, 700, 0, 1, cup(90))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('incentivo-reciclagem', '#3f6b2a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Empresa hoje', 'até 1%'), ('Empresa no projeto', 'até 4%'), ('Pessoa física', 'até 6%'), ('Validade', 'sem prazo'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(1, '#d8f5a2'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 1.361: RECICLAGEM', '#27461a', rows))
+        + g(660, 120, 4, 0.9, box())
+        + g(700, 500, -3, 0.9, box())
+        + g(1250, 190, 0, 1.5, jar(level=0.55, label='IR'))
+        + g(1180, 620, -6, 1, banknote(value='R$'))
+        + g(1500, 690, 0, 1, plant(90))
+        + g(1130, 690, 0, 1, coin(58))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
