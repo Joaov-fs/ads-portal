@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'escala-5x2-comeca-16-12-stf-maioria-42-horas':
+    'Escala 5x2 começa em 16/12 com 42 horas',
   'temporal-inmet-alerta-laranja-16-12-sp-mg-rj-pr':
     'Alerta laranja de temporal em 16/12 no Sudeste',
   'sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai':
