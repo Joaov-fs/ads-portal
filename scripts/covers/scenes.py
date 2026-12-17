@@ -7477,3 +7477,17 @@ def _():
         + g(1440, 180, 0, 1, plant(90))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('reajuste-servidores-sancao', '#364fc7', (40, 90, 1100))
+def _():
+    rows = label_rows([('Câmara', '21,55%'), ('DPU', '44,3%'), ('TCU (funções)', 'até 40%'), ('Próximo passo', 'sanção'), ('Aprovação', '16 e 17/12')], 46, 170, 428, 64, 22, hl=(3, '#dbe4ff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'REAJUSTES', '#1c2a70', rows))
+        + g(660, 120, 4, 1, doc(380, 460, 'CONTRACHEQUE', '#2b3a8c', lines(34, 110, 300, 11)))
+        + g(1140, 150, 6, 1, chart_paper(380, 290, pts=(.2, .3, .45, .6, .75), color='#2b8a3e', title='SALÁRIO'))
+        + g(1230, 500, -5, 1.2, banknote())
+        + g(1100, 640, 0, 1, coins_stack(5), 'sh')
+        + g(1450, 720, 0, 1, plant(90))
+        + g(760, 720, -6, 1, pen(300), 'shs')
+    )

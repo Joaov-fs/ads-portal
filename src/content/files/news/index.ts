@@ -532,6 +532,7 @@ import { newsAposentadoriaRuralDonaDeCasa } from './aposentadoria-rural-dona-de-
 import { newsDesenrola30VaiASancao } from './desenrola-3-0-vai-a-sancao-dividas-ate-r-10-mil-meis';
 import { newsCozinhasIndustriaisSancao } from './cozinhas-industriais-pl-6601-jornada-minima-6-horas-vai-a-sancao';
 import { newsPlp321SenadoSancao } from './plp-321-senado-aprova-61-a-8-catadores-aereas-regionais-vai-a-sancao';
+import { newsReajustesCamaraDpuTcuSancao } from './reajuste-servidores-camara-dpu-tcu-vai-a-sancao-2026';
 
 export const newsFiles = [
   newsContasPoliticosCamaraSancao,
@@ -1065,4 +1066,5 @@ export const newsFiles = [
   newsDesenrola30VaiASancao,
   newsCozinhasIndustriaisSancao,
   newsPlp321SenadoSancao,
+  newsReajustesCamaraDpuTcuSancao,
 ] as const;
