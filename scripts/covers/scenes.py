@@ -7377,3 +7377,53 @@ def _():
         + g(760, 680, -5, 1, envelope(360, 220))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('contas-politicos-camara-sancao', '#4a2c6d', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 2.720/2023'), ('Câmara', 'aprovou'), ('Próximo passo', 'sanção'), ('Multa diária', 'R$ 10 mil'), ('Vigência', '180 dias')], 46, 170, 428, 64, 22, hl=(2, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'CONTA BANCÁRIA', '#2d1845', rows))
+        + g(700, 190, -8, 1.3, card(c1='#4dabf7', c2='#1c7ed6', label='CONTA'))
+        + g(790, 470, 7, 1.3, card(label='CRÉDITO'))
+        + g(1140, 160, 5, .85, calendar_month('DEZEMBRO 2026', 2, 31, marks=(16,)))
+        + g(1450, 700, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('suplementos-potes-rotulo', '#0b7285', (40, 90, 1100))
+def _():
+    def pote(cor, nome):
+        return (f'<rect x="40" y="0" width="200" height="60" rx="12" fill="#212529"/>'
+                f'<rect x="0" y="50" width="280" height="370" rx="36" fill="#f1f3f5"/>'
+                f'<rect x="0" y="140" width="280" height="190" fill="{cor}"/>'
+                f'<text x="140" y="225" font-size="38" font-weight="900" text-anchor="middle" fill="#fff">{nome}</text>'
+                f'<text x="140" y="280" font-size="22" font-weight="700" text-anchor="middle" fill="#fff">SUPLEMENTO</text>')
+    rows = label_rows([('Projeto', 'PL 5.229/2025'), ('Câmara', 'aprovou'), ('Próximo passo', 'Senado'), ('Rótulo', 'com QR Code'), ('Adaptação', '24 meses')], 46, 170, 428, 64, 22, hl=(2, '#e3fafc'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'SUPLEMENTOS', '#083d47', rows))
+        + g(700, 140, -4, 1.1, pote('#e8590c', 'WHEY'))
+        + g(1030, 260, 5, 1, pote('#5f3dc4', 'CREATINA'))
+        + g(1410, 250, 0, 1, magnifier(100))
+        + g(1420, 700, 0, 1, plant(90))
+        + g(760, 720, -6, 1, pen(300), 'shs')
+    )
+
+
+@scene('petroleo-imposto-exportacao', '#7f4f24', (40, 90, 1100))
+def _():
+    def barril(cor):
+        return (f'<rect width="230" height="330" rx="30" fill="{cor}"/>'
+                '<rect x="-8" y="60" width="246" height="22" rx="8" fill="#161a1d"/>'
+                '<rect x="-8" y="245" width="246" height="22" rx="8" fill="#161a1d"/>'
+                '<text x="115" y="180" font-size="40" font-weight="900" text-anchor="middle" fill="#fff">12%</text>')
+    rows = label_rows([('Imposto', 'exportação'), ('Alíquota', '12%'), ('Prazo', 'até 60 dias'), ('Brent', 'US$ 86,18'), ('Decisão', '16/12/2026')], 46, 170, 428, 64, 22, hl=(1, '#fff3bf'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PETRÓLEO', '#4a2c11', rows))
+        + g(680, 250, -3, 1, barril('#1c7ed6'))
+        + g(930, 320, 4, 1, barril('#2b8a3e'))
+        + g(1200, 90, 5, 1, chart_paper(360, 270, pts=(.3, .4, .35, .55, .6, .8), color='#e8590c', title='BRENT'))
+        + g(1270, 450, 7, .9, calculator().replace('1.621,00', '10,34'))
+        + g(760, 720, -6, 1, pen(300), 'shs')
+    )

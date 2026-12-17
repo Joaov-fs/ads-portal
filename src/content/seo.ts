@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'contas-de-politicos-camara-aprova-pl-2720-vai-a-sancao':
+    'Conta para políticos vai à sanção',
   'aposentadoria-rural-dona-de-casa-pl-2047-comissao-aprova':
     'Aposentadoria rural: "do lar" não barra pedido',
   'ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77':
