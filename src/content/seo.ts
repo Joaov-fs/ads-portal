@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'contas-de-politicos-camara-aprova-pl-2720-vai-a-sancao':
     'Conta para políticos vai à sanção',
+  'suplementos-alimentares-camara-aprova-pl-5229-vai-ao-senado':
+    'Whey e creatina: Câmara aprova novas regras',
   'aposentadoria-rural-dona-de-casa-pl-2047-comissao-aprova':
     'Aposentadoria rural: "do lar" não barra pedido',
   'ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77':

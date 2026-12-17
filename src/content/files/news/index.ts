@@ -1,4 +1,5 @@
 import { newsContasPoliticosCamaraSancao } from './contas-de-politicos-camara-aprova-pl-2720-vai-a-sancao';
+import { newsSuplementosCamaraPl5229 } from './suplementos-alimentares-camara-aprova-pl-5229-vai-ao-senado';
 import { newsUltraprocessadosAlertaCancerPl2722 } from './ultraprocessados-alerta-alto-potencial-cancerigeno-pl-2722';
 import { newsFluxoCambialAte11Dezembro2026 } from './fluxo-cambial-2026-superavit-us-25-bi-ate-11-12';
 import { newsCobrancaLimiteMensagensPl3221 } from './cobranca-de-dividas-limite-2-mensagens-por-dia-pl-3221';
@@ -530,6 +531,7 @@ import { newsAposentadoriaRuralDonaDeCasa } from './aposentadoria-rural-dona-de-
 
 export const newsFiles = [
   newsContasPoliticosCamaraSancao,
+  newsSuplementosCamaraPl5229,
   newsUltraprocessadosAlertaCancerPl2722,
   newsFluxoCambialAte11Dezembro2026,
   newsCobrancaLimiteMensagensPl3221,
