@@ -529,6 +529,7 @@ import { newsLei15588LciLcaSancionada } from './lei-15588-sancionada-lci-lca-ir-
 import { newsMercadosDigitaisSenadoSancao } from './mercados-digitais-pl-4675-senado-aprova-39-a-34-vai-a-sancao';
 import { newsIbovespaDolar16Dezembro } from './ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77';
 import { newsAposentadoriaRuralDonaDeCasa } from './aposentadoria-rural-dona-de-casa-pl-2047-comissao-aprova';
+import { newsDesenrola30VaiASancao } from './desenrola-3-0-vai-a-sancao-dividas-ate-r-10-mil-meis';
 
 export const newsFiles = [
   newsContasPoliticosCamaraSancao,
@@ -1059,4 +1060,5 @@ export const newsFiles = [
   newsMercadosDigitaisSenadoSancao,
   newsIbovespaDolar16Dezembro,
   newsAposentadoriaRuralDonaDeCasa,
+  newsDesenrola30VaiASancao,
 ] as const;

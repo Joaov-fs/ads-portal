@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'desenrola-3-0-vai-a-sancao-dividas-ate-r-10-mil-meis':
+    'Desenrola 3.0 vai à sanção com MEIs',
   'contas-de-politicos-camara-aprova-pl-2720-vai-a-sancao':
     'Conta para políticos vai à sanção',
   'suplementos-alimentares-camara-aprova-pl-5229-vai-ao-senado':

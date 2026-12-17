@@ -7427,3 +7427,16 @@ def _():
         + g(1270, 450, 7, .9, calculator().replace('1.621,00', '10,34'))
         + g(760, 720, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('desenrola-sancao-boletos', '#1b6b5a', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'MP 1.393/2026'), ('Congresso', 'aprovou'), ('Próximo passo', 'sanção'), ('Dívida até', 'R$ 10 mil'), ('Quem', 'PF e MEI')], 46, 170, 428, 64, 22, hl=(3, '#d3f9d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'DESENROLA 3.0', '#0b3d33', rows))
+        + g(660, 130, -5, 1, boleto(title='BOLETO ATRASADO', amount='R$ 3.000,00'))
+        + g(720, 420, 4, 1, boleto(title='CONTA VENCIDA', accent='#c92a2a', amount='R$ 850,00'))
+        + g(1280, 180, 7, 1, calculator().replace('1.621,00', '300,00'))
+        + g(1280, 690, 0, 1, coins_stack(4), 'sh')
+        + g(760, 720, -6, 1, pen(300), 'shs')
+    )
