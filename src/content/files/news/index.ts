@@ -549,6 +549,7 @@ import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova
 import { newsOrcamento2027Cmo } from './orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi';
 import { newsCredito2027Bc } from './credito-2027-bc-corta-previsao-para-7-1-por-cento';
 import { newsAtendimentoPresencialIdosos } from './atendimento-presencial-para-idosos-cdh-aprova-pl-1159';
+import { newsMcmvConselhoFgtsJurosTeto } from './minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1099,4 +1100,5 @@ export const newsFiles = [
   newsOrcamento2027Cmo,
   newsCredito2027Bc,
   newsAtendimentoPresencialIdosos,
+  newsMcmvConselhoFgtsJurosTeto,
 ] as const;

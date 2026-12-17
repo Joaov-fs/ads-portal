@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil':
+    'Minha Casa, Minha Vida: teto de R$ 290 mil',
   'orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi':
     'Orçamento 2027: R$ 16,7 bi ao Bolsa Família',
   'credito-2027-bc-corta-previsao-para-7-1-por-cento':

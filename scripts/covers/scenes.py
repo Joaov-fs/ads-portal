@@ -7729,3 +7729,29 @@ def _():
         + g(1230, 700, -8, 1, card(340, 214, '#ff7a45', '#e8590c', 'CARTÃO', ''))
         + g(760, 790, -6, 1.2, pen(320), 'shs')
     )
+
+
+@scene('mcmv-conselho-fgts-2027', '#2b8a3e', (40, 80, 1260))
+def _():
+    rows = label_rows([('Teto faixas 1 e 2', 'R$ 290 mil'), ('Faixa 3', '7,5% a.a.'), ('Classe média', '9% a.a.'), ('Conselho do FGTS', '17/12')], 46, 180, 428, 80, 22, hl=(0, '#d3f9d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'MINHA CASA, MINHA VIDA', '#1b5e2a', rows))
+        + g(930, 300, -4, 1.3, house())
+        + g(1310, 180, 14, 1.3, keys())
+        + g(1160, 640, -8, 1.1, banknote())
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+        + g(730, 770, -8, 1.2, pen(320), 'shs')
+    )
+
+
+@scene('fechamento-17-12', '#0b3d5c', (40, 80, 1260))
+def _():
+    rows = label_rows([('Ibovespa', '165.026'), ('No dia', '+0,87%'), ('Dólar', 'R$ 5,67'), ('No dia', '-1,59%')], 46, 180, 428, 80, 24, hl=(2, '#d0ebff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FECHAMENTO 17/12', '#082c43', rows))
+        + g(700, 140, 4, 1.2, chart_paper(pts=(0.2, 0.32, 0.28, 0.55, 0.6, 0.85), color='#2b8a3e'))
+        + g(1420, 260, 0, 1, cup(90))
+        + g(1100, 650, -8, 1.2, banknote(value='US$'))
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+        + g(700, 780, -8, 1.2, pen(320), 'shs')
+    )
