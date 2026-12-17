@@ -1,3 +1,4 @@
+import { newsStfCbs2027PlenarioVirtual } from './stf-julga-cbs-em-2027-plenario-virtual-ate-18-12';
 import { newsPlanoBrb24Bilhoes } from './plano-do-brb-separa-r-24-bilhoes-o-que-muda-para-clientes';
 import { newsLulaDefesaSaude2027 } from './lula-confirma-ministros-da-defesa-e-da-saude-para-2027';
 import { newsReceitaDesenhosSus } from './receita-medica-com-desenhos-no-sus-a-partir-de-janeiro';
@@ -1087,4 +1088,5 @@ export const newsFiles = [
   newsEstatutoAprendizSancao,
   newsLulaDefesaSaude2027,
   newsPlanoBrb24Bilhoes,
+  newsStfCbs2027PlenarioVirtual,
 ] as const;
