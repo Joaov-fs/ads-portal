@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao':
+    'Estatuto do Aprendiz vai à sanção',
   'minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621':
     'Minha Casa: prioridade a criança com câncer',
   'orcamento-2027-votacao-17-12-salario-minimo-r-1-743':

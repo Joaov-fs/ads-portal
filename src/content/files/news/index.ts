@@ -535,6 +535,7 @@ import { newsPlp321SenadoSancao } from './plp-321-senado-aprova-61-a-8-catadores
 import { newsReajustesCamaraDpuTcuSancao } from './reajuste-servidores-camara-dpu-tcu-vai-a-sancao-2026';
 import { newsOrcamento2027Votacao17 } from './orcamento-2027-votacao-17-12-salario-minimo-r-1-743';
 import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621';
+import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
 
 export const newsFiles = [
   newsContasPoliticosCamaraSancao,
@@ -1071,4 +1072,5 @@ export const newsFiles = [
   newsReajustesCamaraDpuTcuSancao,
   newsOrcamento2027Votacao17,
   newsMcmvCancerPrioridadePl5621,
+  newsEstatutoAprendizSancao,
 ] as const;
