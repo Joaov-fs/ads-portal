@@ -1,3 +1,4 @@
+import { newsEscala5x2Resultado8a2 } from './escala-5x2-stf-8-a-2-resultado-final-8h24';
 import { newsRndsSenadoSancao } from './rede-nacional-de-dados-em-saude-senado-aprova-vai-a-sancao';
 import { newsExamesSusPl5478 } from './exames-do-sus-politica-de-diagnostico-pl-5478-vai-a-sancao';
 import { newsRpmDezembro2026 } from './bc-preve-inflacao-5-5-em-2026-e-pib-de-0-7-em-2027';
@@ -541,6 +542,7 @@ import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-i
 import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
 
 export const newsFiles = [
+  newsEscala5x2Resultado8a2,
   newsRndsSenadoSancao,
   newsExamesSusPl5478,
   newsRpmDezembro2026,
