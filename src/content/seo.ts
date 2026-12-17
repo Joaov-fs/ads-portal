@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi':
+    'Orçamento 2027: R$ 16,7 bi ao Bolsa Família',
   'mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes':
     'Bets: Fazenda admite devolver outorga de R$ 30 mi',
   'forca-nacional-do-sus-lei-sancionada-pl-351-2019':

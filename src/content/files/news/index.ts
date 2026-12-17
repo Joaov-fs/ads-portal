@@ -546,6 +546,7 @@ import { newsReajustesCamaraDpuTcuSancao } from './reajuste-servidores-camara-dp
 import { newsOrcamento2027Votacao17 } from './orcamento-2027-votacao-17-12-salario-minimo-r-1-743';
 import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621';
 import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
+import { newsOrcamento2027Cmo } from './orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1093,4 +1094,5 @@ export const newsFiles = [
   newsLulaDefesaSaude2027,
   newsPlanoBrb24Bilhoes,
   newsStfCbs2027PlenarioVirtual,
+  newsOrcamento2027Cmo,
 ] as const;
