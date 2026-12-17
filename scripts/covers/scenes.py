@@ -7716,3 +7716,16 @@ def _():
         + g(1470, 690, 0, 1, coins_stack(4), 'sh')
         + g(640, 790, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('idosos-atendimento-presencial', '#1c7ed6', (40, 80, 1260))
+def _():
+    rows = label_rows([('Bancos', 'balcão'), ('Saúde e INSS', 'balcão'), ('Água e luz', 'balcão'), ('Situação', 'vai à Câmara')], 46, 180, 428, 80, 23, hl=(3, '#d0ebff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PL 1.159/2026', '#0b4f8a', rows))
+        + g(900, 230, -6, 1.2, glasses())
+        + g(1300, 130, 8, 1, phone(screen=lines(34, 90, 180, 12, seed=6)))
+        + g(700, 450, 5, 1, boleto(title='CONTA DE LUZ', amount='R$ 120,00'))
+        + g(1230, 700, -8, 1, card(340, 214, '#ff7a45', '#e8590c', 'CARTÃO', ''))
+        + g(760, 790, -6, 1.2, pen(320), 'shs')
+    )

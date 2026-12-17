@@ -138,6 +138,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Orçamento 2027: R$ 16,7 bi ao Bolsa Família',
   'credito-2027-bc-corta-previsao-para-7-1-por-cento':
     'BC corta previsão de crédito em 2027 para 7,1%',
+  'atendimento-presencial-para-idosos-cdh-aprova-pl-1159':
+    'Atendimento presencial para idosos: o que muda',
   'mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes':
     'Bets: Fazenda admite devolver outorga de R$ 30 mi',
   'forca-nacional-do-sus-lei-sancionada-pl-351-2019':
