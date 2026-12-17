@@ -530,6 +530,7 @@ import { newsMercadosDigitaisSenadoSancao } from './mercados-digitais-pl-4675-se
 import { newsIbovespaDolar16Dezembro } from './ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77';
 import { newsAposentadoriaRuralDonaDeCasa } from './aposentadoria-rural-dona-de-casa-pl-2047-comissao-aprova';
 import { newsDesenrola30VaiASancao } from './desenrola-3-0-vai-a-sancao-dividas-ate-r-10-mil-meis';
+import { newsCozinhasIndustriaisSancao } from './cozinhas-industriais-pl-6601-jornada-minima-6-horas-vai-a-sancao';
 
 export const newsFiles = [
   newsContasPoliticosCamaraSancao,
@@ -1061,4 +1062,5 @@ export const newsFiles = [
   newsIbovespaDolar16Dezembro,
   newsAposentadoriaRuralDonaDeCasa,
   newsDesenrola30VaiASancao,
+  newsCozinhasIndustriaisSancao,
 ] as const;

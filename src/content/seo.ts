@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'cozinhas-industriais-pl-6601-jornada-minima-6-horas-vai-a-sancao':
+    'Cozinha industrial: jornada mínima vai à sanção',
   'desenrola-3-0-vai-a-sancao-dividas-ate-r-10-mil-meis':
     'Desenrola 3.0 vai à sanção com MEIs',
   'contas-de-politicos-camara-aprova-pl-2720-vai-a-sancao':

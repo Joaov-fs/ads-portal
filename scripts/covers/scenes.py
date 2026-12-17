@@ -7440,3 +7440,21 @@ def _():
         + g(1280, 690, 0, 1, coins_stack(4), 'sh')
         + g(760, 720, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('cozinha-industrial-jornada', '#9c3d54', (40, 90, 1100))
+def _():
+    def marmita(x, y, cor):
+        return (f'<g transform="translate({x} {y})"><rect width="240" height="180" rx="28" fill="#dee2e6"/>'
+                f'<rect x="14" y="14" width="130" height="152" rx="16" fill="#f8f0d8"/>'
+                f'<rect x="156" y="14" width="70" height="70" rx="14" fill="{cor}"/>'
+                f'<rect x="156" y="96" width="70" height="70" rx="14" fill="#8a4b2a"/></g>')
+    rows = label_rows([('Projeto', 'PL 6.601/2025'), ('Senado', 'aprovou'), ('Próximo passo', 'sanção'), ('Jornada mínima', '6 horas'), ('Piso', 'convenção')], 46, 170, 428, 64, 22, hl=(3, '#ffdeeb'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'COZINHA INDUSTRIAL', '#5c1f31', rows))
+        + g(680, 160, -5, 1, marmita(0, 0, '#40c057'))
+        + g(760, 440, 4, 1, marmita(0, 0, '#fab005'))
+        + g(1250, 270, 0, 1, clock(150, h=2, m=0))
+        + g(1280, 690, 0, 1, cup(95))
+        + g(760, 720, -6, 1, pen(300), 'shs')
+    )
