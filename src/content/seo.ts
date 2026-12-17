@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lula-confirma-ministros-da-defesa-e-da-saude-para-2027':
+    'Lula confirma ministros da Defesa e da Saúde',
   'rede-nacional-de-dados-em-saude-senado-aprova-vai-a-sancao':
     'Dados de saúde do SUS: lei vai à sanção',
   'escala-5x2-stf-8-a-2-resultado-final-8h24':

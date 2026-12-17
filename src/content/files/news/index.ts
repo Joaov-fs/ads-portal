@@ -1,3 +1,4 @@
+import { newsLulaDefesaSaude2027 } from './lula-confirma-ministros-da-defesa-e-da-saude-para-2027';
 import { newsReceitaDesenhosSus } from './receita-medica-com-desenhos-no-sus-a-partir-de-janeiro';
 import { newsEscala5x2Resultado8a2 } from './escala-5x2-stf-8-a-2-resultado-final-8h24';
 import { newsRndsSenadoSancao } from './rede-nacional-de-dados-em-saude-senado-aprova-vai-a-sancao';
@@ -1083,4 +1084,5 @@ export const newsFiles = [
   newsOrcamento2027Votacao17,
   newsMcmvCancerPrioridadePl5621,
   newsEstatutoAprendizSancao,
+  newsLulaDefesaSaude2027,
 ] as const;
