@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'plp-321-senado-aprova-61-a-8-catadores-aereas-regionais-vai-a-sancao':
+    'PLP 321 passa no Senado e vai à sanção',
   'cozinhas-industriais-pl-6601-jornada-minima-6-horas-vai-a-sancao':
     'Cozinha industrial: jornada mínima vai à sanção',
   'desenrola-3-0-vai-a-sancao-dividas-ate-r-10-mil-meis':

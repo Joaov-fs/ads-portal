@@ -7458,3 +7458,22 @@ def _():
         + g(1280, 690, 0, 1, cup(95))
         + g(760, 720, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('plp321-senado-reciclagem-aereas', '#1c5d99', (40, 90, 1100))
+def _():
+    def fardo(cor):
+        return (f'<rect width="240" height="200" rx="18" fill="{cor}"/>'
+                '<rect x="60" y="-6" width="14" height="212" fill="#343a40"/><rect x="166" y="-6" width="14" height="212" fill="#343a40"/>'
+                '<path d="M20 60 H220 M20 120 H220" stroke="#fff" stroke-width="6" opacity=".5"/>')
+    aviao = ('<path d="M0 90 Q10 60 60 60 L190 60 L120 -50 L165 -50 L280 60 L400 60 L440 10 L475 10 L450 90 L475 170 L440 170 L400 120 L280 120 L165 230 L120 230 L190 120 L60 120 Q10 120 0 90 Z" fill="#f1f3f5"/>')
+    rows = label_rows([('Projeto', 'PLP 321/2026'), ('Senado', '61 a 8'), ('Próximo passo', 'sanção'), ('Aéreas regionais', '-40%'), ('Catadores', '+30,76%')], 46, 170, 428, 64, 22, hl=(1, '#d0ebff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'RECICLAGEM E VOOS', '#0c2d4d', rows))
+        + g(900, 140, -12, 1, aviao)
+        + g(700, 480, -4, 1, fardo('#2b8a3e'))
+        + g(970, 520, 3, 1, fardo('#a9713d'))
+        + g(1260, 470, 6, 1, fardo('#e8590c'))
+        + g(1440, 180, 0, 1, plant(90))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
