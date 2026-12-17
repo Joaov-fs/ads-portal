@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bc-preve-inflacao-5-5-em-2026-e-pib-de-0-7-em-2027':
+    'BC: inflação de 5,5% e PIB de 0,7% em 2027',
   'estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao':
     'Estatuto do Aprendiz vai à sanção',
   'minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621':

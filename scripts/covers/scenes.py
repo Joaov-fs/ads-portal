@@ -7532,3 +7532,34 @@ def _():
         + g(1480, 720, 0, 1, plant(90))
         + g(760, 720, -10, 1, pen(300), 'shs')
     )
+
+
+@scene('rpm-dezembro-inflacao-pib', '#2f6f4f', (40, 90, 1100))
+def _():
+    rows = label_rows([('Relatório', 'dezembro/2026'), ('IPCA 2026', '5,5%'), ('IPCA 2027', '5,1%'), ('PIB 2027', '0,7%'), ('Selic', '13,75%')], 46, 170, 428, 64, 22, hl=(3, '#d3f9d8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'BANCO CENTRAL', '#14402c', rows))
+        + g(690, 140, 5, 1, chart_paper(480, 340, pts=(.3, .4, .52, .68, .8), color='#c92a2a', title='INFLAÇÃO'))
+        + g(1230, 130, 9, 1, calculator())
+        + g(820, 610, -6, 1.2, banknote())
+        + g(1300, 650, 0, 1, coins_stack(5), 'sh')
+        + g(1480, 730, 0, 1, plant(90))
+        + g(560, 760, -6, 1, pen(300), 'shs')
+    )
+
+
+@scene('exames-sus-diagnostico', '#1098ad', (40, 90, 1100))
+def _():
+    def tubo(x, cor):
+        return (f'<g transform="translate({x} 0)"><rect width="70" height="330" rx="35" fill="#f1f3f5"/>'
+                f'<rect x="8" y="150" width="54" height="172" rx="27" fill="{cor}"/>'
+                '<rect x="-6" y="-24" width="82" height="52" rx="10" fill="#495057"/></g>')
+    rows = label_rows([('Projeto', 'PL 5.478/2025'), ('Senado', 'aprovou 16/12'), ('Amostras', 'rastreadas'), ('Dados', 'RNDS'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(4, '#c5f6fa'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'EXAMES DO SUS', '#0b5561', rows))
+        + g(700, 170, 6, 1, tubo(0, '#e03131') + tubo(110, '#f59f00') + tubo(220, '#7048e8'))
+        + g(1180, 270, 0, 1, magnifier(125, '<rect x="-200" y="-200" width="400" height="400" fill="#e7f5ff"/>' + lines(-110, -70, 220, 6, seed=5)))
+        + g(1300, 640, 0, 1, cup(95))
+        + g(820, 640, -8, 1, envelope(360, 220, '#fbf8f1', '#e9e1cf'))
+        + g(720, 780, -6, 1, pen(300), 'shs')
+    )

@@ -1,3 +1,4 @@
+import { newsRpmDezembro2026 } from './bc-preve-inflacao-5-5-em-2026-e-pib-de-0-7-em-2027';
 import { newsContasPoliticosCamaraSancao } from './contas-de-politicos-camara-aprova-pl-2720-vai-a-sancao';
 import { newsSuplementosCamaraPl5229 } from './suplementos-alimentares-camara-aprova-pl-5229-vai-ao-senado';
 import { newsImpostoExportacaoPetroleo12Por60Dias } from './imposto-de-12-sobre-exportacao-de-petroleo-prorrogado-60-dias';
@@ -538,6 +539,7 @@ import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-i
 import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
 
 export const newsFiles = [
+  newsRpmDezembro2026,
   newsContasPoliticosCamaraSancao,
   newsSuplementosCamaraPl5229,
   newsImpostoExportacaoPetroleo12Por60Dias,
