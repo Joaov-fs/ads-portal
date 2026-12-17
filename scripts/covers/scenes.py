@@ -7563,3 +7563,63 @@ def _():
         + g(820, 640, -8, 1, envelope(360, 220, '#fbf8f1', '#e9e1cf'))
         + g(720, 780, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('rnds-senado-sancao', '#364fc7', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 6.285/2026'), ('Cópia', 'grátis'), ('Acessos', 'registrados'), ('Venda', 'proibida'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(4, '#dbe4ff'))
+    cadeado = ('<path d="M-70 0 V-70 A70 70 0 0 1 70 -70 V0" fill="none" stroke="#ced4da" stroke-width="30"/>'
+               '<rect x="-115" y="-10" width="230" height="200" rx="30" fill="#f59f00"/>'
+               '<circle cy="70" r="28" fill="#5c3b00"/><rect x="-11" y="80" width="22" height="60" rx="11" fill="#5c3b00"/>')
+    tela = ('<rect x="24" y="60" width="202" height="90" rx="14" fill="#dbe4ff"/>'
+            '<text x="125" y="116" font-size="30" font-weight="800" text-anchor="middle" fill="#2b3a8c">SUS</text>'
+            + lines(34, 190, 180, 8, seed=4))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'DADOS DE SAÚDE', '#2b3a8c', rows))
+        + g(700, 130, 7, 1, phone(screen=tela))
+        + g(1190, 360, -4, 1.3, cadeado)
+        + g(1420, 720, 0, 1, plant(90))
+        + g(960, 700, 0, 1, cup(95))
+        + g(620, 790, -6, 1, pen(300), 'shs')
+    )
+
+
+@scene('escala-5x2-placar-8a2', '#c2255c', (40, 90, 1100))
+def _():
+    rows = label_rows([('Placar', '8 a 2'), ('Semana', '42 horas'), ('Dias', '5'), ('Por dia', 'até 8h24'), ('Divisor', '210')], 46, 170, 428, 64, 22, hl=(0, '#ffdeeb'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'STF: ESCALA 5x2', '#8a1a43', rows))
+        + g(880, 300, 0, 1, clock(170, 5, 24, ring='#8a1a43'))
+        + g(1190, 120, 8, 1.2, booklet())
+        + g(1230, 620, -6, 1.1, banknote())
+        + g(1020, 690, 0, 1, coins_stack(4), 'sh')
+        + g(1500, 740, 0, 1, plant(80))
+        + g(700, 760, -10, 1, pen(300), 'shs')
+    )
+
+
+@scene('receita-desenhos-sus', '#0ca678', (40, 90, 1100))
+def _():
+    def sol(y):
+        raios = ''.join(f'<rect x="-4" y="-52" width="8" height="18" rx="4" fill="#f59f00" transform="rotate({a})"/>' for a in range(0, 360, 45))
+        return f'<g transform="translate(110 {y})">{raios}<circle r="28" fill="#fcc419"/></g>'
+    lua = '<g transform="translate(110 430)"><circle r="36" fill="#5c7cfa"/><circle cx="18" cy="-12" r="32" fill="#fff"/></g>'
+    pil = lambda y, n: ''.join(f'<ellipse cx="{240 + i * 70}" cy="{y}" rx="26" ry="18" fill="#ff8787"/>' for i in range(n))
+    receita = sol(200) + pil(200, 1) + sol(315) + pil(315, 2) + lua + pil(430, 1) + lines(50, 500, 400, 2, seed=8)
+    finder = ''.join(f'<rect x="{x}" y="{y}" width="50" height="50" fill="#212529"/><rect x="{x + 10}" y="{y + 10}" width="30" height="30" fill="#fff"/>'
+                     f'<rect x="{x + 17}" y="{y + 17}" width="16" height="16" fill="#212529"/>' for x, y in ((18, 18), (132, 18), (18, 132)))
+    dados = ''.join(f'<rect x="{18 + 12 * x}" y="{18 + 12 * y}" width="12" height="12" fill="#212529"/>'
+                    for x in range(14) for y in range(14)
+                    if (x * 73 + y * 151 + x * y * 37) % 11 < 5 and not ((x < 5 and y < 5) or (x > 8 and y < 5) or (x < 5 and y > 8)))
+    qr = '<rect width="200" height="200" rx="14" fill="#fff"/>' + finder + dados
+    cartela = '<rect width="340" height="200" rx="22" fill="#dee2e6"/>' + ''.join(
+        f'<circle cx="{55 + 76 * i}" cy="{60 + 80 * j}" r="28" fill="#f8f9fa" stroke="#adb5bd" stroke-width="6"/>' for i in range(4) for j in range(2))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'RECEITA', '#087f5b', receita))
+        + g(700, 160, 6, 1.2, qr)
+        + g(1060, 130, -8, 1, cartela)
+        + g(820, 560, 5, 1, cartela)
+        + g(1330, 420, 8, 0.9, phone(screen=lines(34, 90, 180, 12, seed=6)))
+        + g(1240, 740, 0, 1, cup(80))
+        + g(660, 800, -6, 1, pen(300), 'shs')
+    )
