@@ -138,6 +138,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Conta para políticos vai à sanção',
   'suplementos-alimentares-camara-aprova-pl-5229-vai-ao-senado':
     'Whey e creatina: Câmara aprova novas regras',
+  'imposto-de-12-sobre-exportacao-de-petroleo-prorrogado-60-dias':
+    'Petróleo: imposto de 12% mantido por 60 dias',
   'aposentadoria-rural-dona-de-casa-pl-2047-comissao-aprova':
     'Aposentadoria rural: "do lar" não barra pedido',
   'ibovespa-dolar-16-12-bolsa-sobe-0-7-dolar-r-5-77':
