@@ -138,6 +138,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dados de saúde do SUS: lei vai à sanção',
   'escala-5x2-stf-8-a-2-resultado-final-8h24':
     'Escala 5x2: STF confirma por 8 a 2',
+  'receita-medica-com-desenhos-no-sus-a-partir-de-janeiro':
+    'SUS terá receita com desenhos em janeiro',
   'exames-do-sus-politica-de-diagnostico-pl-5478-vai-a-sancao':
     'Exames do SUS: nova política vai à sanção',
   'bc-preve-inflacao-5-5-em-2026-e-pib-de-0-7-em-2027':

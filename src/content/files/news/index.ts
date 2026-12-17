@@ -1,3 +1,4 @@
+import { newsReceitaDesenhosSus } from './receita-medica-com-desenhos-no-sus-a-partir-de-janeiro';
 import { newsEscala5x2Resultado8a2 } from './escala-5x2-stf-8-a-2-resultado-final-8h24';
 import { newsRndsSenadoSancao } from './rede-nacional-de-dados-em-saude-senado-aprova-vai-a-sancao';
 import { newsExamesSusPl5478 } from './exames-do-sus-politica-de-diagnostico-pl-5478-vai-a-sancao';
@@ -542,6 +543,7 @@ import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-i
 import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
 
 export const newsFiles = [
+  newsReceitaDesenhosSus,
   newsEscala5x2Resultado8a2,
   newsRndsSenadoSancao,
   newsExamesSusPl5478,
