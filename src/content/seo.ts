@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'orcamento-2027-votacao-17-12-salario-minimo-r-1-743':
+    'Orçamento 2027 em voto: mínimo de R$ 1.743',
   'reajuste-servidores-camara-dpu-tcu-vai-a-sancao-2026':
     'Reajustes na Câmara, DPU e TCU vão à sanção',
   'plp-321-senado-aprova-61-a-8-catadores-aereas-regionais-vai-a-sancao':

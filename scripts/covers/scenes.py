@@ -7491,3 +7491,44 @@ def _():
         + g(1450, 720, 0, 1, plant(90))
         + g(760, 720, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('orcamento-2027-votacao', '#0b7285', (40, 90, 1100))
+def _():
+    rows = label_rows([('Sessão', '17/12, 12h'), ('LDO 2027', 'PLN 2/2026'), ('Orçamento', 'PLN 24/2026'), ('Piso 2027', 'R$ 1.743'), ('Decreto', '23/12')], 46, 170, 428, 64, 22, hl=(3, '#c5f6fa'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ORÇAMENTO 2027', '#08505e', rows))
+        + g(660, 130, 5, 1, calendar_month('DEZEMBRO', 2, 31, (17, 23), accent='#c92a2a', mark_color='#c92a2a'))
+        + g(1230, 110, 8, 1, calculator())
+        + g(1220, 560, -6, 1.1, banknote())
+        + g(1080, 690, 0, 1, coins_stack(5), 'sh')
+        + g(1480, 730, 0, 1, plant(90))
+        + g(720, 760, -6, 1, pen(300), 'shs')
+    )
+
+
+@scene('mcmv-cancer-prioridade', '#f08c00', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 5.621/2023'), ('Programa', 'Minha Casa'), ('Quem', 'jovens com câncer'), ('Próximo passo', 'sanção'), ('Vigência', '180 dias')], 46, 170, 428, 64, 22, hl=(3, '#ffec99'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'PRIORIDADE NA FILA', '#8f4a00', rows))
+        + g(900, 330, 0, 1.6, house())
+        + g(1350, 420, 24, 1, keys())
+        + g(1220, 90, 8, 1, calendar_month('DEZEMBRO', 2, 31, (16,), w=330, h=480))
+        + g(1440, 730, 0, 1, plant(90))
+        + g(720, 750, -6, 1, pen(300), 'shs')
+    )
+
+
+@scene('estatuto-aprendiz-sancao', '#5f3dc4', (40, 90, 1100))
+def _():
+    rows = label_rows([('Projeto', 'PL 6.461/2019'), ('Idade', '14 a 24'), ('Contrato', 'até 2 anos'), ('Cota', '5% a 15%'), ('Próximo passo', 'sanção')], 46, 170, 428, 64, 22, hl=(4, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ESTATUTO DO APRENDIZ', '#3b2a8c', rows))
+        + g(700, 150, 7, 1.2, booklet())
+        + g(1120, 110, -5, 1, doc(380, 460, 'CURSO', '#2b3a8c', lines(34, 110, 300, 11)))
+        + g(1200, 620, -5, 1.1, banknote())
+        + g(980, 700, 0, 1, coins_stack(4), 'sh')
+        + g(1480, 720, 0, 1, plant(90))
+        + g(760, 720, -10, 1, pen(300), 'shs')
+    )

@@ -533,6 +533,7 @@ import { newsDesenrola30VaiASancao } from './desenrola-3-0-vai-a-sancao-dividas-
 import { newsCozinhasIndustriaisSancao } from './cozinhas-industriais-pl-6601-jornada-minima-6-horas-vai-a-sancao';
 import { newsPlp321SenadoSancao } from './plp-321-senado-aprova-61-a-8-catadores-aereas-regionais-vai-a-sancao';
 import { newsReajustesCamaraDpuTcuSancao } from './reajuste-servidores-camara-dpu-tcu-vai-a-sancao-2026';
+import { newsOrcamento2027Votacao17 } from './orcamento-2027-votacao-17-12-salario-minimo-r-1-743';
 
 export const newsFiles = [
   newsContasPoliticosCamaraSancao,
@@ -1067,4 +1068,5 @@ export const newsFiles = [
   newsCozinhasIndustriaisSancao,
   newsPlp321SenadoSancao,
   newsReajustesCamaraDpuTcuSancao,
+  newsOrcamento2027Votacao17,
 ] as const;
