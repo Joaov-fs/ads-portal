@@ -7703,3 +7703,16 @@ def _():
         + g(1470, 690, 0, 1, coins_stack(5), 'sh')
         + g(760, 770, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('credito-2027-bc', '#e8590c', (40, 80, 1140))
+def _():
+    rows = label_rows([('Crédito 2026', '7,5%'), ('Crédito 2027', '7,1%'), ('Antes', '8,8%'), ('Inadimplência', '5,1%')], 46, 180, 428, 80, 23, hl=(1, '#ffe8cc'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'CRÉDITO: PREVISÃO DO BC', '#8a3a06', rows))
+        + g(720, 140, -8, 1.3, card(340, 214, '#4dabf7', '#1971c2', 'CARTÃO', ''))
+        + g(1270, 190, 8, 1.1, banknote())
+        + g(720, 520, 4, 1.1, boleto(title='PARCELA', amount='R$ 1.450'))
+        + g(1470, 690, 0, 1, coins_stack(4), 'sh')
+        + g(640, 790, -6, 1, pen(300), 'shs')
+    )

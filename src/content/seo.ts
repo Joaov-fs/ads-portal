@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi':
     'Orçamento 2027: R$ 16,7 bi ao Bolsa Família',
+  'credito-2027-bc-corta-previsao-para-7-1-por-cento':
+    'BC corta previsão de crédito em 2027 para 7,1%',
   'mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes':
     'Bets: Fazenda admite devolver outorga de R$ 30 mi',
   'forca-nacional-do-sus-lei-sancionada-pl-351-2019':

@@ -547,6 +547,7 @@ import { newsOrcamento2027Votacao17 } from './orcamento-2027-votacao-17-12-salar
 import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621';
 import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
 import { newsOrcamento2027Cmo } from './orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi';
+import { newsCredito2027Bc } from './credito-2027-bc-corta-previsao-para-7-1-por-cento';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1095,4 +1096,5 @@ export const newsFiles = [
   newsPlanoBrb24Bilhoes,
   newsStfCbs2027PlenarioVirtual,
   newsOrcamento2027Cmo,
+  newsCredito2027Bc,
 ] as const;
