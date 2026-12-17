@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibovespa-dolar-17-12-bolsa-165-mil-dolar-r-5-67':
+    'Dólar fecha a R$ 5,67 e Ibovespa sobe em 17/12',
   'minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil':
     'Minha Casa, Minha Vida: teto de R$ 290 mil',
   'orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi':

@@ -550,6 +550,7 @@ import { newsOrcamento2027Cmo } from './orcamento-2027-comissao-aprova-bolsa-fam
 import { newsCredito2027Bc } from './credito-2027-bc-corta-previsao-para-7-1-por-cento';
 import { newsAtendimentoPresencialIdosos } from './atendimento-presencial-para-idosos-cdh-aprova-pl-1159';
 import { newsMcmvConselhoFgtsJurosTeto } from './minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil';
+import { newsIbovespaDolar17Dezembro } from './ibovespa-dolar-17-12-bolsa-165-mil-dolar-r-5-67';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1101,4 +1102,5 @@ export const newsFiles = [
   newsCredito2027Bc,
   newsAtendimentoPresencialIdosos,
   newsMcmvConselhoFgtsJurosTeto,
+  newsIbovespaDolar17Dezembro,
 ] as const;
