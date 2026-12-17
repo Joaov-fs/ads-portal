@@ -1,3 +1,4 @@
+import { newsMpBetsDevolucaoOutorga } from './mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes';
 import { newsForcaNacionalSusLeiSancionada } from './forca-nacional-do-sus-lei-sancionada-pl-351-2019';
 import { newsStfCbs2027PlenarioVirtual } from './stf-julga-cbs-em-2027-plenario-virtual-ate-18-12';
 import { newsPlanoBrb24Bilhoes } from './plano-do-brb-separa-r-24-bilhoes-o-que-muda-para-clientes';
@@ -547,6 +548,7 @@ import { newsMcmvCancerPrioridadePl5621 } from './minha-casa-minha-vida-cancer-i
 import { newsEstatutoAprendizSancao } from './estatuto-do-aprendiz-camara-aprova-pl-6461-vai-a-sancao';
 
 export const newsFiles = [
+  newsMpBetsDevolucaoOutorga,
   newsForcaNacionalSusLeiSancionada,
   newsReceitaDesenhosSus,
   newsEscala5x2Resultado8a2,
