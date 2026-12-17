@@ -1,3 +1,4 @@
+import { newsPlanoBrb24Bilhoes } from './plano-do-brb-separa-r-24-bilhoes-o-que-muda-para-clientes';
 import { newsLulaDefesaSaude2027 } from './lula-confirma-ministros-da-defesa-e-da-saude-para-2027';
 import { newsReceitaDesenhosSus } from './receita-medica-com-desenhos-no-sus-a-partir-de-janeiro';
 import { newsEscala5x2Resultado8a2 } from './escala-5x2-stf-8-a-2-resultado-final-8h24';
@@ -1085,4 +1086,5 @@ export const newsFiles = [
   newsMcmvCancerPrioridadePl5621,
   newsEstatutoAprendizSancao,
   newsLulaDefesaSaude2027,
+  newsPlanoBrb24Bilhoes,
 ] as const;

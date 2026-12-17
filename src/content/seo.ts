@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'plano-do-brb-separa-r-24-bilhoes-o-que-muda-para-clientes':
+    'BRB: plano separa R$ 24 bilhões; o que muda',
   'lula-confirma-ministros-da-defesa-e-da-saude-para-2027':
     'Lula confirma ministros da Defesa e da Saúde',
   'rede-nacional-de-dados-em-saude-senado-aprova-vai-a-sancao':
