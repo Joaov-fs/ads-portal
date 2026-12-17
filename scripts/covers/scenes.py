@@ -7660,3 +7660,33 @@ def _():
         + g(1300, 660, -8, 1.1, banknote())
         + g(760, 770, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('forca-nacional-sus-lei', '#0b7285', (40, 80, 1260))
+def _():
+    rows = label_rows([('Missões', '170+'), ('Voluntários', '3 mil'), ('Atendimentos', '80 mil'), ('Sanção', '17/12/2026')], 46, 180, 428, 80, 23, hl=(3, '#c5f6fa'))
+    kit = ('<rect x="100" y="-50" width="180" height="90" rx="30" fill="none" stroke="#1c3d5a" stroke-width="22"/>'
+           '<rect width="380" height="270" rx="34" fill="#1971c2"/><circle cx="190" cy="135" r="78" fill="#fff"/>'
+           '<path d="M190 180 C110 128 140 72 190 108 C240 72 270 128 190 180 Z" fill="#1971c2"/>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FORÇA NACIONAL DO SUS', '#08505d', rows))
+        + g(700, 130, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(17,), accent='#08505d', mark_color='#e8590c'))
+        + g(1270, 170, 7, 1, kit)
+        + g(1330, 620, -9, 1, phone(w=200, h=400, screen=lines(30, 80, 140, 9, seed=4)))
+        + g(780, 770, -8, 1.2, pen(320), 'shs')
+        + g(1180, 760, 0, 1, cup(80))
+    )
+
+
+@scene('bets-outorga-mp1394', '#862e9c', (40, 80, 1260))
+def _():
+    rows = label_rows([('Outorga por empresa', 'R$ 30 mi'), ('Devolução', 'em debate'), ('Comissão', 'a instalar'), ('MP vale até', '04/03/2027')], 46, 180, 428, 80, 22, hl=(0, '#f3d9fa'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'MP 1.394/2026: BETS', '#5f1d70', rows))
+        + g(700, 130, 5, 1, calendar_month('MARÇO 2027', 1, 31, marks=(4,), accent='#5f1d70', mark_color='#e8590c'))
+        + g(1270, 160, 9, 1.1, banknote())
+        + g(1230, 390, -7, 1.1, banknote(value='R$'))
+        + g(1470, 680, 0, 1, coins_stack(5), 'sh')
+        + g(1090, 660, -6, 1, phone(w=200, h=400, screen=lines(30, 80, 140, 9, seed=5)))
+        + g(640, 790, -6, 1, pen(300), 'shs')
+    )

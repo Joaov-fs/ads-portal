@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'forca-nacional-do-sus-lei-sancionada-pl-351-2019':
+    'Força Nacional do SUS vira lei: o que muda',
   'stf-julga-cbs-em-2027-plenario-virtual-ate-18-12':
     'STF julga CBS em 2027 até 18/12',
   'plano-do-brb-separa-r-24-bilhoes-o-que-muda-para-clientes':
