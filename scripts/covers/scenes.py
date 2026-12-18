@@ -7868,3 +7868,15 @@ def _():
         + g(1180, 640, -8, 1.1, banknote())
         + g(1470, 690, 0, 1, coins_stack(5), 'sh')
     )
+
+
+@scene('stf-referenda-reforma-tributaria', '#364fc7', (60, 100, 760))
+def _():
+    rows = label_rows([('Placar do STF', '7 a 3'), ('CBS em 2027', '10,5%'), ('Início', '1º/01/2027'), ('Decisão', 'referendada')], 46, 170, 408, 64, 21, hl=(0, '#dbe4ff'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'STF: 18/12', '#2b3a8f', rows))
+        + g(700, 120, 5, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(1,), w=480, h=500, accent='#2b3a8f', mark_color='#e8590c'))
+        + g(1300, 180, 7, 1.1, booklet(title='REFORMA', title2='TRIBUTÁRIA'))
+        + g(1200, 640, -6, 1.1, tag('CBS 10,5%', 300, '#e8590c'))
+        + g(760, 780, -8, 1.2, pen(320), 'shs')
+    )
