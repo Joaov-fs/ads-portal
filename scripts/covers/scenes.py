@@ -7755,3 +7755,45 @@ def _():
         + g(1470, 690, 0, 1, coins_stack(5), 'sh')
         + g(700, 780, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('vetos-reajuste-17-12', '#5f3dc4', (40, 80, 1260))
+def _():
+    rows = label_rows([('Vetos derrubados', '17'), ('Vetos mantidos', '23'), ('Julho de 2027', '+8%'), ('Julho de 2028', '+8%')], 46, 180, 428, 80, 23, hl=(2, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'VETOS NO CONGRESSO', '#3b2a8c', rows))
+        + g(700, 130, 5, 1, calendar_month('JULHO 2027', 4, 31, marks=(1,), accent='#3b2a8c', mark_color='#e8590c'))
+        + g(1300, 150, 8, 1, calculator())
+        + g(1180, 640, -8, 1.1, banknote())
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+        + g(760, 770, -8, 1.2, pen(320), 'shs')
+    )
+
+
+@scene('vsr-bebes-vacina-gestante', '#0c8599', (40, 80, 1260))
+def _():
+    rows = label_rows([('Mortes em 2025', '184'), ('Mortes em 2026', '113'), ('Queda', '38,6%'), ('Vacina', '28ª semana')], 46, 180, 428, 80, 23, hl=(2, '#c5f6fa'))
+    vial = ('<rect x="34" y="-44" width="92" height="52" rx="10" fill="#8a918e"/><rect width="160" height="250" rx="30" fill="#fff"/>'
+            '<rect y="80" width="160" height="90" fill="#1971c2"/><text x="80" y="138" font-size="40" font-weight="800" text-anchor="middle" fill="#fff">VSR</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'VÍRUS SINCICIAL', '#08505d', rows))
+        + g(700, 130, 5, 1, chart_paper(pts=(0.85, 0.7, 0.72, 0.5, 0.4, 0.22), color='#1971c2'))
+        + g(1290, 170, 9, 1.2, vial)
+        + g(800, 560, -6, 1, booklet(color='#d6336c', title='CADERNETA DA', title2='GESTANTE'))
+        + g(1230, 640, -8, 1, phone(w=200, h=400, screen=lines(30, 80, 140, 9, seed=8)))
+        + g(1490, 740, 0, 1, cup(80), 'sh')
+    )
+
+
+@scene('ibs-cbs-agro-diferimento', '#5c940d', (40, 80, 1260))
+def _():
+    rows = label_rows([('Placar no Senado', '48 a 8'), ('PLP', '342/2026'), ('Imposto', 'adiado'), ('Próximo passo', 'Câmara')], 46, 180, 428, 80, 23, hl=(2, '#e9fac8'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'IBS E CBS NO CAMPO', '#365c07', rows))
+        + g(650, 150, 5, 1, box(420, 320))
+        + g(1140, 130, 6, 1, boleto(w=400, title='NOTA FISCAL', amount='R$ 100.000'))
+        + g(1220, 480, -8, 1.2, banknote())
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+        + g(760, 720, -8, 1.3, calculator(), 'sh')
+        + g(1080, 800, -6, 1, pen(300), 'shs')
+    )

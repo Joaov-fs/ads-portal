@@ -552,6 +552,7 @@ import { newsAtendimentoPresencialIdosos } from './atendimento-presencial-para-i
 import { newsMcmvConselhoFgtsJurosTeto } from './minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil';
 import { newsIbovespaDolar17Dezembro } from './ibovespa-dolar-17-12-bolsa-165-mil-dolar-r-5-67';
 
+import { newsVetosDerrubados17Dezembro } from './congresso-derruba-17-vetos-reajuste-de-8-judiciario-mpu';
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
   newsForcaNacionalSusLeiSancionada,
@@ -1103,4 +1104,5 @@ export const newsFiles = [
   newsAtendimentoPresencialIdosos,
   newsMcmvConselhoFgtsJurosTeto,
   newsIbovespaDolar17Dezembro,
+  newsVetosDerrubados17Dezembro,
 ] as const;
