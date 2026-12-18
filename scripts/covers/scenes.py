@@ -7797,3 +7797,16 @@ def _():
         + g(760, 720, -8, 1.3, calculator(), 'sh')
         + g(1080, 800, -6, 1, pen(300), 'shs')
     )
+
+
+@scene('orcamento-2027-aprovado', '#c2255c', (40, 80, 1260))
+def _():
+    rows = label_rows([('Despesas', 'R$ 7,5 tri'), ('Saúde', 'R$ 282,7 bi'), ('Educação', 'R$ 213,6 bi'), ('Próximo passo', 'sanção')], 46, 180, 428, 80, 23, hl=(2, '#ffdeeb'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'ORÇAMENTO 2027', '#8a1a45', rows))
+        + g(700, 130, 5, 1, chart_paper(pts=(0.3, 0.45, 0.4, 0.62, 0.7, 0.88), color='#c2255c'))
+        + g(1300, 150, 8, 1, calculator())
+        + g(1180, 640, -8, 1.1, banknote())
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+        + g(760, 770, -8, 1.2, pen(320), 'shs')
+    )

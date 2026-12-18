@@ -174,6 +174,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Estatuto do Aprendiz vai à sanção',
   'minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621':
     'Minha Casa: prioridade a criança com câncer',
+  'orcamento-2027-aprovado-r-7-5-trilhoes-vai-a-sancao':
+    'Congresso aprova Orçamento de 2027: R$ 7,5 tri',
   'orcamento-2027-votacao-17-12-salario-minimo-r-1-743':
     'Orçamento 2027 em voto: mínimo de R$ 1.743',
   'reajuste-servidores-camara-dpu-tcu-vai-a-sancao-2026':
