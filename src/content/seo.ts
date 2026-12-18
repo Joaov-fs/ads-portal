@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mortes-de-bebes-por-virus-sincicial-caem-38-em-2026':
+    'Vírus sincicial: mortes de bebês caem 38,6%',
   'congresso-derruba-17-vetos-reajuste-de-8-judiciario-mpu':
     'Vetos derrubados: reajuste de 8% no Judiciário',
   'ibovespa-dolar-17-12-bolsa-165-mil-dolar-r-5-67':
