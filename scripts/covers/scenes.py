@@ -7810,3 +7810,16 @@ def _():
         + g(1470, 690, 0, 1, coins_stack(5), 'sh')
         + g(760, 770, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('ldo-2027-aprovada', '#3d5a80', (40, 80, 1260))
+def _():
+    rows = label_rows([('Meta de superávit', 'R$ 73,2 bi'), ('Em % do PIB', '0,5%'), ('Corte extra', 'só Executivo'), ('Próximo passo', 'sanção')], 46, 180, 428, 80, 23, hl=(0, '#dce6f2'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'LDO 2027', '#26405f', rows))
+        + g(700, 130, 5, 1, chart_paper(pts=(0.35, 0.4, 0.55, 0.5, 0.7, 0.85), color='#3d5a80'))
+        + g(1300, 150, 8, 1, calculator())
+        + g(1180, 640, -8, 1.1, banknote())
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+        + g(760, 770, -8, 1.2, pen(320), 'shs')
+    )
