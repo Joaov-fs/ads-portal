@@ -557,6 +557,7 @@ import { newsVsrMortesBebes2026 } from './mortes-de-bebes-por-virus-sincicial-ca
 import { newsIbsCbsDiferimentoProdutorRural } from './ibs-e-cbs-produtor-rural-pode-adiar-senado-plp-342';
 import { newsOrcamento2027Aprovado } from './orcamento-2027-aprovado-r-7-5-trilhoes-vai-a-sancao';
 import { newsLdo2027Aprovada } from './ldo-2027-aprovada-meta-de-r-73-2-bi-o-que-nao-pode-ser-cortado';
+import { newsContasExternasNovembro2026 } from './contas-externas-novembro-2026-deficit-de-us-4-4-bi-investimento-direto-de-us-11-3-bi';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1114,4 +1115,5 @@ export const newsFiles = [
   newsIbsCbsDiferimentoProdutorRural,
   newsOrcamento2027Aprovado,
   newsLdo2027Aprovada,
+  newsContasExternasNovembro2026,
 ] as const;

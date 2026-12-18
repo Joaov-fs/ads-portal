@@ -7823,3 +7823,14 @@ def _():
         + g(1470, 690, 0, 1, coins_stack(5), 'sh')
         + g(760, 770, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('contas-externas-novembro-2026', '#1f5f5b', (60, 100, 760))
+def _():
+    rows = label_rows([('Déficit no mês', 'US$ 4,4 bi'), ('Em 12 meses', '2,37% PIB'), ('Investimento', 'US$ 11,3 bi'), ('Previsto', 'US$ 4,3 bi')], 46, 170, 408, 64, 20, hl=(0, '#d8ecea'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CONTAS EXTERNAS', '#1f5f5b', rows))
+        + g(1000, 120, 5, 1, tag('Novembro 2026', 360, '#2a7f62'))
+        + g(1100, 430, -4, 1, stamp('DÉFICIT', 330, '#c92a2a', -8))
+        + g(1330, 560, 5, 1, coins_stack(4), 'sh')
+    )

@@ -176,6 +176,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Minha Casa: prioridade a criança com câncer',
   'ldo-2027-aprovada-meta-de-r-73-2-bi-o-que-nao-pode-ser-cortado':
     'LDO 2027: meta de R$ 73,2 bi e o que fica protegido',
+  'contas-externas-novembro-2026-deficit-de-us-4-4-bi-investimento-direto-de-us-11-3-bi':
+    'Contas externas: déficit de US$ 4,4 bi em novembro',
   'orcamento-2027-aprovado-r-7-5-trilhoes-vai-a-sancao':
     'Congresso aprova Orçamento de 2027: R$ 7,5 tri',
   'orcamento-2027-votacao-17-12-salario-minimo-r-1-743':
