@@ -531,6 +531,8 @@ import { newsIpva2027RioGrandeDoSul } from './ipva-2027-rio-grande-do-sul-descon
 import { newsRsAvisoCheias16Dezembro } from './rs-aviso-temporais-cheias-ate-16-12-rio-uruguai-inmet-300-mm';
 import { newsStfDelegadosGabinetes6a1 } from './stf-6-a-1-contra-delegados-e-militares-em-gabinetes-de-ministros';
 import { newsTemporalLaranja15Dezembro } from './temporal-inmet-alerta-laranja-15-12-872-cidades-pr-sc-sp-ms';
+import { newsDuriganDeficit2026 } from './durigan-preve-deficit-primario-de-r-50-a-60-bi-em-2026-por-subvencoes-a-combustiveis';
+import { newsMaisMedicos46Ciclo } from './mais-medicos-abre-inscricoes-ate-26-12-cerca-de-700-vagas-em-588-municipios';
 import { newsPrismaFiscalDezembro2026 } from './prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi';
 import { newsDesenrolaVotacao15Dezembro } from './desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12';
 import { newsContasPoliticos15DezembroSemPrisao } from './contas-de-politicos-senado-vota-15-12-texto-sem-prisao';
@@ -1071,6 +1073,8 @@ export const newsFiles = [
   newsMoraesDinoEscala5x2Placar2a0,
   newsIpva2027RioGrandeDoSul,
   newsTemporalLaranja15Dezembro,
+  newsDuriganDeficit2026,
+  newsMaisMedicos46Ciclo,
   newsPrismaFiscalDezembro2026,
   newsDesenrolaVotacao15Dezembro,
   newsContasPoliticos15DezembroSemPrisao,

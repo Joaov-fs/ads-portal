@@ -272,6 +272,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Conta para políticos: texto sem prisão',
   'desenrola-3-0-votacao-da-mp-1393-remarcada-para-15-12':
     'Desenrola 3.0: votação da MP em 15/12',
+  'mais-medicos-abre-inscricoes-ate-26-12-cerca-de-700-vagas-em-588-municipios':
+    'Mais Médicos: inscrições até 26/12',
+  'durigan-preve-deficit-primario-de-r-50-a-60-bi-em-2026-por-subvencoes-a-combustiveis':
+    'Déficit de 2026 deve ficar em R$ 50 a 60 bi',
   'prisma-fiscal-dezembro-2026-deficit-2027-cai-a-34-7-bi':
     'Prisma Fiscal: déficit de 2027 a R$ 34,7 bi',
   'rs-aviso-temporais-cheias-ate-16-12-rio-uruguai-inmet-300-mm':

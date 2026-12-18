@@ -7845,3 +7845,26 @@ def _():
         + g(1330, 200, 6, 1, clock(110, 10, 0))
         + g(1200, 560, -4, 1, stamp('SANCIONADA', 320, '#c92a2a', -6))
     )
+
+
+@scene('mais-medicos-46-ciclo', '#2b7a78', (80, 100, 860))
+def _():
+    rows = label_rows([('Ciclo', '46º'), ('Municípios', '588'), ('Vagas', 'cerca de 700'), ('Inscrição até', '26/12')], 46, 170, 408, 64, 21, hl=(3, '#d3ecea'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'MAIS MÉDICOS', '#1c5654', rows))
+        + g(700, 90, 5, 1, calendar_month('DEZEMBRO 2026', 2, 31, marks=(26,), w=460, h=500, accent='#1c5654', mark_color='#e8590c'))
+        + g(1330, 250, 6, 1, phone(250, 500, phone_screen('Inscrição', '26/12', 'último dia', '#2b7a78')))
+        + g(1210, 640, -4, 1, tag('588', 240, '#e8590c'))
+    )
+
+
+@scene('deficit-2026-durigan', '#4a4e69', (60, 100, 760))
+def _():
+    rows = label_rows([('Déficit primário', 'R$ 50 a 60 bi'), ('Em % do PIB', '0,4%'), ('Subvenções', 'cerca de R$ 60 bi'), ('Meta', 'positivo desde 2027')], 46, 170, 408, 64, 20, hl=(0, '#e3e4ee'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CONTAS 2026', '#2f3249', rows))
+        + g(700, 130, 5, 1, chart_paper(pts=(0.8, 0.7, 0.6, 0.45, 0.35, 0.3), color='#4a4e69'))
+        + g(1230, 200, 6, 1, tag('0,4% do PIB', 330, '#e8590c'))
+        + g(1180, 640, -8, 1.1, banknote())
+        + g(1470, 690, 0, 1, coins_stack(5), 'sh')
+    )
