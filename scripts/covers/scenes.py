@@ -7834,3 +7834,14 @@ def _():
         + g(1100, 430, -4, 1, stamp('DÉFICIT', 330, '#c92a2a', -8))
         + g(1330, 560, 5, 1, coins_stack(4), 'sh')
     )
+
+
+@scene('lei-15579-prazo-20-anos', '#2f6f73', (80, 100, 860))
+def _():
+    rows = label_rows([('Lei', '15.579/2026'), ('Publicada', '10/12'), ('Prazo novo', '20 anos'), ('Vale desde', 'a publicação')], 46, 170, 408, 64, 21, hl=(2, '#d8ecea'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'LEI SANCIONADA', '#1f4f52', rows))
+        + g(700, 90, 5, 1, calendar_month('DEZEMBRO', 2, 31, marks=(10,), w=460, h=500, accent='#1f4f52', mark_color='#e8590c'))
+        + g(1330, 200, 6, 1, clock(110, 10, 0))
+        + g(1200, 560, -4, 1, stamp('SANCIONADA', 320, '#c92a2a', -6))
+    )
