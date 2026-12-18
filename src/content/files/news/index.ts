@@ -554,6 +554,7 @@ import { newsIbovespaDolar17Dezembro } from './ibovespa-dolar-17-12-bolsa-165-mi
 
 import { newsVetosDerrubados17Dezembro } from './congresso-derruba-17-vetos-reajuste-de-8-judiciario-mpu';
 import { newsVsrMortesBebes2026 } from './mortes-de-bebes-por-virus-sincicial-caem-38-em-2026';
+import { newsIbsCbsDiferimentoProdutorRural } from './ibs-e-cbs-produtor-rural-pode-adiar-senado-plp-342';
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
   newsForcaNacionalSusLeiSancionada,
@@ -1107,4 +1108,5 @@ export const newsFiles = [
   newsIbovespaDolar17Dezembro,
   newsVetosDerrubados17Dezembro,
   newsVsrMortesBebes2026,
+  newsIbsCbsDiferimentoProdutorRural,
 ] as const;

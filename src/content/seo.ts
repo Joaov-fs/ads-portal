@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'ibs-e-cbs-produtor-rural-pode-adiar-senado-plp-342':
+    'IBS e CBS no campo: imposto pode ser adiado',
   'mortes-de-bebes-por-virus-sincicial-caem-38-em-2026':
     'Vírus sincicial: mortes de bebês caem 38,6%',
   'congresso-derruba-17-vetos-reajuste-de-8-judiciario-mpu':
