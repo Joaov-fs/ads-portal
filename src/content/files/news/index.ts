@@ -555,6 +555,7 @@ import { newsCredito2027Bc } from './credito-2027-bc-corta-previsao-para-7-1-por
 import { newsAtendimentoPresencialIdosos } from './atendimento-presencial-para-idosos-cdh-aprova-pl-1159';
 import { newsMcmvConselhoFgtsJurosTeto } from './minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil';
 import { newsIbovespaDolar17Dezembro } from './ibovespa-dolar-17-12-bolsa-165-mil-dolar-r-5-67';
+import { newsIbovespaDolar18Dezembro } from './ibovespa-dolar-18-12-dolar-cai-0-31-a-r-5-66-bolsa-estavel-165-mil';
 
 import { newsVetosDerrubados17Dezembro } from './congresso-derruba-17-vetos-reajuste-de-8-judiciario-mpu';
 import { newsVsrMortesBebes2026 } from './mortes-de-bebes-por-virus-sincicial-caem-38-em-2026';
@@ -1117,6 +1118,7 @@ export const newsFiles = [
   newsAtendimentoPresencialIdosos,
   newsMcmvConselhoFgtsJurosTeto,
   newsIbovespaDolar17Dezembro,
+  newsIbovespaDolar18Dezembro,
   newsVetosDerrubados17Dezembro,
   newsVsrMortesBebes2026,
   newsIbsCbsDiferimentoProdutorRural,

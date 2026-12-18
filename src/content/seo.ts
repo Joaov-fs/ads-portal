@@ -142,6 +142,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Vetos derrubados: reajuste de 8% no Judiciário',
   'ibovespa-dolar-17-12-bolsa-165-mil-dolar-r-5-67':
     'Dólar fecha a R$ 5,67 e Ibovespa sobe em 17/12',
+  'ibovespa-dolar-18-12-dolar-cai-0-31-a-r-5-66-bolsa-estavel-165-mil':
+    'Dólar fecha a R$ 5,66 e Ibovespa estável em 18/12',
   'minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil':
     'Minha Casa, Minha Vida: teto de R$ 290 mil',
   'orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi':
