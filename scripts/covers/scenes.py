@@ -6106,6 +6106,27 @@ def _():
     )
 
 
+@scene('anp-3a-semana-dezembro-2026', '#5a3e8c', (60, 100, 760))
+def _():
+    rows = label_rows([('Gasolina', 'R$ 6,45'), ('Diesel S-10', 'R$ 7,05'), ('Gás 13 kg', 'R$ 116,06'), ('Semana', '13 a 19/12')], 46, 170, 408, 64, 21, hl=(1, '#e6dff5'))
+    pump = ('<rect width="330" height="520" rx="28" fill="#e8590c"/><rect x="34" y="40" width="262" height="160" rx="14" fill="#fff"/>'
+            '<text x="165" y="92" font-size="26" font-weight="800" text-anchor="middle" fill="#46504c">DIESEL S-10</text>'
+            '<text x="165" y="170" font-size="66" font-weight="800" text-anchor="middle" fill="#3b2766">7,05</text>'
+            '<path d="M330 120 Q410 130 400 260 L396 400" fill="none" stroke="#222" stroke-width="20" stroke-linecap="round"/>'
+            '<rect x="370" y="380" width="54" height="100" rx="12" fill="#2b2b2b"/>')
+    gas = ('<rect x="60" y="0" width="140" height="60" rx="18" fill="none" stroke="#c9a227" stroke-width="18"/>'
+           '<rect x="0" y="50" width="260" height="310" rx="80" fill="#e9b949"/><rect x="20" y="360" width="220" height="30" rx="10" fill="#c9a227"/>'
+           '<text x="130" y="220" font-size="40" font-weight="800" text-anchor="middle" fill="#3b2766">13 kg</text>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PREÇOS MÉDIOS: ANP', '#3b2766', rows))
+        + g(700, 130, 3, 1, pump)
+        + g(1220, 260, 4, 1, gas)
+        + g(1180, 100, 6, 1, tag('R$ 6,45', 300, '#2a7f62'))
+        + g(1100, 700, -4, 1, coins_stack(4), 'sh')
+        + g(420, 760, -5, 1, pen(300), 'shs')
+    )
+
+
 @scene('emenda-143-promulgada', '#2b3a67', (60, 100, 760))
 def _():
     rows = label_rows([('Teto da despesa', '1,8%'), ('Custeio', '-30%'), ('Fundo Eleitoral', '-30%'), ('Incentivos fiscais', '-20%'), ('Emendas', '-10%')], 46, 170, 408, 64, 21, hl=(0, '#e0e5f6'))
