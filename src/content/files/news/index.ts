@@ -569,6 +569,7 @@ import { newsConcursoReceitaEditalPublicado } from './concurso-receita-federal-e
 import { newsReceitaTransacaoAmericanasRaizen } from './receita-transacao-r-30-bilhoes-americanas-raizen-creditos-fiscais';
 import { newsArrecadacaoNovembro2026 } from './arrecadacao-federal-recorde-de-r-253-9-bilhoes-em-novembro-alta-real-de-6-84';
 import { newsFuxHomologaAcordoBrb } from './fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico';
+import { newsMpoxSaudeDistribui25MilPede127Mil } from './mpox-saude-distribui-25-mil-doses-e-pede-mais-127-mil';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1138,4 +1139,5 @@ export const newsFiles = [
   newsFuxHomologaAcordoBrb,
   newsGasolinaAnpTerceiraSemanaDezembro2026,
   newsReceitaTransacaoAmericanasRaizen,
+  newsMpoxSaudeDistribui25MilPede127Mil,
 ] as const;

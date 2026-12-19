@@ -1252,6 +1252,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Arrecadação federal recorde: R$ 253,9 bi em nov',
   'receita-transacao-r-30-bilhoes-americanas-raizen-creditos-fiscais':
     'Receita fecha R$ 30 bi em acordos tributários',
+  'mpox-saude-distribui-25-mil-doses-e-pede-mais-127-mil':
+    'Mpox: Saúde distribui 25 mil doses e pede 127 mil',
   'fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico':
     'Fux homologa acordo do BRB; Caixa dá R$ 3 bi',
   'lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia':

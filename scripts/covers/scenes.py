@@ -7973,3 +7973,15 @@ def _():
         + g(1400, 560, 0, 1, coins_stack(6), 'sh')
         + g(760, 770, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('mpox-distribuicao-127-mil-19-12', '#2d5a8a', (60, 100, 760))
+def _():
+    rows = label_rows([('Doses a distribuir', '25 mil'), ('1ª fase', '13.120'), ('Novo pedido', '127 mil'), ('Lotes a partir de', 'janeiro')], 46, 170, 408, 64, 21, hl=(2, '#d6e4f3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'VACINA CONTRA MPOX', '#1d3f63', rows))
+        + g(1000, 110, 5, 0.95, box(420, 300))
+        + g(1260, 480, 5, 1, tag('127 mil', 260, '#2b6cb0'))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1180, 720, -5, 1, stamp('ESTADOS', 240, '#d63031', -6))
+    )
