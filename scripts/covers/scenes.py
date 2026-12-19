@@ -7904,3 +7904,39 @@ def _():
         + g(1330, 170, 6, 1, clock(110, 8, 0))
         + g(1230, 600, -4, 1, phone(250, 400, phone_screen('Pix recebido', 'R$ 7 mil', 'limite à noite', '#5f3dc4')))
     )
+
+
+@scene('concurso-receita-edital-18-12', '#244a5e', (30, 80, 1180))
+def _():
+    rows = label_rows([('Vagas', '146'), ('Inscrição', '21/12 a 4/2'), ('Prova', '21/03/2027'), ('Taxa analista', 'R$ 130'), ('Taxa auditor', 'R$ 230')], 46, 170, 408, 64, 21, hl=(1, '#d9ecf5'))
+    return (
+        g(60, 100, -3, 1, doc(500, 580, 'EDITAL PUBLICADO', '#12303f', rows))
+        + g(720, 140, 4, 1, calendar_month('MARÇO 2027', 1, 31, marks=(21,), accent='#12303f', mark_color='#e8590c'))
+        + g(1300, 190, 8, 1, sheet(330, 440, 'INSCRIÇÕES', '#12303f', seed=33))
+        + g(900, 730, -6, 1, pen(360, '#c92a2a'))
+        + g(1310, 740, 0, 1, glasses())
+    )
+
+
+@scene('arrecadacao-novembro-2026', '#7a4a1f', (50, 100, 740))
+def _():
+    rows = label_rows([('Novembro', 'R$ 253,9 bi'), ('Alta real', '6,84%'), ('Jan a nov', 'R$ 2,899 tri'), ('Alta no ano', '6,99%')], 46, 170, 408, 64, 21, hl=(0, '#fbe6cf'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ARRECADAÇÃO FEDERAL', '#5a3512', rows))
+        + g(700, 140, 4, 1.1, chart_paper(pts=(0.3, 0.38, 0.42, 0.5, 0.58, 0.7), color='#e8590c'))
+        + g(1400, 220, 0, 1, coins_stack(6), 'sh')
+        + g(1150, 640, -8, 1.2, banknote(value='R$'))
+        + g(700, 780, -8, 1.2, pen(320), 'shs')
+    )
+
+
+@scene('brb-stf-acordo-18-12', '#3d3a6e', (40, 90, 1100))
+def _():
+    rows = label_rows([('Caixa ao BRB', 'R$ 3 bi'), ('Prazo', '10 anos'), ('Juros', 'até 100% CDI'), ('Obrigações', 'R$ 24 bi')], 46, 170, 408, 64, 21, hl=(0, '#e3e0fa'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ACORDO HOMOLOGADO', '#26234f', rows))
+        + g(700, 150, 5, 1, sheet(380, 480, 'DECISÃO', '#26234f', seed=41))
+        + g(1280, 200, 6, 1, banknote(value='R$'))
+        + g(1400, 560, 0, 1, coins_stack(5), 'sh')
+        + g(760, 770, -8, 1.2, pen(320), 'shs')
+    )

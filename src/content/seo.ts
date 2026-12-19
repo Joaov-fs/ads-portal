@@ -1244,6 +1244,12 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'DAS do MEI de novembro vence em 21/12: veja valores',
   'pix-limite-noturno-r-7-mil-bc-fins-de-semana-1-03-2027':
     'BC limita a R$ 7 mil dinheiro recebido à noite',
+  'concurso-receita-federal-edital-publicado-146-vagas-inscricoes-de-21-12-a-4-2-prova-em-21-3':
+    'Concurso Receita: inscrições de 21/12 a 4/2',
+  'arrecadacao-federal-recorde-de-r-253-9-bilhoes-em-novembro-alta-real-de-6-84':
+    'Arrecadação federal recorde: R$ 253,9 bi em nov',
+  'fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico':
+    'Fux homologa acordo do BRB; Caixa dá R$ 3 bi',
   'lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia':
     'Lei 15.579: 20 anos para pedir reparação por abuso',
 };
