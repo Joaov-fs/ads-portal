@@ -7985,3 +7985,15 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1180, 720, -5, 1, stamp('ESTADOS', 240, '#d63031', -6))
     )
+
+
+@scene('cartilha-cbs-cashback-19-12', '#8a5522', (60, 100, 760))
+def _():
+    rows = label_rows([('CBS padrão 2027', '10,4%'), ('IBS em 2027', '0,1%'), ('Cashback gás e luz', '100%'), ('Demais compras', '20%')], 46, 170, 408, 64, 21, hl=(2, '#f6e3c8'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CARTILHA DA CBS', '#5c3512', rows))
+        + g(1000, 110, 5, 0.95, sheet(380, 480, 'PERGUNTAS E RESPOSTAS', '#5c3512', seed=63))
+        + g(1260, 500, 5, 1, tag('100%', 260, '#b45f1b'))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1180, 720, -5, 1, stamp('SEM CADASTRO', 380, '#d63031', -6))
+    )

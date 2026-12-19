@@ -21,6 +21,7 @@ import { newsIbgeEntornoPorTrecho } from './ibge-ruas-calcada-iluminacao-arvores
 import { newsCamaraPlp321Senado } from './camara-aprova-plp-321-catadores-aviacao-regional-vai-ao-senado';
 import { newsTrabalhoDomesticoPnad2025 } from './trabalho-domestico-mulheres-19-7-horas-semana-ibge';
 import { newsContasPoliticosAprovado42a30 } from './contas-de-politicos-senado-aprova-42-a-30-volta-a-camara';
+import { newsCbsCartilhaReceitaCashback } from './cbs-cartilha-receita-cashback-100-gas-luz-sem-cadastro';
 import { newsAlertaCelularDesaparecidos } from './alerta-por-celular-para-desaparecidos-pl-3543-vai-a-sancao';
 import { newsCriptoativosPatrimonioSeparado } from './criptoativos-dinheiro-do-cliente-separado-pl-4932-vai-a-sancao';
 import { newsPoliticaIndustrialPreferencia30 } from './politica-industrial-preferencia-nacional-ate-30-por-cento-sancao';
@@ -1140,4 +1141,5 @@ export const newsFiles = [
   newsGasolinaAnpTerceiraSemanaDezembro2026,
   newsReceitaTransacaoAmericanasRaizen,
   newsMpoxSaudeDistribui25MilPede127Mil,
+  newsCbsCartilhaReceitaCashback,
 ] as const;
