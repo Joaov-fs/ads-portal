@@ -7893,3 +7893,14 @@ def _():
         + g(1470, 690, 0, 1, coins_stack(5), 'sh')
         + g(700, 780, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('bc-limite-noturno-pix', '#5f3dc4', (60, 100, 760))
+def _():
+    rows = label_rows([('Limite', 'R$ 7 mil'), ('Horário', '20h às 6h'), ('Também', 'fins de semana'), ('Vale desde', '1º/03/2027')], 46, 170, 408, 64, 21, hl=(0, '#e5dbff'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'BANCO CENTRAL', '#3b2a8f', rows))
+        + g(700, 120, 5, 1, calendar_month('MARÇO 2027', 1, 31, marks=(1,), w=480, h=500, accent='#3b2a8f', mark_color='#e8590c'))
+        + g(1330, 170, 6, 1, clock(110, 8, 0))
+        + g(1230, 600, -4, 1, phone(250, 400, phone_screen('Pix recebido', 'R$ 7 mil', 'limite à noite', '#5f3dc4')))
+    )

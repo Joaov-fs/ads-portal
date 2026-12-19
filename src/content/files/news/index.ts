@@ -310,6 +310,7 @@ import { newsOrcamento2027EmendasComissoes } from './orcamento-2027-comissoes-pr
 import { newsInssDezembro2026Calendario } from './inss-dezembro-2026-calendario-22-de-dezembro-a-8-de-janeiro';
 import { newsEscolasFerias2027CopaFeminina } from './escolas-ferias-2027-copa-feminina-pl-3481-senado-aprova-e-vai-a-sancao';
 import { newsSenadoEstatutoAprendiz24Novembro2026 } from './senado-vota-estatuto-do-aprendiz-24-11-pl-6461-2019';
+import { newsPixLimiteNoturnoBc } from './pix-limite-noturno-r-7-mil-bc-fins-de-semana-1-03-2027';
 import { newsLei15579Prazo20AnosReparacao } from './lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia';
 import { newsSenadoPl4186Prazo20AnosReparacao } from './senado-aprova-pl-4186-prazo-de-20-anos-reparacao-crime-sexual-infancia';
 import { newsPeDeMeiaParcelaDezembro21a28 } from './pe-de-meia-parcela-de-r-200-sai-de-21-a-28-12-nona-e-ultima-do-ano';
@@ -1126,4 +1127,5 @@ export const newsFiles = [
   newsLdo2027Aprovada,
   newsContasExternasNovembro2026,
   newsLei15579Prazo20AnosReparacao,
+  newsPixLimiteNoturnoBc,
 ] as const;

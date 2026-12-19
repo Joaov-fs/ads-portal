@@ -1242,6 +1242,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Carros: melhor novembro desde 2014, alta de 15,7%',
   'das-mei-novembro-2026-vence-21-12-valores-e-multa':
     'DAS do MEI de novembro vence em 21/12: veja valores',
+  'pix-limite-noturno-r-7-mil-bc-fins-de-semana-1-03-2027':
+    'BC limita a R$ 7 mil dinheiro recebido à noite',
   'lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia':
     'Lei 15.579: 20 anos para pedir reparação por abuso',
 };
