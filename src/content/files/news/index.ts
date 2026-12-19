@@ -566,6 +566,7 @@ import { newsOrcamento2027Aprovado } from './orcamento-2027-aprovado-r-7-5-trilh
 import { newsLdo2027Aprovada } from './ldo-2027-aprovada-meta-de-r-73-2-bi-o-que-nao-pode-ser-cortado';
 import { newsContasExternasNovembro2026 } from './contas-externas-novembro-2026-deficit-de-us-4-4-bi-investimento-direto-de-us-11-3-bi';
 import { newsConcursoReceitaEditalPublicado } from './concurso-receita-federal-edital-publicado-146-vagas-inscricoes-de-21-12-a-4-2-prova-em-21-3';
+import { newsReceitaTransacaoAmericanasRaizen } from './receita-transacao-r-30-bilhoes-americanas-raizen-creditos-fiscais';
 import { newsArrecadacaoNovembro2026 } from './arrecadacao-federal-recorde-de-r-253-9-bilhoes-em-novembro-alta-real-de-6-84';
 import { newsFuxHomologaAcordoBrb } from './fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico';
 
@@ -1136,4 +1137,5 @@ export const newsFiles = [
   newsArrecadacaoNovembro2026,
   newsFuxHomologaAcordoBrb,
   newsGasolinaAnpTerceiraSemanaDezembro2026,
+  newsReceitaTransacaoAmericanasRaizen,
 ] as const;

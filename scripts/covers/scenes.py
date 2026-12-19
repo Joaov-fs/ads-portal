@@ -7961,3 +7961,15 @@ def _():
         + g(1400, 560, 0, 1, coins_stack(5), 'sh')
         + g(760, 770, -8, 1.2, pen(320), 'shs')
     )
+
+
+@scene('transacao-grandes-empresas-19-12', '#2f5d50', (50, 100, 740))
+def _():
+    rows = label_rows([('Créditos em acordo', 'R$ 30 bi'), ('Maior caso', 'R$ 22,4 bi'), ('Outro caso', 'R$ 7,48 bi'), ('Pago de imediato', 'R$ 2,5 bi')], 46, 170, 408, 64, 21, hl=(0, '#dcefe8'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'TRANSAÇÃO TRIBUTÁRIA', '#1c3f35', rows))
+        + g(700, 150, 5, 1, sheet(380, 480, 'TERMO DE ACORDO', '#1c3f35', seed=52))
+        + g(1280, 200, 6, 1, banknote(value='R$'))
+        + g(1400, 560, 0, 1, coins_stack(6), 'sh')
+        + g(760, 770, -8, 1.2, pen(320), 'shs')
+    )

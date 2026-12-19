@@ -1250,6 +1250,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Concurso Receita: inscrições de 21/12 a 4/2',
   'arrecadacao-federal-recorde-de-r-253-9-bilhoes-em-novembro-alta-real-de-6-84':
     'Arrecadação federal recorde: R$ 253,9 bi em nov',
+  'receita-transacao-r-30-bilhoes-americanas-raizen-creditos-fiscais':
+    'Receita fecha R$ 30 bi em acordos tributários',
   'fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico':
     'Fux homologa acordo do BRB; Caixa dá R$ 3 bi',
   'lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia':
