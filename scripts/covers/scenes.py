@@ -8032,3 +8032,21 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1100, 640, -5, 1, tag('18/12', 240, '#2a9d6f'))
     )
+
+
+@scene('onda-de-calor-confirmada-barreiras', '#9a3412', (40, 90, 920))
+def _():
+    rows = label_rows([('Barreiras (BA)', '11 dias'), ('Maior anomalia', '8,6 °C'), ('Locais com 40 °C', '16'), ('Chuva volta', '24/12')], 46, 170, 488, 70, 24, hl=(0, '#fde2e1'))
+    termometro = ('<rect x="0" y="0" width="90" height="360" rx="45" fill="#fff"/><circle cx="45" cy="380" r="78" fill="#fff"/>'
+                  '<rect x="28" y="40" width="34" height="330" rx="17" fill="#dc2626"/><circle cx="45" cy="380" r="52" fill="#dc2626"/>'
+                  + ''.join(f'<rect x="70" y="{y}" width="34" height="7" rx="3" fill="#7c2d12"/>' for y in range(60, 300, 40)))
+    garrafa = ('<rect x="42" y="0" width="76" height="46" rx="10" fill="#1d4ed8"/><rect x="0" y="46" width="160" height="300" rx="44" fill="#bfe3ff"/>'
+               '<rect x="0" y="150" width="160" height="90" fill="#fff"/><text x="80" y="208" font-size="38" font-weight="900" text-anchor="middle" fill="#1d4ed8">ÁGUA</text>')
+    return (
+        g(80, 120, 3, 1, doc(580, 500, 'ONDA DE CALOR', '#5c1a07', rows))
+        + g(720, 130, -4, 1, calendar_month('DEZ 2026', 2, 31, marks=tuple(range(7, 18)), w=440, h=500, accent='#5c1a07', mark_color='#dc2626'))
+        + g(1230, 110, 6, 1, termometro)
+        + g(1400, 210, 8, 1, garrafa)
+        + g(1190, 690, 0, 1, sunscreen(), 'shs')
+        + g(290, 710, -4, 1, tag('CALOR SEGUE', 340, '#f4a261'))
+    )

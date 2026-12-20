@@ -1250,6 +1250,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Escala 5x2: regras do telemarketing e jornalistas',
   'fenabrave-novembro-2026-carros-e-leves-262-mil-alta-de-15-7':
     'Carros: melhor novembro desde 2014, alta de 15,7%',
+  'onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12':
+    'Onda de calor confirmada: Barreiras tem 11 dias',
   'das-mei-novembro-2026-vence-21-12-valores-e-multa':
     'DAS do MEI de novembro vence em 21/12: veja valores',
   'pix-limite-noturno-r-7-mil-bc-fins-de-semana-1-03-2027':
