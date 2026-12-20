@@ -7997,3 +7997,14 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1180, 720, -5, 1, stamp('SEM CADASTRO', 380, '#d63031', -6))
     )
+
+
+@scene('paf-2027-divida', '#2d4a6b', (60, 100, 760))
+def _():
+    rows = label_rows([('Dívida em 2026', 'R$ 9,896 tri'), ('Dívida em 2027', 'até R$ 11,5 tri'), ('Ligada à Selic', '47% a 51%'), ('Prazo médio', '3,7 a 4,1 anos')], 46, 170, 408, 64, 21, hl=(1, '#dbe6f3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PLANO DE FINANCIAMENTO 2027', '#1b3350', rows))
+        + g(1000, 110, 5, 0.95, chart_paper(420, 320, (0.5, 0.58, 0.66, 0.78, 0.9), '#e8590c', 'DÍVIDA'))
+        + g(1260, 500, 5, 1, coins_stack(5), 'sh')
+        + g(640, 740, -4, 1, pen(300))
+    )

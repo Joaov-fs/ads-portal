@@ -1,3 +1,4 @@
+import { newsPlanoFinanciamento2027Divida } from './plano-financiamento-2027-divida-publica-ate-r-11-5-tri';
 import { newsMpBetsDevolucaoOutorga } from './mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes';
 import { newsForcaNacionalSusLeiSancionada } from './forca-nacional-do-sus-lei-sancionada-pl-351-2019';
 import { newsStfCbs2027PlenarioVirtual } from './stf-julga-cbs-em-2027-plenario-virtual-ate-18-12';
@@ -1142,4 +1143,5 @@ export const newsFiles = [
   newsReceitaTransacaoAmericanasRaizen,
   newsMpoxSaudeDistribui25MilPede127Mil,
   newsCbsCartilhaReceitaCashback,
+  newsPlanoFinanciamento2027Divida,
 ] as const;

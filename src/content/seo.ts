@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'plano-financiamento-2027-divida-publica-ate-r-11-5-tri':
+    'Dívida pública pode ir a R$ 11,5 tri em 2027',
   'ibs-e-cbs-produtor-rural-pode-adiar-senado-plp-342':
     'IBS e CBS no campo: imposto pode ser adiado',
   'mortes-de-bebes-por-virus-sincicial-caem-38-em-2026':
