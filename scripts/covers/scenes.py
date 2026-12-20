@@ -8020,3 +8020,15 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1180, 720, -5, 1, stamp('EM PAUTA', 300, '#d63031', -6))
     )
+
+
+@scene('lixoes-catadores-2026', '#2f6b4f', (60, 100, 760))
+def _():
+    rows = label_rows([('Anunciado', 'R$ 274,8 mi'), ('Novo Cataforte', 'R$ 50 mi'), ('Edital Finep', 'R$ 50 mi'), ('Grupo técnico', '30 dias')], 46, 170, 408, 64, 21, hl=(0, '#d6eadf'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'FIM DOS LIXÕES', '#1d4a36', rows))
+        + g(1000, 120, 5, 1, box(420, 320))
+        + g(1280, 560, 4, 1, plant(110))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1100, 640, -5, 1, tag('18/12', 240, '#2a9d6f'))
+    )

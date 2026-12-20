@@ -1,3 +1,4 @@
+import { newsDecreto13210FimDosLixoes } from './decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes';
 import { newsMarcoLegalIaVotacao2112 } from './marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve';
 import { newsPlanoFinanciamento2027Divida } from './plano-financiamento-2027-divida-publica-ate-r-11-5-tri';
 import { newsMpBetsDevolucaoOutorga } from './mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes';
@@ -1146,4 +1147,5 @@ export const newsFiles = [
   newsCbsCartilhaReceitaCashback,
   newsMarcoLegalIaVotacao2112,
   newsPlanoFinanciamento2027Divida,
+  newsDecreto13210FimDosLixoes,
 ] as const;

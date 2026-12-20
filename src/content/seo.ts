@@ -436,6 +436,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Bolsa Família e emprego temporário: regras',
   'stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497':
     'STF julgará cálculo da aposentadoria PcD',
+  'decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes':
+    'Fim dos lixões: decreto e R$ 274,8 mi a catadores',
   'ata-copom-15-12-inflacao-5-1-em-2027-e-juros-altos-por-mais-tempo':
     'Ata do Copom: inflação de 5,1% e juros altos',
   'tesouro-direto-10-12-prefixado-paga-14-53-apos-copom':
