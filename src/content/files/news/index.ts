@@ -1,3 +1,4 @@
+import { newsMarcoLegalIaVotacao2112 } from './marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve';
 import { newsPlanoFinanciamento2027Divida } from './plano-financiamento-2027-divida-publica-ate-r-11-5-tri';
 import { newsMpBetsDevolucaoOutorga } from './mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes';
 import { newsForcaNacionalSusLeiSancionada } from './forca-nacional-do-sus-lei-sancionada-pl-351-2019';
@@ -1143,5 +1144,6 @@ export const newsFiles = [
   newsReceitaTransacaoAmericanasRaizen,
   newsMpoxSaudeDistribui25MilPede127Mil,
   newsCbsCartilhaReceitaCashback,
+  newsMarcoLegalIaVotacao2112,
   newsPlanoFinanciamento2027Divida,
 ] as const;

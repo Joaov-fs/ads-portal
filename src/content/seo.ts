@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve':
+    'Marco legal da IA: votação marcada para 21/12',
   'plano-financiamento-2027-divida-publica-ate-r-11-5-tri':
     'Dívida pública pode ir a R$ 11,5 tri em 2027',
   'ibs-e-cbs-produtor-rural-pode-adiar-senado-plp-342':

@@ -8008,3 +8008,15 @@ def _():
         + g(1260, 500, 5, 1, coins_stack(5), 'sh')
         + g(640, 740, -4, 1, pen(300))
     )
+
+
+@scene('marco-ia-votacao-21-12', '#3b3f73', (60, 100, 760))
+def _():
+    rows = label_rows([('Projeto', 'PL 2338/2023'), ('Votação prevista', '21/12'), ('Multa máxima', '2%'), ('Vigência geral', '12 meses')], 46, 170, 408, 64, 21, hl=(1, '#dfe1f5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MARCO LEGAL DA IA', '#262a55', rows))
+        + g(1000, 110, 5, 0.95, sheet(380, 480, 'SUBSTITUTIVO', '#262a55', seed=71))
+        + g(1260, 500, 5, 1, tag('21/12', 260, '#5a4fcf'))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1180, 720, -5, 1, stamp('EM PAUTA', 300, '#d63031', -6))
+    )
