@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 
-import DesignSystemPage from './page';
+import DesignSystemPage from './page.local';
 
 describe('DesignSystemPage', () => {
   it('presents the visual library sections', () => {

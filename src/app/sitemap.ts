@@ -4,6 +4,8 @@ import { siteConfig } from '@/config/site';
 import { contentKindConfig, listContentSummaries } from '@/content';
 import { categories } from '@/features/public-content';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const allContent = listContentSummaries();
   const institutionalPages = [
