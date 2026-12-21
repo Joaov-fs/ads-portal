@@ -8101,3 +8101,27 @@ def _():
         + g(1150, 360, 5, 1, tag('Teto da meta 4,5%', 400, '#1971c2'), 'shs')
         + g(780, 640, 0, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('direito-reparo-pl-805', '#0f4c5c', (60, 100, 760))
+def _():
+    rows = label_rows([('Peças e ferramentas', '5 anos'), ('Multa mínima', 'R$ 10 mil'), ('Multa máxima', 'R$ 50 mi'), ('Vigência', '180 dias')], 46, 170, 408, 64, 21, hl=(0, '#d7eef2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DIREITO AO REPARO', '#0f4c5c', rows))
+        + g(1020, 110, 6, 1, phone(250, 500))
+        + g(1330, 520, -5, 1, coin(70))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 690, -5, 1, tag('Pauta de 21/12', 340, '#e8590c'))
+    )
+
+
+@scene('bpc-cadunico-prazo-2027', '#3d5a80', (60, 100, 760))
+def _():
+    rows = label_rows([('Prazo anterior', '31/12/2026'), ('Novo prazo', '31/12/2027'), ('Afetados', '15.689'), ('Onde regularizar', 'CRAS')], 46, 170, 408, 64, 21, hl=(1, '#dbe7f7'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'BPC E CADÚNICO', '#3d5a80', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2027', 3, 31, marks=(31,), accent='#3d5a80', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Até 31/12/2027', 360, '#1e7d55'))
+    )

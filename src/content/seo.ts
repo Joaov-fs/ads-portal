@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes':
+    'Direito ao reparo: PL 805 na pauta da Câmara',
   'comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc':
     'Comércio: 130 mil vagas temporárias no fim do ano',
   'natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento':
