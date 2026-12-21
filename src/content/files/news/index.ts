@@ -49,6 +49,7 @@ import { newsCaixaNaoVaiComprarBrb } from './caixa-nao-vai-comprar-o-brb-o-que-m
 import { newsBalancaSegundaSemanaDezembro2026 } from './balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi';
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
 import { newsInssAtrasadosCorrecaoDezembro } from './inss-atrasados-correcao-0-41-dezembro-2026';
+import { newsIpca15DezembroDivulgacao2026 } from './ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64';
 import { newsFocus21Dezembro2026 } from './focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60';
 import { newsFocus14Dezembro2026 } from './focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana';
 import { newsMoraesDinoEscala5x2Placar2a0 } from './moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf';
@@ -1156,4 +1157,5 @@ export const newsFiles = [
   newsComercio130MilVagasTemporarias,
   newsNatal2026ComprasUltimaSemana,
   newsFocus21Dezembro2026,
+  newsIpca15DezembroDivulgacao2026,
 ] as const;

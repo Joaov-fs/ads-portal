@@ -302,6 +302,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'IPVA 2027 no RS: desconto de até 26,21%',
   'focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60':
     'Focus 21/12: IPCA de 2027 sobe a 5,38%',
+  'ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64':
+    'IPCA-15 de dezembro sai em 23/12: o que esperar',
   'focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana':
     'Focus 14/12: IPCA de 2026 sobe a 5,20%',
   'moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf':
