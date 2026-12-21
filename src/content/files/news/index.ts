@@ -50,6 +50,7 @@ import { newsBalancaSegundaSemanaDezembro2026 } from './balanca-comercial-2a-sem
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
 import { newsInssAtrasadosCorrecaoDezembro } from './inss-atrasados-correcao-0-41-dezembro-2026';
 import { newsDireitoReparoPl805Pauta2112 } from './direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes';
+import { newsStfHomologaAcordoCbsIbsMarco2027 } from './stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027';
 import { newsBpcCadunicoFormularioPrazo2027 } from './bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027';
 import { newsIpca15DezembroDivulgacao2026 } from './ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64';
 import { newsFocus21Dezembro2026 } from './focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60';
@@ -1162,4 +1163,5 @@ export const newsFiles = [
   newsIpca15DezembroDivulgacao2026,
   newsDireitoReparoPl805Pauta2112,
   newsBpcCadunicoFormularioPrazo2027,
+  newsStfHomologaAcordoCbsIbsMarco2027,
 ] as const;

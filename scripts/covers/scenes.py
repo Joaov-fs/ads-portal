@@ -8125,3 +8125,15 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1000, 720, -5, 1, tag('Até 31/12/2027', 360, '#1e7d55'))
     )
+
+
+@scene('reforma-adiada-marco-2027', '#5b3f8c', (60, 100, 760))
+def _():
+    rows = label_rows([('Início anterior', '01/01/2027'), ('Novo início', '01/03/2027'), ('Custo em 2027', 'R$ 8,8 a 11,3 bi'), ('Sem CBS nas notas', '43%')], 46, 170, 408, 64, 21, hl=(1, '#e6dcf5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CBS E IBS', '#5b3f8c', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('MAR 2027', 1, 31, marks=(1,), accent='#5b3f8c', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Adiado 2 meses', 360, '#e8590c'))
+    )

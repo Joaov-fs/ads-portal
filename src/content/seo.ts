@@ -290,6 +290,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Desenrola 3.0: votação da MP em 15/12',
   'mais-medicos-abre-inscricoes-ate-26-12-cerca-de-700-vagas-em-588-municipios':
     'Mais Médicos: inscrições até 26/12',
+  'stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027':
+    'CBS e IBS só em 1º/03/2027, diz acordo no STF',
   'stf-referendo-mantem-cbs-e-ibs-em-janeiro-de-2027-placar-de-7-a-3':
     'STF mantém CBS e IBS em 2027 por 7 a 3',
   'durigan-preve-deficit-primario-de-r-50-a-60-bi-em-2026-por-subvencoes-a-combustiveis':
