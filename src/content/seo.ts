@@ -300,6 +300,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Temporal 15/12: 872 cidades em alerta laranja',
   'ipva-2027-rio-grande-do-sul-desconto-ate-26-21':
     'IPVA 2027 no RS: desconto de até 26,21%',
+  'focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60':
+    'Focus 21/12: IPCA de 2027 sobe a 5,38%',
   'focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana':
     'Focus 14/12: IPCA de 2026 sobe a 5,20%',
   'moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf':
