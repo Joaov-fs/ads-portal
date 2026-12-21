@@ -1,3 +1,5 @@
+import { newsComercio130MilVagasTemporarias } from './comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc';
+import { newsNatal2026ComprasUltimaSemana } from './natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento';
 import { newsOndaDeCalorConfirmadaBarreiras } from './onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12';
 import { newsDecreto13210FimDosLixoes } from './decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes';
 import { newsMarcoLegalIaVotacao2112 } from './marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve';
@@ -1150,4 +1152,6 @@ export const newsFiles = [
   newsPlanoFinanciamento2027Divida,
   newsDecreto13210FimDosLixoes,
   newsOndaDeCalorConfirmadaBarreiras,
+  newsComercio130MilVagasTemporarias,
+  newsNatal2026ComprasUltimaSemana,
 ] as const;

@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc':
+    'Comércio: 130 mil vagas temporárias no fim do ano',
+  'natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento':
+    'Natal: prazo de troca e arrependimento nas compras',
   'marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve':
     'Marco legal da IA: votação marcada para 21/12',
   'plano-financiamento-2027-divida-publica-ate-r-11-5-tri':

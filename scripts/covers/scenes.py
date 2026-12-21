@@ -8050,3 +8050,27 @@ def _():
         + g(1190, 690, 0, 1, sunscreen(), 'shs')
         + g(290, 710, -4, 1, tag('CALOR SEGUE', 340, '#f4a261'))
     )
+
+
+@scene('vagas-temporarias-natal-2026', '#7c3aed', (60, 100, 760))
+def _():
+    rows = label_rows([('Novas vagas', '130 mil'), ('Manter quadro', '57%'), ('Ampliar equipe', '26%'), ('Reduzir equipe', '3%')], 46, 170, 408, 64, 21, hl=(0, '#e6dcfb'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'VAGAS NO COMÉRCIO', '#4c1d95', rows))
+        + g(1000, 110, 5, 0.95, booklet(300, 420, '#2a9d8f', 'CARTEIRA DE', 'TRABALHO'))
+        + g(1290, 520, 5, 1, gift(220))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1130, 700, -5, 1, tag('NATAL', 260, '#e63946'))
+    )
+
+
+@scene('compras-natal-ultima-semana-2026', '#b4232a', (60, 100, 760))
+def _():
+    rows = label_rows([('Lista aberta', '76,7%'), ('Nem começaram', '40,9%'), ('Compram 21 a 23/12', '33,1%'), ('Lista fechada', '23,3%')], 46, 170, 408, 64, 21, hl=(0, '#fbdcdc'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'COMPRAS DE NATAL', '#7f1d1d', rows))
+        + g(1000, 110, 5, 1, gift(260, '#f4c542', '#1e7d55'))
+        + g(1300, 470, 6, 1, gift(180, '#ffffff', '#1d4ed8'))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1050, 660, -5, 1, tag('21 a 23/12', 330, '#1e7d55'))
+    )
