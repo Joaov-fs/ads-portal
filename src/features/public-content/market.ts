@@ -5,7 +5,7 @@ const endpoint = 'https://api.bcb.gov.br/dados/serie/bcdata.sgs';
 
 type Point = Readonly<{ date: string; value: number }>;
 
-/** Séries do Banco Central (SGS), com cache de 1 hora na Vercel. */
+/** Séries do Banco Central (SGS), lidas no build. */
 async function series(code: number, last: number): Promise<readonly Point[]> {
   const response = await fetch(
     `${endpoint}.${code}/dados/ultimos/${last}?formato=json`,

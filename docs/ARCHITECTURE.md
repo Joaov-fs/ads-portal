@@ -208,7 +208,7 @@ breaks on the Home and one post-content slot on index/detail pages. Disabled
 slots render no element and consume no layout space.
 
 The production boundary rejects a missing or malformed canonical origin when
-`VERCEL_ENV=production`. Global headers disable framing, MIME sniffing, DNS
+the Cloudflare Pages build runs on `main` (`CF_PAGES_BRANCH=main`). Global headers disable framing, MIME sniffing, DNS
 prefetch, and unnecessary browser capabilities; HSTS is emitted for the HTTPS
 deployment. Administrative and development-only paths additionally emit
 `X-Robots-Tag` and are excluded from `robots.txt`.

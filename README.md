@@ -73,7 +73,7 @@ For local configuration:
 cp .env.example .env.local
 ```
 
-See [`PRODUCTION.md`](PRODUCTION.md) for the complete Vercel, domain, DNS,
+See [`PRODUCTION.md`](PRODUCTION.md) for the complete Cloudflare Pages, domain, DNS,
 HTTPS, analytics, Search Console, and AdSense publication checklist.
 
 ## Quality release
@@ -126,7 +126,7 @@ for the complete review and validation record.
 ## Release candidate 1
 
 Version 1.0 is prepared as a static-first public release. Production now fails
-early on Vercel when the canonical site URL is absent or invalid, administrative
+early on the Cloudflare Pages `main` build when the canonical site URL is absent or invalid, administrative
 mock routes and the design-system catalog return 404 in production, and private
 routes also emit `X-Robots-Tag`. Security headers are applied globally.
 

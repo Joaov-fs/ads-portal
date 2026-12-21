@@ -121,7 +121,7 @@ export const newsSlugDaNoticia = {
 
 1. Crie `src/content/files/news/<slug>.ts` com o modelo acima.
 2. Em `src/content/files/news/index.ts`, acrescente o `import` e o nome na lista `newsFiles`.
-3. Faça o commit na `main`. A Vercel publica sozinha e o teste `pipeline.test.ts` garante que os slugs
+3. Faça o commit na `main`. A Cloudflare Pages publica sozinha e o teste `pipeline.test.ts` garante que os slugs
    das calculadoras existem e que não há slugs repetidos.
 
 ## Calculadoras disponíveis (slugs)
