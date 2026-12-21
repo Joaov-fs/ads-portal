@@ -8149,3 +8149,27 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1000, 720, -5, 1, tag('Crédito em 30/12', 360, '#1e7d55'))
     )
+
+
+@scene('pl-805-vai-a-sancao', '#2f5d50', (60, 100, 760))
+def _():
+    rows = label_rows([('Peças e ferramentas', '5 anos'), ('Multa mínima', 'R$ 10 mil'), ('Multa máxima', 'R$ 50 mil'), ('Próxima etapa', 'Sanção')], 46, 170, 408, 64, 21, hl=(2, '#dcebe5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DIREITO AO REPARO', '#2f5d50', rows))
+        + g(1020, 110, 6, 1, phone(250, 500))
+        + g(1330, 520, -5, 1, coin(70))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 690, -5, 1, tag('Aprovado em 21/12', 380, '#1e7d55'))
+    )
+
+
+@scene('encceja-2026-resultados', '#c2410c', (60, 100, 760))
+def _():
+    rows = label_rows([('Nota mínima por área', '100'), ('Nota mínima na redação', '5'), ('Divulgação', '21/12'), ('Consulta', 'Sistema Encceja')], 46, 170, 408, 64, 21, hl=(0, '#fde6d6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ENCCEJA 2026', '#c2410c', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(21,), accent='#c2410c', mark_color='#1e7d55'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Resultado liberado', 360, '#1e7d55'))
+    )

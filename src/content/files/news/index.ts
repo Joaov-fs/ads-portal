@@ -583,6 +583,8 @@ import { newsReceitaTransacaoAmericanasRaizen } from './receita-transacao-r-30-b
 import { newsArrecadacaoNovembro2026 } from './arrecadacao-federal-recorde-de-r-253-9-bilhoes-em-novembro-alta-real-de-6-84';
 import { newsFuxHomologaAcordoBrb } from './fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico';
 import { newsMpoxSaudeDistribui25MilPede127Mil } from './mpox-saude-distribui-25-mil-doses-e-pede-mais-127-mil';
+import { newsCamaraAprovaPl805ObsolescenciaSancao } from './camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao';
+import { newsEncceja2026Resultados } from './encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1166,4 +1168,6 @@ export const newsFiles = [
   newsBpcCadunicoFormularioPrazo2027,
   newsStfHomologaAcordoCbsIbsMarco2027,
   newsReceitaLoteResidualIrpfDezembro2026,
+  newsCamaraAprovaPl805ObsolescenciaSancao,
+  newsEncceja2026Resultados,
 ] as const;

@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao':
+    'PL 805 aprovado: direito ao reparo vai à sanção',
+  'encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado':
+    'Encceja 2026: resultado e certificado',
   'direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes':
     'Direito ao reparo: PL 805 na pauta da Câmara',
   'bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027':
