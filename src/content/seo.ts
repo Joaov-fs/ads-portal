@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes':
     'Direito ao reparo: PL 805 na pauta da Câmara',
+  'bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027':
+    'BPC: prazo do CadÚnico vai a 31/12/2027',
   'comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc':
     'Comércio: 130 mil vagas temporárias no fim do ano',
   'natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento':
