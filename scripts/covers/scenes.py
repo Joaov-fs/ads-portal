@@ -8137,3 +8137,15 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1000, 720, -5, 1, tag('Adiado 2 meses', 360, '#e8590c'))
     )
+
+
+@scene('restituicao-lote-residual-30-12', '#8a4b2d', (60, 100, 760))
+def _():
+    rows = label_rows([('Restituições', '141.594'), ('Valor total', 'R$ 498,5 mi'), ('Consulta', '22/12'), ('Crédito', '30/12')], 46, 170, 408, 64, 21, hl=(3, '#f6e3d8'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'LOTE RESIDUAL', '#8a4b2d', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(22, 30), accent='#8a4b2d', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Crédito em 30/12', 360, '#1e7d55'))
+    )

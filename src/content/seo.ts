@@ -1236,6 +1236,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Pé-de-Meia: parcela de R$ 200 começa em 23/11',
   'receita-lote-residual-irpf-2026-223-mil-restituicoes-r-666-milhoes-credito-em-30-11':
     'Lote residual do IR: crédito em 30/11',
+  'receita-lote-residual-irpf-dezembro-141-mil-restituicoes-r-498-milhoes-credito-30-12':
+    'Lote residual do IR: crédito em 30/12',
   'mpox-rio-suspende-vacinacao-por-falta-de-doses-8-mil-vacinados-e-315-casos-na-cidade':
     'Mpox: Rio suspende vacina por falta de doses',
   'open-finance-iniciador-actions-automatiza-transferencias-entre-contas-proprias-via-pix':
