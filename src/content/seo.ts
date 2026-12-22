@@ -1294,6 +1294,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Lei 15.579: 20 anos para pedir reparação por abuso',
   'brigadista-florestal-pl-3485-2024-vai-a-sancao':
     'Brigadista florestal: Senado aprova profissão',
+  'negociacao-coletiva-servico-publico-pl-1893-volta-a-camara':
+    'Negociação coletiva de servidores volta à Câmara',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */
