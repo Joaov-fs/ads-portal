@@ -146,6 +146,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Comércio: 130 mil vagas temporárias no fim do ano',
   'natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento':
     'Natal: prazo de troca e arrependimento nas compras',
+  'camara-adia-marco-legal-da-ia-para-2027-relator-mantem-multa-de-ate-2-do-faturamento':
+    'Câmara adia o marco legal da IA para 2027',
+  'lc-242-sancionada-passagens-aereas-cultura-ir-csll-1-1-2027':
+    'LC 242: cultura sem IR e CSLL e passagem aérea',
   'marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve':
     'Marco legal da IA: votação marcada para 21/12',
   'plano-financiamento-2027-divida-publica-ate-r-11-5-tri':

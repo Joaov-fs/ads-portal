@@ -2,6 +2,8 @@ import { newsComercio130MilVagasTemporarias } from './comercio-130-mil-vagas-tem
 import { newsNatal2026ComprasUltimaSemana } from './natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento';
 import { newsOndaDeCalorConfirmadaBarreiras } from './onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12';
 import { newsDecreto13210FimDosLixoes } from './decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes';
+import { newsCamaraAdiaMarcoLegalIa2027 } from './camara-adia-marco-legal-da-ia-para-2027-relator-mantem-multa-de-ate-2-do-faturamento';
+import { newsLc242PassagensCultura } from './lc-242-sancionada-passagens-aereas-cultura-ir-csll-1-1-2027';
 import { newsMarcoLegalIaVotacao2112 } from './marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve';
 import { newsPlanoFinanciamento2027Divida } from './plano-financiamento-2027-divida-publica-ate-r-11-5-tri';
 import { newsMpBetsDevolucaoOutorga } from './mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes';
@@ -1170,4 +1172,6 @@ export const newsFiles = [
   newsReceitaLoteResidualIrpfDezembro2026,
   newsCamaraAprovaPl805ObsolescenciaSancao,
   newsEncceja2026Resultados,
+  newsCamaraAdiaMarcoLegalIa2027,
+  newsLc242PassagensCultura,
 ] as const;

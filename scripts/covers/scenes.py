@@ -8173,3 +8173,27 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1000, 720, -5, 1, tag('Resultado liberado', 360, '#1e7d55'))
     )
+
+
+@scene('marco-ia-adiado-2027', '#2b4a6f', (60, 100, 760))
+def _():
+    rows = label_rows([('Urgência aprovada', '298 a 154'), ('Emendas de plenário', '82'), ('Pedidos de destaque', '12'), ('Votação do mérito', '2027')], 46, 170, 408, 64, 21, hl=(3, '#dbe6f3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MARCO DA IA', '#2b4a6f', rows))
+        + g(1020, 110, 6, 1, phone(250, 500))
+        + g(1330, 520, -5, 1, clock(80, 8, 30))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 690, -5, 1, tag('Fica para 2027', 360, '#e8590c'))
+    )
+
+
+@scene('lc-242-passagens-cultura', '#1b5e6b', (60, 100, 760))
+def _():
+    rows = label_rows([('Publicada no DOU', '18/12'), ('IR e CSLL na cultura', '01/01/2027'), ('Passagem aérea', 'Alíquota da emissão'), ('Remarcação', 'Valor original')], 46, 170, 408, 64, 21, hl=(1, '#d9eef1'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'LEI COMPLEMENTAR 242', '#1b5e6b', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(1,), accent='#1b5e6b', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Sancionada', 360, '#1e7d55'))
+    )
