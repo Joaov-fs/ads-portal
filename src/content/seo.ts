@@ -1292,6 +1292,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Fux homologa acordo do BRB; Caixa dá R$ 3 bi',
   'lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia':
     'Lei 15.579: 20 anos para pedir reparação por abuso',
+  'brigadista-florestal-pl-3485-2024-vai-a-sancao':
+    'Brigadista florestal: Senado aprova profissão',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

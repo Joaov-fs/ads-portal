@@ -8197,3 +8197,27 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1000, 720, -5, 1, tag('Sancionada', 360, '#1e7d55'))
     )
+
+
+@scene('brigadista-florestal-sancao', '#2f6b3f', (60, 100, 760))
+def _():
+    rows = label_rows([('Brigadista florestal', 'cargo 1'), ('Chefe de esquadrão', 'cargo 2'), ('Chefe de brigada', 'cargo 3'), ('Coordenador', 'cargo 4')], 46, 170, 408, 64, 21, hl=(0, '#dcefd9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PL 3.485/2024', '#2f6b3f', rows))
+        + g(850, 130, 8, 1, booklet(260, 360, '#b5532a', 'CERTIFICADO', 'BRIGADISTA'))
+        + g(1230, 150, 0, 1, plant(150), 'sh')
+        + g(1000, 640, -6, 1, stamp('VAI À SANÇÃO', 380, '#f4efe4', -6), None)
+        + g(640, 740, -4, 1, pen(300))
+    )
+
+
+@scene('negociacao-coletiva-servidores', '#4a4e8f', (60, 100, 760))
+def _():
+    rows = label_rows([('Rodada anual', 'ao menos 1'), ('Tempo da associação', '10 anos'), ('Integrantes', '25%'), ('Regra do Senado', '"ou"')], 46, 170, 408, 64, 21, hl=(3, '#e1e3f6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PL 1.893/2026', '#4a4e8f', rows))
+        + g(1000, 110, 5, 0.9, envelope(380, 240))
+        + g(1230, 520, 0, 1, plant(130), 'sh')
+        + g(950, 700, -5, 1, tag('Volta à Câmara', 380, '#e8590c'))
+        + g(640, 740, -4, 1, pen(300))
+    )
