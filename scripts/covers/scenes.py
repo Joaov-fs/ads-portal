@@ -8233,3 +8233,15 @@ def _():
         + g(1130, 400, -6, 1, jerrycan())
         + g(1480, 640, 0, 1, coins_stack(4), 'sh')
     )
+
+
+@scene('brb-mp-1408', '#2b6a6e', (60, 100, 760))
+def _():
+    rows = label_rows([('Medida provisória', 'nº 1.408'), ('Empréstimo da Caixa', 'R$ 3 bi'), ('Prazo do empréstimo', '10 anos'), ('Contratos com a Caixa', '15 anos ou mais')], 46, 170, 408, 64, 21, hl=(0, '#d9efee'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MP 1.408/2026', '#1f4f52', rows))
+        + g(1000, 110, 5, 0.9, envelope(380, 240))
+        + g(1230, 520, 0, 1, plant(130), 'sh')
+        + g(950, 700, -5, 1, tag('Vale desde 19/12', 380, '#e8590c'))
+        + g(640, 740, -4, 1, pen(300))
+    )

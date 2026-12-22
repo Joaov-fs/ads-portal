@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos':
+    'MP 1.408 cria regime para depósitos do BRB',
   'bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031':
     'Bombas de combustível: troca até 2031',
   'camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao':

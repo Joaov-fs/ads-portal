@@ -1,6 +1,7 @@
 import { newsComercio130MilVagasTemporarias } from './comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc';
 import { newsNatal2026ComprasUltimaSemana } from './natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento';
 import { newsOndaDeCalorConfirmadaBarreiras } from './onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12';
+import { newsMp1408Brb } from './mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos';
 import { newsBombasCombustiveisConmetro } from './bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031';
 import { newsBrigadistaFlorestalPl3485 } from './brigadista-florestal-pl-3485-2024-vai-a-sancao';
 import { newsNegociacaoColetivaPl1893 } from './negociacao-coletiva-servico-publico-pl-1893-volta-a-camara';
@@ -1180,4 +1181,5 @@ export const newsFiles = [
   newsBrigadistaFlorestalPl3485,
   newsNegociacaoColetivaPl1893,
   newsBombasCombustiveisConmetro,
+  newsMp1408Brb,
 ] as const;
