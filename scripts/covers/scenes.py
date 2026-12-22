@@ -8268,3 +8268,17 @@ def _():
         + g(1250, 480, 0, 1, plant(130), 'sh')
         + g(950, 640, -5, 1, pen(320))
     )
+
+
+@scene('stf-destaque-reforma-plenario-fisico', '#2f3f66', (60, 100, 760))
+def _():
+    rows = label_rows([('Acordo homologado', '21/12/2026'), ('Início de CBS e IBS', '01/03/2027'), ('Julgamento virtual', 'interrompido'), ('Próximo passo', 'plenário físico')], 46, 170, 408, 64, 21, hl=(2, '#dde3f2'))
+    gavel = ('<g transform="rotate(-35)"><rect x="-130" y="-55" width="260" height="110" rx="26" fill="#8a5a36"/><rect x="-95" y="-62" width="28" height="124" rx="8" fill="#c9a227"/>'
+             '<rect x="67" y="-62" width="28" height="124" rx="8" fill="#c9a227"/><rect x="-22" y="50" width="44" height="260" rx="20" fill="#6e4528"/></g>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'REFORMA TRIBUTÁRIA NO STF', '#2f3f66', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('MAR 2027', 1, 31, marks=(1,), accent='#2f3f66', mark_color='#e8590c'))
+        + g(1400, 560, 0, 0.9, gavel)
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Segue 1º/03', 300, '#e8590c'))
+    )

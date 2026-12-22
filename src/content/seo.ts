@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo':
+    'Dino leva adiamento da reforma ao plenário do STF',
   'mei-perdao-pgfn-regularize-conferir-ate-10-1-2027':
     'Perdão do MEI: conferir no Regularize até 10/01',
   'mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao':
