@@ -8282,3 +8282,17 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1000, 720, -5, 1, tag('Segue 1º/03', 300, '#e8590c'))
     )
+
+
+@scene('fechamento-ibovespa-165-mil-22-dezembro-2026', '#35506b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Ibovespa', '165.945'), ('No dia', '-0,86%'), ('Dólar', 'R$ 5,6546'), ('No dia', '-0,01%'), ('Brent', 'US$ 93,90')], 46, 170, 428, 64, 22, hl=(0, '#d6e4f2'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FECHAMENTO 22/12', '#243a4f', rows))
+        + g(660, 120, 3, 1, chart_paper(500, 360, pts=(0.3, 0.45, 0.6, 0.55, 0.5, 0.42, 0.36), title='Ibovespa em leve queda'))
+        + g(1270, 130, 7, 1, calculator().replace('1.621,00', '5.654,60'))
+        + g(700, 650, -8, 1, banknote(value='US$'))
+        + g(1010, 690, 6, 1, banknote(c1='#74c0fc', c2='#1c7ed6', value='R$'))
+        + g(1420, 690, 0, 1, coin(60))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
