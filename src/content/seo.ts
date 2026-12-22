@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031':
+    'Bombas de combustível: troca até 2031',
   'camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao':
     'PL 805 aprovado: direito ao reparo vai à sanção',
   'encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado':

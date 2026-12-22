@@ -8221,3 +8221,15 @@ def _():
         + g(950, 700, -5, 1, tag('Volta à Câmara', 380, '#e8590c'))
         + g(640, 740, -4, 1, pen(300))
     )
+
+
+@scene('bombas-combustivel-inmetro', '#4a5d7a', (80, 100, 860))
+def _():
+    rows = label_rows([('Postos', 'cerca de 45 mil'), ('Bombas', 'cerca de 130 mil'), ('A modernizar', 'cerca de 96%'), ('Prazo final', '2031')], 46, 170, 408, 64, 20, hl=(2, '#dfe6f3'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'BOMBAS DE COMBUSTÍVEL', '#4a5d7a', rows + '<g transform="translate(30 450)">' + chart_paper(440, 100, bars=((1.0, '#a9b6cf'), (0.8, '#7487a9'), (0.2, '#4a5d7a'))) + '</g>'))
+        + g(760, 150, 5, 1, fuel_pump())
+        + g(1170, 120, 8, 1, tag('2031', 240, '#e8590c'))
+        + g(1130, 400, -6, 1, jerrycan())
+        + g(1480, 640, 0, 1, coins_stack(4), 'sh')
+    )
