@@ -8245,3 +8245,26 @@ def _():
         + g(950, 700, -5, 1, tag('Vale desde 19/12', 380, '#e8590c'))
         + g(640, 740, -4, 1, pen(300))
     )
+
+
+@scene('mei-perdao-regularize', '#5b4a8a', (60, 100, 760))
+def _():
+    rows = label_rows([('Código de receita', '1573'), ('Perdão vale desde', '01/01/2027'), ('Conferir até', '10/01/2027'), ('DAS-MEI', 'jan a jun/27')], 46, 170, 408, 64, 21, hl=(0, '#e4def2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'EXTRATO NO REGULARIZE', '#3f3266', rows))
+        + g(990, 110, 5, 0.9, boleto(520, 230, 'DAS-MEI', '#3f3266', 'R$ 81,05'))
+        + g(1150, 430, -6, 1, tag('Sem taxa', 240, '#e8590c'))
+        + g(1300, 640, 0, 1, coins_stack(3), 'sh')
+        + g(900, 720, -4, 1, pen(300))
+    )
+
+
+@scene('mais-cultura-escolas', '#c0562e', (60, 100, 760))
+def _():
+    rows = label_rows([('Projeto', 'PL 533/2024'), ('Aprovado em', '21/12/2026'), ('Eixos de atividades', '4'), ('Destino', 'sanção')], 46, 170, 408, 64, 21, hl=(3, '#fbe3d6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MAIS CULTURA NAS ESCOLAS', '#8c3a1b', rows))
+        + g(1010, 110, 5, 1, stamp('VAI À SANÇÃO', 300, '#8c3a1b', -8))
+        + g(1250, 480, 0, 1, plant(130), 'sh')
+        + g(950, 640, -5, 1, pen(320))
+    )

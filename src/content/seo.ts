@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mei-perdao-pgfn-regularize-conferir-ate-10-1-2027':
+    'Perdão do MEI: conferir no Regularize até 10/01',
+  'mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao':
+    'Mais Cultura nas Escolas (PL 533) vai à sanção',
   'mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos':
     'MP 1.408 cria regime para depósitos do BRB',
   'bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031':
