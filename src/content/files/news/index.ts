@@ -4,6 +4,7 @@ import { newsOndaDeCalorConfirmadaBarreiras } from './onda-de-calor-confirmada-b
 import { newsMeiPerdaoPgfnRegularize } from './mei-perdao-pgfn-regularize-conferir-ate-10-1-2027';
 import { newsStfDinoDestaqueReformaTributaria } from './stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo';
 import { newsMaisCulturaEscolasPl533 } from './mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao';
+import { newsRecessoParlamentar2026 } from './recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027';
 import { newsIbovespaDolar22Dezembro } from './ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65';
 import { newsMp1408Brb } from './mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos';
 import { newsBombasCombustiveisConmetro } from './bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031';
@@ -1190,4 +1191,5 @@ export const newsFiles = [
   newsMaisCulturaEscolasPl533,
   newsStfDinoDestaqueReformaTributaria,
   newsIbovespaDolar22Dezembro,
+  newsRecessoParlamentar2026,
 ] as const;

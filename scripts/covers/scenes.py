@@ -8296,3 +8296,14 @@ def _():
         + g(1420, 690, 0, 1, coin(60))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('recesso-parlamentar-comissao-representativa', '#4a5d3f', (60, 100, 760))
+def _():
+    rows = label_rows([('Início do recesso', '23/12/2026'), ('Comissão Representativa', '23 titulares'), ('Deputados titulares', '16'), ('Senadores titulares', '7'), ('Fim da comissão', '01/02/2027')], 46, 170, 408, 64, 21, hl=(0, '#e3ecd9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'RECESSO PARLAMENTAR', '#3a4a30', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(23,), accent='#3a4a30', mark_color='#e8590c'))
+        + g(1050, 640, -6, 1, tag('Só urgências', 300, '#e8590c'))
+        + g(700, 740, -4, 1, pen(300))
+    )
