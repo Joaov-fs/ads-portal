@@ -7,7 +7,8 @@ export {
   popularTools,
 } from './mock-data';
 export { getMarketIndicators } from './market';
-export { searchPublicContent } from './search';
+export { searchableContent, searchPublicContent } from './search';
+export { searchContent } from './search-core';
 export type {
   Category,
   CategorySlug,

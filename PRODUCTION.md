@@ -1,82 +1,102 @@
 # Produção
 
-Este guia publica a ADS Platform na Vercel com domínio próprio e deixa as
-integrações prontas sem registrar identificadores reais no repositório.
+O PortalFina é exportado como site estático (`output: 'export'` do Next.js) e
+publicado na **Cloudflare Pages**, com o domínio `www.portalfina.com.br`. Não há
+servidor Node em produção: cada push na `main` dispara um build na Cloudflare,
+que gera o HTML de todas as páginas e publica a pasta `out/`.
+
+O que antes dependia do servidor agora é gerado no build:
+
+- **busca** (`/pesquisa`): o índice sai em `/pesquisa/indice.json` e a busca roda
+  no navegador;
+- **cotações da home** (Banco Central): lidas no build; como há publicação a
+  cada 2 horas, os números acompanham;
+- **sitemap de notícias**: regenerado a cada build;
+- **redirecionamentos e cabeçalhos**: definidos em `src/config/http-rules.ts` e
+  gravados em `out/_redirects` e `out/_headers` pelo
+  `scripts/cloudflare-pages.mts` depois do `next build`.
+
+`/admin`, `/acesso-admin` e `/design-system` usam a extensão `.local.tsx` e só
+existem no `pnpm dev`.
 
 ## 1. Pré-requisitos
 
-- conta na Vercel com acesso ao projeto Git;
+- conta gratuita na Cloudflare;
+- acesso ao repositório no GitHub;
 - domínio sob controle da equipe;
-- Node.js 24 ou superior e pnpm 11 ou superior para validação local;
-- IDs dos serviços externos somente quando as respectivas contas estiverem
-  aprovadas.
+- Node.js 24 ou superior e pnpm 11 ou superior para validação local.
 
-Valide o projeto antes do primeiro deploy:
+Valide o projeto antes do deploy:
 
 ```bash
 pnpm install --frozen-lockfile
 pnpm format
 pnpm lint
 pnpm test
-pnpm build
+pnpm build   # gera out/
+pnpm start   # serve out/ em http://localhost:3000
 ```
 
-## 2. Criar o projeto na Vercel
+## 2. Criar o projeto na Cloudflare Pages
 
-1. Na Vercel, selecione **Add New > Project** e importe o repositório.
-2. Confirme o framework **Next.js**.
-3. Use `pnpm build` como Build Command. O Install Command pode permanecer
-   automático; a propriedade `packageManager` fixa a versão do pnpm.
-4. Não altere o Output Directory do Next.js.
-5. Cadastre as variáveis descritas abaixo para Production e, quando desejado,
-   Preview.
-6. Execute o deploy e valide a URL temporária da Vercel antes de associar o
-   domínio.
+1. No painel da Cloudflare, abra **Workers & Pages > Create > Pages >
+   Connect to Git** e autorize o repositório `ads-portal`.
+2. Production branch: `main`.
+3. Framework preset: **None**.
+4. Build command:
+   `npx --yes pnpm@11.19.0 install --frozen-lockfile && npx --yes pnpm@11.19.0 build`
+5. Build output directory: `out`
+6. Em **Environment variables** (Production e Preview), cadastre:
+   - `NODE_VERSION` = `24`
+   - `SKIP_DEPENDENCY_INSTALL` = `true` (a instalação já está no build command)
+7. Salve e faça o primeiro deploy. Valide o endereço `*.pages.dev` antes de
+   associar o domínio.
 
-## 3. Variáveis de ambiente
+## 3. Variáveis do site
 
-Copie `.env.example` para `.env.local` somente no desenvolvimento. Na Vercel,
-use **Project Settings > Environment Variables**. Nunca comite `.env.local`.
+Os valores públicos de produção (URL canônica, GA4, AdSense, verificação do
+Search Console) ficam em `.env.production`, versionado: todos já aparecem no
+HTML do site, então não são segredos. Para mudar um deles, edite o arquivo e
+faça push; o próximo build usa o valor novo. Nunca coloque segredos nele.
 
-| Variável                            | Obrigatória | Uso                                                                     |
-| ----------------------------------- | ----------- | ----------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_NAME`             | recomendada | Nome público e metadata.                                                |
-| `NEXT_PUBLIC_SITE_URL`              | produção    | URL canônica, sem caminho; por exemplo `https://www.seudominio.com.br`. |
-| `NEXT_PUBLIC_CONTACT_EMAIL`         | recomendada | Canal exibido em `/contato`.                                            |
-| `NEXT_PUBLIC_ANALYTICS_ENABLED`     | não         | `true` habilita os scripts configurados; o padrão é `false`.            |
-| `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID`   | não         | Measurement ID do GA4.                                                  |
-| `NEXT_PUBLIC_GOOGLE_TAG_MANAGER_ID` | não         | Container ID do GTM.                                                    |
-| `NEXT_PUBLIC_MICROSOFT_CLARITY_ID`  | não         | Project ID do Clarity.                                                  |
-| `GOOGLE_SITE_VERIFICATION`          | não         | Token de verificação do Search Console, sem a tag HTML.                 |
-| `NEXT_PUBLIC_ADSENSE_ENABLED`       | não         | Reserva a ativação futura; mantenha `false` nesta versão.               |
-| `NEXT_PUBLIC_ADSENSE_PUBLISHER_ID`  | não         | Publisher ID futuro; mantenha vazio até a aprovação.                    |
-| `NEXT_PUBLIC_ADSENSE_PREVIEW`       | não         | Em desenvolvimento, `true` exibe discretamente as posições de anúncio.  |
+| Variável                            | Uso                                                         |
+| ----------------------------------- | ----------------------------------------------------------- |
+| `NEXT_PUBLIC_SITE_NAME`             | Nome público e metadata.                                    |
+| `NEXT_PUBLIC_SITE_URL`              | URL canônica, sem caminho: `https://www.portalfina.com.br`. |
+| `NEXT_PUBLIC_CONTACT_EMAIL`         | Canal exibido em `/contato` (opcional).                     |
+| `NEXT_PUBLIC_ANALYTICS_ENABLED`     | `true` habilita os scripts configurados.                    |
+| `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID`   | Measurement ID do GA4.                                      |
+| `NEXT_PUBLIC_GOOGLE_TAG_MANAGER_ID` | Container ID do GTM.                                        |
+| `NEXT_PUBLIC_MICROSOFT_CLARITY_ID`  | Project ID do Clarity.                                      |
+| `GOOGLE_SITE_VERIFICATION`          | Token de verificação do Search Console.                     |
+| `NEXT_PUBLIC_ADSENSE_ENABLED`       | `true` carrega o AdSense.                                   |
+| `NEXT_PUBLIC_ADSENSE_PUBLISHER_ID`  | Publisher ID (`ca-pub-…`); também gera o `/ads.txt`.        |
 
-Variáveis `NEXT_PUBLIC_*` são incorporadas ao bundle no build. Qualquer mudança
-nelas exige um novo deploy. Use valores de Preview separados dos de Production.
-Em `VERCEL_ENV=production`, o build falha se `NEXT_PUBLIC_SITE_URL` estiver
-ausente, inválida ou contiver caminho. Use a origem HTTPS canônica.
-
-O painel e o catálogo de design são deliberadamente locais: `/acesso-admin`,
-`/admin/*` e `/design-system` retornam 404 em produção. Não configure credenciais
-mockadas na Vercel.
+No build da `main` na Cloudflare (`CF_PAGES_BRANCH=main`), o build falha se
+`NEXT_PUBLIC_SITE_URL` estiver ausente ou sem HTTPS.
 
 ## 4. Domínio, DNS e HTTPS
 
-1. Abra **Project Settings > Domains**, adicione o domínio principal e escolha
-   se a versão canônica usa `www` ou o domínio raiz.
-2. No provedor DNS, aplique exatamente os registros apresentados pela Vercel.
-   Em geral, o domínio raiz usa registro `A` e `www` usa `CNAME`, mas os valores
-   exibidos pela Vercel são a fonte de verdade.
-3. Remova registros conflitantes e aguarde a propagação.
-4. Defina o redirecionamento do domínio alternativo para o canônico na Vercel.
-5. Atualize `NEXT_PUBLIC_SITE_URL` com a origem HTTPS canônica e faça novo
-   deploy.
-6. Aguarde o certificado automático e confirme que HTTP redireciona para HTTPS.
+1. Em **Websites > Add a site**, adicione `portalfina.com.br` no plano Free.
+   A Cloudflare mostra dois nameservers.
+2. No registro.br (ou onde o domínio foi comprado), troque os nameservers do
+   domínio pelos dois da Cloudflare e aguarde a ativação (minutos a horas).
+3. No projeto Pages, abra **Custom domains** e adicione
+   `www.portalfina.com.br` e `portalfina.com.br`. A Cloudflare cria os registros
+   DNS e o certificado HTTPS sozinha.
+4. Em **Rules > Redirect Rules**, crie a regra que manda o domínio sem www para
+   o www, preservando o `/ads.txt` (o AdSense lê o arquivo no domínio
+   cadastrado e não segue redirecionamento):
+   - Expressão: `(http.host eq "portalfina.com.br" and http.request.uri.path ne "/ads.txt")`
+   - Tipo: dinâmico, `concat("https://www.portalfina.com.br", http.request.uri.path)`,
+     status 301, preservando a query string.
+5. Em **SSL/TLS**, use o modo **Full** e ative **Always Use HTTPS**.
+6. Se o domínio tinha registros de e-mail (MX, SPF, DKIM) ou de verificação no
+   provedor antigo, confira se a Cloudflare os importou antes de trocar os
+   nameservers.
 
-Depois, abra `/robots.txt`, `/sitemap.xml`, `/manifest.webmanifest` e
-`/browserconfig.xml` no domínio final. Todos devem apontar para a origem
-canônica.
+Depois, abra `/robots.txt`, `/sitemap.xml`, `/news-sitemap.xml`, `/ads.txt`,
+`/manifest.webmanifest` e `/browserconfig.xml` no domínio final.
 
 ## 5. Google Analytics 4
 
@@ -124,7 +144,7 @@ continuam ocultas em produção; em desenvolvimento,
 
 1. Publique o domínio com as páginas institucionais completas.
 2. Solicite aprovação no AdSense.
-3. Depois da aprovação, cadastre o Publisher ID na Vercel, informe os IDs
+3. Depois da aprovação, cadastre o Publisher ID em `.env.production`, informe os IDs
    individuais de bloco na propriedade `slotId` de cada `AdSlot` e mantenha
    `placementId` como a identificação editorial da posição.
 4. Habilite `NEXT_PUBLIC_ADSENSE_ENABLED=true` e valide políticas,
@@ -136,7 +156,7 @@ continuam ocultas em produção; em desenvolvimento,
 ## 10. Checklist de publicação
 
 - [ ] `pnpm format`, `pnpm lint`, `pnpm test` e `pnpm build` aprovados.
-- [ ] URL canônica e e-mail configurados na Vercel.
+- [ ] URL canônica e e-mail configurados em `.env.production`.
 - [ ] Domínio principal e redirecionamento alternativo definidos.
 - [ ] DNS propagado e HTTPS válido.
 - [ ] `robots.txt`, sitemap, manifesto e ícones respondendo.
@@ -153,5 +173,5 @@ continuam ocultas em produção; em desenvolvimento,
 Promova para produção apenas um deploy de Preview já validado. Após publicar,
 faça um smoke test da Home, pesquisa, uma categoria, uma notícia, um guia, uma
 calculadora e todas as páginas institucionais. Em caso de regressão, use o
-rollback da Vercel para promover o último deployment saudável e investigue em
+rollback da Cloudflare Pages (Deployments > Rollback) para voltar ao último deploy saudável e investigue em
 Preview.

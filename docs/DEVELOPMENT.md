@@ -113,7 +113,7 @@ configuration.
 The mock publishing operation and `/design-system` are development-only. A
 production build intentionally returns 404 for `/acesso-admin`, `/admin/*`, and
 `/design-system`; do not introduce a production bypass without real
-authentication and authorization. When validating the Vercel production
+authentication and authorization. When validating the Cloudflare Pages production
 environment, `NEXT_PUBLIC_SITE_URL` must be an origin-only HTTP(S) URL and should
 use HTTPS.
 

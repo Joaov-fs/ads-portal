@@ -22,7 +22,8 @@ function normalizeUrl(value: string | undefined) {
 const configuredSiteUrl = normalizeUrl(process.env.NEXT_PUBLIC_SITE_URL);
 
 if (
-  process.env.VERCEL_ENV === 'production' &&
+  (process.env.CF_PAGES_BRANCH === 'main' ||
+    process.env.VERCEL_ENV === 'production') &&
   (configuredSiteUrl === defaultSiteUrl ||
     !configuredSiteUrl.startsWith('https://'))
 ) {

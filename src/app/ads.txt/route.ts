@@ -1,5 +1,7 @@
 import { integrationConfig } from '@/config/integrations';
 
+export const dynamic = 'force-static';
+
 export function GET() {
   const publisherId = integrationConfig.adsense.publisherId;
 

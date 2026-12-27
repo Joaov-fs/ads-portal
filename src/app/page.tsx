@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   },
 };
 
-/** A faixa de indicadores se atualiza sozinha a cada hora com os dados do Banco Central. */
-export const revalidate = 3600;
+/** A faixa de indicadores traz os dados do Banco Central do momento do build (cada publicação refaz o build). */
+export const dynamic = 'force-static';
 
 export default async function Home() {
   return <HomeView marketIndicators={await getMarketIndicators()} />;
