@@ -9,9 +9,13 @@ export const newsInssMutirao2829Novembro2026 = {
     'Mutirão do INSS em 28 e 29/11 abre 18.082 vagas em agências de 20 estados e do DF. Só atende com agendamento pelo Meu INSS ou pela Central 135. Veja onde há vagas.',
   category: 'beneficios',
   coverImage: {
-    src: '/images/news/inss-mutirao-28-e-29-de-novembro-18-082-vagas-pericia-e-avaliacao-social.jpg',
-    alt: 'Documento do mutirão do INSS com 13.184 vagas de perícia médica e 4.898 de avaliação social, calendário de novembro com os dias 28 e 29 marcados e celular do Meu INSS.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/inss-mutirao-28-e-29-de-novembro-18-082-vagas-pericia-e-avaliacao-social-foto.jpg',
+    alt: 'Segurado é atendido em guichê da Previdência Social, em agência do INSS em Brasília.',
+    caption: 'Atendimento em agência do INSS, em Brasília.',
+    credit: 'Foto: Elza Fiúza/Agência Brasil',
+    license: 'CC BY 3.0 BR',
+    sourceUrl:
+      'https://commons.wikimedia.org/wiki/File:Instituto_Nacional_do_Seguro_Social.JPG',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-11-28',
