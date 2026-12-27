@@ -134,6 +134,40 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027':
+    'Recesso do Congresso vai de 23/12 a 1º/02/2027',
+  'ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65':
+    'Ibovespa cai 0,86% e dólar fica em R$ 5,65',
+  'stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo':
+    'Dino leva adiamento da reforma ao plenário do STF',
+  'mei-perdao-pgfn-regularize-conferir-ate-10-1-2027':
+    'Perdão do MEI: conferir no Regularize até 10/01',
+  'mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao':
+    'Mais Cultura nas Escolas (PL 533) vai à sanção',
+  'mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos':
+    'MP 1.408 cria regime para depósitos do BRB',
+  'bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031':
+    'Bombas de combustível: troca até 2031',
+  'camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao':
+    'PL 805 aprovado: direito ao reparo vai à sanção',
+  'encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado':
+    'Encceja 2026: resultado e certificado',
+  'direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes':
+    'Direito ao reparo: PL 805 na pauta da Câmara',
+  'bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027':
+    'BPC: prazo do CadÚnico vai a 31/12/2027',
+  'comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc':
+    'Comércio: 130 mil vagas temporárias no fim do ano',
+  'natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento':
+    'Natal: prazo de troca e arrependimento nas compras',
+  'camara-adia-marco-legal-da-ia-para-2027-relator-mantem-multa-de-ate-2-do-faturamento':
+    'Câmara adia o marco legal da IA para 2027',
+  'lc-242-sancionada-passagens-aereas-cultura-ir-csll-1-1-2027':
+    'LC 242: cultura sem IR e CSLL e passagem aérea',
+  'marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve':
+    'Marco legal da IA: votação marcada para 21/12',
+  'plano-financiamento-2027-divida-publica-ate-r-11-5-tri':
+    'Dívida pública pode ir a R$ 11,5 tri em 2027',
   'ibs-e-cbs-produtor-rural-pode-adiar-senado-plp-342':
     'IBS e CBS no campo: imposto pode ser adiado',
   'mortes-de-bebes-por-virus-sincicial-caem-38-em-2026':
@@ -278,6 +312,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Desenrola 3.0: votação da MP em 15/12',
   'mais-medicos-abre-inscricoes-ate-26-12-cerca-de-700-vagas-em-588-municipios':
     'Mais Médicos: inscrições até 26/12',
+  'stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027':
+    'CBS e IBS só em 1º/03/2027, diz acordo no STF',
   'stf-referendo-mantem-cbs-e-ibs-em-janeiro-de-2027-placar-de-7-a-3':
     'STF mantém CBS e IBS em 2027 por 7 a 3',
   'durigan-preve-deficit-primario-de-r-50-a-60-bi-em-2026-por-subvencoes-a-combustiveis':
@@ -292,6 +328,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Temporal 15/12: 872 cidades em alerta laranja',
   'ipva-2027-rio-grande-do-sul-desconto-ate-26-21':
     'IPVA 2027 no RS: desconto de até 26,21%',
+  'focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60':
+    'Focus 21/12: IPCA de 2027 sobe a 5,38%',
+  'ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64':
+    'IPCA-15 de dezembro sai em 23/12: o que esperar',
   'focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana':
     'Focus 14/12: IPCA de 2026 sobe a 5,20%',
   'moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf':
@@ -432,6 +472,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Bolsa Família e emprego temporário: regras',
   'stf-aposentadoria-pessoa-com-deficiencia-calculo-tema-1497':
     'STF julgará cálculo da aposentadoria PcD',
+  'decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes':
+    'Fim dos lixões: decreto e R$ 274,8 mi a catadores',
   'ata-copom-15-12-inflacao-5-1-em-2027-e-juros-altos-por-mais-tempo':
     'Ata do Copom: inflação de 5,1% e juros altos',
   'tesouro-direto-10-12-prefixado-paga-14-53-apos-copom':
@@ -1216,6 +1258,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Pé-de-Meia: parcela de R$ 200 começa em 23/11',
   'receita-lote-residual-irpf-2026-223-mil-restituicoes-r-666-milhoes-credito-em-30-11':
     'Lote residual do IR: crédito em 30/11',
+  'receita-lote-residual-irpf-dezembro-141-mil-restituicoes-r-498-milhoes-credito-30-12':
+    'Lote residual do IR: crédito em 30/12',
   'mpox-rio-suspende-vacinacao-por-falta-de-doses-8-mil-vacinados-e-315-casos-na-cidade':
     'Mpox: Rio suspende vacina por falta de doses',
   'open-finance-iniciador-actions-automatiza-transferencias-entre-contas-proprias-via-pix':
@@ -1244,6 +1288,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Escala 5x2: regras do telemarketing e jornalistas',
   'fenabrave-novembro-2026-carros-e-leves-262-mil-alta-de-15-7':
     'Carros: melhor novembro desde 2014, alta de 15,7%',
+  'onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12':
+    'Onda de calor confirmada: Barreiras tem 11 dias',
   'das-mei-novembro-2026-vence-21-12-valores-e-multa':
     'DAS do MEI de novembro vence em 21/12: veja valores',
   'pix-limite-noturno-r-7-mil-bc-fins-de-semana-1-03-2027':
@@ -1260,6 +1306,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Fux homologa acordo do BRB; Caixa dá R$ 3 bi',
   'lei-15579-sancionada-prazo-de-20-anos-para-pedir-reparacao-por-crime-sexual-na-infancia':
     'Lei 15.579: 20 anos para pedir reparação por abuso',
+  'brigadista-florestal-pl-3485-2024-vai-a-sancao':
+    'Brigadista florestal: Senado aprova profissão',
+  'negociacao-coletiva-servico-publico-pl-1893-volta-a-camara':
+    'Negociação coletiva de servidores volta à Câmara',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

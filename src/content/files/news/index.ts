@@ -1,3 +1,20 @@
+import { newsComercio130MilVagasTemporarias } from './comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc';
+import { newsNatal2026ComprasUltimaSemana } from './natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento';
+import { newsOndaDeCalorConfirmadaBarreiras } from './onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12';
+import { newsMeiPerdaoPgfnRegularize } from './mei-perdao-pgfn-regularize-conferir-ate-10-1-2027';
+import { newsStfDinoDestaqueReformaTributaria } from './stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo';
+import { newsMaisCulturaEscolasPl533 } from './mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao';
+import { newsRecessoParlamentar2026 } from './recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027';
+import { newsIbovespaDolar22Dezembro } from './ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65';
+import { newsMp1408Brb } from './mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos';
+import { newsBombasCombustiveisConmetro } from './bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031';
+import { newsBrigadistaFlorestalPl3485 } from './brigadista-florestal-pl-3485-2024-vai-a-sancao';
+import { newsNegociacaoColetivaPl1893 } from './negociacao-coletiva-servico-publico-pl-1893-volta-a-camara';
+import { newsDecreto13210FimDosLixoes } from './decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes';
+import { newsCamaraAdiaMarcoLegalIa2027 } from './camara-adia-marco-legal-da-ia-para-2027-relator-mantem-multa-de-ate-2-do-faturamento';
+import { newsLc242PassagensCultura } from './lc-242-sancionada-passagens-aereas-cultura-ir-csll-1-1-2027';
+import { newsMarcoLegalIaVotacao2112 } from './marco-legal-da-ia-camara-pode-votar-em-21-12-o-que-o-texto-preve';
+import { newsPlanoFinanciamento2027Divida } from './plano-financiamento-2027-divida-publica-ate-r-11-5-tri';
 import { newsMpBetsDevolucaoOutorga } from './mp-das-bets-fazenda-admite-devolver-outorga-de-30-milhoes';
 import { newsForcaNacionalSusLeiSancionada } from './forca-nacional-do-sus-lei-sancionada-pl-351-2019';
 import { newsStfCbs2027PlenarioVirtual } from './stf-julga-cbs-em-2027-plenario-virtual-ate-18-12';
@@ -43,6 +60,12 @@ import { newsCaixaNaoVaiComprarBrb } from './caixa-nao-vai-comprar-o-brb-o-que-m
 import { newsBalancaSegundaSemanaDezembro2026 } from './balanca-comercial-2a-semana-dezembro-2026-superavit-us-1-459-bi';
 import { newsAnvisaBotoxLetyboFalsificado } from './anvisa-proibe-botox-letybo-falsificado-lotes-14-12';
 import { newsInssAtrasadosCorrecaoDezembro } from './inss-atrasados-correcao-0-41-dezembro-2026';
+import { newsDireitoReparoPl805Pauta2112 } from './direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes';
+import { newsReceitaLoteResidualIrpfDezembro2026 } from './receita-lote-residual-irpf-dezembro-141-mil-restituicoes-r-498-milhoes-credito-30-12';
+import { newsStfHomologaAcordoCbsIbsMarco2027 } from './stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027';
+import { newsBpcCadunicoFormularioPrazo2027 } from './bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027';
+import { newsIpca15DezembroDivulgacao2026 } from './ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64';
+import { newsFocus21Dezembro2026 } from './focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60';
 import { newsFocus14Dezembro2026 } from './focus-14-dezembro-ipca-2026-sobe-a-5-20-pela-quarta-semana';
 import { newsMoraesDinoEscala5x2Placar2a0 } from './moraes-acompanha-dino-escala-5x2-placar-2-a-0-no-stf';
 import { newsEnergiaSolarEncargoEcr2027 } from './energia-solar-encargo-ecr-2027-quem-paga-aneel';
@@ -571,6 +594,8 @@ import { newsReceitaTransacaoAmericanasRaizen } from './receita-transacao-r-30-b
 import { newsArrecadacaoNovembro2026 } from './arrecadacao-federal-recorde-de-r-253-9-bilhoes-em-novembro-alta-real-de-6-84';
 import { newsFuxHomologaAcordoBrb } from './fux-homologa-acordo-do-brb-caixa-empresta-r-3-bi-e-banco-segue-publico';
 import { newsMpoxSaudeDistribui25MilPede127Mil } from './mpox-saude-distribui-25-mil-doses-e-pede-mais-127-mil';
+import { newsCamaraAprovaPl805ObsolescenciaSancao } from './camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao';
+import { newsEncceja2026Resultados } from './encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1142,4 +1167,29 @@ export const newsFiles = [
   newsReceitaTransacaoAmericanasRaizen,
   newsMpoxSaudeDistribui25MilPede127Mil,
   newsCbsCartilhaReceitaCashback,
+  newsMarcoLegalIaVotacao2112,
+  newsPlanoFinanciamento2027Divida,
+  newsDecreto13210FimDosLixoes,
+  newsOndaDeCalorConfirmadaBarreiras,
+  newsComercio130MilVagasTemporarias,
+  newsNatal2026ComprasUltimaSemana,
+  newsFocus21Dezembro2026,
+  newsIpca15DezembroDivulgacao2026,
+  newsDireitoReparoPl805Pauta2112,
+  newsBpcCadunicoFormularioPrazo2027,
+  newsStfHomologaAcordoCbsIbsMarco2027,
+  newsReceitaLoteResidualIrpfDezembro2026,
+  newsCamaraAprovaPl805ObsolescenciaSancao,
+  newsEncceja2026Resultados,
+  newsCamaraAdiaMarcoLegalIa2027,
+  newsLc242PassagensCultura,
+  newsBrigadistaFlorestalPl3485,
+  newsNegociacaoColetivaPl1893,
+  newsBombasCombustiveisConmetro,
+  newsMp1408Brb,
+  newsMeiPerdaoPgfnRegularize,
+  newsMaisCulturaEscolasPl533,
+  newsStfDinoDestaqueReformaTributaria,
+  newsIbovespaDolar22Dezembro,
+  newsRecessoParlamentar2026,
 ] as const;

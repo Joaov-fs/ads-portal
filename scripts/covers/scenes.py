@@ -7997,3 +7997,313 @@ def _():
         + g(640, 740, -4, 1, pen(300))
         + g(1180, 720, -5, 1, stamp('SEM CADASTRO', 380, '#d63031', -6))
     )
+
+
+@scene('paf-2027-divida', '#2d4a6b', (60, 100, 760))
+def _():
+    rows = label_rows([('Dívida em 2026', 'R$ 9,896 tri'), ('Dívida em 2027', 'até R$ 11,5 tri'), ('Ligada à Selic', '47% a 51%'), ('Prazo médio', '3,7 a 4,1 anos')], 46, 170, 408, 64, 21, hl=(1, '#dbe6f3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PLANO DE FINANCIAMENTO 2027', '#1b3350', rows))
+        + g(1000, 110, 5, 0.95, chart_paper(420, 320, (0.5, 0.58, 0.66, 0.78, 0.9), '#e8590c', 'DÍVIDA'))
+        + g(1260, 500, 5, 1, coins_stack(5), 'sh')
+        + g(640, 740, -4, 1, pen(300))
+    )
+
+
+@scene('marco-ia-votacao-21-12', '#3b3f73', (60, 100, 760))
+def _():
+    rows = label_rows([('Projeto', 'PL 2338/2023'), ('Votação prevista', '21/12'), ('Multa máxima', '2%'), ('Vigência geral', '12 meses')], 46, 170, 408, 64, 21, hl=(1, '#dfe1f5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MARCO LEGAL DA IA', '#262a55', rows))
+        + g(1000, 110, 5, 0.95, sheet(380, 480, 'SUBSTITUTIVO', '#262a55', seed=71))
+        + g(1260, 500, 5, 1, tag('21/12', 260, '#5a4fcf'))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1180, 720, -5, 1, stamp('EM PAUTA', 300, '#d63031', -6))
+    )
+
+
+@scene('lixoes-catadores-2026', '#2f6b4f', (60, 100, 760))
+def _():
+    rows = label_rows([('Anunciado', 'R$ 274,8 mi'), ('Novo Cataforte', 'R$ 50 mi'), ('Edital Finep', 'R$ 50 mi'), ('Grupo técnico', '30 dias')], 46, 170, 408, 64, 21, hl=(0, '#d6eadf'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'FIM DOS LIXÕES', '#1d4a36', rows))
+        + g(1000, 120, 5, 1, box(420, 320))
+        + g(1280, 560, 4, 1, plant(110))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1100, 640, -5, 1, tag('18/12', 240, '#2a9d6f'))
+    )
+
+
+@scene('onda-de-calor-confirmada-barreiras', '#9a3412', (40, 90, 920))
+def _():
+    rows = label_rows([('Barreiras (BA)', '11 dias'), ('Maior anomalia', '8,6 °C'), ('Locais com 40 °C', '16'), ('Chuva volta', '24/12')], 46, 170, 488, 70, 24, hl=(0, '#fde2e1'))
+    termometro = ('<rect x="0" y="0" width="90" height="360" rx="45" fill="#fff"/><circle cx="45" cy="380" r="78" fill="#fff"/>'
+                  '<rect x="28" y="40" width="34" height="330" rx="17" fill="#dc2626"/><circle cx="45" cy="380" r="52" fill="#dc2626"/>'
+                  + ''.join(f'<rect x="70" y="{y}" width="34" height="7" rx="3" fill="#7c2d12"/>' for y in range(60, 300, 40)))
+    garrafa = ('<rect x="42" y="0" width="76" height="46" rx="10" fill="#1d4ed8"/><rect x="0" y="46" width="160" height="300" rx="44" fill="#bfe3ff"/>'
+               '<rect x="0" y="150" width="160" height="90" fill="#fff"/><text x="80" y="208" font-size="38" font-weight="900" text-anchor="middle" fill="#1d4ed8">ÁGUA</text>')
+    return (
+        g(80, 120, 3, 1, doc(580, 500, 'ONDA DE CALOR', '#5c1a07', rows))
+        + g(720, 130, -4, 1, calendar_month('DEZ 2026', 2, 31, marks=tuple(range(7, 18)), w=440, h=500, accent='#5c1a07', mark_color='#dc2626'))
+        + g(1230, 110, 6, 1, termometro)
+        + g(1400, 210, 8, 1, garrafa)
+        + g(1190, 690, 0, 1, sunscreen(), 'shs')
+        + g(290, 710, -4, 1, tag('CALOR SEGUE', 340, '#f4a261'))
+    )
+
+
+@scene('vagas-temporarias-natal-2026', '#7c3aed', (60, 100, 760))
+def _():
+    rows = label_rows([('Novas vagas', '130 mil'), ('Manter quadro', '57%'), ('Ampliar equipe', '26%'), ('Reduzir equipe', '3%')], 46, 170, 408, 64, 21, hl=(0, '#e6dcfb'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'VAGAS NO COMÉRCIO', '#4c1d95', rows))
+        + g(1000, 110, 5, 0.95, booklet(300, 420, '#2a9d8f', 'CARTEIRA DE', 'TRABALHO'))
+        + g(1290, 520, 5, 1, gift(220))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1130, 700, -5, 1, tag('NATAL', 260, '#e63946'))
+    )
+
+
+@scene('compras-natal-ultima-semana-2026', '#b4232a', (60, 100, 760))
+def _():
+    rows = label_rows([('Lista aberta', '76,7%'), ('Nem começaram', '40,9%'), ('Compram 21 a 23/12', '33,1%'), ('Lista fechada', '23,3%')], 46, 170, 408, 64, 21, hl=(0, '#fbdcdc'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'COMPRAS DE NATAL', '#7f1d1d', rows))
+        + g(1000, 110, 5, 1, gift(260, '#f4c542', '#1e7d55'))
+        + g(1300, 470, 6, 1, gift(180, '#ffffff', '#1d4ed8'))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1050, 660, -5, 1, tag('21 a 23/12', 330, '#1e7d55'))
+    )
+
+
+@scene('focus-21-12-ipca-2027', '#5b3a1e', (40, 90, 1100))
+def _():
+    rows = label_rows([('IPCA 2026', '5,20%'), ('IPCA 2027', '5,38%'), ('Selic 2027', '12,75%'), ('PIB 2027', '0,60%'), ('Dólar 2026', 'R$ 5,68')], 46, 170, 428, 64, 24, hl=(1, '#ffe3c9'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'BOLETIM FOCUS 21/12', '#33200f', rows))
+        + g(660, 120, 3, 1, chart_paper(560, 400, pts=(0.3, 0.4, 0.5, 0.62, 0.78), title='IPCA 2027'))
+        + g(1270, 140, 8, 1, calculator().replace('1.621,00', '5,38%'))
+        + g(720, 620, -6, 1, banknote(value='R$'))
+        + g(1110, 660, 5, 1, coin(64))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('ipca15-dezembro-2026-divulgacao', '#1f4e5f', (80, 100, 860))
+def _():
+    rep = doc(500, 660, 'IPCA-15 DEZEMBRO 2026', '#1f4e5f',
+              label_rows([('Divulgação', '23/12'), ('Coleta', '17/11 a 15/12'), ('12 meses (nov)', '4,64%'), ('Dez de 2025', '0,25%')], 46, 150, 408, 54, 20, hl=(3, '#fff3bf'))
+              + '<g transform="translate(30 350)">' + chart_paper(440, 270, (0.5, 0.45, 0.4, 0.5), '#1f4e5f') + '</g>')
+    return (
+        g(110, 90, -4, 1, rep)
+        + g(720, 130, 7, 1, calculator(260, 360) + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">4,64</text>')
+        + g(1020, 120, -6, 1, tag('Sai em 23/12', 380, '#e8590c'), 'shs')
+        + g(1150, 360, 5, 1, tag('Teto da meta 4,5%', 400, '#1971c2'), 'shs')
+        + g(780, 640, 0, 1, coins_stack(3), 'sh')
+    )
+
+
+@scene('direito-reparo-pl-805', '#0f4c5c', (60, 100, 760))
+def _():
+    rows = label_rows([('Peças e ferramentas', '5 anos'), ('Multa mínima', 'R$ 10 mil'), ('Multa máxima', 'R$ 50 mi'), ('Vigência', '180 dias')], 46, 170, 408, 64, 21, hl=(0, '#d7eef2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DIREITO AO REPARO', '#0f4c5c', rows))
+        + g(1020, 110, 6, 1, phone(250, 500))
+        + g(1330, 520, -5, 1, coin(70))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 690, -5, 1, tag('Pauta de 21/12', 340, '#e8590c'))
+    )
+
+
+@scene('bpc-cadunico-prazo-2027', '#3d5a80', (60, 100, 760))
+def _():
+    rows = label_rows([('Prazo anterior', '31/12/2026'), ('Novo prazo', '31/12/2027'), ('Afetados', '15.689'), ('Onde regularizar', 'CRAS')], 46, 170, 408, 64, 21, hl=(1, '#dbe7f7'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'BPC E CADÚNICO', '#3d5a80', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2027', 3, 31, marks=(31,), accent='#3d5a80', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Até 31/12/2027', 360, '#1e7d55'))
+    )
+
+
+@scene('reforma-adiada-marco-2027', '#5b3f8c', (60, 100, 760))
+def _():
+    rows = label_rows([('Início anterior', '01/01/2027'), ('Novo início', '01/03/2027'), ('Custo em 2027', 'R$ 8,8 a 11,3 bi'), ('Sem CBS nas notas', '43%')], 46, 170, 408, 64, 21, hl=(1, '#e6dcf5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'CBS E IBS', '#5b3f8c', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('MAR 2027', 1, 31, marks=(1,), accent='#5b3f8c', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Adiado 2 meses', 360, '#e8590c'))
+    )
+
+
+@scene('restituicao-lote-residual-30-12', '#8a4b2d', (60, 100, 760))
+def _():
+    rows = label_rows([('Restituições', '141.594'), ('Valor total', 'R$ 498,5 mi'), ('Consulta', '22/12'), ('Crédito', '30/12')], 46, 170, 408, 64, 21, hl=(3, '#f6e3d8'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'LOTE RESIDUAL', '#8a4b2d', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(22, 30), accent='#8a4b2d', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Crédito em 30/12', 360, '#1e7d55'))
+    )
+
+
+@scene('pl-805-vai-a-sancao', '#2f5d50', (60, 100, 760))
+def _():
+    rows = label_rows([('Peças e ferramentas', '5 anos'), ('Multa mínima', 'R$ 10 mil'), ('Multa máxima', 'R$ 50 mil'), ('Próxima etapa', 'Sanção')], 46, 170, 408, 64, 21, hl=(2, '#dcebe5'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'DIREITO AO REPARO', '#2f5d50', rows))
+        + g(1020, 110, 6, 1, phone(250, 500))
+        + g(1330, 520, -5, 1, coin(70))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 690, -5, 1, tag('Aprovado em 21/12', 380, '#1e7d55'))
+    )
+
+
+@scene('encceja-2026-resultados', '#c2410c', (60, 100, 760))
+def _():
+    rows = label_rows([('Nota mínima por área', '100'), ('Nota mínima na redação', '5'), ('Divulgação', '21/12'), ('Consulta', 'Sistema Encceja')], 46, 170, 408, 64, 21, hl=(0, '#fde6d6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'ENCCEJA 2026', '#c2410c', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(21,), accent='#c2410c', mark_color='#1e7d55'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Resultado liberado', 360, '#1e7d55'))
+    )
+
+
+@scene('marco-ia-adiado-2027', '#2b4a6f', (60, 100, 760))
+def _():
+    rows = label_rows([('Urgência aprovada', '298 a 154'), ('Emendas de plenário', '82'), ('Pedidos de destaque', '12'), ('Votação do mérito', '2027')], 46, 170, 408, 64, 21, hl=(3, '#dbe6f3'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MARCO DA IA', '#2b4a6f', rows))
+        + g(1020, 110, 6, 1, phone(250, 500))
+        + g(1330, 520, -5, 1, clock(80, 8, 30))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 690, -5, 1, tag('Fica para 2027', 360, '#e8590c'))
+    )
+
+
+@scene('lc-242-passagens-cultura', '#1b5e6b', (60, 100, 760))
+def _():
+    rows = label_rows([('Publicada no DOU', '18/12'), ('IR e CSLL na cultura', '01/01/2027'), ('Passagem aérea', 'Alíquota da emissão'), ('Remarcação', 'Valor original')], 46, 170, 408, 64, 21, hl=(1, '#d9eef1'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'LEI COMPLEMENTAR 242', '#1b5e6b', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(1,), accent='#1b5e6b', mark_color='#e8590c'))
+        + g(1330, 560, 5, 1, envelope(300, 190))
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Sancionada', 360, '#1e7d55'))
+    )
+
+
+@scene('brigadista-florestal-sancao', '#2f6b3f', (60, 100, 760))
+def _():
+    rows = label_rows([('Brigadista florestal', 'cargo 1'), ('Chefe de esquadrão', 'cargo 2'), ('Chefe de brigada', 'cargo 3'), ('Coordenador', 'cargo 4')], 46, 170, 408, 64, 21, hl=(0, '#dcefd9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PL 3.485/2024', '#2f6b3f', rows))
+        + g(850, 130, 8, 1, booklet(260, 360, '#b5532a', 'CERTIFICADO', 'BRIGADISTA'))
+        + g(1230, 150, 0, 1, plant(150), 'sh')
+        + g(1000, 640, -6, 1, stamp('VAI À SANÇÃO', 380, '#f4efe4', -6), None)
+        + g(640, 740, -4, 1, pen(300))
+    )
+
+
+@scene('negociacao-coletiva-servidores', '#4a4e8f', (60, 100, 760))
+def _():
+    rows = label_rows([('Rodada anual', 'ao menos 1'), ('Tempo da associação', '10 anos'), ('Integrantes', '25%'), ('Regra do Senado', '"ou"')], 46, 170, 408, 64, 21, hl=(3, '#e1e3f6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'PL 1.893/2026', '#4a4e8f', rows))
+        + g(1000, 110, 5, 0.9, envelope(380, 240))
+        + g(1230, 520, 0, 1, plant(130), 'sh')
+        + g(950, 700, -5, 1, tag('Volta à Câmara', 380, '#e8590c'))
+        + g(640, 740, -4, 1, pen(300))
+    )
+
+
+@scene('bombas-combustivel-inmetro', '#4a5d7a', (80, 100, 860))
+def _():
+    rows = label_rows([('Postos', 'cerca de 45 mil'), ('Bombas', 'cerca de 130 mil'), ('A modernizar', 'cerca de 96%'), ('Prazo final', '2031')], 46, 170, 408, 64, 20, hl=(2, '#dfe6f3'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'BOMBAS DE COMBUSTÍVEL', '#4a5d7a', rows + '<g transform="translate(30 450)">' + chart_paper(440, 100, bars=((1.0, '#a9b6cf'), (0.8, '#7487a9'), (0.2, '#4a5d7a'))) + '</g>'))
+        + g(760, 150, 5, 1, fuel_pump())
+        + g(1170, 120, 8, 1, tag('2031', 240, '#e8590c'))
+        + g(1130, 400, -6, 1, jerrycan())
+        + g(1480, 640, 0, 1, coins_stack(4), 'sh')
+    )
+
+
+@scene('brb-mp-1408', '#2b6a6e', (60, 100, 760))
+def _():
+    rows = label_rows([('Medida provisória', 'nº 1.408'), ('Empréstimo da Caixa', 'R$ 3 bi'), ('Prazo do empréstimo', '10 anos'), ('Contratos com a Caixa', '15 anos ou mais')], 46, 170, 408, 64, 21, hl=(0, '#d9efee'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MP 1.408/2026', '#1f4f52', rows))
+        + g(1000, 110, 5, 0.9, envelope(380, 240))
+        + g(1230, 520, 0, 1, plant(130), 'sh')
+        + g(950, 700, -5, 1, tag('Vale desde 19/12', 380, '#e8590c'))
+        + g(640, 740, -4, 1, pen(300))
+    )
+
+
+@scene('mei-perdao-regularize', '#5b4a8a', (60, 100, 760))
+def _():
+    rows = label_rows([('Código de receita', '1573'), ('Perdão vale desde', '01/01/2027'), ('Conferir até', '10/01/2027'), ('DAS-MEI', 'jan a jun/27')], 46, 170, 408, 64, 21, hl=(0, '#e4def2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'EXTRATO NO REGULARIZE', '#3f3266', rows))
+        + g(990, 110, 5, 0.9, boleto(520, 230, 'DAS-MEI', '#3f3266', 'R$ 81,05'))
+        + g(1150, 430, -6, 1, tag('Sem taxa', 240, '#e8590c'))
+        + g(1300, 640, 0, 1, coins_stack(3), 'sh')
+        + g(900, 720, -4, 1, pen(300))
+    )
+
+
+@scene('mais-cultura-escolas', '#c0562e', (60, 100, 760))
+def _():
+    rows = label_rows([('Projeto', 'PL 533/2024'), ('Aprovado em', '21/12/2026'), ('Eixos de atividades', '4'), ('Destino', 'sanção')], 46, 170, 408, 64, 21, hl=(3, '#fbe3d6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MAIS CULTURA NAS ESCOLAS', '#8c3a1b', rows))
+        + g(1010, 110, 5, 1, stamp('VAI À SANÇÃO', 300, '#8c3a1b', -8))
+        + g(1250, 480, 0, 1, plant(130), 'sh')
+        + g(950, 640, -5, 1, pen(320))
+    )
+
+
+@scene('stf-destaque-reforma-plenario-fisico', '#2f3f66', (60, 100, 760))
+def _():
+    rows = label_rows([('Acordo homologado', '21/12/2026'), ('Início de CBS e IBS', '01/03/2027'), ('Julgamento virtual', 'interrompido'), ('Próximo passo', 'plenário físico')], 46, 170, 408, 64, 21, hl=(2, '#dde3f2'))
+    gavel = ('<g transform="rotate(-35)"><rect x="-130" y="-55" width="260" height="110" rx="26" fill="#8a5a36"/><rect x="-95" y="-62" width="28" height="124" rx="8" fill="#c9a227"/>'
+             '<rect x="67" y="-62" width="28" height="124" rx="8" fill="#c9a227"/><rect x="-22" y="50" width="44" height="260" rx="20" fill="#6e4528"/></g>')
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'REFORMA TRIBUTÁRIA NO STF', '#2f3f66', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('MAR 2027', 1, 31, marks=(1,), accent='#2f3f66', mark_color='#e8590c'))
+        + g(1400, 560, 0, 0.9, gavel)
+        + g(640, 740, -4, 1, pen(300))
+        + g(1000, 720, -5, 1, tag('Segue 1º/03', 300, '#e8590c'))
+    )
+
+
+@scene('fechamento-ibovespa-165-mil-22-dezembro-2026', '#35506b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Ibovespa', '165.945'), ('No dia', '-0,86%'), ('Dólar', 'R$ 5,6546'), ('No dia', '-0,01%'), ('Brent', 'US$ 93,90')], 46, 170, 428, 64, 22, hl=(0, '#d6e4f2'))
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'FECHAMENTO 22/12', '#243a4f', rows))
+        + g(660, 120, 3, 1, chart_paper(500, 360, pts=(0.3, 0.45, 0.6, 0.55, 0.5, 0.42, 0.36), title='Ibovespa em leve queda'))
+        + g(1270, 130, 7, 1, calculator().replace('1.621,00', '5.654,60'))
+        + g(700, 650, -8, 1, banknote(value='US$'))
+        + g(1010, 690, 6, 1, banknote(c1='#74c0fc', c2='#1c7ed6', value='R$'))
+        + g(1420, 690, 0, 1, coin(60))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )
+
+
+@scene('recesso-parlamentar-comissao-representativa', '#4a5d3f', (60, 100, 760))
+def _():
+    rows = label_rows([('Início do recesso', '23/12/2026'), ('Comissão Representativa', '23 titulares'), ('Deputados titulares', '16'), ('Senadores titulares', '7'), ('Fim da comissão', '01/02/2027')], 46, 170, 408, 64, 21, hl=(0, '#e3ecd9'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'RECESSO PARLAMENTAR', '#3a4a30', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('DEZ 2026', 2, 31, marks=(23,), accent='#3a4a30', mark_color='#e8590c'))
+        + g(1050, 640, -6, 1, tag('Só urgências', 300, '#e8590c'))
+        + g(700, 740, -4, 1, pen(300))
+    )
