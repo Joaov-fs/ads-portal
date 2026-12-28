@@ -1332,6 +1332,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Cota de tela 2027: 7,5% a 16% de filmes nacionais',
   'gas-do-povo-novos-precos-de-referencia-2027-revendas-portaria-mme-mf-7':
     'Gás do Povo: novos valores às revendas em 2027',
+  'lei-15598-idade-maxima-de-35-anos-para-concursos-de-pm-e-bombeiros-vale-em-todo-o-pais':
+    'Lei 15.598: limite de 35 anos em concurso de PM',
   'lei-15597-simbolo-de-acessibilidade-visao-monocular-obrigatorio-em-locais-e-servicos':
     'Lei 15.597: símbolo da visão monocular em locais',
 };
