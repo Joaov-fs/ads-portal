@@ -1,30 +1,99 @@
 /**
- * Estimativa de arrecadação federal em 2026.
+ * Impostômetro: estimativa da arrecadação de impostos no Brasil (União, estados e municípios).
  *
- * Base oficial: Receita Federal, "Análise da Arrecadação das Receitas Federais" de setembro/2026,
- * com R$ 2,351 trilhões arrecadados de janeiro a setembro. A taxa por segundo é a média desse período
- * e a conta ignora a sazonalidade do ano. Atualize `baseCollected` e `baseUntil` a cada boletim mensal.
+ * Seguimos o mesmo escopo do Impostômetro da Associação Comercial de São Paulo (ACSP),
+ * que soma tributos federais, estaduais e municipais. O contador interpola, em linha reta,
+ * os marcos que o painel da ACSP registrou ao longo do ano e, depois do último marco,
+ * segue no ritmo do último trecho. Para atualizar, acrescente o marco mais recente em `milestones`.
  */
-export const baseCollected = 2_351_000_000_000;
 
-/** Início de 2026 e fim de setembro, no horário de Brasília (UTC−3). */
-const yearStart = Date.parse('2026-01-01T00:00:00-03:00');
-const baseUntil = Date.parse('2026-10-01T00:00:00-03:00');
+type Milestone = Readonly<{ at: number; value: number; note: string }>;
 
+const TRI = 1_000_000_000_000;
+const brt = (iso: string) => Date.parse(`${iso}-03:00`);
+
+export const currentYear = 2026;
+
+/** Marcos de 2026 no painel da ACSP, em horário de Brasília. */
+export const milestones: readonly Milestone[] = [
+  { at: brt('2026-01-01T00:00:00'), value: 0, note: 'Início do ano' },
+  { at: brt('2026-03-27T12:17:00'), value: 1 * TRI, note: 'R$ 1 trilhão' },
+  { at: brt('2026-06-27T09:09:00'), value: 2 * TRI, note: 'R$ 2 trilhões' },
+  { at: brt('2026-09-28T12:00:00'), value: 3 * TRI, note: 'R$ 3 trilhões' },
+  { at: brt('2026-12-22T05:02:00'), value: 4 * TRI, note: 'R$ 4 trilhões' },
+  {
+    at: brt('2026-12-28T08:59:00'),
+    value: 4_077_068_605_000,
+    note: 'Leitura do painel em 28/12',
+  },
+];
+
+const yearEnd = brt('2027-01-01T00:00:00');
+
+/**
+ * Crescimento usado em 2027 até o primeiro marco do ano: o mesmo perfil de 2026,
+ * 3,5% maior, alta próxima da observada de 2025 para 2026.
+ */
+export const provisionalGrowth = 1.035;
+
+const last = milestones.at(-1)!;
+const beforeLast = milestones.at(-2)!;
+
+/** Ritmo atual, em reais por segundo (último trecho entre marcos). */
 export const collectedPerSecond =
-  baseCollected / ((baseUntil - yearStart) / 1000);
+  (last.value - beforeLast.value) / ((last.at - beforeLast.at) / 1000);
+
+function estimate2026(now: number): number {
+  if (now <= milestones[0].at) return 0;
+
+  const capped = Math.min(now, yearEnd);
+
+  for (let i = 1; i < milestones.length; i += 1) {
+    const end = milestones[i];
+
+    if (capped <= end.at) {
+      const start = milestones[i - 1];
+      const share = (capped - start.at) / (end.at - start.at);
+
+      return start.value + share * (end.value - start.value);
+    }
+  }
+
+  return last.value + collectedPerSecond * ((capped - last.at) / 1000);
+}
+
+/** Total estimado de 2026, fechado em 31/12. */
+export const projectedTotal = estimate2026(yearEnd);
+
+export type CounterReading = Readonly<{ year: number; value: number }>;
+
+/** Leitura do contador no instante `now`. A partir de 2027 usa a estimativa provisória. */
+export function readCounter(now: number): CounterReading {
+  if (now < yearEnd) return { year: currentYear, value: estimate2026(now) };
+
+  const offset = yearEnd - milestones[0].at;
+  const shifted = Math.min(now - offset, yearEnd - 1);
+
+  return {
+    year: currentYear + 1,
+    value: estimate2026(shifted) * provisionalGrowth,
+  };
+}
+
+export function estimateCollected(now: number): number {
+  return readCounter(now).value;
+}
+
+/** Valor entregue pelo servidor antes de o navegador assumir o contador. */
+export const baseCollected = last.value;
 
 /** População estimada do Brasil (IBGE), arredondada. */
 export const population = 213_000_000;
 
-export function estimateCollected(now: number): number {
-  return Math.max(0, collectedPerSecond * ((now - yearStart) / 1000));
-}
-
 export const estimateFacts = {
   perSecond: collectedPerSecond,
   perDay: collectedPerSecond * 86_400,
-  perPersonPerDay: (collectedPerSecond * 86_400) / population,
+  perPerson: projectedTotal / population,
 };
 
 const brl = new Intl.NumberFormat('pt-BR', {
@@ -34,3 +103,15 @@ const brl = new Intl.NumberFormat('pt-BR', {
 });
 
 export const formatBrl = (value: number) => brl.format(value);
+
+const compact = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 });
+
+/** "R$ 1,43 trilhão", "R$ 546,0 bilhões". */
+export function formatBig(value: number): string {
+  if (value >= TRI) {
+    const n = value / TRI;
+    return `R$ ${new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2, minimumFractionDigits: 2 }).format(n)} ${n < 2 ? 'trilhão' : 'trilhões'}`;
+  }
+
+  return `R$ ${compact.format(value / 1e9)} bilhões`;
+}

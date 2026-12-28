@@ -1,28 +1,38 @@
 import Link from 'next/link';
 
 import { TaxCounter } from '@/components/home';
+import { DaysChart } from '@/components/impostometro/days-chart';
+import { StateCounter } from '@/components/impostometro/state-counter';
 import { Container } from '@/components/layout/container';
 import { Section } from '@/components/layout/section';
 import { Breadcrumb } from '@/components/navigation/breadcrumb';
 import { Card } from '@/components/ui/card';
 import { buildInstitutionalMetadata } from '@/content';
-import { estimateFacts, formatBrl } from '@/features/impostometro/estimate';
+import {
+  citiesFederal2024,
+  daysBreakdown2026,
+  daysByIncome2026,
+  daysWorked,
+  daysWorkedHistory,
+  stateShares,
+  statesSnapshot,
+} from '@/features/impostometro/data';
+import {
+  estimateFacts,
+  formatBig,
+  formatBrl,
+  milestones,
+  projectedTotal,
+} from '@/features/impostometro/estimate';
 
 const description =
-  'Impostômetro 2026 ao vivo: quanto a União já arrecadou em impostos, estimado em tempo real com dados oficiais da Receita Federal, método e fontes.';
+  'Impostômetro ao vivo: o Brasil passou de R$ 4 trilhões em impostos em 2026. Veja quanto cada estado pagou, as cidades que mais arrecadam e quantos dias você trabalha só para pagar tributos.';
 
 export const metadata = buildInstitutionalMetadata(
-  'Impostômetro 2026 em tempo real: arrecadação federal',
+  'Impostômetro 2026 ao vivo: R$ 4 trilhões, estados e dias trabalhados',
   description,
   '/impostometro',
 );
-
-const composition = [
-  ['Previdência Social', 'R$ 737,57 bilhões'],
-  ['PIS/Cofins', 'R$ 581,95 bilhões'],
-  ['IOF', 'R$ 86,48 bilhões'],
-  ['Total de 2025', 'R$ 2,89 trilhões'],
-] as const;
 
 const tools = [
   ['/calculadoras/salario-liquido', 'Quanto de imposto sai do seu salário'],
@@ -31,7 +41,23 @@ const tools = [
   ['/calculadoras/das-limite-mei', 'Imposto e limite do MEI'],
 ] as const;
 
+const dateFmt = new Intl.DateTimeFormat('pt-BR', {
+  day: '2-digit',
+  month: 'long',
+  timeZone: 'America/Sao_Paulo',
+});
+
+const days2026 = daysWorked.at(-1)![1];
+const daysMin = Math.min(...daysWorked.map(([, d]) => d));
+const daysMax = Math.max(...daysWorked.map(([, d]) => d));
+
+const h2 = 'text-2xl font-bold text-ads-secondary';
+const rowCls =
+  'flex justify-between gap-4 border-b border-ads-border py-2 last:border-0';
+
 export default function ImpostometroPage() {
+  const marks = milestones.filter((m) => m.value > 0 && m.value % 1e12 === 0);
+
   return (
     <main>
       <header className="bg-ads-secondary-strong py-8 text-white sm:py-14">
@@ -41,10 +67,10 @@ export default function ImpostometroPage() {
           />
           <div className="mt-5 grid gap-4 sm:mt-8 sm:gap-5">
             <h1 className="max-w-3xl text-ads-title font-extrabold tracking-tight">
-              Impostômetro 2026 em tempo real
+              Impostômetro em tempo real
             </h1>
             <p className="text-ads-eyebrow font-bold uppercase tracking-[0.16em] text-emerald-200">
-              Quanto a União já arrecadou em 2026, agora
+              Quanto os brasileiros já pagaram em impostos neste ano
             </p>
             <p
               aria-live="off"
@@ -53,15 +79,13 @@ export default function ImpostometroPage() {
               <TaxCounter />
             </p>
             <p className="max-w-2xl leading-7 text-white/85">
-              Estimativa ao vivo dos tributos federais, a partir do último dado
-              oficial: <strong>R$ 2,351 trilhões</strong> arrecadados de janeiro
-              a setembro, alta real de 6,97% sobre o mesmo período de 2025,
-              segundo a Receita Federal.
+              Soma de tributos federais, estaduais e municipais, como no
+              Impostômetro da Associação Comercial de São Paulo. Em 2026 o país
+              passou de <strong>R$ 4 trilhões</strong> pela primeira vez, às
+              5h02 de 22 de dezembro, e deve fechar o ano perto de{' '}
+              <strong>{formatBig(projectedTotal)}</strong>.
             </p>
             <p className="max-w-2xl text-sm leading-6 text-white/70">
-              O contador soma só a União. O Impostômetro da Associação Comercial
-              de São Paulo inclui também ICMS, ISS e IPTU, por isso mostra um
-              valor maior.{' '}
               <Link
                 className="font-semibold text-emerald-200 underline"
                 href="#como-funciona"
@@ -78,12 +102,9 @@ export default function ImpostometroPage() {
           <div className="grid gap-8">
             <div className="grid gap-4 sm:grid-cols-3">
               {[
-                ['Por segundo', formatBrl(estimateFacts.perSecond)],
-                ['Por dia', formatBrl(estimateFacts.perDay)],
-                [
-                  'Por brasileiro, por dia',
-                  formatBrl(estimateFacts.perPersonPerDay),
-                ],
+                ['Por segundo, agora', formatBrl(estimateFacts.perSecond)],
+                ['Por dia, agora', formatBrl(estimateFacts.perDay)],
+                ['Por brasileiro, em 2026', formatBrl(estimateFacts.perPerson)],
               ].map(([label, value]) => (
                 <Card className="grid gap-1 p-5" key={label}>
                   <span className="text-sm text-ads-muted">{label}</span>
@@ -94,58 +115,182 @@ export default function ImpostometroPage() {
               ))}
             </div>
 
-            <Card
-              className="grid scroll-mt-8 gap-4 p-6 sm:p-8"
-              id="como-funciona"
-            >
-              <h2 className="text-2xl font-bold text-ads-secondary">
-                Como a estimativa é feita
-              </h2>
-              <p className="leading-7 text-ads-muted">
-                Pegamos o total arrecadado de janeiro a setembro de 2026 e
-                dividimos pelos segundos do período. O resultado é uma média de
-                cerca de {formatBrl(estimateFacts.perSecond)} por segundo, que o
-                contador soma desde 1º de janeiro. É uma aproximação: a
-                arrecadação real varia ao longo do ano, com picos em março e
-                abril, por causa do Imposto de Renda, e em dezembro. Por isso o
-                valor de hoje pode ficar acima ou abaixo do real.
-              </p>
-              <p className="leading-7 text-ads-muted">
-                Atualizamos a base a cada boletim mensal da Receita Federal.
-                Este contador cobre apenas a União. Não inclui o ICMS dos
-                estados nem o ISS e o IPTU dos municípios, então não é
-                comparável a contadores que somam os três níveis.
-              </p>
-            </Card>
-
             <Card className="grid gap-4 p-6 sm:p-8">
-              <h2 className="text-2xl font-bold text-ads-secondary">
-                De onde vem o dinheiro (2025)
-              </h2>
+              <h2 className={h2}>Os marcos de 2026</h2>
               <dl className="grid gap-2">
-                {composition.map(([label, value]) => (
-                  <div
-                    className="flex justify-between gap-4 border-b border-ads-border py-2 last:border-0"
-                    key={label}
-                  >
-                    <dt className="text-ads-muted">{label}</dt>
-                    <dd className="font-semibold text-ads-secondary">
-                      {value}
+                {marks.map((m) => (
+                  <div className={rowCls} key={m.note}>
+                    <dt className="text-ads-muted">{m.note}</dt>
+                    <dd className="shrink-0 whitespace-nowrap text-right font-semibold text-ads-secondary">
+                      {dateFmt.format(m.at)}
                     </dd>
                   </div>
                 ))}
               </dl>
               <p className="text-sm text-ads-muted">
-                A arrecadação de 2025 foi o maior valor já registrado, com alta
-                real de 3,75% sobre 2024. Os demais tributos (Imposto de Renda,
-                CSLL, IPI, importação e outros) completam o total.
+                O país levou 85 dias para ir de R$ 3 trilhões a R$ 4 trilhões.
+                Em 2025, os R$ 3 trilhões só chegaram em 7 de outubro, nove dias
+                depois.
+              </p>
+            </Card>
+
+            <Card className="grid gap-5 p-6 sm:p-8" id="estados">
+              <h2 className={h2}>Quanto cada estado pagou em 2026</h2>
+              <StateCounter />
+              <details className="group">
+                <summary className="cursor-pointer font-semibold text-ads-primary-strong">
+                  Ver o ranking dos 27 estados
+                </summary>
+                <ol className="mt-3 grid gap-1">
+                  {stateShares.map((row, i) => (
+                    <li className={rowCls} key={row.uf}>
+                      <span className="text-ads-muted">
+                        {i + 1}º {row.name}
+                      </span>
+                      <span className="shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-ads-secondary">
+                        {formatBig(row.snapshot)}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+              <p className="text-sm text-ads-muted">
+                Valores do painel em {statesSnapshot.date}, quando o país somava
+                R$ 4 trilhões. O contador ao vivo aplica a fatia de cada estado
+                ao total de agora. Fonte: {statesSnapshot.source}.
+              </p>
+            </Card>
+
+            <Card className="grid gap-4 p-6 sm:p-8" id="cidades">
+              <h2 className={h2}>As cidades que mais arrecadam</h2>
+              <p className="leading-7 text-ads-muted">
+                Só tributos federais, em 2024. A cidade de São Paulo sozinha
+                responde por cerca de 23% do total do país, e os 100 maiores
+                municípios concentram 77,6% da arrecadação.
+              </p>
+              <ol className="grid gap-1">
+                {citiesFederal2024.map(([city, uf, billions], i) => (
+                  <li className={rowCls} key={city}>
+                    <span className="text-ads-muted">
+                      {i + 1}º {city} ({uf})
+                    </span>
+                    <span className="shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-ads-secondary">
+                      {formatBig(billions * 1e9)}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+              <p className="text-sm text-ads-muted">
+                Fonte: Receita Federal, arrecadação por município em 2024.
+              </p>
+            </Card>
+
+            <Card className="grid gap-5 p-6 sm:p-8" id="dias-trabalhados">
+              <h2 className={h2}>Dias trabalhados para pagar impostos</h2>
+              <p className="leading-7 text-ads-muted">
+                Em 2026 o brasileiro trabalhou <strong>{days2026} dias</strong>{' '}
+                só para pagar tributos, de 1º de janeiro a 30 de maio. São 41,1%
+                da renda bruta e um dia a mais que em 2025. De cada 365 dias do
+                ano, {days2026} ficaram com o governo e {365 - days2026} com
+                você.
+              </p>
+              <div
+                aria-hidden="true"
+                className="flex h-3 overflow-hidden rounded-full bg-ads-primary-soft"
+              >
+                <span
+                  className="bg-ads-primary"
+                  style={{ width: `${(days2026 / 365) * 100}%` }}
+                />
+              </div>
+              <DaysChart />
+              <details>
+                <summary className="cursor-pointer font-semibold text-ads-primary-strong">
+                  Ver a tabela ano a ano
+                </summary>
+                <dl className="mt-3 grid gap-1 sm:grid-cols-2 sm:gap-x-8">
+                  {[...daysWorked].reverse().map(([year, days]) => (
+                    <div className={rowCls} key={year}>
+                      <dt className="text-ads-muted">{year}</dt>
+                      <dd className="shrink-0 whitespace-nowrap text-right font-semibold text-ads-secondary">
+                        {days} dias
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </details>
+              <p className="text-sm text-ads-muted">
+                Desde 2010 a conta variou entre {daysMin} e {daysMax} dias. Há
+                40 anos era bem menos:{' '}
+                {daysWorkedHistory
+                  .map(([year, days]) => `${days} dias em ${year}`)
+                  .join(', ')}
+                .
+              </p>
+
+              <div className="grid gap-6 sm:grid-cols-2">
+                <div className="grid gap-2">
+                  <h3 className="font-bold text-ads-secondary">
+                    De onde vêm os {days2026} dias
+                  </h3>
+                  <dl className="grid gap-1">
+                    {daysBreakdown2026.map(([label, days, share]) => (
+                      <div className={rowCls} key={label}>
+                        <dt className="text-ads-muted">{label}</dt>
+                        <dd className="shrink-0 whitespace-nowrap text-right font-semibold text-ads-secondary">
+                          {days} dias ({share})
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+                <div className="grid gap-2">
+                  <h3 className="font-bold text-ads-secondary">
+                    Por faixa de renda mensal
+                  </h3>
+                  <dl className="grid gap-1">
+                    {daysByIncome2026.map(([label, days, share]) => (
+                      <div className={rowCls} key={label}>
+                        <dt className="text-ads-muted">{label}</dt>
+                        <dd className="shrink-0 whitespace-nowrap text-right font-semibold text-ads-secondary">
+                          {days} dias ({share})
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              </div>
+              <p className="text-sm text-ads-muted">
+                A classe média, de R$ 3 mil a R$ 10 mil por mês, é quem trabalha
+                mais dias para o fisco. Fonte: Instituto Brasileiro de
+                Planejamento e Tributação (IBPT), estudo de 2026.
+              </p>
+            </Card>
+
+            <Card
+              className="grid scroll-mt-8 gap-4 p-6 sm:p-8"
+              id="como-funciona"
+            >
+              <h2 className={h2}>Como a estimativa é feita</h2>
+              <p className="leading-7 text-ads-muted">
+                O contador soma União, estados e municípios, o mesmo escopo do
+                Impostômetro da ACSP. Partimos dos marcos que o painel registrou
+                em 2026 (R$ 1, 2, 3 e 4 trilhões e a leitura mais recente) e
+                ligamos um ao outro em linha reta. Depois do último marco, o
+                contador segue no ritmo atual, de cerca de{' '}
+                {formatBrl(estimateFacts.perSecond)} por segundo.
+              </p>
+              <p className="leading-7 text-ads-muted">
+                É uma aproximação: entre um marco e outro a arrecadação real
+                acelera e desacelera, com picos em abril, por causa do Imposto
+                de Renda, e em dezembro. A cada novo marco atualizamos a base.
+                Em 1º de janeiro o contador zera e passa a projetar 2027 com o
+                mesmo perfil de 2026, até o primeiro marco do novo ano.
               </p>
             </Card>
 
             <Card className="grid gap-4 p-6 sm:p-8">
-              <h2 className="text-2xl font-bold text-ads-secondary">
-                Quanto disso passa pelo seu bolso?
-              </h2>
+              <h2 className={h2}>Quanto disso passa pelo seu bolso?</h2>
               <p className="leading-7 text-ads-muted">
                 Parte do que você paga em INSS e Imposto de Renda entra nessa
                 conta. Faça o cálculo com os seus números:
@@ -165,8 +310,9 @@ export default function ImpostometroPage() {
             </Card>
 
             <p className="text-sm text-ads-muted">
-              Fontes: Receita Federal do Brasil (Análise da Arrecadação das
-              Receitas Federais, boletim de setembro de 2026 e balanço de 2025)
+              Fontes: Impostômetro da Associação Comercial de São Paulo (marcos
+              de 2026 e arrecadação por estado), Receita Federal (arrecadação
+              por município, 2024), IBPT (dias trabalhados para pagar tributos)
               e IBGE (população estimada).
             </p>
           </div>
