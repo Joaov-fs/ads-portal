@@ -8307,3 +8307,26 @@ def _():
         + g(1050, 640, -6, 1, tag('Só urgências', 300, '#e8590c'))
         + g(700, 740, -4, 1, pen(300))
     )
+
+
+@scene('bolsa-familia-calendario-janeiro-2027', '#2f6f5e', (60, 100, 760))
+def _():
+    rows = label_rows([('NIS final 1', '18/01'), ('NIS final 2', '19/01'), ('NIS final 3', '20/01'), ('NIS finais 4 a 0', '21/01'), ('Novo modelo', 'março')], 46, 170, 408, 64, 21, hl=(3, '#dcefe8'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'BOLSA FAMÍLIA JAN/2027', '#1f5246', rows))
+        + g(1000, 110, 5, 0.9, calendar_month('JAN 2027', 5, 31, marks=(18, 19, 20, 21), accent='#1f5246', mark_color='#e8590c'))
+        + g(1050, 640, -6, 1, tag('4 dias úteis', 300, '#e8590c'))
+        + g(700, 740, -4, 1, pen(300))
+    )
+
+
+@scene('salario-minimo-decreto-1743', '#6b4a8e', (60, 100, 760))
+def _():
+    rows = label_rows([('Decreto', '13.219'), ('Valor mensal', 'R$ 1.743'), ('Valor diário', 'R$ 58,10'), ('Valor por hora', 'R$ 8,30'), ('Vale desde', '01/01/2027')], 46, 170, 408, 64, 21, hl=(1, '#e8def2'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'SALÁRIO MÍNIMO 2027', '#4a3166', rows))
+        + g(1010, 110, 6, 1, calculator().replace('1.621,00', '1.743,00'))
+        + g(1350, 560, 0, 1, coin(70), 'sh')
+        + g(950, 700, -6, 1, banknote(value='R$'))
+        + g(640, 760, -4, 1, pen(300))
+    )

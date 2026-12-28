@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco':
+    'Bolsa Família: janeiro paga de 18 a 21/01',
+  'decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027':
+    'Salário mínimo de 2027 será de R$ 1.743',
   'recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027':
     'Recesso do Congresso vai de 23/12 a 1º/02/2027',
   'ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65':
