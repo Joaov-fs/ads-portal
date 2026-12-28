@@ -308,6 +308,7 @@ import { newsBetsSitesBloqueados2026 } from './governo-bloqueou-126-mil-sites-de
 import { newsIbcBr3T2026 } from './ibc-br-atividade-economica-cai-0-9-no-3o-trimestre-e-setembro-recua-0-2';
 import { newsBoletimMacrofiscalNovembro2026 } from './boletim-macrofiscal-fazenda-corta-pib-de-2027-a-1-8-e-eleva-ipca-a-4-5';
 import { newsPib3oTrimestreAgendaSemana2026 } from './pib-3o-trimestre-sai-em-2-12-as-9h-bradesco-projeta-queda-de-0-2';
+import { newsFocus28Dezembro2026 } from './focus-28-dezembro-ultimo-focus-de-2026-ipca-5-21-pib-de-2026-cai-a-1-67-e-selic-de-2027-fica-em-12-75';
 import { newsFocus7Dezembro2026 } from './focus-7-dezembro-ipca-2027-sobe-a-5-32-pib-de-2027-cai-a-0-71-e-selic-fica-em-13-75';
 import { newsAnvisaOzivyGlinovySemaglutida } from './anvisa-aprova-ozivy-e-glinovy-duas-novas-canetas-de-semaglutida';
 import { newsFocus30Novembro2026 } from './focus-30-novembro-ipca-2027-sobe-a-5-19-pib-de-2027-cai-a-0-90-e-dolar-vai-a-r-5-60';
@@ -1210,4 +1211,5 @@ export const newsFiles = [
   newsMp1409PrecatoriosFundef,
   newsCotaDeTela2027,
   newsGasDoPovoPrecosReferencia2027,
+  newsFocus28Dezembro2026,
 ] as const;
