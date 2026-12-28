@@ -140,6 +140,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Salário mínimo de 2027 será de R$ 1.743',
   'recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027':
     'Recesso do Congresso vai de 23/12 a 1º/02/2027',
+  'ibovespa-fecha-28-12-em-166-995-pontos-estavel-dolar-sobe-0-56-a-r-5-68':
+    'Ibovespa fica estável e dólar sobe a R$ 5,68',
   'ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65':
     'Ibovespa cai 0,86% e dólar fica em R$ 5,65',
   'stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo':
