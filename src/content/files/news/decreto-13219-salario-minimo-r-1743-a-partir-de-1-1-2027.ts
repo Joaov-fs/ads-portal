@@ -9,9 +9,13 @@ export const newsDecreto13219SalarioMinimo2027 = {
     'O Decreto 13.219 fixa o mínimo em R$ 1.743, com diária de R$ 58,10 e hora de R$ 8,30. Veja o reajuste de R$ 122 e as contas na folha e nas férias.',
   category: 'trabalho',
   coverImage: {
-    src: '/images/news/decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027.jpg',
-    alt: 'Documento com os valores do decreto do salário mínimo ao lado de uma calculadora com R$ 1.743,00, uma moeda e uma nota.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027-foto.jpg',
+    alt: 'Carteira de trabalho azul sobre a mesa, ao lado de uma mão que escreve com caneta.',
+    caption:
+      'Carteira de Trabalho e Previdência Social, em foto de novembro de 2018.',
+    credit: 'Foto: Ana Volpe/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/45776664155/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-27',
@@ -40,10 +44,11 @@ export const newsDecreto13219SalarioMinimo2027 = {
       heading: 'O que o decreto estabelece',
       image: {
         src: '/images/news/decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027-detalhe.jpg',
-        alt: 'Detalhe do documento com os valores mensal, diário e por hora do salário mínimo.',
-        caption:
-          'Valores do Decreto 13.219 para o salário mínimo, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Mão pega um pacote de farinha de milho na prateleira de um supermercado.',
+        caption: 'Compras em supermercado de Brasília, em agosto de 2018.',
+        credit: 'Foto: Geraldo Magela/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/44393221181/',
       },
       paragraphs: [
         'O Decreto nº 13.219, de 23 de dezembro de 2026, fixa o salário mínimo em R$ 1.743,00 por mês a partir de 1º de janeiro de 2027. O texto saiu em edição extra do Diário Oficial da União e define também o valor diário, de R$ 58,10.',

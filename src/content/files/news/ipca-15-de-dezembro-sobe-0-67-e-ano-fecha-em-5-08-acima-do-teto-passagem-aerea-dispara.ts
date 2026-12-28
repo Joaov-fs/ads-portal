@@ -9,9 +9,12 @@ export const newsIpca15Dezembro2026Resultado = {
     'O IBGE divulgou o IPCA-15 de dezembro: 0,67% no mês e 5,08% em 2026, acima do teto de 4,5%. Passagens aéreas subiram 12,47% e o tomate, 16,52%.',
   category: 'economia',
   coverImage: {
-    src: '/images/news/ipca-15-de-dezembro-sobe-0-67-e-ano-fecha-em-5-08-acima-do-teto-passagem-aerea-dispara.jpg',
-    alt: 'Relatório do IPCA-15 de dezembro com 0,67% no mês e 5,08% no ano, calculadora mostrando 5,08 e etiquetas de tomate com alta de 16,52% e teto da meta de 4,5%.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/ipca-15-de-dezembro-sobe-0-67-e-ano-fecha-em-5-08-acima-do-teto-passagem-aerea-dispara-foto.jpg',
+    alt: 'Prateleiras de supermercado com etiquetas de oferta e preços em destaque.',
+    caption: 'Ofertas em supermercado de Brasília, em agosto de 2018.',
+    credit: 'Foto: Geraldo Magela/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/42584478050/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-27',
@@ -62,10 +65,12 @@ export const newsIpca15Dezembro2026Resultado = {
       heading: 'Alimentos, transportes e energia puxaram a alta',
       image: {
         src: '/images/news/ipca-15-de-dezembro-sobe-0-67-e-ano-fecha-em-5-08-acima-do-teto-passagem-aerea-dispara-detalhe.jpg',
-        alt: 'Detalhe da ilustração: relatório do IPCA-15 de dezembro com 0,67% no mês, 0,22% em novembro, 5,08% no ano e 12,47% em passagens aéreas.',
+        alt: 'Passageira com mala usa um totem de autoatendimento no saguão do Aeroporto de Brasília.',
         caption:
-          'O IPCA-15 de dezembro subiu 0,67%, e o acumulado de 2026 chegou a 5,08%.',
-        credit: 'Ilustração: PortalFina',
+          'Totens de check-in no Aeroporto de Brasília, em agosto de 2018.',
+        credit: 'Foto: Pedro França/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/44299475922/',
       },
       paragraphs: [
         'Alimentação e bebidas subiu 1,34% e foi o grupo de maior peso, com impacto de 0,30 ponto percentual. A alimentação no domicílio, a compra de supermercado e feira, avançou 1,43%. Transportes teve alta de 0,78%, com as passagens aéreas como principal pressão, e habitação subiu 0,65%, empurrada pela energia elétrica residencial.',
