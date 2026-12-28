@@ -8330,3 +8330,28 @@ def _():
         + g(950, 700, -6, 1, banknote(value='R$'))
         + g(640, 760, -4, 1, pen(300))
     )
+
+
+@scene('ipca15-dezembro-2026-resultado', '#7a2f2f', (80, 100, 860))
+def _():
+    rep = doc(500, 660, 'IPCA-15 DEZEMBRO 2026', '#7a2f2f',
+              label_rows([('No mês', '0,67%'), ('Novembro', '0,22%'), ('No ano', '5,08%'), ('Passagens aéreas', '12,47%')], 46, 150, 408, 54, 20, hl=(2, '#ffe3e3'))
+              + '<g transform="translate(30 350)">' + chart_paper(440, 270, (0.3, 0.35, 0.3, 0.8), '#7a2f2f') + '</g>')
+    return (
+        g(110, 90, -4, 1, rep)
+        + g(720, 130, 7, 1, calculator(260, 360) + '<rect x="22" y="24" width="216" height="70" rx="10" fill="#c8d6c0"/><text x="224" y="74" font-size="34" font-weight="700" text-anchor="end" fill="#2d3a2a" font-family="DejaVu Sans Mono,monospace">5,08</text>')
+        + g(1020, 120, -6, 1, tag('Tomate +16,52%', 420, '#e03131'), 'shs')
+        + g(1150, 360, 5, 1, tag('Acima do teto 4,5%', 420, '#1971c2'), 'shs')
+        + g(780, 640, 0, 1, coins_stack(3), 'sh')
+    )
+
+
+@scene('licenca-paternidade-10-dias-2027', '#2f5d8a', (60, 100, 760))
+def _():
+    rows = label_rows([('Em 2027', '10 dias'), ('Em 2028', '15 dias'), ('Em 2029', '20 dias'), ('Vigência', '1º/01/2027')], 46, 170, 408, 64, 21, hl=(0, '#dbe9f6'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'LICENÇA-PATERNIDADE', '#2f5d8a', rows))
+        + g(700, 110, 4, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(1,), accent='#2f5d8a', mark_color='#e8590c'))
+        + g(1300, 130, 7, 1, tag('10 dias', 300, '#e8590c'), 'shs')
+        + g(1230, 600, -5, 1, coins_stack(3), 'sh')
+    )
