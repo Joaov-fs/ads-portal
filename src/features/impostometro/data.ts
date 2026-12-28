@@ -1,75 +1,119 @@
 /**
- * Dados de apoio da página do Impostômetro. Cada bloco cita a fonte e a data da leitura.
+ * Dados de apoio da página do Impostômetro. Valores do painel da ACSP vêm de painel.json,
+ * gerado por scripts/impostometro/atualizar.py.
  */
 
-const BI = 1_000_000_000;
+import painel from './painel.json';
 
-/** Arrecadação por estado em 2026, todos os tributos, leitura do painel da ACSP em 22/12/2026. */
-export const statesSnapshot = {
-  date: '22/12/2026',
-  source: 'Impostômetro da Associação Comercial de São Paulo',
-  rows: [
-    ['SP', 'São Paulo', 1430],
-    ['RJ', 'Rio de Janeiro', 546.0],
-    ['MG', 'Minas Gerais', 295.9],
-    ['DF', 'Distrito Federal', 249.4],
-    ['RS', 'Rio Grande do Sul', 230.3],
-    ['PR', 'Paraná', 223.4],
-    ['SC', 'Santa Catarina', 167.6],
-    ['BA', 'Bahia', 129.0],
-    ['PE', 'Pernambuco', 93.8],
-    ['GO', 'Goiás', 83.5],
-    ['CE', 'Ceará', 75.1],
-    ['ES', 'Espírito Santo', 63.4],
-    ['PA', 'Pará', 61.2],
-    ['MT', 'Mato Grosso', 58.5],
-    ['AM', 'Amazonas', 49.5],
-    ['MS', 'Mato Grosso do Sul', 42.9],
-    ['MA', 'Maranhão', 38.0],
-    ['PB', 'Paraíba', 29.8],
-    ['RN', 'Rio Grande do Norte', 28.8],
-    ['PI', 'Piauí', 22.2],
-    ['AL', 'Alagoas', 20.9],
-    ['SE', 'Sergipe', 19.0],
-    ['RO', 'Rondônia', 17.2],
-    ['TO', 'Tocantins', 14.3],
-    ['AC', 'Acre', 6.5],
-    ['AP', 'Amapá', 5.3],
-    ['RR', 'Roraima', 5.1],
-  ] as const,
+const ufNames: Record<string, string> = {
+  AC: 'Acre',
+  AL: 'Alagoas',
+  AM: 'Amazonas',
+  AP: 'Amapá',
+  BA: 'Bahia',
+  CE: 'Ceará',
+  DF: 'Distrito Federal',
+  ES: 'Espírito Santo',
+  GO: 'Goiás',
+  MA: 'Maranhão',
+  MG: 'Minas Gerais',
+  MS: 'Mato Grosso do Sul',
+  MT: 'Mato Grosso',
+  PA: 'Pará',
+  PB: 'Paraíba',
+  PE: 'Pernambuco',
+  PI: 'Piauí',
+  PR: 'Paraná',
+  RJ: 'Rio de Janeiro',
+  RN: 'Rio Grande do Norte',
+  RO: 'Rondônia',
+  RR: 'Roraima',
+  RS: 'Rio Grande do Sul',
+  SC: 'Santa Catarina',
+  SE: 'Sergipe',
+  SP: 'São Paulo',
+  TO: 'Tocantins',
 };
 
-const statesTotal = statesSnapshot.rows.reduce((sum, row) => sum + row[2], 0);
+/** Total de 2026 previsto pelo painel da ACSP, base das fatias abaixo. */
+export const panelTotal = painel.total;
+
+/** Data da leitura do painel, como "28/12/2026". */
+export const panelReadDate = painel.lidoEm
+  .slice(0, 10)
+  .split('-')
+  .reverse()
+  .join('/');
 
 export type StateShare = Readonly<{
   uf: string;
   name: string;
-  snapshot: number;
+  total: number;
   share: number;
 }>;
 
-export const stateShares: readonly StateShare[] = statesSnapshot.rows.map(
-  ([uf, name, billions]) => ({
-    uf,
-    name,
-    snapshot: billions * BI,
-    share: billions / statesTotal,
+/** Estados: tributos federais, estaduais e municipais pagos no estado em 2026. */
+export const stateShares: readonly StateShare[] = painel.estados.map(
+  ([uf, total]) => ({
+    uf: String(uf),
+    name: ufNames[String(uf)] ?? String(uf),
+    total: Number(total),
+    share: Number(total) / panelTotal,
   }),
 );
 
-/** Municípios que mais arrecadaram tributos federais em 2024 (Receita Federal). */
-export const citiesFederal2024 = [
-  ['São Paulo', 'SP', 581.2],
-  ['Rio de Janeiro', 'RJ', 306.9],
-  ['Brasília', 'DF', 180.1],
-  ['Belo Horizonte', 'MG', 54.7],
-  ['Osasco', 'SP', 50.2],
-  ['Curitiba', 'PR', 44.5],
-  ['Barueri', 'SP', 36.5],
-  ['Porto Alegre', 'RS', 33.7],
-  ['Itajaí', 'SC', 27.1],
-  ['Campinas', 'SP', 26.0],
-] as const;
+export type Capital = Readonly<{
+  name: string;
+  uf: string;
+  total: number;
+  share: number;
+}>;
+
+/** Capitais: só tributos municipais (ISS, IPTU, ITBI e taxas). Brasília fica de fora. */
+export const capitals: readonly Capital[] = painel.capitais.map(
+  ([name, uf, total]) => ({
+    name: String(name),
+    uf: String(uf),
+    total: Number(total),
+    share: Number(total) / panelTotal,
+  }),
+);
+
+export const ufOptions = Object.entries(ufNames)
+  .filter(([uf]) => uf !== 'DF')
+  .sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
+
+/** Arquivo com as cidades de um estado: [nome, total de 2026 em reais]. */
+export const citiesUrl = (uf: string) =>
+  `/impostometro/cidades/${uf.toLowerCase()}.json`;
+
+export type Sphere = Readonly<{
+  key: 'federal' | 'estadual' | 'municipal';
+  label: string;
+  total: number;
+  taxes: readonly (readonly [string, number])[];
+}>;
+
+const sphereLabels = {
+  federal: 'União',
+  estadual: 'Estados e DF',
+  municipal: 'Municípios',
+} as const;
+
+/** Arrecadação prevista para 2026 por esfera e por tributo. */
+export const spheres: readonly Sphere[] = (
+  ['federal', 'estadual', 'municipal'] as const
+).map((key) => {
+  const taxes = painel.tributos[key].map(
+    ([name, value]) => [String(name), Number(value)] as const,
+  );
+  return {
+    key,
+    label: sphereLabels[key],
+    taxes,
+    total: taxes.reduce((sum, [, value]) => sum + value, 0),
+  };
+});
 
 /** Dias trabalhados por ano só para pagar tributos, segundo o IBPT. */
 export const daysWorked = [

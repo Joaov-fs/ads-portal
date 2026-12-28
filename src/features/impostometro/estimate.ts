@@ -3,9 +3,11 @@
  *
  * Seguimos o mesmo escopo do Impostômetro da Associação Comercial de São Paulo (ACSP),
  * que soma tributos federais, estaduais e municipais. O contador interpola, em linha reta,
- * os marcos que o painel da ACSP registrou ao longo do ano e, depois do último marco,
- * segue no ritmo do último trecho. Para atualizar, acrescente o marco mais recente em `milestones`.
+ * os marcos que o painel da ACSP registrou ao longo do ano e, depois da última leitura,
+ * segue no ritmo informado pelo painel. Para atualizar, rode scripts/impostometro/atualizar.py.
  */
+
+import painel from './painel.json';
 
 type Milestone = Readonly<{ at: number; value: number; note: string }>;
 
@@ -22,9 +24,9 @@ export const milestones: readonly Milestone[] = [
   { at: brt('2026-09-28T12:00:00'), value: 3 * TRI, note: 'R$ 3 trilhões' },
   { at: brt('2026-12-22T05:02:00'), value: 4 * TRI, note: 'R$ 4 trilhões' },
   {
-    at: brt('2026-12-28T08:59:00'),
-    value: 4_077_068_605_000,
-    note: 'Leitura do painel em 28/12',
+    at: brt(painel.meiaNoite),
+    value: painel.valorMeiaNoite,
+    note: 'Última leitura do painel',
   },
 ];
 
@@ -37,11 +39,9 @@ const yearEnd = brt('2027-01-01T00:00:00');
 export const provisionalGrowth = 1.035;
 
 const last = milestones.at(-1)!;
-const beforeLast = milestones.at(-2)!;
 
-/** Ritmo atual, em reais por segundo (último trecho entre marcos). */
-export const collectedPerSecond =
-  (last.value - beforeLast.value) / ((last.at - beforeLast.at) / 1000);
+/** Ritmo atual do painel, em reais por segundo. */
+export const collectedPerSecond = painel.porSegundo;
 
 function estimate2026(now: number): number {
   if (now <= milestones[0].at) return 0;
@@ -104,14 +104,27 @@ const brl = new Intl.NumberFormat('pt-BR', {
 
 export const formatBrl = (value: number) => brl.format(value);
 
-const compact = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 });
+const oneDecimal = new Intl.NumberFormat('pt-BR', {
+  maximumFractionDigits: 1,
+  minimumFractionDigits: 1,
+});
+const twoDecimals = new Intl.NumberFormat('pt-BR', {
+  maximumFractionDigits: 2,
+  minimumFractionDigits: 2,
+});
+const integer = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 0 });
 
-/** "R$ 1,43 trilhão", "R$ 546,0 bilhões". */
+/** "R$ 1,43 trilhão", "R$ 546,0 bilhões", "R$ 940 milhões". */
 export function formatBig(value: number): string {
   if (value >= TRI) {
     const n = value / TRI;
-    return `R$ ${new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2, minimumFractionDigits: 2 }).format(n)} ${n < 2 ? 'trilhão' : 'trilhões'}`;
+    return `R$ ${twoDecimals.format(n)} ${n < 2 ? 'trilhão' : 'trilhões'}`;
   }
 
-  return `R$ ${compact.format(value / 1e9)} bilhões`;
+  if (value >= 1e9) {
+    const n = value / 1e9;
+    return `R$ ${oneDecimal.format(n)} ${n < 2 ? 'bilhão' : 'bilhões'}`;
+  }
+
+  return `R$ ${integer.format(value / 1e6)} milhões`;
 }

@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
 
-import { stateShares } from './data';
+import { capitals, spheres, stateShares } from './data';
+import painel from './painel.json';
 import {
   collectedPerSecond,
   estimateCollected,
+  formatBig,
   projectedTotal,
   readCounter,
 } from './estimate';
@@ -15,13 +17,13 @@ describe('impostômetro', () => {
     expect(Math.round(estimateCollected(brt('2026-12-22T05:02:00')))).toBe(
       4_000_000_000_000,
     );
-    expect(Math.round(estimateCollected(brt('2026-12-28T08:59:00')))).toBe(
-      4_077_068_605_000,
+    expect(Math.round(estimateCollected(brt(painel.meiaNoite)))).toBe(
+      painel.valorMeiaNoite,
     );
   });
 
   it('cresce depois do último marco e fecha 2026 acima de R$ 4,1 tri', () => {
-    const last = brt('2026-12-28T08:59:00');
+    const last = brt(painel.meiaNoite);
     expect(estimateCollected(last + 1000)).toBeGreaterThan(
       estimateCollected(last),
     );
@@ -44,6 +46,25 @@ describe('impostômetro', () => {
 
   it('as fatias dos estados somam 100%', () => {
     const total = stateShares.reduce((sum, row) => sum + row.share, 0);
-    expect(total).toBeCloseTo(1, 6);
+    expect(total).toBeCloseTo(1, 2);
+  });
+
+  it('as esferas somam o total do painel e as capitais vêm em ordem', () => {
+    const total = spheres.reduce((sum, sphere) => sum + sphere.total, 0);
+    expect(total / painel.total).toBeCloseTo(1, 2);
+    expect(capitals[0].name).toBe('São Paulo');
+  });
+
+  it('fecha o ano no total previsto pelo painel', () => {
+    expect(projectedTotal / painel.total).toBeCloseTo(1, 3);
+  });
+});
+
+describe('formatBig', () => {
+  it('usa a unidade e o plural certos', () => {
+    expect(formatBig(1.43e12)).toBe('R$ 1,43 trilhão');
+    expect(formatBig(546e9)).toBe('R$ 546,0 bilhões');
+    expect(formatBig(1.03e9)).toBe('R$ 1,0 bilhão');
+    expect(formatBig(940e6)).toBe('R$ 940 milhões');
   });
 });

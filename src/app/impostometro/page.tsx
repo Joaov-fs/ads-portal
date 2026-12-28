@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 import { TaxCounter } from '@/components/home';
+import { CityCounter } from '@/components/impostometro/city-counter';
 import { DaysChart } from '@/components/impostometro/days-chart';
 import { StateCounter } from '@/components/impostometro/state-counter';
 import { Container } from '@/components/layout/container';
@@ -9,13 +10,15 @@ import { Breadcrumb } from '@/components/navigation/breadcrumb';
 import { Card } from '@/components/ui/card';
 import { buildInstitutionalMetadata } from '@/content';
 import {
-  citiesFederal2024,
+  capitals,
   daysBreakdown2026,
   daysByIncome2026,
   daysWorked,
   daysWorkedHistory,
+  panelReadDate,
+  panelTotal,
+  spheres,
   stateShares,
-  statesSnapshot,
 } from '@/features/impostometro/data';
 import {
   estimateFacts,
@@ -148,40 +151,113 @@ export default function ImpostometroPage() {
                         {i + 1}º {row.name}
                       </span>
                       <span className="shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-ads-secondary">
-                        {formatBig(row.snapshot)}
+                        {formatBig(row.total)}
                       </span>
                     </li>
                   ))}
                 </ol>
               </details>
               <p className="text-sm text-ads-muted">
-                Valores do painel em {statesSnapshot.date}, quando o país somava
-                R$ 4 trilhões. O contador ao vivo aplica a fatia de cada estado
-                ao total de agora. Fonte: {statesSnapshot.source}.
+                O ranking mostra o total previsto para o ano inteiro, somando
+                tributos federais, estaduais e municipais pagos em cada estado.
+                O contador aplica a fatia do estado ao total do país agora.
+                Fonte: Impostômetro da Associação Comercial de São Paulo,
+                leitura de {panelReadDate}.
               </p>
             </Card>
 
-            <Card className="grid gap-4 p-6 sm:p-8" id="cidades">
-              <h2 className={h2}>As cidades que mais arrecadam</h2>
+            <Card className="grid gap-5 p-6 sm:p-8" id="cidades">
+              <h2 className={h2}>Quanto a sua cidade arrecada</h2>
               <p className="leading-7 text-ads-muted">
-                Só tributos federais, em 2024. A cidade de São Paulo sozinha
-                responde por cerca de 23% do total do país, e os 100 maiores
-                municípios concentram 77,6% da arrecadação.
+                Escolha entre as 5.566 cidades do painel. Aqui entram só os
+                tributos cobrados pela prefeitura, como ISS, IPTU e ITBI. No
+                Distrito Federal esses tributos são cobrados pelo governo
+                distrital e entram na conta do estado.
               </p>
+              <CityCounter />
+            </Card>
+
+            <Card className="grid gap-4 p-6 sm:p-8" id="capitais">
+              <h2 className={h2}>Ranking das capitais em 2026</h2>
               <ol className="grid gap-1">
-                {citiesFederal2024.map(([city, uf, billions], i) => (
-                  <li className={rowCls} key={city}>
+                {capitals.map((row, i) => (
+                  <li className={rowCls} key={row.name}>
                     <span className="text-ads-muted">
-                      {i + 1}º {city} ({uf})
+                      {i + 1}º {row.name} ({row.uf})
                     </span>
                     <span className="shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-ads-secondary">
-                      {formatBig(billions * 1e9)}
+                      {formatBig(row.total)}
                     </span>
                   </li>
                 ))}
               </ol>
               <p className="text-sm text-ads-muted">
-                Fonte: Receita Federal, arrecadação por município em 2024.
+                Tributos municipais previstos para o ano inteiro. Fonte:
+                Impostômetro da ACSP, leitura de {panelReadDate}.
+              </p>
+            </Card>
+
+            <Card className="grid gap-5 p-6 sm:p-8" id="tributos">
+              <h2 className={h2}>Quem arrecada e com quais impostos</h2>
+              <div
+                aria-hidden="true"
+                className="flex h-4 gap-0.5 overflow-hidden rounded-full"
+              >
+                {spheres.map((sphere, i) => (
+                  <span
+                    className={
+                      [
+                        'bg-ads-primary-strong',
+                        'bg-ads-primary',
+                        'bg-ads-border-strong',
+                      ][i]
+                    }
+                    key={sphere.key}
+                    style={{ width: `${(sphere.total / panelTotal) * 100}%` }}
+                  />
+                ))}
+              </div>
+              <div className="grid gap-6">
+                {spheres.map((sphere, i) => (
+                  <div className="grid content-start gap-2" key={sphere.key}>
+                    <h3 className="flex items-center gap-2 font-bold text-ads-secondary">
+                      <span
+                        aria-hidden="true"
+                        className={`size-3 rounded-full ${
+                          [
+                            'bg-ads-primary-strong',
+                            'bg-ads-primary',
+                            'bg-ads-border-strong',
+                          ][i]
+                        }`}
+                      />
+                      {sphere.label}:{' '}
+                      {((sphere.total / panelTotal) * 100).toLocaleString(
+                        'pt-BR',
+                        { maximumFractionDigits: 1 },
+                      )}
+                      %
+                    </h3>
+                    <p className="text-sm text-ads-muted">
+                      {formatBig(sphere.total)} no ano
+                    </p>
+                    <dl className="grid gap-1">
+                      {sphere.taxes.slice(0, 5).map(([name, value]) => (
+                        <div className={rowCls} key={name}>
+                          <dt className="text-ads-muted">{name}</dt>
+                          <dd className="shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-ads-secondary">
+                            {formatBig(value)}
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </div>
+                ))}
+              </div>
+              <p className="text-sm text-ads-muted">
+                Previsão do painel para 2026. Na União, Previdência inclui as
+                contribuições ao INSS e IR é o Imposto de Renda de pessoas e
+                empresas. Fonte: Impostômetro da ACSP.
               </p>
             </Card>
 
@@ -276,16 +352,17 @@ export default function ImpostometroPage() {
                 O contador soma União, estados e municípios, o mesmo escopo do
                 Impostômetro da ACSP. Partimos dos marcos que o painel registrou
                 em 2026 (R$ 1, 2, 3 e 4 trilhões e a leitura mais recente) e
-                ligamos um ao outro em linha reta. Depois do último marco, o
-                contador segue no ritmo atual, de cerca de{' '}
+                ligamos um ao outro em linha reta. Depois da última leitura, o
+                contador segue no ritmo informado pelo painel, de cerca de{' '}
                 {formatBrl(estimateFacts.perSecond)} por segundo.
               </p>
               <p className="leading-7 text-ads-muted">
                 É uma aproximação: entre um marco e outro a arrecadação real
                 acelera e desacelera, com picos em abril, por causa do Imposto
-                de Renda, e em dezembro. A cada novo marco atualizamos a base.
-                Em 1º de janeiro o contador zera e passa a projetar 2027 com o
-                mesmo perfil de 2026, até o primeiro marco do novo ano.
+                de Renda, e em dezembro. Estados e cidades usam a fatia de cada
+                um no total previsto para o ano. A cada nova leitura atualizamos
+                a base. Em 1º de janeiro o contador zera e passa a projetar 2027
+                com o mesmo perfil de 2026, até o primeiro marco do novo ano.
               </p>
             </Card>
 
@@ -310,10 +387,9 @@ export default function ImpostometroPage() {
             </Card>
 
             <p className="text-sm text-ads-muted">
-              Fontes: Impostômetro da Associação Comercial de São Paulo (marcos
-              de 2026 e arrecadação por estado), Receita Federal (arrecadação
-              por município, 2024), IBPT (dias trabalhados para pagar tributos)
-              e IBGE (população estimada).
+              Fontes: Impostômetro da Associação Comercial de São Paulo (total,
+              estados, capitais, cidades e tributos), IBPT (dias trabalhados
+              para pagar tributos) e IBGE (população estimada).
             </p>
           </div>
         </Container>

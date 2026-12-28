@@ -39,7 +39,7 @@ export function StateCounter() {
           })}
           %
         </strong>{' '}
-        de tudo o que o país pagou em impostos em 2026.
+        de tudo o que o país paga em impostos em 2026.
       </p>
     </div>
   );
