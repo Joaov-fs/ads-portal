@@ -632,6 +632,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Reforma tributária: boa-fé afasta multa em 2027',
   'ibge-idosos-trabalhando-batem-recorde-24-8-em-2025':
     'Idosos trabalhando: recorde de 24,8% no IBGE',
+  'lei-da-dosimetria-moraes-reduz-pena-de-mais-47-condenados-e-total-chega-a-383-beneficiados':
+    'Dosimetria: Moraes reduz mais 47 penas, total é 383',
   'lei-da-dosimetria-dino-vota-e-stf-forma-maioria-6-a-0-faltam-4-votos':
     'Dosimetria no STF: 6 a 0 e maioria formada',
   'copom-8-e-9-de-dezembro-selic-13-75-e-ipca-de-novembro-em-11-12':
