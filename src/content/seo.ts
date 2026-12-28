@@ -1154,6 +1154,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     '13º salário 2026: 1ª parcela 30/11, 2ª 18/12',
   'ipca-15-de-dezembro-sobe-0-67-e-ano-fecha-em-5-08-acima-do-teto-passagem-aerea-dispara':
     'IPCA-15 de dez: 0,67% e 5,08% em 2026',
+  'das-mei-2027-sobe-para-r-88-15-comercio-e-r-92-15-servicos-com-salario-minimo-de-r-1743':
+    'DAS do MEI em 2027: R$ 88,15 no comércio',
   'bandeira-verde-em-janeiro-de-2027-aneel-conta-de-luz-sem-taxa-extra':
     'Bandeira verde em janeiro de 2027: sem taxa extra',
   'licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe':
