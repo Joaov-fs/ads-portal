@@ -21,12 +21,15 @@ export const newsDesenrola30VaiASancao = {
   updatedAt: '2026-12-17',
   tags: ['desenrola', 'dividas', 'mei', 'mp-1393', 'congresso'],
   featuredCalculators: ['porcentagem', 'contador-de-dias'],
+  inOneMinute: {
+    whatHappened:
+      'O Congresso concluiu a votação do Desenrola 3.0, que renegocia dívidas antigas de pessoas e MEIs, e manteve as punições a postos por preço abusivo.',
+    whatChangesForYou:
+      'Se você tem dívida pequena atrasada há cerca de dois a quatro anos e meio, pode entrar. Mas ainda não há adesão: desconfie de quem cobra para garantir vaga.',
+    whatComesNext:
+      'Falta a sanção presidencial. Depois, o Conselho Monetário Nacional define juros, número de parcelas e como aderir.',
+  },
   highlights: [
-    {
-      value: 'R$ 10 mil',
-      label: 'Teto do valor original da dívida',
-      note: 'Regra geral, para pessoas físicas e MEIs.',
-    },
     {
       value: 'R$ 15 bi',
       label: 'Limite para a União comprar dívidas',
@@ -36,6 +39,11 @@ export const newsDesenrola30VaiASancao = {
       value: '30/06/2028',
       label: 'Vigência do programa',
       note: 'Prazo previsto no texto aprovado.',
+    },
+    {
+      value: 'R$ 200',
+      label: 'Teto das contas com protesto cancelado',
+      note: 'Água, esgoto, luz e gás, protestos até 05/10/2024.',
     },
   ],
   sections: [

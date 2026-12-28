@@ -21,12 +21,15 @@ export const newsIbovespaDolar22Dezembro = {
   updatedAt: '2026-12-22',
   tags: ['ibovespa', 'dolar', 'bolsa', 'petroleo', 'cambio', 'ipca-15'],
   featuredCalculators: ['porcentagem', 'cdi', 'juros-compostos'],
+  inOneMinute: {
+    whatHappened:
+      'A bolsa caiu acompanhando Nova York, depois de nova tensão entre Estados Unidos e China sobre chips, e o dólar terminou o dia estável.',
+    whatChangesForYou:
+      'Para viagem, cada 10 centavos no dólar muda em R$ 200 a compra de US$ 2.000. Na bolsa, um dia de queda só vira perda para quem vende.',
+    whatComesNext:
+      'O IPCA-15 de dezembro e o índice de preços americano saem em 23/12 e podem mexer nos juros, no dólar e na bolsa.',
+  },
   highlights: [
-    {
-      value: '165.945',
-      label: 'Ibovespa em pontos',
-      note: 'Queda de 0,86% em 22/12.',
-    },
     {
       value: 'R$ 5,6546',
       label: 'Dólar à vista no fechamento',

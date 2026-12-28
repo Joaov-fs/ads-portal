@@ -21,21 +21,29 @@ export const newsGasolinaAnpTerceiraSemanaDezembro2026 = {
   updatedAt: '2026-12-19',
   tags: ['gasolina', 'diesel', 'gas-de-cozinha', 'combustiveis', 'anp'],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'A pesquisa semanal da ANP mostrou combustíveis um pouco mais baratos nos postos, enquanto o gás de cozinha subiu pela segunda semana seguida.',
+    whatChangesForYou:
+      'Encher o tanque de gasolina ficou alguns centavos mais barato. No gás, a diferença entre regiões e revendas pesa mais que a alta: compare preços já com a entrega.',
+    whatComesNext:
+      'Os tributos federais sobre a gasolina estão zerados até 31/12; sem novo ato, voltam em 2027. A ANP publica nova pesquisa toda semana.',
+  },
   highlights: [
     {
-      value: 'R$ 6,45',
-      label: 'Gasolina, média por litro',
-      note: 'Semana de 13 a 19/12, segundo a ANP.',
+      value: 'R$ 125,17',
+      label: 'Botijão na Região Norte',
+      note: 'R$ 12,08 acima do Sudeste, o mais barato.',
     },
     {
-      value: 'R$ 7,05',
-      label: 'Diesel S-10, média por litro',
-      note: 'Queda de 0,84% na semana.',
+      value: 'R$ 6,40',
+      label: 'Gasolina no Sudeste',
+      note: 'Menor média regional do país.',
     },
     {
-      value: 'R$ 116,06',
-      label: 'Botijão de gás de 13 kg',
-      note: 'Alta de 0,38% na semana.',
+      value: 'R$ 0,95',
+      label: 'Alta do botijão em duas semanas',
+      note: 'Desde a pesquisa de 29/11 a 5/12.',
     },
   ],
   sections: [

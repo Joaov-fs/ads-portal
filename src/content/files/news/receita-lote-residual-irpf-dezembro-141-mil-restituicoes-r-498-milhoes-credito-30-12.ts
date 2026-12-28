@@ -28,21 +28,28 @@ export const newsReceitaLoteResidualIrpfDezembro2026 = {
     'financas',
   ],
   featuredCalculators: ['irrf', 'porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'A Receita abriu a consulta a mais um lote residual de restituição do IR 2026, o segundo na reta final do ano, com prioridade para idosos e professores.',
+    whatChangesForYou:
+      'Se sua declaração estava pendente, veja em Meu Imposto de Renda se você entrou no lote. O dinheiro só cai em conta no seu nome.',
+    whatComesNext:
+      'Quem não entrou agora pode aparecer em lotes seguintes. Se o crédito falhar, o Banco do Brasil reagenda o pagamento por até um ano.',
+  },
   highlights: [
     {
-      value: '30/12',
-      label: 'Crédito bancário do lote',
-      note: 'Feito ao longo do dia, na conta do declarante.',
+      value: 'R$ 3.521',
+      label: 'Média por restituição',
+      note: 'Cálculo do portal com os dados da Receita.',
     },
     {
-      value: '141.594',
-      label: 'Restituições no lote residual',
-      note: 'A Receita conta restituições, não pessoas.',
+      value: 'R$ 8.471',
+      label: 'Média no grupo prioritário',
+      note: 'Idosos, pessoas com deficiência ou doença grave e professores.',
     },
     {
-      value: 'R$ 498,5 mi',
-      label: 'Valor total do lote',
-      note: 'R$ 498.500.863,31 no valor exato.',
+      value: '5.195',
+      label: 'Idosos acima de 80 anos no lote',
     },
   ],
   sections: [

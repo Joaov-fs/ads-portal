@@ -26,26 +26,29 @@ export const newsIpca15DezembroDivulgacao2026 = {
     'porcentagem',
     'conversao-taxa-mensal-anual',
   ],
+  inOneMinute: {
+    whatHappened:
+      'O IBGE divulga a prévia da inflação de dezembro, com preços coletados entre meados de novembro e meados de dezembro.',
+    whatChangesForYou:
+      'A prévia não reajusta aluguel nem salário sozinha, mas mostra se o custo de vida está acelerando. Com inflação acima do teto da meta, o juro segue alto.',
+    whatComesNext:
+      'O IPCA cheio de dezembro, que fecha a inflação de 2026, sai em 12/01/2027. É ele que costuma corrigir contratos.',
+  },
   highlights: [
-    {
-      value: '23/12',
-      label: 'Divulgação do IPCA-15',
-      note: 'Calendário oficial do IBGE para dezembro de 2026.',
-    },
-    {
-      value: '4,64%',
-      label: 'IPCA-15 em 12 meses (nov)',
-      note: 'Acima do teto de 4,5% da meta.',
-    },
-    {
-      value: '0,25%',
-      label: 'IPCA-15 de dez/2025',
-      note: 'Base que sai da conta de 12 meses.',
-    },
     {
       value: '4,82%',
       label: 'IPCA cheio em 12 meses (nov)',
       note: 'Alta de 0,36% no mês.',
+    },
+    {
+      value: '1,70%',
+      label: 'Alta dos alimentos em novembro',
+      note: 'Maior desde abril de 2022.',
+    },
+    {
+      value: '13,75%',
+      label: 'Selic atual',
+      note: 'Ao ano.',
     },
   ],
   sections: [

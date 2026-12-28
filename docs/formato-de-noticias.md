@@ -19,8 +19,19 @@ Cada notícia é **um arquivo TypeScript** em `src/content/files/news/` e **uma 
 8. **Sem travessão (— ou –).** Nem em título, subtítulo, seção, tabela ou fonte. Use dois-pontos, vírgula ou ponto. O travessão sozinho só vale como célula vazia de tabela.
 9. **Número de destaque.** O **primeiro item de `highlights`** abre o bloco "Em números" da matéria:
    número curto (até 14 caracteres, ex.: `R$ 1.741`, `26/10`, `13,75%`) e legenda (até 40 caracteres).
-   Ele **não** aparece mais por cima da imagem (desde 14/11/2026): a capa mostra só a foto ou a
-   ilustração, e o título faz o resto. O teste `pipeline.test.ts` reprova a notícia sem esse destaque.
+   Ele **não** aparece mais por cima da foto (desde 14/11/2026); só a ilustração, quando não há foto,
+   usa esse número. O teste `pipeline.test.ts` reprova a notícia sem esse destaque.
+   **"Em números" só traz número novo** (desde 28/12/2026): cada `value` tem algarismo e não é nome de
+   norma (nada de `MP 1.408`, `PL 805`, `Lei 15.270`: isso vai no texto); não repete um valor que já está
+   no título, no "1 minuto" ou, idêntico, numa célula da tabela do texto; e não se repete entre os itens.
+   Bons candidatos: quantos são afetados, quanto custa, quantos dias faltam, o valor de referência.
+   9a. **"A notícia em 1 minuto" (`inOneMinute`), obrigatório desde 29/12/2026.** Três frases escritas só para
+   esse bloco, de 40 a 240 caracteres cada, que **não** repetem o subtítulo nem copiam um parágrafo do texto:
+   - `whatHappened`: o fato, em uma frase, com quem decidiu e quando.
+   - `whatChangesForYou`: o efeito prático para quem lê (no bolso, no benefício, no prazo, na conta).
+     Se nada muda agora, diga isso e diga para quem algo muda. Nunca descreva só a medida.
+   - `whatComesNext`: o próximo passo concreto: votação, sanção, data de pagamento, prazo, o que acompanhar.
+     O teste `news-structure.test.ts` reprova a notícia que repete o topo. Sem `inOneMinute`, o bloco não aparece.
 10. **Imagem obrigatória: capa + uma no meio do texto.** Toda notícia tem `coverImage` (aparece na home, nas
     listas, na página e no compartilhamento do WhatsApp/Google) e uma `image` na 2ª seção.
 
@@ -91,8 +102,16 @@ export const newsSlugDaNoticia = {
   updatedAt: '2026-10-01',
   tags: ['salario', 'inss', 'trabalho'], // ajudam a ligar com guias e calculadoras
   featuredCalculators: ['inss', 'salario-liquido'], // slugs de calculadoras que já existem
+  inOneMinute: {
+    // "A notícia em 1 minuto": três frases próprias, sem repetir subtítulo nem texto
+    whatHappened: 'O fato, em uma frase, com quem decidiu e quando.',
+    whatChangesForYou:
+      'O efeito prático para quem lê. Se nada muda agora, diga isso e para quem muda.',
+    whatComesNext:
+      'O próximo passo: votação, sanção, data de pagamento ou prazo.',
+  },
   highlights: [
-    // 3 ou 4 números do topo ("Em números")
+    // 2 a 4 números novos ("Em números"): sem nome de norma, sem repetir título ou 1 minuto
     {
       value: 'R$ 8.475,55',
       label: 'Teto de contribuição',

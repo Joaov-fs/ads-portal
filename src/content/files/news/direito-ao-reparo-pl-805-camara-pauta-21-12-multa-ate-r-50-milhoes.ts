@@ -27,26 +27,29 @@ export const newsDireitoReparoPl805Pauta2112 = {
     'pl-805-2024',
   ],
   featuredCalculators: ['porcentagem', 'juros-simples'],
+  inOneMinute: {
+    whatHappened:
+      'O projeto que combate a obsolescência programada e cria o direito ao reparo entrou na pauta do Plenário da Câmara, depois de aprovado no Senado.',
+    whatChangesForYou:
+      'Por enquanto nada muda: vale a garantia legal do CDC. Se virar lei, você poderá consertar em oficina independente sem que a marca recuse atendimento depois.',
+    whatComesNext:
+      'Se a Câmara aprovar sem mudanças, o texto vai à sanção; se mudar, volta ao Senado. Depois de publicada, a lei só vale após 180 dias.',
+  },
   highlights: [
-    {
-      value: '5 anos',
-      label: 'Peças e ferramentas garantidas',
-      note: 'Prazo mínimo a partir da entrada do produto no mercado.',
-    },
-    {
-      value: 'R$ 50 mi',
-      label: 'Multa máxima prevista',
-      note: 'A faixa vai de R$ 10 mil a R$ 50 milhões.',
-    },
-    {
-      value: '180 dias',
-      label: 'Vigência após a publicação',
-      note: 'Só vale se o texto for aprovado e sancionado.',
-    },
     {
       value: '10 a 0',
       label: 'Votação na comissão do Senado',
       note: 'Aprovado em 04/11/2026, em decisão terminativa.',
+    },
+    {
+      value: '20 anos',
+      label: 'Prazo máximo das peças',
+      note: 'Se a regulamentação ampliar por categoria.',
+    },
+    {
+      value: '90 dias',
+      label: 'Garantia legal de hoje',
+      note: 'Para bens duráveis, pelo Código de Defesa do Consumidor.',
     },
   ],
   sections: [

@@ -27,6 +27,14 @@ export const newsCamaraAprovaPl805ObsolescenciaSancao = {
     'pl-805-2024',
   ],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'Os deputados deram aval final ao projeto que proíbe fabricar produtos feitos para durar pouco e obriga a venda de peças para conserto.',
+    whatChangesForYou:
+      'Se virar lei, você escolhe onde consertar sem perder automaticamente a garantia, e a marca terá de vender peças e manuais. Até lá, vale a garantia atual do CDC.',
+    whatComesNext:
+      'O texto segue para sanção presidencial e só passa a valer depois de publicado no Diário Oficial.',
+  },
   highlights: [
     {
       value: '5 anos',
@@ -39,9 +47,9 @@ export const newsCamaraAprovaPl805ObsolescenciaSancao = {
       note: 'Antes, o texto falava em até R$ 50 milhões. O mínimo é R$ 10 mil.',
     },
     {
-      value: '21/12',
-      label: 'Aprovação na Câmara',
-      note: 'O projeto segue para sanção presidencial.',
+      value: '90 dias',
+      label: 'Garantia legal de hoje',
+      note: 'Para bens duráveis, pelo Código de Defesa do Consumidor.',
     },
   ],
   sections: [

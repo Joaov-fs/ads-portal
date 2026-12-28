@@ -29,6 +29,14 @@ export const newsBrigadistaFlorestalPl3485 = {
     'trabalho',
   ],
   featuredCalculators: ['periculosidade', 'insalubridade'],
+  inOneMinute: {
+    whatHappened:
+      'O Senado aprovou o projeto que cria a profissão de brigadista florestal, com formação nacional, carreira definida em lei e garantias de segurança.',
+    whatChangesForYou:
+      'Para quem combate incêndios, nada muda até a sanção. Depois, o certificado vale em todo o país e voluntários de órgãos públicos também ganham EPIs e seguro.',
+    whatComesNext:
+      'O texto vai à Presidência, que pode sancionar ou vetar. Os detalhes da formação ainda dependem de normas do Comif.',
+  },
   highlights: [
     {
       value: '4 cargos',
@@ -37,12 +45,13 @@ export const newsBrigadistaFlorestalPl3485 = {
     },
     {
       value: '21/12',
-      label: 'Aprovado no Plenário',
-      note: 'O texto segue para sanção da Presidência.',
+      label: 'Aprovação no Senado',
+      note: 'O texto segue para sanção.',
     },
     {
-      value: '3.485/2024',
-      label: 'Projeto de lei',
+      value: '15 dias úteis',
+      label: 'Prazo para sanção ou veto',
+      note: 'Contados do recebimento do texto.',
     },
   ],
   sections: [

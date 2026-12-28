@@ -21,21 +21,29 @@ export const newsArrecadacaoNovembro2026 = {
   updatedAt: '2026-12-19',
   tags: ['arrecadacao', 'receita-federal', 'impostos', 'contas-publicas'],
   featuredCalculators: ['porcentagem', 'irrf'],
+  inOneMinute: {
+    whatHappened:
+      'A Receita Federal divulgou que novembro teve a maior arrecadação para o mês desde 1995, puxada pelo imposto das empresas e pelas importações.',
+    whatChangesForYou:
+      'Nada muda no que você paga: alíquotas só mudam por lei ou decreto. O número mostra quanto entrou no caixa do governo, não um aumento de imposto.',
+    whatComesNext:
+      'O resultado ajuda a medir se a meta fiscal de 2026 será cumprida. A Fazenda projeta déficit primário de R$ 50 bi a R$ 60 bi no ano.',
+  },
   highlights: [
     {
-      value: 'R$ 253,9 bi',
-      label: 'Arrecadação de novembro',
-      note: 'Recorde para o mês desde 1995.',
-    },
-    {
-      value: '6,84%',
-      label: 'Alta real sobre nov/2025',
-      note: 'Já descontada a inflação.',
-    },
-    {
       value: 'R$ 2,899 tri',
-      label: 'Acumulado de jan a nov',
-      note: 'Alta real de 6,99%.',
+      label: 'Arrecadado de janeiro a novembro',
+      note: 'Alta real de 6,99%, também recorde.',
+    },
+    {
+      value: 'R$ 11,6 bi',
+      label: 'Receitas que não se repetem',
+      note: 'Pagamentos extraordinários e imposto sobre petróleo.',
+    },
+    {
+      value: 'R$ 12,8 bi',
+      label: 'Pago por apostas e jogos',
+      note: 'Alta real de 38,74% no mês.',
     },
   ],
   sections: [

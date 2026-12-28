@@ -22,21 +22,28 @@ export const newsBombasCombustiveisConmetro = {
   updatedAt: '2026-12-22',
   tags: ['combustiveis', 'inmetro', 'consumidor', 'postos', 'anp'],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'O Conmetro aprovou e o Diário Oficial publicou regras que obrigam os postos a trocar bombas antigas por modelos com proteção contra fraude na medição.',
+    whatChangesForYou:
+      'Nada muda de imediato no abastecimento nem no preço do litro. A troca é gradual, e o objetivo é você receber todo o combustível que pagou.',
+    whatComesNext:
+      'Postos novos seguem a regra em 180 dias, e as fábricas só fazem modelos adequados a partir de dezembro de 2027. Suspeita de bomba fraudada vai à Ouvidoria do Inmetro.',
+  },
   highlights: [
     {
-      value: '2031',
-      label: 'Prazo final da troca',
-      note: 'Para as bombas já instaladas.',
+      value: '130 mil',
+      label: 'Bombas medidoras no país',
+      note: 'Cerca de 45 mil postos revendedores.',
     },
     {
-      value: '96%',
-      label: 'Bombas a modernizar',
-      note: 'De cerca de 130 mil no país.',
+      value: '5,2 mil',
+      label: 'Bombas que já atendem à regra',
     },
     {
-      value: '45 mil',
-      label: 'Postos revendedores',
-      note: 'Número aproximado citado pelo governo.',
+      value: 'R$ 899 mi',
+      label: 'Perdas com fraude em 2020',
+      note: 'Estimativa da FGV Energia para o ICL.',
     },
   ],
   sections: [

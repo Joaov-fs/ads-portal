@@ -22,21 +22,24 @@ export const newsMaisCulturaEscolasPl533 = {
   updatedAt: '2026-12-22',
   tags: ['educacao', 'cultura', 'escolas-publicas', 'senado', 'pdde'],
   featuredCalculators: [],
+  inOneMinute: {
+    whatHappened:
+      'O Senado aprovou a política que leva música, teatro, cinema e outras atividades artísticas ao currículo das escolas públicas de educação básica.',
+    whatChangesForYou:
+      'Por enquanto nada muda na escola do seu filho. Depois da sanção, a política só chega à sala de aula se o estado ou a prefeitura aderir.',
+    whatComesNext:
+      'O texto vai à sanção presidencial. Cada escola que participar fará um plano cultural com metas, que o conselho escolar pode acompanhar.',
+  },
   highlights: [
-    {
-      value: '533/2024',
-      label: 'Projeto de lei',
-      note: 'Origem na Câmara, aprovado no Senado em 21/12.',
-    },
     {
       value: '4 eixos',
       label: 'Atividades previstas',
       note: 'Cada escola deve contemplar ao menos um.',
     },
     {
-      value: '21/12',
-      label: 'Aprovação no Plenário',
-      note: 'Segue para sanção da Presidência.',
+      value: '15 dias úteis',
+      label: 'Prazo para sanção ou veto',
+      note: 'Contados do recebimento do texto.',
     },
   ],
   sections: [

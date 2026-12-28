@@ -29,6 +29,14 @@ export const newsNegociacaoColetivaPl1893 = {
     'politica',
   ],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'Os senadores trocaram um requisito do projeto sobre negociação com servidores públicos, e a proposta terá de passar de novo pelos deputados.',
+    whatChangesForYou:
+      'Para servidores e empregados públicos, nada muda por enquanto. Se virar lei, haverá mesa de negociação todo ano, mas sem garantia de reajuste.',
+    whatComesNext:
+      'A Câmara decide se aceita a emenda do Senado, que facilita a entrada de associações, ou mantém o texto original. Não há data para a votação.',
+  },
   highlights: [
     {
       value: '1 por ano',
@@ -39,10 +47,6 @@ export const newsNegociacaoColetivaPl1893 = {
       value: '10 anos',
       label: 'Ou 25% dos integrantes',
       note: 'Associações precisam cumprir um dos dois requisitos.',
-    },
-    {
-      value: '1.893/2026',
-      label: 'Projeto de lei',
     },
   ],
   sections: [

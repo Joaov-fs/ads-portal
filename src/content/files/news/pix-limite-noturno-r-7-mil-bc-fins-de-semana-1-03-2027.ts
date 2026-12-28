@@ -21,21 +21,29 @@ export const newsPixLimiteNoturnoBc = {
   updatedAt: '2026-12-18',
   tags: ['pix', 'golpes', 'banco-central', 'financas', 'seguranca'],
   featuredCalculators: ['contador-de-dias'],
+  inOneMinute: {
+    whatHappened:
+      'O Banco Central criou um limite para movimentar dinheiro recebido à noite, nos fins de semana e nos feriados, para dificultar a fuga rápida de valores de golpes.',
+    whatChangesForYou:
+      'Se você receber um valor alto fora do horário comercial, como a venda de um carro no domingo, parte dele só fica livre no dia útil seguinte. No dia a dia, quase nada muda.',
+    whatComesNext:
+      'Em janeiro e fevereiro de 2027, os bancos avisam os clientes e podem adotar a regra antes. Quem precisar de mais folga pode pedir aumento do limite ao banco.',
+  },
   highlights: [
-    {
-      value: 'R$ 7 mil',
-      label: 'Limite para pessoa física',
-      note: 'Vale para o dinheiro recebido nos horários restritos.',
-    },
     {
       value: '20h às 6h',
       label: 'Janela da restrição',
       note: 'Também em fins de semana e feriados.',
     },
     {
-      value: '1º/03/2027',
-      label: 'Início obrigatório',
-      note: 'Bancos podem adotar antes.',
+      value: 'R$ 30 mil',
+      label: 'Limite para empresas',
+      note: 'Pessoas jurídicas não autorizadas pelo BC.',
+    },
+    {
+      value: '80 dias',
+      label: 'Prazo para pedir devolução no MED',
+      note: 'Contados da data do Pix.',
     },
   ],
   sections: [

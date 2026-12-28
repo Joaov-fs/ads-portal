@@ -28,21 +28,34 @@ export const newsMp1408Brb = {
     'precatorios',
   ],
   featuredCalculators: ['porcentagem', 'cdi'],
+  inOneMinute: {
+    whatHappened:
+      'Uma medida provisória pôs em prática o acordo do BRB homologado no STF: as obrigações judiciais do banco passam para uma nova estatal do Distrito Federal.',
+    whatChangesForYou:
+      'Para quem tem conta, cartão ou depósito no BRB, nada muda agora. Quem espera precatório ou RPV de tribunal com dinheiro no banco deve seguir os avisos do tribunal.',
+    whatComesNext:
+      'A MP vale desde 19/12, mas o Congresso precisa aprová-la para virar lei. O empréstimo da Caixa só sai depois da adesão do banco, do DF e dos tribunais.',
+  },
   highlights: [
     {
-      value: 'MP 1.408',
-      label: 'Medida provisória do BRB',
-      note: 'Assinada em 19/12/2026 e em vigor desde a publicação.',
+      value: 'R$ 24 bi',
+      label: 'Separados para a nova estatal',
+      note: 'Segundo a Agência Brasil.',
     },
     {
-      value: 'R$ 3 bi',
-      label: 'Linha de liquidez da Caixa',
-      note: 'Prazo de 10 anos e juros de até 100% do CDI.',
+      value: '5 tribunais',
+      label: 'Entram no acordo',
+      note: 'DF, Alagoas, Bahia, Maranhão e Paraíba.',
     },
     {
       value: '15 anos',
-      label: 'Prazo mínimo dos contratos',
-      note: 'Entre os tribunais e a Caixa.',
+      label: 'Contratos dos tribunais com a Caixa',
+      note: 'Prazo mínimo, com juros de até 75% da Selic.',
+    },
+    {
+      value: '50%',
+      label: 'Dividendos do BRB para a estatal',
+      note: 'Dos dividendos obrigatórios.',
     },
   ],
   sections: [

@@ -22,21 +22,24 @@ export const newsCbsCartilhaReceitaCashback = {
   updatedAt: '2026-12-19',
   tags: ['cbs', 'cashback', 'reforma-tributaria', 'cadunico', 'golpes'],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'A Receita publicou perguntas e respostas sobre a CBS, o tributo que substitui PIS e Cofins em janeiro de 2027, para tirar dúvidas e desmentir boatos.',
+    whatChangesForYou:
+      'Se sua família está no CadÚnico dentro da regra de renda, a devolução vem sozinha: basta pedir nota com CPF. Link que cobra cadastro ou taxa é golpe.',
+    whatComesNext:
+      'A primeira devolução sai em abril de 2027, sobre as compras de janeiro a março, em geral como desconto na conta de luz, água ou telefone.',
+  },
   highlights: [
-    {
-      value: '100%',
-      label: 'Devolução no gás e na luz',
-      note: 'Para famílias do CadÚnico com renda de até meio salário mínimo por pessoa.',
-    },
     {
       value: '10,4%',
       label: 'CBS padrão em 2027',
       note: 'A referência é 10,5%, com 0,1 ponto a menos em 2027 e 2028.',
     },
     {
-      value: 'Abril/27',
-      label: 'Primeira devolução',
-      note: 'Refere-se ao trimestre de janeiro a março.',
+      value: '26,5%',
+      label: 'Teto de CBS e IBS juntos',
+      note: 'Vale em 2033, com o sistema completo. Não é a alíquota de 2027.',
     },
   ],
   sections: [

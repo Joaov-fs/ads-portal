@@ -22,20 +22,29 @@ export const newsMeiPerdaoPgfnRegularize = {
   updatedAt: '2026-12-22',
   tags: ['mei', 'das-mei', 'pgfn', 'regularize', 'divida', 'remissao'],
   featuredCalculators: ['das-mei-atraso', 'das-limite-mei'],
+  inOneMinute: {
+    whatHappened:
+      'A PGFN confirmou que as dívidas previdenciárias do MEI vencidas até 13/10/2026 serão canceladas sozinhas na virada do ano, sem pedido nem taxa.',
+    whatChangesForYou:
+      'Se você é MEI com dívida antiga de INSS, não precisa fazer nada para ter o perdão. Mas, se seguir ativo, precisa pagar em dia o DAS do primeiro semestre de 2027.',
+    whatComesNext:
+      'Confira o extrato no Regularize no começo de janeiro. As guias de janeiro a junho vencem entre 20/02 e 20/07/2027, e atrasar cancela o perdão.',
+  },
   highlights: [
     {
-      value: '1573',
-      label: 'Código no extrato do Regularize',
-      note: 'Indica a dívida extinta pelo perdão.',
-    },
-    {
-      value: '10/01/2027',
-      label: 'Data para conferir o extrato',
-      note: 'O sistema pode levar até lá para atualizar.',
-    },
-    {
       value: '4 milhões',
-      label: 'MEIs estimados pela PGFN',
+      label: 'MEIs beneficiados',
+      note: 'Estimativa da PGFN.',
+    },
+    {
+      value: 'R$ 12,57 bi',
+      label: 'Dívida de MEIs na PGFN',
+      note: 'Cerca de 86% é de difícil recuperação.',
+    },
+    {
+      value: 'R$ 486,30',
+      label: 'Seis guias do DAS de 2026',
+      note: 'Só INSS. O valor de 2027 muda com o salário mínimo.',
     },
   ],
   sections: [

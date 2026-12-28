@@ -21,26 +21,29 @@ export const newsConcursoReceitaEditalPublicado = {
   updatedAt: '2026-12-19',
   tags: ['concursos', 'receita-federal', 'fgv', 'edital', 'trabalho'],
   featuredCalculators: ['salario-liquido', 'porcentagem', 'contador-de-dias'],
+  inOneMinute: {
+    whatHappened:
+      'A Receita Federal publicou o edital do concurso para auditor-fiscal e analista-tributário, com a FGV como banca e exigência de diploma em qualquer área.',
+    whatChangesForYou:
+      'Quem tem curso superior pode disputar salários iniciais acima de R$ 12 mil. A taxa varia por cargo, e candidatos de baixa renda ou doadores de medula podem pedir isenção.',
+    whatComesNext:
+      'O pedido de isenção vai até 5/1/2027. As provas objetiva e discursiva são no mesmo dia, em todas as capitais, e os locais saem a partir de 15/03.',
+  },
   highlights: [
     {
-      value: '21/12',
-      label: 'Início das inscrições',
-      note: 'Vão até 4/2/2027, às 16h.',
-    },
-    {
-      value: '146',
-      label: 'Vagas',
-      note: '30 de auditor e 116 de analista.',
-    },
-    {
-      value: 'R$ 22.921,71',
+      value: 'R$ 22,9 mil',
       label: 'Inicial de auditor',
-      note: 'Analista: R$ 12.735,99.',
+      note: 'Analista: R$ 12,7 mil. Valores brutos.',
     },
     {
-      value: '21/03',
-      label: 'Provas, em 2027',
-      note: 'Objetiva e discursiva no mesmo dia.',
+      value: '140 questões',
+      label: 'Na prova objetiva',
+      note: '60 básicas e 80 específicas, com peso 2.',
+    },
+    {
+      value: '24 meses',
+      label: 'Validade do concurso',
+      note: 'Prorrogável uma vez por igual período.',
     },
   ],
   sections: [

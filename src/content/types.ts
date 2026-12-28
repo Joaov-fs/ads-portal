@@ -110,8 +110,23 @@ type BaseContentDocument = Readonly<{
   updatedAt: string;
 }>;
 
+/**
+ * "A notícia em 1 minuto": três frases escritas só para este bloco.
+ * Nenhuma repete o subtítulo (`description`) nem copia um parágrafo do texto.
+ */
+export type NewsInOneMinute = Readonly<{
+  /** O fato, em uma frase. */
+  whatHappened: string;
+  /** Efeito prático para o leitor (inclusive "nada muda agora", quando for o caso). */
+  whatChangesForYou: string;
+  /** Próximo passo: prazo, votação, data de pagamento, o que acompanhar. */
+  whatComesNext: string;
+}>;
+
 export type NewsDocument = BaseContentDocument &
   Readonly<{
+    /** Obrigatório nas notícias publicadas a partir de 29/12/2026. */
+    inOneMinute?: NewsInOneMinute;
     kind: 'news';
   }>;
 
