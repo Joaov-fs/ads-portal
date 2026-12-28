@@ -1324,6 +1324,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Negociação coletiva de servidores volta à Câmara',
   'mp-1409-precatorios-fundef-r-3-bilhoes-saude':
     'MP 1.409: R$ 3,02 bi para precatórios do Fundef',
+  'cota-de-tela-2027-decreto-13214-cinemas-sessoes-filmes-brasileiros':
+    'Cota de tela 2027: 7,5% a 16% de filmes nacionais',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

@@ -601,6 +601,7 @@ import { newsEncceja2026Resultados } from './encceja-2026-resultados-individuais
 import { newsIpca15Dezembro2026Resultado } from './ipca-15-de-dezembro-sobe-0-67-e-ano-fecha-em-5-08-acima-do-teto-passagem-aerea-dispara';
 import { newsDasMei2027Valores } from './das-mei-2027-sobe-para-r-88-15-comercio-e-r-92-15-servicos-com-salario-minimo-de-r-1743';
 import { newsMp1409PrecatoriosFundef } from './mp-1409-precatorios-fundef-r-3-bilhoes-saude';
+import { newsCotaDeTela2027 } from './cota-de-tela-2027-decreto-13214-cinemas-sessoes-filmes-brasileiros';
 import { newsBandeiraVerdeJaneiro2027 } from './bandeira-verde-em-janeiro-de-2027-aneel-conta-de-luz-sem-taxa-extra';
 import { newsLicencaPaternidade2027 } from './licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe';
 
@@ -1206,4 +1207,5 @@ export const newsFiles = [
   newsBandeiraVerdeJaneiro2027,
   newsDasMei2027Valores,
   newsMp1409PrecatoriosFundef,
+  newsCotaDeTela2027,
 ] as const;
