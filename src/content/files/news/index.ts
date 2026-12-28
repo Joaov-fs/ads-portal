@@ -599,6 +599,7 @@ import { newsMpoxSaudeDistribui25MilPede127Mil } from './mpox-saude-distribui-25
 import { newsCamaraAprovaPl805ObsolescenciaSancao } from './camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao';
 import { newsEncceja2026Resultados } from './encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado';
 import { newsIpca15Dezembro2026Resultado } from './ipca-15-de-dezembro-sobe-0-67-e-ano-fecha-em-5-08-acima-do-teto-passagem-aerea-dispara';
+import { newsBandeiraVerdeJaneiro2027 } from './bandeira-verde-em-janeiro-de-2027-aneel-conta-de-luz-sem-taxa-extra';
 import { newsLicencaPaternidade2027 } from './licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe';
 
 export const newsFiles = [
@@ -1200,4 +1201,5 @@ export const newsFiles = [
   newsDecreto13219SalarioMinimo2027,
   newsIpca15Dezembro2026Resultado,
   newsLicencaPaternidade2027,
+  newsBandeiraVerdeJaneiro2027,
 ] as const;
