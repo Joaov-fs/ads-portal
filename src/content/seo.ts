@@ -1326,6 +1326,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'MP 1.409: R$ 3,02 bi para precatórios do Fundef',
   'cota-de-tela-2027-decreto-13214-cinemas-sessoes-filmes-brasileiros':
     'Cota de tela 2027: 7,5% a 16% de filmes nacionais',
+  'gas-do-povo-novos-precos-de-referencia-2027-revendas-portaria-mme-mf-7':
+    'Gás do Povo: novos valores às revendas em 2027',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */

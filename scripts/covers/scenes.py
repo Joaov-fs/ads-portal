@@ -4424,6 +4424,19 @@ def _():
     )
 
 
+@scene('gas-do-povo-precos-2027', '#6b2d5c', (80, 100, 860))
+def _():
+    rows = label_rows([('Janeiro', 'sete estados'), ('Fevereiro', '+ R$ 0,91'), ('Março', '+ R$ 2,39'), ('Botijão', '13 kg'), ('Famílias', '15 milhões')], 46, 170, 408, 64, 21, hl=(1, '#f6e3f1'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'GÁS DO POVO', '#3d1a35', rows))
+        + g(700, 90, 5, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(), w=460, h=500, accent='#3d1a35', mark_color='#e8590c'))
+        + g(1280, 330, 6, 1, botijao())
+        + g(1300, 90, -4, 1, tag('R$ 0,91', 290, '#e8590c'))
+        + g(1060, 730, 3, 1, coins_stack(3), 'sh')
+        + g(520, 780, -5, 1, pen(320))
+    )
+
+
 @scene('petrobras-data-com-7-12', '#14532d', (80, 100, 860))
 def _():
     rows = label_rows([('Por ação', 'R$ 1,21'), ('Data de corte', '7/12'), ('Data ex', '8/12'), ('Pagamento', '23/12'), ('100 ações', 'R$ 121,04')], 46, 170, 408, 64, 21, hl=(1, '#fff3bf'))
