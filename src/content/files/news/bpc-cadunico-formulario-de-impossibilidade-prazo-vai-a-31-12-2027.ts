@@ -9,9 +9,13 @@ export const newsBpcCadunicoFormularioPrazo2027 = {
     'Norma do MDS deu mais um ano a 15.689 pessoas do BPC que foram registradas por formulário. Veja quem é afetado, o risco de não regularizar e onde procurar.',
   category: 'beneficios',
   coverImage: {
-    src: '/images/news/bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027.jpg',
-    alt: 'Documento com prazo anterior de 31/12/2026, novo prazo de 31/12/2027, 15.689 afetados e CRAS, ao lado de calendário de dezembro de 2027 com o dia 31 marcado.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027-foto.jpg',
+    alt: 'Pessoas na entrada de uma agência da Previdência Social, ao lado de placa de vaga para idosos.',
+    caption:
+      'Atendimento em agência da Previdência Social (INSS) em Taguatinga (DF).',
+    credit: 'Foto: Leopoldo Silva/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/46880602625/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-21',
@@ -47,9 +51,11 @@ export const newsBpcCadunicoFormularioPrazo2027 = {
       heading: 'Quem é afetado e quem não precisa fazer nada',
       image: {
         src: '/images/news/bpc-cadunico-formulario-de-impossibilidade-prazo-vai-a-31-12-2027-detalhe.jpg',
-        alt: 'Detalhe da ilustração: prazo anterior de 31/12/2026, novo prazo de 31/12/2027, 15.689 afetados e regularização no CRAS.',
-        caption: 'Resumo do novo prazo, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Movimento na entrada de uma agência da Previdência Social.',
+        caption: 'Agência da Previdência Social em Taguatinga (DF).',
+        credit: 'Foto: Leopoldo Silva/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/46880603025/',
       },
       paragraphs: [
         'São 15.689 requerentes e beneficiários, segundo a cobertura da norma. O grupo reúne pessoas que, por idade ou incapacidade civil, não podiam ser inscritas no CadÚnico, como adultos que dependem de um responsável legal ou pessoas que estavam internadas em instituições, abrigos, asilos ou hospitais há pelo menos 12 meses, ou sem família de referência.',

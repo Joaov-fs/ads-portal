@@ -24,19 +24,39 @@ Cada notícia é **um arquivo TypeScript** em `src/content/files/news/` e **uma 
 10. **Imagem obrigatória: capa + uma no meio do texto.** Toda notícia tem `coverImage` (aparece na home, nas
     listas, na página e no compartilhamento do WhatsApp/Google) e uma `image` na 2ª seção.
 
-    **Primeira opção: foto real com licença livre.** Senado aprovou algo: foto do plenário ou do presidente
-    do Senado. STF decidiu: foto do plenário ou do ministro relator. Procure em:
-    - Wikimedia Commons (`commons.wikimedia.org`), que reúne fotos da Agência Senado, Câmara, Planalto e
-      Agência Brasil com a licença escrita na página;
-    - álbuns oficiais no Flickr (`flickr.com/photos/agenciasenado`, `.../camaradeputados`,
-      `.../palaciodoplanalto`), conferindo a licença mostrada na foto.
+    **Primeira opção: foto real com licença livre.** Foto real é o padrão: a ilustração só entra
+    quando não houver foto que mostre o assunto. Senado aprovou algo: foto do plenário no dia da votação
+    (a Agência Senado publica as fotos da sessão no mesmo dia). STF decidiu: foto do plenário ou do
+    ministro relator. Use `scripts/covers/foto.py`, que busca, confere a licença, recorta e imprime o
+    crédito pronto:
+
+    ```bash
+    python3 scripts/covers/foto.py busca agenciasenado "plenário 21/12"   # folha de contato em /tmp
+    python3 scripts/covers/foto.py capa flickr:agenciasenado/<id> <slug> [--foco 0.5,0.4] [--zoom 1.2]
+    python3 scripts/covers/foto.py detalhe flickr:agenciasenado/<id> <slug>
+    ```
+
+    Onde procurar, nesta ordem:
+    - Flickr da Agência Senado (`agenciasenado`, CC BY-SA 4.0 ou CC BY 2.0): sessões, comissões e um
+      banco de imagens de temas do dia a dia. Comece a busca por `Fotos produzidas pelo Senado` + tema
+      (posto de combustível, supermercado, carteira de trabalho, aeroporto, conta de luz, Banco Central,
+      Ministério da Fazenda, lixão, Imposto de Renda...);
+    - Flickr do STF (`supremotribunalfederal`, domínio público): sessões e ministros;
+    - Wikimedia Commons (`File:...`), que reúne fotos da Agência Brasil. O Commons bloqueia a busca a
+      partir do servidor; ache o nome do arquivo pela busca na web com o domínio commons.wikimedia.org e
+      passe `"File:Nome.jpg"` ao script. Os downloads às vezes voltam com erro 429: tente outra foto.
+    - Não use: Flickr do Planalto (CC BY-ND, não permite recorte), da Fazenda e da Saúde (CC BY-NC).
+
+    Abra a folha de contato e as duas imagens recortadas antes de usar. Evite repetir a mesma foto em
+    notícias próximas na home e prefira a foto do próprio evento à foto de arquivo.
 
     Regras da foto (o teste `image-license.ts` confere):
     - licença CC0, domínio público, CC BY ou CC BY-SA. **Nunca** CC BY-NC, CC BY-ND ou "todos os direitos
       reservados" (o site da Agência Brasil passou a exibir "© Todos os direitos reservados pela EBC" e
       publica fotos da Reuters "proibida reprodução": não copie do site, use a página da foto no Commons);
-    - baixe o arquivo para `public/images/news/<slug>.jpg` (1200x630, recorte centrado no assunto) e
-      `<slug>-detalhe.jpg`; nada de link direto para o site de origem;
+    - o script grava `public/images/news/<slug>-foto.jpg` (1280x672) e `<slug>-detalhe.jpg`
+      (1200x630); nada de link direto para o site de origem. Capa e detalhe levam `credit`, `license`
+      e `sourceUrl`;
     - preencha `credit` exatamente como a origem pede (`'Foto: Jefferson Rudy/Agência Senado'`),
       `license` (`'CC BY 2.0'`) e `sourceUrl` (a página da foto). O crédito aparece no canto da capa e,
       com a licença e o link, abaixo da imagem na matéria;

@@ -9,9 +9,13 @@ export const newsNatal2026ComprasUltimaSemana = {
     'Pesquisa do Reclame Aqui mostra que 76,7% não fecharam a lista de Natal. Veja o prazo de 7 dias para desistir online e como pedir troca de presente com defeito.',
   category: 'financas',
   coverImage: {
-    src: '/images/news/natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento.jpg',
-    alt: 'Quadro com os números da pesquisa de compras de Natal, dois presentes embrulhados e etiqueta com as datas 21 a 23/12.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento-foto.jpg',
+    alt: 'Multidão faz compras na Rua 25 de Março, em São Paulo.',
+    caption: 'Compras na Rua 25 de Março, em São Paulo.',
+    credit: 'Foto: C.araujo26/Wikimedia Commons',
+    license: 'CC BY-SA 4.0',
+    sourceUrl:
+      'https://commons.wikimedia.org/wiki/File:Rua_25_de_Mar%C3%A7o.jpg',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-20',
@@ -62,10 +66,11 @@ export const newsNatal2026ComprasUltimaSemana = {
       heading: 'Comprou pela internet e mudou de ideia: 7 dias para desistir',
       image: {
         src: '/images/news/natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento-detalhe.jpg',
-        alt: 'Detalhe da ilustração: quadro com 76,7% de lista aberta, 40,9% que nem começaram, 33,1% que compram de 21 a 23/12 e 23,3% de lista fechada.',
-        caption:
-          'Os percentuais do quadro são os da pesquisa do Reclame Aqui divulgada em 20/12.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Potes de petiscos empilhados à venda em um supermercado.',
+        caption: 'Produtos à venda em supermercado.',
+        credit: 'Foto: Geraldo Magela/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/42584463200/',
       },
       paragraphs: [
         'O Código de Defesa do Consumidor garante, no artigo 49, o direito de arrependimento em compras feitas fora da loja, como site, aplicativo ou telefone. O prazo é de 7 dias corridos, contados da assinatura do contrato ou do recebimento do produto, e não exige justificativa.',

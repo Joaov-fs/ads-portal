@@ -9,9 +9,13 @@ export const newsStfDinoDestaqueReformaTributaria = {
     'Julgamento virtual do acordo que adia CBS e IBS para 1º/03/2027 foi interrompido. A decisão de Toffoli continua valendo até o referendo do plenário.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo.jpg',
-    alt: 'Documento com o andamento da reforma tributária no STF, calendário de março de 2027 com o dia 1º marcado, martelo de juiz e etiqueta Segue 1º/03.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo-foto.jpg',
+    alt: 'O ministro Flávio Dino em sessão plenária do STF.',
+    caption: 'O ministro Flávio Dino em sessão do STF em outubro de 2026.',
+    credit: 'Foto: Victor Piemonte/STF',
+    license: 'Domínio público',
+    sourceUrl:
+      'https://www.flickr.com/photos/supremotribunalfederal/55616970067/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-22',
@@ -55,10 +59,12 @@ export const newsStfDinoDestaqueReformaTributaria = {
       heading: 'A data de 1º de março continua valendo?',
       image: {
         src: '/images/news/stf-dino-destaque-reforma-tributaria-plenario-fisico-1-de-marco-segue-valendo-detalhe.jpg',
-        alt: 'Detalhe da ilustração: quadro com o acordo homologado em 21/12/2026, o início de CBS e IBS em 01/03/2027 e o julgamento virtual interrompido.',
-        caption:
-          'O pedido de destaque não derruba a homologação: ela vale até o referendo.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'O ministro Flávio Dino fala em sessão do STF.',
+        caption: 'Flávio Dino em sessão plenária do STF.',
+        credit: 'Foto: Victor Piemonte/STF',
+        license: 'Domínio público',
+        sourceUrl:
+          'https://www.flickr.com/photos/supremotribunalfederal/55563481359/',
       },
       paragraphs: [
         'Sim, por enquanto. O pedido de destaque não suspende a decisão de Toffoli, que permanece válida enquanto aguarda o referendo do plenário. Na homologação, o relator declarou o acordo excepcional, único e improrrogável, sem abertura de novos prazos de anterioridade tributária. Segundo as matérias consultadas, Mendonça acompanhou o relator e Fux acompanhou com ressalva sobre o mérito.',

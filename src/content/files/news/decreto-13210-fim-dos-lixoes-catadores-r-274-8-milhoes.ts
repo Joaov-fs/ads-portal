@@ -9,9 +9,12 @@ export const newsDecreto13210FimDosLixoes = {
     'Decreto 13.210, de 18/12, institui o Programa Nacional de Encerramento Humanizado de Lixões. Governo também anunciou R$ 274,8 milhões para catadores.',
   category: 'brasil',
   coverImage: {
-    src: '/images/news/decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes.jpg',
-    alt: 'Documento com os valores anunciados para catadores, caixa de papelão, planta e etiqueta com a data 18/12.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes-foto.jpg',
+    alt: 'Catadores trabalham sobre o lixo no antigo Lixão da Estrutural, no DF.',
+    caption: 'O Lixão da Estrutural, no DF, em 2017, antes de ser fechado.',
+    credit: 'Foto: Leopoldo Silva/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/35359813941/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-20',
@@ -59,10 +62,11 @@ export const newsDecreto13210FimDosLixoes = {
       heading: 'Os R$ 274,8 milhões anunciados',
       image: {
         src: '/images/news/decreto-13210-fim-dos-lixoes-catadores-r-274-8-milhoes-detalhe.jpg',
-        alt: 'Detalhe do documento ilustrado com os valores: R$ 274,8 milhões anunciados, R$ 50 milhões do Novo Cataforte, R$ 50 milhões do edital da Finep e 30 dias do grupo técnico.',
-        caption:
-          'Os principais números do anúncio de 18/12, segundo a Agência Gov.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Catador carrega um saco de recicláveis no Lixão da Estrutural.',
+        caption: 'Catador no antigo Lixão da Estrutural, no DF.',
+        credit: 'Foto: Leopoldo Silva/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/35450942466/',
       },
       paragraphs: [
         'O governo informou R$ 274,8 milhões em investimentos para catadores, vindos de bancos públicos, empresas e ministérios. A Agência Gov detalha as parcelas por instituição, e o portal não refaz a soma: a tabela abaixo mostra os maiores valores citados, não o total.',

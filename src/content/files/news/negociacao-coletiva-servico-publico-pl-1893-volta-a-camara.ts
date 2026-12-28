@@ -9,9 +9,13 @@ export const newsNegociacaoColetivaPl1893 = {
     'O Senado aprovou em 21/12 o PL 1.893/2026 com uma emenda e o texto volta à Câmara. Prevê ao menos uma rodada anual de negociação com servidores.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/negociacao-coletiva-servico-publico-pl-1893-volta-a-camara.jpg',
-    alt: 'Documento do PL 1.893/2026 com rodada anual, 10 anos, 25% e a regra do "ou", envelope e etiqueta "volta à Câmara" sobre fundo roxo.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/negociacao-coletiva-servico-publico-pl-1893-volta-a-camara-foto.jpg',
+    alt: 'Senadores no plenário do Senado durante votação, um deles com o braço levantado.',
+    caption:
+      'Plenário do Senado na sessão deliberativa de 21 de dezembro de 2026.',
+    credit: 'Foto: Jonas Pereira/Agência Senado',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55721928849/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-22',
@@ -54,10 +58,11 @@ export const newsNegociacaoColetivaPl1893 = {
       heading: 'O que o projeto prevê',
       image: {
         src: '/images/news/negociacao-coletiva-servico-publico-pl-1893-volta-a-camara-detalhe.jpg',
-        alt: 'Detalhe do documento ilustrado com os números do PL 1.893/2026: rodada anual, 10 anos, 25% e a regra do ou.',
-        caption:
-          'Os números do projeto que o Senado devolveu à Câmara em 21/12/2026.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Vista do plenário do Senado durante a sessão deliberativa.',
+        caption: 'O plenário do Senado na sessão de 21/12.',
+        credit: 'Foto: Jonas Pereira/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55721862518/',
       },
       paragraphs: [
         'Pelo texto, a administração pública e as entidades dos servidores e empregados públicos terão de fazer ao menos uma rodada anual de negociação sobre remuneração, carreira e condições de trabalho. O projeto também prevê mecanismos permanentes de negociação e respeita os acordos que já estão em vigor.',

@@ -9,9 +9,13 @@ export const newsComercio130MilVagasTemporarias = {
     'Pesquisa da CNDL e do SPC Brasil prevê 130 mil vagas temporárias no comércio e nos serviços. Veja direitos, conta de 13º, férias e FGTS e como ser efetivado.',
   category: 'trabalho',
   coverImage: {
-    src: '/images/news/comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc.jpg',
-    alt: 'Quadro com os números da pesquisa sobre vagas temporárias, carteira de trabalho, presente de Natal e etiqueta com a palavra Natal.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc-foto.jpg',
+    alt: 'Mão segura uma carteira de trabalho azul.',
+    caption:
+      'O contrato temporário também é registrado na carteira de trabalho.',
+    credit: 'Foto: Ana Volpe/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/46639069952/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-20',
@@ -63,10 +67,12 @@ export const newsComercio130MilVagasTemporarias = {
       heading: 'O que o contrato temporário garante ao trabalhador',
       image: {
         src: '/images/news/comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc-detalhe.jpg',
-        alt: 'Detalhe da ilustração: quadro com 130 mil vagas, 57% mantêm o quadro, 26% ampliam e 3% reduzem.',
+        alt: 'Seção de hortifrúti e petiscos de um supermercado.',
         caption:
-          'Os percentuais do quadro são os divulgados pela pesquisa da CNDL e do SPC Brasil em 20/12.',
-        credit: 'Ilustração: PortalFina',
+          'Supermercados estão entre os que mais contratam no fim do ano.',
+        credit: 'Foto: Geraldo Magela/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/42584462390/',
       },
       paragraphs: [
         'A empresa pode contratar por prazo determinado, pela CLT, ou usar uma empresa de trabalho temporário, regida pela Lei 6.019/1974. Em ambos os casos o trabalho precisa ter registro na carteira, e o contratado tem direito a salário, jornada e descanso semanal conforme a lei e a convenção da categoria.',
