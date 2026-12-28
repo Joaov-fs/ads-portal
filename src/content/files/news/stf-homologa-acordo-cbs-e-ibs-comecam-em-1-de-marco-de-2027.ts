@@ -29,21 +29,24 @@ export const newsStfHomologaAcordoCbsIbsMarco2027 = {
     'empresas',
   ],
   featuredCalculators: ['simples-nacional', 'porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'Governo e confederações de empresas fecharam um acordo no STF, e o relator o aprovou: os novos tributos sobre o consumo só começam em março.',
+    whatChangesForYou:
+      'Em janeiro e fevereiro seguem os impostos de hoje, e nada muda nos preços por causa disso. Se você tem empresa, ganha dois meses para ajustar notas e sistemas.',
+    whatComesNext:
+      'A decisão já vale, mas ainda precisa ser referendada pelo plenário do STF. O acordo diz que o adiamento não pode ser prorrogado de novo.',
+  },
   highlights: [
     {
-      value: '1º/03/2027',
-      label: 'Novo início da cobrança',
-      note: 'Antes, a data era 1º/01/2027.',
+      value: '43%',
+      label: 'Empresas sem CBS em todas as notas',
+      note: 'Fora do Simples, em 17/12, segundo as confederações.',
     },
     {
       value: 'R$ 8,8 a 11,3 bi',
       label: 'Custo estimado em 2027',
       note: 'Cálculo da AGU enviado ao STF.',
-    },
-    {
-      value: '43%',
-      label: 'Empresas sem CBS em todas as notas',
-      note: 'Fora do Simples, em 17/12, segundo as confederações.',
     },
   ],
   sections: [

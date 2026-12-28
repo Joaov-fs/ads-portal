@@ -29,12 +29,15 @@ export const newsStfDinoDestaqueReformaTributaria = {
     'empresas',
   ],
   featuredCalculators: ['simples-nacional', 'porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'O ministro Flávio Dino tirou do plenário virtual o julgamento que confirma o adiamento de CBS e IBS, e o caso vai ao plenário presencial do STF.',
+    whatChangesForYou:
+      'Para quem emite nota fiscal, o calendário de março continua. Para o consumidor, nada muda nos preços por causa desse pedido.',
+    whatComesNext:
+      'O STF ainda não marcou a sessão presencial. Até lá vale a decisão de Toffoli; se o plenário mudar o entendimento, a data pode ser rediscutida.',
+  },
   highlights: [
-    {
-      value: '1º/03/2027',
-      label: 'Início de CBS, IBS e Seletivo',
-      note: 'Vale enquanto a decisão de Toffoli não for revista.',
-    },
     {
       value: '59 dias',
       label: 'De 1º/01 a 28/02 no regime atual',

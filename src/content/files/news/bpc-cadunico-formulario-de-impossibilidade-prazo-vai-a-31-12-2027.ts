@@ -22,21 +22,24 @@ export const newsBpcCadunicoFormularioPrazo2027 = {
   updatedAt: '2026-12-21',
   tags: ['bpc', 'loas', 'cadunico', 'cras', 'prazo', 'beneficios'],
   featuredCalculators: ['bpc'],
+  inOneMinute: {
+    whatHappened:
+      'O MDS adiou em um ano o limite para atualizar o Cadastro Único de quem pede ou recebe o BPC com registro feito pela prefeitura em formulário especial.',
+    whatChangesForYou:
+      'Só precisa agir quem foi registrado pelo formulário: sem regularizar, o pedido pode ser negado ou o benefício cortado. Quem tem o CadÚnico em dia não faz nada.',
+    whatComesNext:
+      'Procure o CRAS da sua cidade com o representante legal da pessoa e não deixe para o fim do prazo: as famílias podem não receber aviso.',
+  },
   highlights: [
     {
-      value: '31/12/2027',
-      label: 'Novo prazo de regularização',
-      note: 'Antes, o prazo era 31/12/2026.',
-    },
-    {
       value: '15.689',
-      label: 'Pessoas no Formulário',
+      label: 'Pessoas registradas pelo formulário',
       note: 'Requerentes e beneficiários do BPC/Loas.',
     },
     {
       value: '13/05/2026',
-      label: 'Fim do preenchimento do formulário',
-      note: 'Dado informado na cobertura da norma.',
+      label: 'Fim do uso do formulário',
+      note: 'O CadÚnico passou a aceitar representante legal.',
     },
   ],
   sections: [

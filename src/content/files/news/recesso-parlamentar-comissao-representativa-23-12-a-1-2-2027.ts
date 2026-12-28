@@ -27,21 +27,24 @@ export const newsRecessoParlamentar2026 = {
     'senado',
   ],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'O Congresso entra em recesso de fim de ano, e uma comissão de deputados e senadores passa a cuidar só de assuntos urgentes.',
+    whatChangesForYou:
+      'Nenhuma lei nova nasce do Congresso nesse período. Projetos já aprovados, como o do brigadista florestal, seguem para sanção ou veto normalmente.',
+    whatComesNext:
+      'A sessão legislativa recomeça em 2 de fevereiro. Até lá, projetos pendentes ficam parados e o prazo das medidas provisórias fica suspenso.',
+  },
   highlights: [
     {
-      value: '23/12',
-      label: 'Início do recesso',
-      note: 'Vale até 1º/02/2027 para a Comissão Representativa.',
-    },
-    {
-      value: '23',
-      label: 'Titulares da comissão',
-      note: '16 deputados e 7 senadores, com o mesmo número de suplentes.',
-    },
-    {
       value: '16 e 7',
-      label: 'Deputados e senadores',
+      label: 'Deputados e senadores titulares',
       note: 'Indicados pelos partidos conforme o tamanho das bancadas.',
+    },
+    {
+      value: '46 nomes',
+      label: 'Com os suplentes',
+      note: 'Titulares e suplentes em igual número.',
     },
   ],
   sections: [

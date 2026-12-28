@@ -27,21 +27,29 @@ export const newsPlanoFinanciamento2027Divida = {
     'paf',
   ],
   featuredCalculators: ['tesouro-selic', 'cdb-x-poupanca'],
+  inOneMinute: {
+    whatHappened:
+      'O Tesouro divulgou o plano de financiamento de 2027, com a dívida pública federal crescendo e uma fatia um pouco menor de títulos ligados à Selic.',
+    whatChangesForYou:
+      'Nada muda de imediato no seu Tesouro Direto. A direção é ofertar mais prefixados e títulos ligados à inflação, mas as taxas continuam variando todo dia.',
+    whatComesNext:
+      'As ofertas de títulos ao longo de 2027 vão mostrar se o plano está sendo cumprido. Compare o retorno líquido antes de escolher um título.',
+  },
   highlights: [
     {
-      value: 'R$ 11,5 tri',
-      label: 'Teto da dívida em 2027',
-      note: 'A faixa prevista vai de R$ 10,9 tri a R$ 11,5 tri.',
-    },
-    {
-      value: '47% a 51%',
-      label: 'Dívida ligada à Selic',
-      note: 'Hoje a projeção para 2026 é de 51,3%.',
+      value: 'R$ 9,896 tri',
+      label: 'Dívida projetada para o fim de 2026',
+      note: 'Dentro da faixa do plano deste ano.',
     },
     {
       value: '3,7 a 4,1 anos',
       label: 'Prazo médio em 2027',
       note: 'Em 2026 a projeção é de 3,9 anos.',
+    },
+    {
+      value: 'R$ 1,217 tri',
+      label: 'Reserva de caixa do Tesouro',
+      note: 'Cobre 6,6 meses de vencimentos internos.',
     },
   ],
   sections: [

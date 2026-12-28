@@ -21,22 +21,29 @@ export const newsFocus21Dezembro2026 = {
   updatedAt: '2026-12-21',
   tags: ['focus', 'selic', 'ipca', 'dolar', 'inflacao', 'juros', 'pib'],
   featuredCalculators: ['porcentagem', 'cdb-liquido', 'cdi'],
+  inOneMinute: {
+    whatHappened:
+      'O mercado elevou a inflação esperada para 2027, mas passou a prever juros menores no fim daquele ano e um crescimento ainda mais fraco.',
+    whatChangesForYou:
+      'Com inflação acima do teto da meta, seu dinheiro perde valor mais rápido; com juros altos, o crédito segue caro e a renda fixa ainda paga bem acima da inflação.',
+    whatComesNext:
+      'O próximo Focus sai em 28/12. O IPCA oficial de dezembro, que fecha a inflação de 2026, sai em janeiro de 2027.',
+  },
   highlights: [
     {
-      value: '5,38%',
-      label: 'IPCA de 2027 no Focus',
-      note: 'Era 5,32% na semana anterior.',
+      value: '7%',
+      label: 'Juro real esperado para 2027',
+      note: 'Selic menos inflação projetadas, antes do IR.',
     },
     {
-      value: '12,75%',
-      label: 'Selic no fim de 2027',
-      note: 'Era 13,00% na semana anterior.',
+      value: '10ª vez',
+      label: 'Corte seguido no PIB de 2027',
+      note: 'Segundo a Exame.',
     },
-    { value: '0,60%', label: 'PIB de 2027', note: 'Era 0,70%.' },
     {
-      value: '5,20%',
-      label: 'IPCA de 2026',
-      note: 'Sem mudança em relação a 14/12.',
+      value: '4,5%',
+      label: 'Teto da meta de inflação',
+      note: 'Meta de 3%, com tolerância de 1,5 ponto.',
     },
   ],
   sections: [

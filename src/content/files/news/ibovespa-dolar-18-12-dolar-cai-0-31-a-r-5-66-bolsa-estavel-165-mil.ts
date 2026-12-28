@@ -21,21 +21,28 @@ export const newsIbovespaDolar18Dezembro = {
   updatedAt: '2026-12-18',
   tags: ['ibovespa', 'dolar', 'bolsa', 'petrobras', 'cambio'],
   featuredCalculators: ['porcentagem', 'cdi', 'juros-compostos'],
+  inOneMinute: {
+    whatHappened:
+      'A bolsa terminou o dia praticamente parada, em ajuste antes do fim do ano, e o dólar recuou, acumulando queda na semana.',
+    whatChangesForYou:
+      'Viagem e compras em dólar ficaram um pouco mais baratas que no início da semana. Quem investe em fundo de índice quase não sentiu o dia.',
+    whatComesNext:
+      'O mercado entra na reta final do ano com o Orçamento de 2027 aprovado e o petróleo em alta. Quem viaja pode comprar dólar em partes, sem depender de uma cotação.',
+  },
   highlights: [
-    {
-      value: 'R$ 5,66',
-      label: 'Dólar comercial no fechamento',
-      note: 'Queda de 0,31% em 18/12.',
-    },
-    {
-      value: '165.061',
-      label: 'Ibovespa em pontos',
-      note: 'Alta de 0,02% no dia.',
-    },
     {
       value: '-1,58%',
       label: 'Dólar na semana',
       note: 'Ibovespa fechou a semana com queda de 0,07%.',
+    },
+    {
+      value: 'R$ 36,97 bi',
+      label: 'Volume negociado no dia',
+    },
+    {
+      value: '33 de 76',
+      label: 'Ações do índice em alta',
+      note: 'Outras 42 fecharam em baixa.',
     },
   ],
   sections: [

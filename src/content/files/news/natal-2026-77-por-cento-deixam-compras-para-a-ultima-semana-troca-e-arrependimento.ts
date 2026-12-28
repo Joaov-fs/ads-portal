@@ -22,24 +22,29 @@ export const newsNatal2026ComprasUltimaSemana = {
   updatedAt: '2026-12-20',
   tags: ['natal', 'compras', 'consumidor', 'troca', 'arrependimento'],
   featuredCalculators: ['contador-de-dias', 'porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'Pesquisa do Reclame Aqui mostra que a maioria de quem vai presentear ainda não terminou as compras de Natal, e muitos deixaram tudo para a última semana.',
+    whatChangesForYou:
+      'Comprou pela internet e se arrependeu? Dá para desistir sem explicar o motivo. Na loja física, troca por gosto depende da política da loja: peça por escrito.',
+    whatComesNext:
+      'Confira se o pedido chega antes de 24/12. Presente durável com defeito pode ser reclamado até 90 dias após a entrega, ou seja, até 25/03/2027 para quem recebe no Natal.',
+  },
   highlights: [
     {
-      value: '76,7%',
-      label: 'Ainda não fecharam a lista',
-      note: 'Pesquisa do Reclame Aqui, divulgada em 20/12.',
+      value: '7 dias',
+      label: 'Para desistir de compra online',
+      note: 'Contados do recebimento, sem justificativa.',
     },
     {
       value: '40,9%',
       label: 'Nem começaram a pesquisar',
+      note: 'Entre quem vai dar presentes.',
     },
     {
-      value: '33,1%',
-      label: 'Vão comprar entre 21 e 23/12',
-      note: 'Entre os que ainda não começaram.',
-    },
-    {
-      value: '7 dias',
-      label: 'Para desistir de compra online',
+      value: '30 dias',
+      label: 'Para a loja consertar o defeito',
+      note: 'Depois, troca, reembolso ou abatimento.',
     },
   ],
   sections: [

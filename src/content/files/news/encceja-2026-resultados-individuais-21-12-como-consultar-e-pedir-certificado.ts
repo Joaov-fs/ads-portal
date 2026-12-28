@@ -22,16 +22,24 @@ export const newsEncceja2026Resultados = {
   updatedAt: '2026-12-21',
   tags: ['encceja', 'inep', 'certificado', 'educacao', 'ensino-medio'],
   featuredCalculators: ['contador-de-dias'],
+  inOneMinute: {
+    whatHappened:
+      'O Inep liberou as notas individuais do Encceja 2026, inclusive da edição para pessoas privadas de liberdade, na Página do Participante.',
+    whatChangesForYou:
+      'Se você atingiu o mínimo em todas as áreas e na redação, já pode pedir o certificado do fundamental ou do médio. Se passou só em algumas, pede a declaração parcial.',
+    whatComesNext:
+      'O pedido vai à instituição certificadora escolhida na inscrição; confirme com ela o prazo. Quem ficou com áreas pendentes refaz só essas provas numa próxima edição.',
+  },
   highlights: [
     {
       value: '100 pontos',
       label: 'Mínimo em cada área',
-      note: 'Além de nota igual ou superior a 5 na redação.',
+      note: 'Vale para o fundamental e o médio.',
     },
     {
-      value: '21/12',
-      label: 'Resultado individual divulgado',
-      note: 'Inclui o Encceja PPL.',
+      value: 'Nota 5',
+      label: 'Mínimo na redação',
+      note: 'Na mesma edição do exame.',
     },
   ],
   sections: [

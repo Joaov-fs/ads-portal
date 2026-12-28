@@ -246,7 +246,7 @@ export function ContentPageTemplate({ model }: ContentPageTemplateProps) {
           </section>
         ) : null}
 
-        {document.kind === 'news' ? (
+        {document.kind === 'news' && document.inOneMinute ? (
           <section
             className="border-b border-ads-border bg-ads-background py-8"
             aria-labelledby="news-summary-title"
@@ -263,17 +263,18 @@ export function ContentPageTemplate({ model }: ContentPageTemplateProps) {
                   A notícia em 1 minuto
                 </h2>
               </div>
-              <div className="grid gap-4 md:grid-cols-2">
-                {[
-                  ['O que aconteceu?', document.description],
+              <div className="grid gap-4 md:grid-cols-3">
+                {(
                   [
-                    'Como isso impacta você?',
-                    document.sections[1]?.paragraphs[0] ??
-                      document.sections[0]?.paragraphs[0] ??
-                      document.description,
-                  ],
-                ].map(([title, text]) => (
-                  <Card className="grid gap-2 p-5" key={title}>
+                    ['O que aconteceu', document.inOneMinute.whatHappened],
+                    [
+                      'O que muda para você',
+                      document.inOneMinute.whatChangesForYou,
+                    ],
+                    ['O que vem depois', document.inOneMinute.whatComesNext],
+                  ] as const
+                ).map(([title, text]) => (
+                  <Card className="grid content-start gap-2 p-5" key={title}>
                     <h3 className="font-bold text-ads-secondary">{title}</h3>
                     <p className="text-sm leading-6 text-ads-muted">{text}</p>
                   </Card>

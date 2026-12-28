@@ -22,21 +22,29 @@ export const newsEscala5x2Resultado8a2 = {
   updatedAt: '2026-12-17',
   tags: ['stf', 'escala-5x2', 'jornada-de-trabalho', 'hora-extra'],
   featuredCalculators: ['horas-extras', 'salario-por-hora'],
+  inOneMinute: {
+    whatHappened:
+      'O STF rejeitou o pedido de empresas para adiar a escala 5x2, que começou a valer em 16/12 com uma regra de transição para o primeiro ano.',
+    whatChangesForYou:
+      'Seu salário não pode cair. No primeiro ano, a empresa pode esticar o dia para completar a semana sem pagar extra; o que passar da jornada combinada é hora extra.',
+    whatComesNext:
+      'A semana cai para 40 horas na segunda etapa, um ano depois do início. Peça o novo horário por escrito e veja com o sindicato se há acordo coletivo.',
+  },
   highlights: [
     {
-      value: '8 a 2',
-      label: 'Placar final no plenário virtual',
-      note: 'Votação encerrada em 15/12.',
-    },
-    {
-      value: '8h24',
-      label: 'Jornada diária possível na transição',
-      note: 'Sem pagamento de hora extra.',
+      value: '42 horas',
+      label: 'Limite semanal no primeiro ano',
+      note: 'Em cinco dias, com dois descansos.',
     },
     {
       value: '6 meses',
       label: 'Prazo para rever contratos públicos',
       note: 'Antes, o prazo era de um ano.',
+    },
+    {
+      value: '722 acordos',
+      label: 'Acordos coletivos registrados',
+      note: 'Até a semana do julgamento, segundo o Ministério do Trabalho.',
     },
   ],
   sections: [

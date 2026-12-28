@@ -26,23 +26,24 @@ export const newsComercio130MilVagasTemporarias = {
     'ferias-proporcionais',
     'rescisao-clt',
   ],
+  inOneMinute: {
+    whatHappened:
+      'Pesquisa da CNDL e do SPC Brasil estima contratação de temporários no comércio e nos serviços no fim do ano, mas a maioria das empresas vai manter o quadro.',
+    whatChangesForYou:
+      'Quem for contratado tem carteira assinada, 13º e férias proporcionais e FGTS, mas não recebe multa de 40% nem aviso prévio se o contrato acabar na data combinada.',
+    whatComesNext:
+      'Em geral, só um temporário é efetivado em cada empresa. Ao fim do contrato, dá para sacar o FGTS; o seguro-desemprego costuma exigir mais tempo de trabalho.',
+  },
   highlights: [
     {
-      value: '130 mil',
-      label: 'Vagas temporárias previstas',
-      note: 'Comércio e serviços, segundo CNDL e SPC Brasil.',
+      value: '8%',
+      label: 'FGTS sobre o salário',
+      note: 'Depositado todo mês pela empresa.',
     },
     {
-      value: '26%',
-      label: 'Empresas que vão ampliar a equipe',
-    },
-    {
-      value: '57%',
-      label: 'Empresas que vão manter o quadro',
-    },
-    {
-      value: '3%',
-      label: 'Empresas que pensam em reduzir',
+      value: '10 dias',
+      label: 'Prazo para pagar as verbas',
+      note: 'Contado do fim do contrato.',
     },
   ],
   sections: [

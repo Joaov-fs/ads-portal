@@ -27,21 +27,24 @@ export const newsLc242PassagensCultura = {
     'ibs-cbs',
   ],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'Foi sancionada a lei que tira cultura, audiovisual e esporte do corte de benefícios fiscais e fixa regras de IBS e CBS para passagens aéreas.',
+    whatChangesForYou:
+      'Se você compra passagem com antecedência, o imposto fica travado na data da emissão, mesmo se remarcar. Para produtores culturais, o incentivo não encolhe.',
+    whatComesNext:
+      'A isenção de IR e CSLL na cultura começa em janeiro de 2027. A regra das passagens vale quando a cobrança de IBS e CBS começar, prevista para março de 2027.',
+  },
   highlights: [
     {
       value: '18/12',
-      label: 'Publicação no DOU',
-      note: 'Edição extra do Diário Oficial da União.',
+      label: 'Publicação no Diário Oficial',
+      note: 'Edição extra.',
     },
     {
       value: '01/01/2027',
-      label: 'IR e CSLL na cultura',
-      note: 'Recursos de projetos culturais ficam livres dos dois tributos.',
-    },
-    {
-      value: 'Emissão',
-      label: 'Alíquota da passagem',
-      note: 'Vale a alíquota da data da confirmação da emissão.',
+      label: 'Início da isenção na cultura',
+      note: 'Projetos culturais sem IR e CSLL.',
     },
   ],
   sections: [

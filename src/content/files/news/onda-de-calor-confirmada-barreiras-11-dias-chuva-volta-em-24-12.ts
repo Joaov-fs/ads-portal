@@ -21,24 +21,29 @@ export const newsOndaDeCalorConfirmadaBarreiras = {
   updatedAt: '2026-12-20',
   tags: ['calor', 'inmet', 'saude', 'bahia', 'minas-gerais'],
   featuredCalculators: ['contador-de-dias'],
+  inOneMinute: {
+    whatHappened:
+      'O Inmet confirmou onda de calor no oeste da Bahia e no norte de Minas, com máximas pelo menos 5 °C acima do normal por vários dias seguidos.',
+    whatChangesForYou:
+      'Se você mora ou vai viajar para a região, beba água mesmo sem sede e evite o sol nas horas mais quentes. Em caso de confusão mental ou desmaio, ligue 192.',
+    whatComesNext:
+      'O tempo segue seco e quente até 23/12. A chuva deve voltar na véspera de Natal, principalmente no oeste baiano. Confira o aviso da sua cidade no site do Inmet.',
+  },
   highlights: [
     {
-      value: '11 dias',
-      label: 'Calor seguido em Barreiras (BA)',
-      note: 'De 7/12 a 17/12, segundo o Inmet.',
-    },
-    {
-      value: '16',
-      label: 'Locais com 40 °C ou mais em 17/12',
+      value: '16 locais',
+      label: 'Com 40 °C ou mais em 17/12',
       note: 'Eram 6 locais em 16/12.',
     },
     {
-      value: '8,6 °C',
-      label: 'Maior anomalia, em Salinas (MG)',
+      value: '41,5 °C',
+      label: 'Máxima de 17/12',
+      note: 'Em Oeiras (PI).',
     },
     {
-      value: '24/12',
-      label: 'Chuva deve voltar ao oeste baiano',
+      value: '3 milhões',
+      label: 'Pessoas sob aviso vermelho',
+      note: 'Oeste da BA e divisas com MG, GO, TO e PI.',
     },
   ],
   sections: [

@@ -28,24 +28,24 @@ export const newsDecreto13210FimDosLixoes = {
     'cataforte',
   ],
   featuredCalculators: ['porcentagem'],
+  inOneMinute: {
+    whatHappened:
+      'Um decreto federal criou um programa para ajudar estados e municípios a fechar lixões a céu aberto sem tirar a renda de quem trabalha neles.',
+    whatChangesForYou:
+      'Nada muda de imediato na sua cidade. O efeito vem se a prefeitura aderir: menos risco à saúde e à água perto dos lixões. Separar o reciclável ajuda os catadores.',
+    whatComesNext:
+      'Um grupo técnico tem 30 dias para propor o pagamento por serviço ambiental aos catadores. O acesso a cada linha de dinheiro depende de editais ainda não publicados.',
+  },
   highlights: [
-    {
-      value: 'R$ 274,8 mi',
-      label: 'Anunciados para catadores',
-      note: 'Valor informado pelo governo em 18/12.',
-    },
-    {
-      value: '13.210',
-      label: 'Decreto do programa de lixões',
-    },
     {
       value: 'R$ 50 mi',
       label: 'Novo Cataforte',
       note: 'BNDES R$ 20 mi, Caixa R$ 18 mi e Fundação BB R$ 12 mi.',
     },
     {
-      value: '30 dias',
-      label: 'Prazo do grupo técnico',
+      value: 'R$ 1 a 5 mi',
+      label: 'Por projeto no edital MCTI/Finep',
+      note: 'O edital soma R$ 50 milhões.',
     },
   ],
   sections: [
