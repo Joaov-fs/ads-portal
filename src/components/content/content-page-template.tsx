@@ -161,6 +161,17 @@ export function ContentPageTemplate({ model }: ContentPageTemplateProps) {
   const kindConfig = contentKindConfig[document.kind];
   const hasMultipleSections = document.sections.length >= 2;
   const hasLongFormContent = document.sections.length >= 4;
+  /** Capa ao lado do título no computador e logo abaixo dele no celular. */
+  const heroMedia = document.coverImage ? (
+    <ArticleFigure image={document.coverImage} priority />
+  ) : document.kind === 'news' && document.highlights?.[0] ? (
+    <NewsCover
+      category={document.category}
+      className="aspect-[1200/630] w-full rounded-ads-xlarge shadow-ads-soft"
+      label={document.highlights[0].label}
+      value={document.highlights[0].value}
+    />
+  ) : null;
 
   return (
     <main data-editoria={document.category}>
@@ -169,42 +180,51 @@ export function ContentPageTemplate({ model }: ContentPageTemplateProps) {
       {model.faqSchema ? <JsonLdScript data={model.faqSchema} /> : null}
 
       <article>
-        <header className="border-b border-ads-border bg-ads-surface py-6 sm:py-18">
+        <header className="border-b border-ads-border bg-ads-surface py-6 sm:py-8 lg:py-10">
           <Container>
             <Breadcrumb items={model.breadcrumbs} />
-            <div className="mt-4 grid max-w-4xl gap-3 sm:mt-9 sm:gap-5">
-              <div className="flex flex-wrap items-center gap-3 text-sm">
-                <span className="rounded-ads-full bg-ads-primary-soft px-3 py-1 font-semibold text-ads-primary-strong">
-                  {kindConfig.singularLabel}
-                </span>
-                <span className="text-ads-muted">
-                  {contentCategoryLabels[document.category]}
-                </span>
+            <div
+              className={
+                heroMedia
+                  ? 'mt-4 grid gap-6 sm:mt-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:items-center lg:gap-10'
+                  : 'mt-4 grid sm:mt-6'
+              }
+            >
+              <div className="grid max-w-4xl content-start gap-3 sm:gap-4">
+                <div className="flex flex-wrap items-center gap-3 text-sm">
+                  <span className="rounded-ads-full bg-ads-primary-soft px-3 py-1 font-semibold text-ads-primary-strong">
+                    {kindConfig.singularLabel}
+                  </span>
+                  <span className="text-ads-muted">
+                    {contentCategoryLabels[document.category]}
+                  </span>
+                </div>
+                <h1 className="font-ads-display text-[1.75rem] leading-[1.12] font-bold tracking-[-0.03em] text-balance text-ads-secondary sm:text-[2.25rem] lg:text-[2.5rem] lg:leading-[1.08]">
+                  {document.title}
+                </h1>
+                <p
+                  className={
+                    document.quickAnswer
+                      ? 'max-w-3xl text-base leading-7 text-ads-muted max-sm:hidden sm:text-ads-lead sm:leading-8'
+                      : 'max-w-3xl text-base leading-7 text-ads-muted sm:text-ads-lead sm:leading-8'
+                  }
+                >
+                  {document.description}
+                </p>
+                <div className="flex flex-wrap gap-x-5 gap-y-1 border-t border-ads-border pt-3 text-sm text-ads-muted sm:gap-y-2">
+                  <span>Por {author.name}</span>
+                  <span>{model.readingMinutes} min de leitura</span>
+                  <span>
+                    {document.kind === 'calculator'
+                      ? 'Revisado em'
+                      : 'Atualizado em'}{' '}
+                    <time dateTime={document.updatedAt}>
+                      {formatDate(document.updatedAt)}
+                    </time>
+                  </span>
+                </div>
               </div>
-              <h1 className="font-ads-display text-[2rem] leading-[1.05] font-bold tracking-[-0.04em] text-ads-secondary sm:text-ads-display sm:leading-[0.98]">
-                {document.title}
-              </h1>
-              <p
-                className={
-                  document.quickAnswer
-                    ? 'max-w-3xl text-base leading-7 text-ads-muted max-sm:hidden sm:text-ads-lead sm:leading-8'
-                    : 'max-w-3xl text-base leading-7 text-ads-muted sm:text-ads-lead sm:leading-8'
-                }
-              >
-                {document.description}
-              </p>
-              <div className="flex flex-wrap gap-x-5 gap-y-1 border-t border-ads-border pt-3 text-sm text-ads-muted sm:gap-y-2 sm:pt-5">
-                <span>Por {author.name}</span>
-                <span>{model.readingMinutes} min de leitura</span>
-                <span>
-                  {document.kind === 'calculator'
-                    ? 'Revisado em'
-                    : 'Atualizado em'}{' '}
-                  <time dateTime={document.updatedAt}>
-                    {formatDate(document.updatedAt)}
-                  </time>
-                </span>
-              </div>
+              {heroMedia}
             </div>
           </Container>
         </header>
@@ -219,29 +239,6 @@ export function ContentPageTemplate({ model }: ContentPageTemplateProps) {
               <div className="grid max-w-ads-copy gap-6">
                 <CalculatorPanel document={document} />
               </div>
-            </Container>
-          </section>
-        ) : null}
-
-        {!document.coverImage &&
-        document.kind === 'news' &&
-        document.highlights?.[0] ? (
-          <section className="border-b border-ads-border bg-ads-background py-8">
-            <Container>
-              <NewsCover
-                category={document.category}
-                className="aspect-[1200/630] w-full max-w-4xl rounded-ads-xlarge shadow-ads-soft"
-                label={document.highlights[0].label}
-                value={document.highlights[0].value}
-              />
-            </Container>
-          </section>
-        ) : null}
-
-        {document.coverImage ? (
-          <section className="border-b border-ads-border bg-ads-background py-8">
-            <Container>
-              <ArticleFigure image={document.coverImage} priority />
             </Container>
           </section>
         ) : null}
