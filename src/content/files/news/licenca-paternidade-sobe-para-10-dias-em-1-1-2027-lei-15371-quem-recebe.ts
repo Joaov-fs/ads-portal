@@ -9,9 +9,13 @@ export const newsLicencaPaternidade2027 = {
     'A Lei 15.371 amplia a licença-paternidade de 5 para 10 dias em 1º/1/2027, com 15 dias em 2028 e 20 em 2029. Veja quem recebe, quem paga e a estabilidade.',
   category: 'trabalho',
   coverImage: {
-    src: '/images/news/licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe.jpg',
-    alt: 'Quadro com licença-paternidade de 10 dias em 2027, 15 em 2028 e 20 em 2029, ao lado de um calendário de janeiro de 2027 com o dia 1º destacado.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe-foto.jpg',
+    alt: 'Pai segura o filho recém-nascido no colo, ao lado da mãe.',
+    caption:
+      'Pai com o filho recém-nascido, em foto de arquivo da Agência Senado.',
+    credit: 'Foto: Edilson Rodrigues/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/43871434315/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-27',
@@ -65,10 +69,11 @@ export const newsLicencaPaternidade2027 = {
       heading: 'Quem tem direito e como avisar a empresa',
       image: {
         src: '/images/news/licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe-detalhe.jpg',
-        alt: 'Detalhe da ilustração: quadro com licença-paternidade de 10 dias em 2027, 15 dias em 2028, 20 dias em 2029 e vigência em 1º/01/2027.',
-        caption:
-          'A licença-paternidade passa a 10 dias em 1º/01/2027, segundo a Lei 15.371/2026.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Pai segura o bebê enquanto uma profissional de saúde faz um exame, com a mãe ao lado.',
+        caption: 'Atendimento a recém-nascido, em foto de setembro de 2018.',
+        credit: 'Foto: Edilson Rodrigues/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/29844767967/',
       },
       paragraphs: [
         'A licença é concedida ao empregado em razão de nascimento de filho, de adoção ou de guarda judicial para fins de adoção. O salário-paternidade vale para o segurado da Previdência Social. Segundo o Senado e a Agência Brasil, isso inclui empregados com carteira assinada, avulsos, domésticos, contribuintes individuais (como autônomos e MEI) e segurados especiais, além de quem está desempregado mas mantém a qualidade de segurado.',

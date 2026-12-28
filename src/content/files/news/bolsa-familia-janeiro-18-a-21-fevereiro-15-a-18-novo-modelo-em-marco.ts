@@ -9,9 +9,12 @@ export const newsBolsaFamiliaCalendario2027 = {
     'Janeiro paga de 18/01 a 21/01, por final de NIS. Fevereiro, de 15/02 a 18/02. Em março começa o modelo de quatro dias úteis. Veja a sua data.',
   category: 'beneficios',
   coverImage: {
-    src: '/images/news/bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco.jpg',
-    alt: 'Documento com as datas do Bolsa Família por final de NIS ao lado de um calendário de janeiro de 2027 com os dias 18 a 21 marcados.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco-foto.jpg',
+    alt: 'Operadora de caixa atende um cliente no caixa de um supermercado em Brasília.',
+    caption: 'Caixa de supermercado em Brasília, em 2018.',
+    credit: 'Foto: Marcos Oliveira/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/43675645444/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-27',
@@ -40,10 +43,12 @@ export const newsBolsaFamiliaCalendario2027 = {
       heading: 'Quando o Bolsa Família de janeiro e fevereiro é pago',
       image: {
         src: '/images/news/bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco-detalhe.jpg',
-        alt: 'Detalhe do documento com as datas de janeiro de 2027 por final de NIS.',
+        alt: 'Clientes nos caixas de um supermercado, com filas e prateleiras ao fundo.',
         caption:
-          'Datas de janeiro de 2027 por final de NIS, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+          'Movimento nos caixas de um supermercado em Brasília, em agosto de 2018.',
+        credit: 'Foto: Marcos Oliveira/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/44343262112/',
       },
       paragraphs: [
         'O governo divulgou o calendário do Bolsa Família de 2027. Em janeiro, o pagamento começa em 18/01 para quem tem NIS com final 1 e termina em 21/01, quando recebem os finais 4, 5, 6, 7, 8, 9 e 0. Em fevereiro, o ciclo vai de 15/02 a 18/02, na mesma lógica.',
