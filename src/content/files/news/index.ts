@@ -604,6 +604,7 @@ import { newsDasMei2027Valores } from './das-mei-2027-sobe-para-r-88-15-comercio
 import { newsMp1409PrecatoriosFundef } from './mp-1409-precatorios-fundef-r-3-bilhoes-saude';
 import { newsCotaDeTela2027 } from './cota-de-tela-2027-decreto-13214-cinemas-sessoes-filmes-brasileiros';
 import { newsDosimetriaMoraesMais47 } from './lei-da-dosimetria-moraes-reduz-pena-de-mais-47-condenados-e-total-chega-a-383-beneficiados';
+import { newsSalarioPaternidadeDecreto13213 } from './salario-paternidade-pedido-no-inss-a-partir-de-1-1-2027-decreto-13213';
 import { newsLei15598IdadeMaximaPmBombeiros } from './lei-15598-idade-maxima-de-35-anos-para-concursos-de-pm-e-bombeiros-vale-em-todo-o-pais';
 import { newsLei15597SimboloVisaoMonocular } from './lei-15597-simbolo-de-acessibilidade-visao-monocular-obrigatorio-em-locais-e-servicos';
 import { newsGasDoPovoPrecosReferencia2027 } from './gas-do-povo-novos-precos-de-referencia-2027-revendas-portaria-mme-mf-7';
@@ -1218,4 +1219,5 @@ export const newsFiles = [
   newsLei15597SimboloVisaoMonocular,
   newsDosimetriaMoraesMais47,
   newsLei15598IdadeMaximaPmBombeiros,
+  newsSalarioPaternidadeDecreto13213,
 ] as const;
