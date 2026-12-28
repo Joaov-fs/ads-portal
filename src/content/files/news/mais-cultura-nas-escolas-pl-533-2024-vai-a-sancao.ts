@@ -9,9 +9,13 @@ export const newsMaisCulturaEscolasPl533 = {
     'O Senado aprovou em 21/12 o PL 533/2024, que leva atividades artísticas ao currículo das escolas públicas em quatro eixos. O texto segue para sanção.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao.jpg',
-    alt: 'Documento do PL 533/2024 com data de aprovação, carimbo "Vai à sanção", planta e caneta sobre fundo terracota.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao-foto.jpg',
+    alt: 'Estudantes de ensino médio participam de atividade em uma sala de comissão do Senado.',
+    caption:
+      'Estudantes do programa Jovem Senador em atividade no Senado, em 2025.',
+    credit: 'Foto: Carlos Moura/Agência Senado',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/54733151962/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-22',
@@ -48,9 +52,12 @@ export const newsMaisCulturaEscolasPl533 = {
       heading: 'Os quatro eixos de atividades',
       image: {
         src: '/images/news/mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao-detalhe.jpg',
-        alt: 'Detalhe do documento com o número do projeto, a data de aprovação e o destino, sanção.',
-        caption: 'Resumo do PL 533/2024 após a votação de 21/12/2026.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Senadores conversam no plenário do Senado durante a sessão.',
+        caption:
+          'O plenário do Senado na sessão de 21/12, que aprovou o projeto.',
+        credit: 'Foto: Ton Molina/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55721894679/',
       },
       paragraphs: [
         'Cada escola terá um plano cultural que considere a realidade local e contemple pelo menos um dos eixos previstos no texto. Na prática, a escola escolhe por onde começar, de acordo com o que a comunidade tem a oferecer.',

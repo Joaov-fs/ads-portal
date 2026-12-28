@@ -9,9 +9,12 @@ export const newsDireitoReparoPl805Pauta2112 = {
     'O PL 805/2024 combate a obsolescência programada e garante conserto em qualquer oficina. Veja o que prevê, em que fase está e o que muda para o consumidor.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes.jpg',
-    alt: 'Documento com os pontos do direito ao reparo (peças por 5 anos, multa de R$ 10 mil a R$ 50 milhões e vigência em 180 dias), celular, moeda e etiqueta com a pauta de 21/12.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes-foto.jpg',
+    alt: 'Caixa de coleta de lixo eletrônico com aparelhos desenhados e o aviso para descartar ali.',
+    caption: 'Ponto de coleta de lixo eletrônico em Brasília.',
+    credit: 'Foto: Pedro França/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/33038001580/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-21',
@@ -59,10 +62,11 @@ export const newsDireitoReparoPl805Pauta2112 = {
       heading: 'O que o texto prevê para o consumidor',
       image: {
         src: '/images/news/direito-ao-reparo-pl-805-camara-pauta-21-12-multa-ate-r-50-milhoes-detalhe.jpg',
-        alt: 'Detalhe da ilustração: documento do direito ao reparo com peças por 5 anos, multa mínima de R$ 10 mil, multa máxima de R$ 50 milhões e vigência de 180 dias.',
-        caption:
-          'Pontos do texto aprovado na comissão do Senado, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Aparelhos eletrônicos descartados dentro de uma caixa de coleta.',
+        caption: 'Eletrônicos descartados em ponto de coleta.',
+        credit: 'Foto: Pedro França/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/33292808081/',
       },
       paragraphs: [
         'De acordo com a reportagem da Folhapress sobre o texto aprovado no Senado, o consumidor poderá consertar o produto em qualquer oficina, e não só na rede autorizada. A fabricante não poderia recusar a manutenção de um aparelho já consertado por oficina independente, salvo se provar que o reparo anterior comprometeu de forma irreversível a qualidade ou a segurança.',

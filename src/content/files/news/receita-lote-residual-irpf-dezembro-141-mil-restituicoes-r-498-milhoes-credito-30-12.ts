@@ -9,9 +9,13 @@ export const newsReceitaLoteResidualIrpfDezembro2026 = {
     'A consulta ao lote residual do IRPF 2026 abre em 22/12, às 9h. São 141.594 restituições, R$ 498,5 milhões, com crédito bancário em 30/12.',
   category: 'financas',
   coverImage: {
-    src: '/images/news/receita-lote-residual-irpf-dezembro-141-mil-restituicoes-r-498-milhoes-credito-30-12.jpg',
-    alt: 'Documento com os números do lote residual do IRPF ao lado de um calendário de dezembro de 2026 com os dias 22 e 30 marcados.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/receita-lote-residual-irpf-dezembro-141-mil-restituicoes-r-498-milhoes-credito-30-12-foto.jpg',
+    alt: 'Mão segura celular aberto na página do Meu Imposto de Renda, da Receita Federal.',
+    caption:
+      'A consulta à restituição pode ser feita pelo site ou pelo aplicativo da Receita.',
+    credit: 'Foto: Leonardo Sá/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/52308766589/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-21',
@@ -54,10 +58,11 @@ export const newsReceitaLoteResidualIrpfDezembro2026 = {
       heading: 'Quem recebe primeiro e como o lote se divide',
       image: {
         src: '/images/news/receita-lote-residual-irpf-dezembro-141-mil-restituicoes-r-498-milhoes-credito-30-12-detalhe.jpg',
-        alt: 'Detalhe do documento: 141.594 restituições, valor total de R$ 498,5 milhões, consulta em 22/12 e crédito em 30/12.',
-        caption:
-          'Resumo dos números do lote residual divulgados pela Receita Federal em 18/12.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Celular com a página do Meu Imposto de Renda aberta.',
+        caption: 'Página do Meu Imposto de Renda no celular.',
+        credit: 'Foto: Leonardo Sá/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/52307531752/',
       },
       paragraphs: [
         'Segundo a Receita, 39.224 restituições têm prioridade legal e somam R$ 332.272.588,50. Nesse grupo estão 5.195 idosos acima de 80 anos, 24.690 idosos de 60 a 79 anos, 3.661 contribuintes com deficiência física ou mental ou com moléstia grave e 5.678 contribuintes cuja maior fonte de renda é o magistério.',

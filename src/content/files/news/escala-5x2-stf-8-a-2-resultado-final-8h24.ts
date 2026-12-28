@@ -9,9 +9,13 @@ export const newsEscala5x2Resultado8a2 = {
     'Julgamento terminou em 8 a 2: escala 5x2 mantida desde 16/12, com até 8h24 por dia sem hora extra na transição. Veja a conta para R$ 3.000.',
   category: 'trabalho',
   coverImage: {
-    src: '/images/news/escala-5x2-stf-8-a-2-resultado-final-8h24.jpg',
-    alt: 'Ilustração com o placar de 8 a 2 do STF sobre a escala 5x2, relógio e carteira de trabalho.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/escala-5x2-stf-8-a-2-resultado-final-8h24-foto.jpg',
+    alt: 'Mesa do plenário do STF durante sessão.',
+    caption: 'O plenário do STF em sessão.',
+    credit: 'Foto: Rosinei Coutinho/STF',
+    license: 'Domínio público',
+    sourceUrl:
+      'https://www.flickr.com/photos/supremotribunalfederal/54693335140/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-17',
@@ -48,9 +52,11 @@ export const newsEscala5x2Resultado8a2 = {
       heading: 'O que foi flexibilizado',
       image: {
         src: '/images/news/escala-5x2-stf-8-a-2-resultado-final-8h24-detalhe.jpg',
-        alt: 'Detalhe da ilustração com 42 horas semanais, cinco dias, até 8h24 por dia e placar de 8 a 2.',
-        caption: 'Os pontos confirmados pelo STF, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Mão preenche uma carteira de trabalho com caneta.',
+        caption: 'Carteira de trabalho.',
+        credit: 'Foto: Ana Volpe/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/46639070772/',
       },
       paragraphs: [
         'No primeiro ano, o limite semanal é de 42 horas, em cinco dias, com dois descansos. A redução para 40 horas fica para a segunda etapa, um ano depois do início. Como cinco dias de 8 horas somam 40, o STF permitiu distribuir as 2 horas restantes ao longo da semana. Assim, a jornada pode chegar a 8h24 por dia sem hora extra.',

@@ -9,9 +9,13 @@ export const newsMeiPerdaoPgfnRegularize = {
     'A PGFN confirmou que o perdão do MEI vale em 1º/1/2027 sem pedido nem taxa. Veja como conferir no Regularize e a condição de pagar o DAS de jan a jun/2027.',
   category: 'financas',
   coverImage: {
-    src: '/images/news/mei-perdao-pgfn-regularize-conferir-ate-10-1-2027.jpg',
-    alt: 'Extrato do Regularize com o código de receita 1573, guia do DAS-MEI e etiqueta "Sem taxa" sobre fundo roxo.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/mei-perdao-pgfn-regularize-conferir-ate-10-1-2027-foto.jpg',
+    alt: 'Rua 25 de Março, em São Paulo, lotada de pessoas e de lojas.',
+    caption: 'Comércio popular na Rua 25 de Março, em São Paulo.',
+    credit: 'Foto: Charlesblack/Wikimedia Commons',
+    license: 'CC0',
+    sourceUrl:
+      'https://commons.wikimedia.org/wiki/File:Rua_25_de_Mar%C3%A7o_2.jpg',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-22',
@@ -47,9 +51,11 @@ export const newsMeiPerdaoPgfnRegularize = {
       heading: 'Como conferir no Regularize',
       image: {
         src: '/images/news/mei-perdao-pgfn-regularize-conferir-ate-10-1-2027-detalhe.jpg',
-        alt: 'Detalhe do extrato com o código de receita 1573 e as datas 01/01/2027 e 10/01/2027.',
-        caption: 'O código 1573 no extrato indica dívida extinta pelo perdão.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Leitor de preços na prateleira de um supermercado.',
+        caption: 'Leitor de preços em supermercado.',
+        credit: 'Foto: Geraldo Magela/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/42584463770/',
       },
       paragraphs: [
         'A conferência é feita no portal Regularize, da PGFN (www.regularize.pgfn.gov.br). No extrato da dívida, o sinal de que o perdão foi aplicado é o código de receita 1573: se ele aparece, a dívida é extinta automaticamente.',

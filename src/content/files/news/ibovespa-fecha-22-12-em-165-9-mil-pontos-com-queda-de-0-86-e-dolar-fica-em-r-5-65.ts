@@ -9,9 +9,12 @@ export const newsIbovespaDolar22Dezembro = {
     'Em 22/12, a bolsa recuou 0,86% com Wall Street e o dólar ficou estável em R$ 5,6546. O IPCA-15 sai em 23/12. Veja o que muda em reais.',
   category: 'mercado',
   coverImage: {
-    src: '/images/news/ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65.jpg',
-    alt: 'Ilustração com o fechamento de 22/12: Ibovespa em 165.945 pontos, dólar a R$ 5,6546, gráfico em leve queda e notas.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65-foto.jpg',
+    alt: 'Vista aérea do prédio do Banco Central, em Brasília.',
+    caption: 'O Banco Central, em Brasília.',
+    credit: 'Foto: Pedro França/Agência Senado',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55037057587/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-22',
@@ -64,10 +67,11 @@ export const newsIbovespaDolar22Dezembro = {
       heading: 'Por que o mercado ficou no vermelho',
       image: {
         src: '/images/news/ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65-detalhe.jpg',
-        alt: 'Detalhe do quadro de fechamento de 22/12 com Ibovespa, dólar e Brent, e gráfico em leve queda.',
-        caption:
-          'Ibovespa recuou 0,86% e o dólar ficou praticamente parado em 22/12.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Plataforma da Rodoviária de Brasília, com prédios do Setor Bancário ao fundo.',
+        caption: 'Rodoviária de Brasília e, ao fundo, o Setor Bancário Sul.',
+        credit: 'Foto: Leonardo Sá/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55366934494/',
       },
       paragraphs: [
         'Segundo a Reuters, a bolsa brasileira acompanhou o mau humor de Nova York, onde o S&P 500 caiu 0,42%. A Câmara dos Estados Unidos aprovou uma regra que amplia o controle de exportação de chips para a China, e Pequim ameaçou retaliar. Para um analista ouvido pela agência, qualquer fricção entre os dois países faz o investidor global reduzir a exposição ao risco.',

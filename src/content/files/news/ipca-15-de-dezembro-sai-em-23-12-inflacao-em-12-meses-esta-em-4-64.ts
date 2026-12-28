@@ -9,9 +9,13 @@ export const newsIpca15DezembroDivulgacao2026 = {
     'O IBGE divulga o IPCA-15 de dezembro em 23/12. Dezembro de 2025 teve 0,25%, a base que decide se a inflação em 12 meses (4,64%) sobe ou cai.',
   category: 'economia',
   coverImage: {
-    src: '/images/news/ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64.jpg',
-    alt: 'Relatório do IPCA-15 de dezembro com divulgação em 23/12, calculadora marcando 4,64 e etiquetas com a data e o teto da meta de 4,5%.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64-foto.jpg',
+    alt: 'Banca de maçãs com placas de preço por quilo em um supermercado.',
+    caption:
+      'Preços em supermercado: frutas e alimentos estão entre os itens acompanhados pelo IPCA-15.',
+    credit: 'Foto: Geraldo Magela/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/43485084835/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-21',
@@ -57,10 +61,11 @@ export const newsIpca15DezembroDivulgacao2026 = {
       heading: 'Por que a base de 0,25% importa',
       image: {
         src: '/images/news/ipca-15-de-dezembro-sai-em-23-12-inflacao-em-12-meses-esta-em-4-64-detalhe.jpg',
-        alt: 'Detalhe da ilustração: relatório do IPCA-15 de dezembro com divulgação em 23/12, coleta de 17/11 a 15/12, 4,64% em 12 meses e 0,25% em dezembro de 2025.',
-        caption:
-          'Dados de referência do IPCA-15 de dezembro, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Bandejas de ovos empilhadas em um supermercado.',
+        caption: 'Ovos em promoção em supermercado.',
+        credit: 'Foto: Geraldo Magela/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/43676158164/',
       },
       paragraphs: [
         'A inflação em 12 meses acumula os últimos 12 resultados mensais. Quando um novo mês entra, o mesmo mês do ano anterior sai. O IPCA-15 de dezembro de 2025 foi de 0,25%, e o de novembro de 2026 ficou em 0,22% no mês e 4,64% em 12 meses.',

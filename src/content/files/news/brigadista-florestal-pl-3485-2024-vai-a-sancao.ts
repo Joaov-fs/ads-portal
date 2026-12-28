@@ -9,9 +9,13 @@ export const newsBrigadistaFlorestalPl3485 = {
     'O PL 3.485/2024 foi aprovado em 21/12 e vai à sanção. Prevê quatro cargos, certificado válido em todo o país, EPIs, seguro e adicional de risco.',
   category: 'trabalho',
   coverImage: {
-    src: '/images/news/brigadista-florestal-pl-3485-2024-vai-a-sancao.jpg',
-    alt: 'Documento do PL 3.485/2024 com os quatro cargos, certificado de brigadista, carimbo "vai à sanção" e planta sobre fundo verde.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/brigadista-florestal-pl-3485-2024-vai-a-sancao-foto.jpg',
+    alt: 'Brigadistas florestais de uniforme comemoram na galeria do plenário do Senado.',
+    caption:
+      'Brigadistas acompanham da galeria a votação no Senado em 21 de dezembro de 2026.',
+    credit: 'Foto: Waldemir Barreto/Agência Senado',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55721894569/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-22',
@@ -54,9 +58,12 @@ export const newsBrigadistaFlorestalPl3485 = {
       heading: 'Formação, certificado e os quatro cargos',
       image: {
         src: '/images/news/brigadista-florestal-pl-3485-2024-vai-a-sancao-detalhe.jpg',
-        alt: 'Detalhe do documento ilustrado com o número do PL 3.485/2024 e os quatro cargos da carreira.',
-        caption: 'Os quatro cargos previstos no texto aprovado em 21/12/2026.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Galeria do plenário do Senado lotada de brigadistas, com o painel de votação abaixo.',
+        caption:
+          'A sessão de 21/12 no plenário do Senado, com brigadistas na galeria.',
+        credit: 'Foto: Ton Molina/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55721894659/',
       },
       paragraphs: [
         'A formação do brigadista seguirá as regras do Comitê Nacional de Manejo Integrado do Fogo (Comif). O certificado será portável: vale entre órgãos, estados e municípios, de modo que o profissional formado em um lugar não precise refazer o curso ao mudar de contratante.',

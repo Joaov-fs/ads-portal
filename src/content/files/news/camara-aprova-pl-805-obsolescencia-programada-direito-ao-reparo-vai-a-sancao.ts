@@ -9,9 +9,12 @@ export const newsCamaraAprovaPl805ObsolescenciaSancao = {
     'A Câmara aprovou o direito ao reparo em 21/12: peças por 5 anos e multa de R$ 10 mil a R$ 50 mil. Veja o que muda e o que mudou desde a pauta.',
   category: 'brasil',
   coverImage: {
-    src: '/images/news/camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao.jpg',
-    alt: 'Documento com os pontos do direito ao reparo (peças por 5 anos, multa de R$ 10 mil a R$ 50 mil e sanção como próxima etapa), celular e moeda sobre fundo verde.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao-foto.jpg',
+    alt: 'Aparelhos eletrônicos descartados dentro de uma caixa de coleta.',
+    caption: 'Eletrônicos descartados em ponto de coleta em Brasília.',
+    credit: 'Foto: Pedro França/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/33292808081/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-21',
@@ -53,10 +56,11 @@ export const newsCamaraAprovaPl805ObsolescenciaSancao = {
       heading: 'Multa caiu de R$ 50 milhões para R$ 50 mil',
       image: {
         src: '/images/news/camara-aprova-pl-805-obsolescencia-programada-direito-ao-reparo-vai-a-sancao-detalhe.jpg',
-        alt: 'Detalhe da ilustração: documento do direito ao reparo com peças por 5 anos, multa mínima de R$ 10 mil, multa máxima de R$ 50 mil e próxima etapa sanção.',
-        caption:
-          'Pontos do texto aprovado pela Câmara em 21/12/2026, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Mulher descarta um aparelho em caixa de coleta de lixo eletrônico.',
+        caption: 'Descarte de eletrônico em ponto de coleta.',
+        credit: 'Foto: Pedro França/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/33380671426/',
       },
       paragraphs: [
         'A correção mais importante em relação ao que o PortalFina publicou antes: segundo a Agência Câmara, o teto da multa para a empresa que descumprir o direito ao reparo foi reduzido de R$ 50 milhões para R$ 50 mil, por emenda de redação. O piso continua em R$ 10 mil. A Agência Brasil também informa a faixa de R$ 10 mil a R$ 50 mil.',

@@ -9,9 +9,13 @@ export const newsEncceja2026Resultados = {
     'O Inep divulgou em 21/12 os resultados do Encceja 2026. Veja como consultar a nota, o mínimo de 100 pontos por área e a nota 5 na redação para certificar.',
   category: 'brasil',
   coverImage: {
-    src: '/images/news/encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado.jpg',
-    alt: 'Documento do Encceja 2026 com nota mínima de 100 por área e 5 na redação, calendário de dezembro com o dia 21 marcado e envelope.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado-foto.jpg',
+    alt: 'Participantes fazem prova em uma sala, sentados em carteiras.',
+    caption: 'Aplicação de prova do Inep em Brasília.',
+    credit: 'Foto: Wilson Dias/Agência Brasil',
+    license: 'CC BY 3.0',
+    sourceUrl:
+      'https://commons.wikimedia.org/wiki/File:Participantes_do_Enem.jpg',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-21',
@@ -42,10 +46,12 @@ export const newsEncceja2026Resultados = {
       heading: 'Quem pode pedir o certificado',
       image: {
         src: '/images/news/encceja-2026-resultados-individuais-21-12-como-consultar-e-pedir-certificado-detalhe.jpg',
-        alt: 'Detalhe da ilustração: documento do Encceja 2026 com nota mínima de 100 por área, nota mínima 5 na redação, divulgação em 21/12 e consulta no Sistema Encceja.',
-        caption:
-          'Critérios de habilitação do Encceja, em ilustração do PortalFina.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Candidatos chegam ao local de prova em São Paulo.',
+        caption: 'Chegada de candidatos a um local de prova do Inep.',
+        credit: 'Foto: Rovena Rosa/Agência Brasil',
+        license: 'CC BY 2.0',
+        sourceUrl:
+          'https://commons.wikimedia.org/wiki/File:Segundo_dia_de_provas_do_Enem_2017_(24496039298).jpg',
       },
       paragraphs: [
         'É considerado habilitado quem tem pelo menos 100 pontos em cada área do conhecimento e nota igual ou superior a 5 na redação. Quem cumpre os dois critérios pode pedir o certificado de conclusão do ensino fundamental ou do ensino médio.',

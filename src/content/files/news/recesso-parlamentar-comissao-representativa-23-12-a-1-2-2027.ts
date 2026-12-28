@@ -9,9 +9,12 @@ export const newsRecessoParlamentar2026 = {
     'O recesso do Congresso começa em 23/12 e a Comissão Representativa cuida só de urgências até 1º/02/2027. Veja o que pode e o que não pode andar nesse período.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027.jpg',
-    alt: 'Documento com as datas do recesso parlamentar, calendário de dezembro de 2026 com o dia 23 marcado e etiqueta Só urgências.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027-foto.jpg',
+    alt: "Prédio do Congresso Nacional à noite, refletido no espelho d'água.",
+    caption: 'O Congresso Nacional, em Brasília, ao anoitecer.',
+    credit: 'Foto: Pedro França/Agência Senado',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55461738225/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-22',
@@ -54,10 +57,11 @@ export const newsRecessoParlamentar2026 = {
       heading: 'Quem faz parte da Comissão Representativa',
       image: {
         src: '/images/news/recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027-detalhe.jpg',
-        alt: 'Detalhe do documento com o início do recesso em 23/12/2026, 23 titulares, 16 deputados e 7 senadores.',
-        caption:
-          'Números da composição da comissão, conforme a Agência Brasil.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Palácio do Congresso Nacional iluminado à noite.',
+        caption: 'O Congresso Nacional à noite.',
+        credit: 'Foto: Jonas Pereira/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55545004373/',
       },
       paragraphs: [
         'A comissão tem 16 deputados e 7 senadores titulares, com o mesmo número de suplentes. Os nomes são indicados pelos partidos, com base no número de integrantes de cada bancada. A Câmara aprovou a lista de deputados na segunda-feira, 21/12, e o Senado já havia definido seus sete representantes na semana anterior.',

@@ -9,9 +9,12 @@ export const newsFocus21Dezembro2026 = {
     'O boletim Focus de 21/12 elevou o IPCA de 2027 a 5,38%, reduziu a Selic de 2027 a 12,75% e cortou o PIB de 2027 a 0,60%, pela 10ª vez seguida.',
   category: 'mercado',
   coverImage: {
-    src: '/images/news/focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60.jpg',
-    alt: 'Ficha do boletim Focus de 21/12 com IPCA de 2027 em 5,38%, gráfico em alta, calculadora e cédula de real.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60-foto.jpg',
+    alt: 'Vista aérea do prédio do Banco Central, em Brasília.',
+    caption: 'O Banco Central, que faz a pesquisa Focus toda segunda-feira.',
+    credit: 'Foto: Pedro França/Agência Senado',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55037961821/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-21',
@@ -63,10 +66,11 @@ export const newsFocus21Dezembro2026 = {
       heading: 'Inflação alta e juros em queda: como as duas coisas convivem',
       image: {
         src: '/images/news/focus-21-dezembro-ipca-2027-sobe-a-5-38-selic-2027-cai-a-12-75-e-pib-a-0-60-detalhe.jpg',
-        alt: 'Detalhe da ficha do Focus com IPCA de 2027 em 5,38% e gráfico de linha em alta.',
-        caption:
-          'A projeção do IPCA de 2027 subiu e a da Selic de 2027 caiu no boletim de 21/12.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Prédio do Banco Central visto do alto.',
+        caption: 'Sede do Banco Central, em Brasília.',
+        credit: 'Foto: Pedro França/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55038140858/',
       },
       paragraphs: [
         'O mercado espera que a inflação de 2027 fique em 5,38%, acima do teto de 4,5% da meta, ao mesmo tempo em que projeta uma Selic menor no fim do ano. A diferença entre os dois números é o chamado juro real: com Selic de 12,75% e inflação de 5,38%, o ganho acima da inflação seria de cerca de 7% ao ano, antes do Imposto de Renda (1,1275 dividido por 1,0538 dá 1,0699).',

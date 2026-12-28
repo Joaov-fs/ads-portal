@@ -9,9 +9,13 @@ export const newsStfHomologaAcordoCbsIbsMarco2027 = {
     'Toffoli homologou em 21/12 o acordo que adia por dois meses a cobrança de CBS, IBS e Imposto Seletivo. O custo pode chegar a R$ 11,3 bi e falta o plenário do STF.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027.jpg',
-    alt: 'Documento com as datas 01/01/2027 e 01/03/2027, calendário de março de 2027 com o dia 1º marcado e etiqueta com a frase Adiado 2 meses.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027-foto.jpg',
+    alt: 'O ministro Dias Toffoli em sessão plenária do STF.',
+    caption: 'O ministro Dias Toffoli em sessão do STF em outubro de 2026.',
+    credit: 'Foto: Victor Piemonte/STF',
+    license: 'Domínio público',
+    sourceUrl:
+      'https://www.flickr.com/photos/supremotribunalfederal/55606367890/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-21',
@@ -55,9 +59,12 @@ export const newsStfHomologaAcordoCbsIbsMarco2027 = {
       heading: 'Por que o STF mudou de posição em poucos dias',
       image: {
         src: '/images/news/stf-homologa-acordo-cbs-e-ibs-comecam-em-1-de-marco-de-2027-detalhe.jpg',
-        alt: 'Detalhe do documento com as datas de início da cobrança, o custo do adiamento e o percentual de empresas sem CBS nas notas.',
-        caption: 'A data de início passou de 01/01/2027 para 01/03/2027.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Plenário do Supremo Tribunal Federal durante sessão.',
+        caption: 'O plenário do STF em sessão.',
+        credit: 'Foto: Rosinei Coutinho/STF',
+        license: 'Domínio público',
+        sourceUrl:
+          'https://www.flickr.com/photos/supremotribunalfederal/54693251154/',
       },
       paragraphs: [
         'Em 16/12, Toffoli havia negado os pedidos de adiamento feitos pelo setor empresarial. Em 18/12, a maioria dos ministros confirmou essa posição no plenário virtual, como o PortalFina noticiou. A novidade é que governo e entidades empresariais chegaram a um acordo, entregue ao STF pela Advocacia-Geral da União (AGU), e o relator o homologou.',

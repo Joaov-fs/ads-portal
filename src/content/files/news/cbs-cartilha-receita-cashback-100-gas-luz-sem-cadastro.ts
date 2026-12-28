@@ -9,9 +9,13 @@ export const newsCbsCartilhaReceitaCashback = {
     'Receita publica cartilha: CBS padrão de 10,4% em 2027, devolução de 100% no gás e na luz para o CadÚnico e aviso de golpe com links de cadastro.',
   category: 'beneficios',
   coverImage: {
-    src: '/images/news/cbs-cartilha-receita-cashback-100-gas-luz-sem-cadastro.jpg',
-    alt: 'Ilustração com a cartilha da CBS, folha de perguntas e respostas, etiqueta de 100% e carimbo sem cadastro.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/cbs-cartilha-receita-cashback-100-gas-luz-sem-cadastro-foto.jpg',
+    alt: 'Mãos seguram contas de luz impressas.',
+    caption:
+      'Contas de luz: a CBS terá devolução automática para famílias de baixa renda.',
+    credit: 'Foto: Andressa Anholete/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/54439645664/',
   },
   authorId: 'thales-xavier',
   publishedAt: '2026-12-19',
@@ -48,10 +52,11 @@ export const newsCbsCartilhaReceitaCashback = {
       heading: 'Como funciona o cashback para famílias de baixa renda',
       image: {
         src: '/images/news/cbs-cartilha-receita-cashback-100-gas-luz-sem-cadastro-detalhe.jpg',
-        alt: 'Detalhe da ilustração com a tabela de alíquotas e percentuais de devolução da CBS.',
-        caption:
-          'Percentuais da cartilha: 10,4% de CBS em 2027, 100% de devolução no gás e na luz e 20% nas demais compras.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Mãos seguram uma conta de luz.',
+        caption: 'Conta de energia elétrica.',
+        credit: 'Foto: Andressa Anholete/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/54439703923/',
       },
       paragraphs: [
         'O cashback devolve parte da CBS paga por famílias inscritas no Cadastro Único (CadÚnico) com renda mensal de até meio salário mínimo por pessoa. A devolução é de 100% da CBS paga no botijão de gás de até 13 kg e nas contas de luz, água, esgoto, gás canalizado e telecomunicações. Nas demais compras, a devolução é de 20%.',

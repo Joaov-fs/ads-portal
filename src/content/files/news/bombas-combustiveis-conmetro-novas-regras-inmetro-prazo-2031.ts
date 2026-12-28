@@ -9,9 +9,13 @@ export const newsBombasCombustiveisConmetro = {
     'Conmetro aprovou em 18/12 e o DOU publicou em 21/12 regras para bombas de combustível: cerca de 96% das 130 mil terão de ser modernizadas até 2031.',
   category: 'brasil',
   coverImage: {
-    src: '/images/news/bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031.jpg',
-    alt: 'Documento com números sobre bombas de combustível ao lado de uma bomba de posto, um galão e uma etiqueta com o ano 2031.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031-foto.jpg',
+    alt: 'Frentista abastece um carro em posto de combustível em Brasília.',
+    caption:
+      'Abastecimento em posto de Brasília. As novas regras valem para as bombas medidoras.',
+    credit: 'Foto: Edilson Rodrigues/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/52294108517/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-22',
@@ -48,9 +52,11 @@ export const newsBombasCombustiveisConmetro = {
       heading: 'Prazos: quando a troca começa e quando termina',
       image: {
         src: '/images/news/bombas-combustiveis-conmetro-novas-regras-inmetro-prazo-2031-detalhe.jpg',
-        alt: 'Detalhe do documento com os números de postos, bombas e o prazo final de 2031.',
-        caption: 'Números e prazo final citados pelo governo sobre as bombas.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Painel de preços de gasolina, etanol e diesel na entrada de um posto em Brasília.',
+        caption: 'Painel de preços em posto de combustível de Brasília.',
+        credit: 'Foto: Edilson Rodrigues/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/52295579540/',
       },
       paragraphs: [
         'A troca não é imediata. Postos que iniciarem atividades a partir de 180 dias da publicação da portaria devem instalar equipamentos que atendam integralmente aos padrões. Para as bombas já instaladas, a substituição será gradual, com prazo final em 2031.',

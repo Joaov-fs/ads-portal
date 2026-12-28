@@ -9,9 +9,12 @@ export const newsOndaDeCalorConfirmadaBarreiras = {
     'Inmet confirma onda de calor em cinco estações da BA e de MG: 16 locais passaram de 40 °C em 17/12 e a chuva deve voltar a partir de 24/12.',
   category: 'brasil',
   coverImage: {
-    src: '/images/news/onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12.jpg',
-    alt: 'Quadro com os dados da onda de calor, calendário de dezembro com os dias 7 a 17 marcados, termômetro, garrafa de água e protetor solar.',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12-foto.jpg',
+    alt: 'Pedestre atravessa avenida de Brasília sob tempo seco e céu esbranquiçado.',
+    caption: 'Brasília em setembro de 2024, com mais de 140 dias sem chuva.',
+    credit: 'Foto: Leopoldo Silva/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/53999006782/',
   },
   authorId: 'pedro-bueno-salvador',
   publishedAt: '2026-12-20',
@@ -61,10 +64,11 @@ export const newsOndaDeCalorConfirmadaBarreiras = {
       heading: '16 locais passaram de 40 °C em 17/12',
       image: {
         src: '/images/news/onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12-detalhe.jpg',
-        alt: 'Detalhe da ilustração: quadro com 11 dias em Barreiras, anomalia de 8,6 °C, 16 locais com 40 °C e chuva de volta em 24/12.',
-        caption:
-          'Os números do quadro são os divulgados pelo Inmet em 18/12 e se referem a 17/12.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'O Congresso Nacional encoberto por névoa seca.',
+        caption: 'Tempo seco em Brasília em setembro de 2024.',
+        credit: 'Foto: Leopoldo Silva/Agência Senado',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/53999006932/',
       },
       paragraphs: [
         'O número de localidades com máxima de 40 °C ou mais saltou de 6, em 16/12, para 16, em 17/12. As maiores temperaturas do dia foram de 41,5 °C em Oeiras (PI) e de 41,2 °C em São João do Piauí (PI).',

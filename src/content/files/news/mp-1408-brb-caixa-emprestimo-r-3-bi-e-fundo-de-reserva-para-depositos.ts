@@ -9,9 +9,13 @@ export const newsMp1408Brb = {
     'A MP 1.408/2026 vale desde 19/12 e põe em prática o acordo do BRB no STF: nova estatal do DF, R$ 3 bi da Caixa em 10 anos e sem garantia da União.',
   category: 'politica',
   coverImage: {
-    src: '/images/news/mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos.jpg',
-    alt: 'Documento da MP 1.408/2026 com empréstimo de R$ 3 bilhões, prazos, envelope e etiqueta "Vale desde 19/12".',
-    credit: 'Ilustração: PortalFina',
+    src: '/images/news/mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos-foto.jpg',
+    alt: 'Edifício-sede da Caixa Econômica Federal em Brasília.',
+    caption:
+      'Sede da Caixa em Brasília. O banco fará o empréstimo de R$ 3 bilhões previsto na MP.',
+    credit: 'Foto: Leonardo Sá/Agência Senado',
+    license: 'CC BY 2.0',
+    sourceUrl: 'https://www.flickr.com/photos/agenciasenado/51829466735/',
   },
   authorId: 'sara-souza',
   publishedAt: '2026-12-22',
@@ -54,9 +58,12 @@ export const newsMp1408Brb = {
       heading: 'Empréstimo da Caixa e fundo de reserva',
       image: {
         src: '/images/news/mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos-detalhe.jpg',
-        alt: 'Detalhe da ilustração com o número da MP, o empréstimo de R$ 3 bilhões e os prazos de 10 e 15 anos.',
-        caption: 'Números da MP 1.408/2026, publicada em 19/12/2026.',
-        credit: 'Ilustração: PortalFina',
+        alt: 'Prédio do Congresso Nacional ao anoitecer.',
+        caption:
+          'A MP tem força de lei, mas precisa ser votada pelo Congresso.',
+        credit: 'Foto: Pedro França/Agência Senado',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://www.flickr.com/photos/agenciasenado/55461347286/',
       },
       paragraphs: [
         'A Caixa poderá abrir uma linha de liquidez de R$ 3 bilhões para o BRB, depois da homologação e da adesão ao acordo. O prazo de pagamento é de 10 anos e a remuneração máxima é de 100% da taxa média do CDI. A garantia será a cessão de recebíveis ou de outros ativos financeiros do GDF e de suas entidades.',

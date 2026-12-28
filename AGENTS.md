@@ -27,9 +27,10 @@ entre as editorias da home (Política, Economia, Mercado, Brasil, Finanças e
 Benefícios e trabalho) para que todas recebam notícia todos os dias.
 
 Siga `docs/formato-de-noticias.md`, verifique fontes oficiais atuais e evite
-duplicações. Use foto real com licença livre e crédito quando houver (regras no
-item 10 do formato); sem foto adequada, use as ilustrações próprias de
-`scripts/covers/scenes.py`. Inspecione capa e detalhe visualmente. Execute
+duplicações. Foto real com licença livre e crédito é o padrão para capa e
+detalhe: busque e recorte com `scripts/covers/foto.py` (Flickr da Agência Senado
+e do STF, e Wikimedia Commons; regras no item 10 do formato). A ilustração de
+`scripts/covers/scenes.py` só entra quando não houver foto que mostre o assunto. Inspecione capa e detalhe visualmente. Execute
 as validações exigidas antes de publicar pelo fluxo GitHub/Cloudflare Pages e confirme a
 matéria e as imagens na URL pública antes de anunciar sucesso.
 
