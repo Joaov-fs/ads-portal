@@ -1,3 +1,4 @@
+import { newsBancosAnoNovo2026 } from './bancos-fecham-31-12-e-1-1-e-voltam-em-4-1-pix-funciona-normalmente';
 import { newsComercio130MilVagasTemporarias } from './comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc';
 import { newsNatal2026ComprasUltimaSemana } from './natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento';
 import { newsOndaDeCalorConfirmadaBarreiras } from './onda-de-calor-confirmada-barreiras-11-dias-chuva-volta-em-24-12';
@@ -1234,4 +1235,5 @@ export const newsFiles = [
   newsIpva2027MinasGerais,
   newsPnadDesemprego5Novembro2026,
   newsNotificacaoEletronicaMultas2027,
+  newsBancosAnoNovo2026,
 ] as const;

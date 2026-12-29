@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bancos-fecham-31-12-e-1-1-e-voltam-em-4-1-pix-funciona-normalmente':
+    'Bancos fecham 31/12 e 1º/1 e voltam em 4/1',
   'bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco':
     'Bolsa Família: janeiro paga de 18 a 21/01',
   'decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027':
