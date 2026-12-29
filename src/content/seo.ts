@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos':
     'Lei 15.615: SUS integral para vítimas de queimaduras',
+  'abono-salarial-239-mil-saques-pendentes-prazo-termina-em-30-12-r-263-milhoes':
+    'Abono Salarial 2026: saque vai até 30/12',
   'esplanada-dos-ministerios-fechada-de-30-12-a-6-1-revista-obrigatoria-posse':
     'Esplanada fechada de 30/12 a 6/1, com revista',
   'igp-m-dezembro-0-43-fecha-2026-em-6-73-aluguel-de-r-2-000-vai-a-r-2-134-60':
