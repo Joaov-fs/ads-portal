@@ -1,3 +1,4 @@
+import { newsIgpmDezembro2026 } from './igp-m-dezembro-0-43-fecha-2026-em-6-73-aluguel-de-r-2-000-vai-a-r-2-134-60';
 import { newsBancosAnoNovo2026 } from './bancos-fecham-31-12-e-1-1-e-voltam-em-4-1-pix-funciona-normalmente';
 import { newsComercio130MilVagasTemporarias } from './comercio-130-mil-vagas-temporarias-natal-2026-cndl-spc';
 import { newsNatal2026ComprasUltimaSemana } from './natal-2026-77-por-cento-deixam-compras-para-a-ultima-semana-troca-e-arrependimento';
@@ -1235,5 +1236,6 @@ export const newsFiles = [
   newsIpva2027MinasGerais,
   newsPnadDesemprego5Novembro2026,
   newsNotificacaoEletronicaMultas2027,
+  newsIgpmDezembro2026,
   newsBancosAnoNovo2026,
 ] as const;
