@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'deficit-primario-novembro-r-9-1-bi-cai-55-e-acumulado-do-ano-fica-em-r-47-bi':
+    'Déficit primário cai 55% em novembro, a R$ 9,1 bi',
   'lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos':
     'Lei 15.615: SUS integral para vítimas de queimaduras',
   'abono-salarial-239-mil-saques-pendentes-prazo-termina-em-30-12-r-263-milhoes':

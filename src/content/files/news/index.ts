@@ -1,4 +1,5 @@
 import { newsLei15615Queimaduras } from './lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos';
+import { newsDeficitNovembro2026 } from './deficit-primario-novembro-r-9-1-bi-cai-55-e-acumulado-do-ano-fica-em-r-47-bi';
 import { newsAbono239MilPendentes } from './abono-salarial-239-mil-saques-pendentes-prazo-termina-em-30-12-r-263-milhoes';
 import { newsEsplanadaFechada } from './esplanada-dos-ministerios-fechada-de-30-12-a-6-1-revista-obrigatoria-posse';
 import { newsIgpmDezembro2026 } from './igp-m-dezembro-0-43-fecha-2026-em-6-73-aluguel-de-r-2-000-vai-a-r-2-134-60';
@@ -1244,4 +1245,5 @@ export const newsFiles = [
   newsLei15615Queimaduras,
   newsEsplanadaFechada,
   newsAbono239MilPendentes,
+  newsDeficitNovembro2026,
 ] as const;
