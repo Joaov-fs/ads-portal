@@ -1342,6 +1342,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Salário-paternidade: pedido no INSS em 1º/1/2027',
   'lei-15601-contrato-de-primeiro-emprego-vale-para-jovens-de-18-a-29-anos':
     'Lei 15.601: contrato de primeiro emprego já vale',
+  'lei-15605-sustentacao-oral-em-habeas-corpus-passa-a-valer-em-todo-o-pais':
+    'Lei 15.605: sustentação oral em habeas corpus',
   'lei-15598-idade-maxima-de-35-anos-para-concursos-de-pm-e-bombeiros-vale-em-todo-o-pais':
     'Lei 15.598: limite de 35 anos em concurso de PM',
   'lei-15597-simbolo-de-acessibilidade-visao-monocular-obrigatorio-em-locais-e-servicos':
