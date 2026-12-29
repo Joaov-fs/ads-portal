@@ -93,6 +93,7 @@ import { newsSenadoPl6155VoltaCamara } from './senado-aprova-big-techs-lci-lca-p
 import { newsDiplomacaoLulaAlckmin2026 } from './lula-e-alckmin-diplomados-no-tse-posse-em-5-de-janeiro';
 import { newsBolsaFamiliaDezembroNumeros } from './bolsa-familia-dezembro-19-02-milhoes-de-familias-media-r-782-99';
 import { newsPec26AjusteFiscalSenado } from './pec-26-ajuste-fiscal-senado-vota-10-12-emendas-corte-10';
+import { newsSisu2027Inscricoes19a23Janeiro } from './sisu-2027-inscricoes-de-19-a-23-de-janeiro-notas-do-enem-2024-2025-ou-2026';
 import { newsGasolinaDesoneracaoAte31Dezembro } from './gasolina-sem-tributos-prorrogada-ate-31-12-decreto-13200';
 import { newsStreamingAprovadoSenado } from './streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao';
 import { newsEndividamentoPeicNovembro2026 } from './endividamento-81-8-das-familias-novembro-inadimplencia-cai-29-2';
@@ -1222,4 +1223,5 @@ export const newsFiles = [
   newsLei15598IdadeMaximaPmBombeiros,
   newsSalarioPaternidadeDecreto13213,
   newsIbovespaDolar28Dezembro,
+  newsSisu2027Inscricoes19a23Janeiro,
 ] as const;

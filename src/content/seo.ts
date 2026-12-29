@@ -492,6 +492,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Chuvas em SP: 10 cidades em emergência',
   'pec-26-ajuste-fiscal-senado-vota-10-12-emendas-corte-10':
     'PEC fiscal: Senado vota cortes em 10/12',
+  'sisu-2027-inscricoes-de-19-a-23-de-janeiro-notas-do-enem-2024-2025-ou-2026':
+    'Sisu 2027: inscrições de 19 a 23 de janeiro',
   'gasolina-sem-tributos-prorrogada-ate-31-12-decreto-13200':
     'Gasolina sem tributos federais até 31/12',
   'streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao':
