@@ -4,21 +4,24 @@ import { useEffect, useState } from 'react';
 
 import {
   baseCollected,
-  estimateCollected,
   formatBrl,
+  readCounter,
 } from '@/features/impostometro/estimate';
 
-type TaxCounterProps = Readonly<{ className?: string }>;
+type TaxCounterProps = Readonly<{ className?: string; share?: number }>;
 
-/** Contador que sobe em tempo real. O servidor entrega o último valor oficial da Receita; o navegador passa a estimar o total de hoje. */
-export function TaxCounter({ className }: TaxCounterProps) {
+/**
+ * Contador que sobe em tempo real. O servidor entrega a última leitura do painel;
+ * o navegador passa a estimar o total de agora. `share` aplica a fatia de um estado.
+ */
+export function TaxCounter({ className, share = 1 }: TaxCounterProps) {
   const [value, setValue] = useState(baseCollected);
 
   useEffect(() => {
     const reduced = window.matchMedia(
       '(prefers-reduced-motion: reduce)',
     ).matches;
-    const tick = () => setValue(estimateCollected(Date.now()));
+    const tick = () => setValue(readCounter(Date.now()).value);
 
     tick();
 
@@ -31,10 +34,10 @@ export function TaxCounter({ className }: TaxCounterProps) {
 
   return (
     <span
-      aria-label="Estimativa de arrecadação federal em 2026"
+      aria-label="Estimativa de impostos pagos no Brasil neste ano"
       className={className}
     >
-      {formatBrl(value)}
+      {formatBrl(value * share)}
     </span>
   );
 }
