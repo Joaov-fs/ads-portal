@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos':
+    'Lei 15.615: SUS integral para vítimas de queimaduras',
+  'esplanada-dos-ministerios-fechada-de-30-12-a-6-1-revista-obrigatoria-posse':
+    'Esplanada fechada de 30/12 a 6/1, com revista',
   'igp-m-dezembro-0-43-fecha-2026-em-6-73-aluguel-de-r-2-000-vai-a-r-2-134-60':
     'IGP-M de dezembro: 0,43% e 6,73% em 12 meses',
   'bancos-fecham-31-12-e-1-1-e-voltam-em-4-1-pix-funciona-normalmente':
