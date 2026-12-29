@@ -516,6 +516,7 @@ import { newsBolsaFamiliaTrabalhoTemporario } from './bolsa-familia-trabalho-tem
 import { newsSaude759VagasTemporarias } from './ministerio-da-saude-759-vagas-temporarias-inscricao-ate-14-12';
 import { newsSenadoAprovaPec26 } from './senado-aprova-pec-26-por-68-a-7-ajuste-fiscal-vai-a-camara';
 import { newsIpva2027ParanaCalendario } from './ipva-2027-parana-desconto-de-6-e-parcelas-de-janeiro-a-maio';
+import { newsIpva2027MinasGerais } from './ipva-2027-minas-gerais-3-por-cento-vencimentos-a-partir-de-15-2';
 import { newsTurismo2025Ibge } from './turismo-2025-brasileiros-gastaram-r-25-8-bilhoes-ibge';
 import { newsCancelarAssinaturaPl4734 } from './cancelar-assinatura-camara-aprova-pl-4734-vai-ao-senado';
 import { newsInssPericiaExternaPortaria1678 } from './inss-pericia-em-casa-ou-no-hospital-portaria-1678';
@@ -1224,4 +1225,5 @@ export const newsFiles = [
   newsSalarioPaternidadeDecreto13213,
   newsIbovespaDolar28Dezembro,
   newsSisu2027Inscricoes19a23Janeiro,
+  newsIpva2027MinasGerais,
 ] as const;

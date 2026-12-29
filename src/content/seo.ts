@@ -604,6 +604,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Temporais em 6/12: alerta laranja em 6 estados',
   'stf-julga-de-11-a-18-12-sumula-contra-pautas-bomba-no-congresso':
     'STF julga súmula contra pautas-bomba em 11/12',
+  'ipva-2027-minas-gerais-3-por-cento-vencimentos-a-partir-de-15-2':
+    'IPVA 2027 em MG: 3% à vista e datas desde 15/02',
   'ipva-2027-sp-desconto-de-3-de-11-a-22-1-e-parcelamento-em-ate-5-vezes':
     'IPVA 2027 em SP: 3% de desconto de 11 a 22/01',
   'feirao-limpa-nome-ultimo-dia-6-12-o-que-conferir-antes-de-fechar-acordo':
