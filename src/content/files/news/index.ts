@@ -610,6 +610,8 @@ import { newsDosimetriaMoraesMais47 } from './lei-da-dosimetria-moraes-reduz-pen
 import { newsSalarioPaternidadeDecreto13213 } from './salario-paternidade-pedido-no-inss-a-partir-de-1-1-2027-decreto-13213';
 import { newsLei15601ContratoPrimeiroEmprego } from './lei-15601-contrato-de-primeiro-emprego-vale-para-jovens-de-18-a-29-anos';
 import { newsLei15605SustentacaoOralHabeasCorpus } from './lei-15605-sustentacao-oral-em-habeas-corpus-passa-a-valer-em-todo-o-pais';
+import { newsPnadDesemprego5Novembro2026 } from './desemprego-cai-a-5-0-no-trimestre-ate-novembro-menor-da-serie-renda-media-sobe-a-r-3-843';
+import { newsNotificacaoEletronicaMultas2027 } from './notificacao-eletronica-de-multas-de-transito-vale-para-todo-o-pais-a-partir-de-1-1-2027-sne-cnh-do-brasil';
 import { newsLei15598IdadeMaximaPmBombeiros } from './lei-15598-idade-maxima-de-35-anos-para-concursos-de-pm-e-bombeiros-vale-em-todo-o-pais';
 import { newsLei15597SimboloVisaoMonocular } from './lei-15597-simbolo-de-acessibilidade-visao-monocular-obrigatorio-em-locais-e-servicos';
 import { newsGasDoPovoPrecosReferencia2027 } from './gas-do-povo-novos-precos-de-referencia-2027-revendas-portaria-mme-mf-7';
@@ -1230,4 +1232,6 @@ export const newsFiles = [
   newsIbovespaDolar28Dezembro,
   newsSisu2027Inscricoes19a23Janeiro,
   newsIpva2027MinasGerais,
+  newsPnadDesemprego5Novembro2026,
+  newsNotificacaoEletronicaMultas2027,
 ] as const;

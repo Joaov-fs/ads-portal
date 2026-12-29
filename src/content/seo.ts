@@ -1344,6 +1344,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Lei 15.601: contrato de primeiro emprego já vale',
   'lei-15605-sustentacao-oral-em-habeas-corpus-passa-a-valer-em-todo-o-pais':
     'Lei 15.605: sustentação oral em habeas corpus',
+  'desemprego-cai-a-5-0-no-trimestre-ate-novembro-menor-da-serie-renda-media-sobe-a-r-3-843':
+    'Desemprego cai a 5,0%, menor da série do IBGE',
+  'notificacao-eletronica-de-multas-de-transito-vale-para-todo-o-pais-a-partir-de-1-1-2027-sne-cnh-do-brasil':
+    'Multa de trânsito eletrônica vale em 1º/1/2027',
   'lei-15598-idade-maxima-de-35-anos-para-concursos-de-pm-e-bombeiros-vale-em-todo-o-pais':
     'Lei 15.598: limite de 35 anos em concurso de PM',
   'lei-15597-simbolo-de-acessibilidade-visao-monocular-obrigatorio-em-locais-e-servicos':
