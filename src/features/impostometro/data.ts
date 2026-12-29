@@ -96,7 +96,7 @@ export type Sphere = Readonly<{
 
 const sphereLabels = {
   federal: 'União',
-  estadual: 'Estados e DF',
+  estadual: 'Estados',
   municipal: 'Municípios',
 } as const;
 
@@ -134,26 +134,4 @@ export const daysWorked = [
   [2024, 149],
   [2025, 149],
   [2026, 150],
-] as const;
-
-/** Marcos antigos da mesma série do IBPT, para comparação. */
-export const daysWorkedHistory = [
-  [1986, 82],
-  [1988, 73],
-  [1990, 109],
-  [2000, 121],
-] as const;
-
-/** Composição dos 150 dias de 2026 (IBPT), em dias e parcela da renda bruta. */
-export const daysBreakdown2026 = [
-  ['Tributos sobre o consumo', 84, '22,88%'],
-  ['Tributos sobre a renda', 55, '15,16%'],
-  ['Tributos sobre o patrimônio', 11, '3,06%'],
-] as const;
-
-/** Dias de 2026 por faixa de renda mensal (IBPT). */
-export const daysByIncome2026 = [
-  ['Até R$ 3 mil', 143, '39,18%'],
-  ['De R$ 3 mil a R$ 10 mil', 157, '43,01%'],
-  ['Acima de R$ 10 mil', 150, '41,10%'],
 ] as const;
