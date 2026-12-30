@@ -792,6 +792,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Alckmin será ministro da Segurança Pública em 2027',
   'caged-outubro-2026-saldo-de-3-271-vagas-acumulado-de-1-26-milhao-e-salario-de-admissao-de-r-2-420':
     'Caged de outubro: 3.271 vagas e 1,26 mi no ano',
+  'caged-novembro-2026-perde-12-7-mil-vagas-primeiro-saldo-negativo-do-ano':
+    'Caged de novembro: saldo negativo de 12.751 vagas',
   'distribuidoras-renegociam-dividas-de-luz-com-desconto-ate-31-12-13o-e-parcelamento':
     'Dívida de luz: desconto de até 98% até 31/12',
   'inmet-aviso-vermelho-tempestade-sul-rs-sc-pr-1-12-como-receber-alerta-da-defesa-civil':

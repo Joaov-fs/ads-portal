@@ -1,3 +1,4 @@
+import { newsCagedNovembro2026 } from './caged-novembro-2026-perde-12-7-mil-vagas-primeiro-saldo-negativo-do-ano';
 import { newsVerao2027ElNino } from './verao-2027-el-nino-calor-acima-da-media-e-chuva-forte-no-sul-e-sudeste';
 import { newsLei15615Queimaduras } from './lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos';
 import { newsDeficitNovembro2026 } from './deficit-primario-novembro-r-9-1-bi-cai-55-e-acumulado-do-ano-fica-em-r-47-bi';
@@ -1266,4 +1267,5 @@ export const newsFiles = [
   newsLei15616StreamingSancionada,
   newsSubvencoesCombustiveis521Bi,
   newsVerao2027ElNino,
+  newsCagedNovembro2026,
 ] as const;
