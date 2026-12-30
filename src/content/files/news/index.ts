@@ -1,3 +1,4 @@
+import { newsVerao2027ElNino } from './verao-2027-el-nino-calor-acima-da-media-e-chuva-forte-no-sul-e-sudeste';
 import { newsLei15615Queimaduras } from './lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos';
 import { newsDeficitNovembro2026 } from './deficit-primario-novembro-r-9-1-bi-cai-55-e-acumulado-do-ano-fica-em-r-47-bi';
 import { newsAbono239MilPendentes } from './abono-salarial-239-mil-saques-pendentes-prazo-termina-em-30-12-r-263-milhoes';
@@ -1264,4 +1265,5 @@ export const newsFiles = [
   newsLei15617BndesInovacaoFat,
   newsLei15616StreamingSancionada,
   newsSubvencoesCombustiveis521Bi,
+  newsVerao2027ElNino,
 ] as const;

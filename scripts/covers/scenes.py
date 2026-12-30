@@ -8368,3 +8368,30 @@ def _():
         + g(1300, 130, 7, 1, tag('10 dias', 300, '#e8590c'), 'shs')
         + g(1230, 600, -5, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('verao-2027-el-nino', '#1f6f8b', (40, 90, 1100))
+def _():
+    rows = label_rows([('Período', 'jan a mar/2027'), ('Calor', 'acima da média'), ('Chuva no Sul', 'acima da média'), ('Chuva no Sudeste', 'acima da média'), ('Alerta por SMS', '40199')], 46, 170, 428, 64, 22, hl=(0, '#d0ebff'))
+    cloud = ('<g fill="#dfe6ee"><circle cx="-90" cy="20" r="80"/><circle cx="10" cy="-30" r="110"/><circle cx="120" cy="20" r="85"/>'
+             '<rect x="-150" y="20" width="330" height="85" rx="42"/></g>'
+             + ''.join(f'<path d="M{x} 130 l-22 55" stroke="#9ec5fe" stroke-width="13" stroke-linecap="round"/>' for x in (-120, -75, -20, 30, 110, 155))
+             + ''.join(f'<circle cx="{x}" cy="{y}" r="15" fill="#fff"/>' for x, y in ((-105, 230), (60, 240), (160, 215))))
+    sol = ('<circle r="95" fill="#ffd43b"/>' + ''.join(
+        f'<rect x="-9" y="-160" width="18" height="46" rx="9" fill="#ffd43b" transform="rotate({a})"/>' for a in range(0, 360, 45)))
+    termometro = ('<rect x="0" y="0" width="90" height="360" rx="45" fill="#fff"/><circle cx="45" cy="380" r="78" fill="#fff"/>'
+                  '<rect x="28" y="70" width="34" height="300" rx="17" fill="#dc2626"/><circle cx="45" cy="380" r="52" fill="#dc2626"/>'
+                  + ''.join(f'<rect x="70" y="{y}" width="34" height="7" rx="3" fill="#0b3b4d"/>' for y in range(60, 300, 40)))
+    screen = ('<rect x="14" y="60" width="222" height="380" rx="12" fill="#e7f5ff"/>'
+              '<text x="125" y="140" font-size="28" font-weight="800" text-anchor="middle" fill="#1864ab">DEFESA CIVIL</text>'
+              '<text x="125" y="260" font-size="62" font-weight="800" text-anchor="middle" fill="#2d3436">40199</text>'
+              '<text x="125" y="340" font-size="24" font-weight="700" text-anchor="middle" fill="#46504c">SMS com o CEP</text>')
+    return (
+        g(70, 100, -3, 1, doc(520, 580, 'VERÃO 2027', '#0b3b4d', rows))
+        + g(1060, 90, 0, 1, sol)
+        + g(1440, 300, 6, 0.9, termometro)
+        + g(790, 150, 0, 1, cloud)
+        + g(1090, 480, 8, 0.72, phone(screen=screen))
+        + g(720, 700, -5, 1, tag('EL NIÑO', 320, '#f4a261'))
+        + g(200, 760, -5, 1, pen(300), 'shs')
+    )

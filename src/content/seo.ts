@@ -312,6 +312,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Desenrola 3.0 passa na Câmara e vai ao Senado',
   'escala-5x2-comeca-16-12-stf-maioria-42-horas':
     'Escala 5x2 começa em 16/12 com 42 horas',
+  'verao-2027-el-nino-calor-acima-da-media-e-chuva-forte-no-sul-e-sudeste':
+    'Verão 2027: calor e chuva acima da média no Sul e SE',
   'temporal-inmet-alerta-laranja-16-12-sp-mg-rj-pr':
     'Alerta laranja de temporal em 16/12 no Sudeste',
   'sistema-s-retencao-vai-a-7-e-pode-cortar-300-mil-vagas-do-senai':
