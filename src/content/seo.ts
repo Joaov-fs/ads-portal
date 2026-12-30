@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-15602-sus-distribuira-cordao-de-girassol-para-pessoas-com-deficiencias-ocultas':
+    'Cordão de girassóis no SUS: Lei 15.602',
   'bc-emprestimo-no-pix-exige-autorizacao-e-espera-de-24-horas-a-partir-de-1-de-julho-de-2027':
     'Empréstimo no Pix só com autorização prévia',
   'lei-15600-safristas-mantem-bolsa-familia-renda-do-contrato-de-safra-fora-do-calculo':
