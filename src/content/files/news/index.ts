@@ -17,6 +17,7 @@ import { newsMaisCulturaEscolasPl533 } from './mais-cultura-nas-escolas-pl-533-2
 import { newsRecessoParlamentar2026 } from './recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027';
 import { newsBolsaFamiliaCalendario2027 } from './bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco';
 import { newsDecreto13219SalarioMinimo2027 } from './decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027';
+import { newsIbovespaDolar30Dezembro } from './ibovespa-fecha-2026-em-168-1-mil-pontos-alta-de-4-33-no-ano-dolar-a-r-5-73-em-30-12';
 import { newsIbovespaDolar28Dezembro } from './ibovespa-fecha-28-12-em-166-995-pontos-estavel-dolar-sobe-0-56-a-r-5-68';
 import { newsIbovespaDolar22Dezembro } from './ibovespa-fecha-22-12-em-165-9-mil-pontos-com-queda-de-0-86-e-dolar-fica-em-r-5-65';
 import { newsMp1408Brb } from './mp-1408-brb-caixa-emprestimo-r-3-bi-e-fundo-de-reserva-para-depositos';
@@ -1247,6 +1248,7 @@ export const newsFiles = [
   newsLei15601ContratoPrimeiroEmprego,
   newsLei15605SustentacaoOralHabeasCorpus,
   newsSalarioPaternidadeDecreto13213,
+  newsIbovespaDolar30Dezembro,
   newsIbovespaDolar28Dezembro,
   newsSisu2027Inscricoes19a23Janeiro,
   newsIpva2027MinasGerais,
