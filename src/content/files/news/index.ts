@@ -624,6 +624,7 @@ import { newsLei15597SimboloVisaoMonocular } from './lei-15597-simbolo-de-acessi
 import { newsGasDoPovoPrecosReferencia2027 } from './gas-do-povo-novos-precos-de-referencia-2027-revendas-portaria-mme-mf-7';
 import { newsBandeiraVerdeJaneiro2027 } from './bandeira-verde-em-janeiro-de-2027-aneel-conta-de-luz-sem-taxa-extra';
 import { newsLicencaPaternidade2027 } from './licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe';
+import { newsCopom2027Calendario } from './copom-2027-oito-reunioes-primeira-decisao-em-27-de-janeiro';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1248,4 +1249,5 @@ export const newsFiles = [
   newsAbono239MilPendentes,
   newsDeficitNovembro2026,
   newsLei15607EducacaoFinanceira,
+  newsCopom2027Calendario,
 ] as const;

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'copom-2027-oito-reunioes-primeira-decisao-em-27-de-janeiro':
+    'Copom 2027: 8 reuniões e decisão em 27/1',
   'deficit-primario-novembro-r-9-1-bi-cai-55-e-acumulado-do-ano-fica-em-r-47-bi':
     'Déficit primário cai 55% em novembro, a R$ 9,1 bi',
   'lei-15607-educacao-financeira-vira-tema-obrigatorio-no-ensino-fundamental-e-medio':
