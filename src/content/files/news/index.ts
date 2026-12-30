@@ -627,6 +627,7 @@ import { newsLicencaPaternidade2027 } from './licenca-paternidade-sobe-para-10-d
 import { newsCopom2027Calendario } from './copom-2027-oito-reunioes-primeira-decisao-em-27-de-janeiro';
 import { newsLei15600Safristas } from './lei-15600-safristas-mantem-bolsa-familia-renda-do-contrato-de-safra-fora-do-calculo';
 import { newsLei15602CordaoGirassol } from './lei-15602-sus-distribuira-cordao-de-girassol-para-pessoas-com-deficiencias-ocultas';
+import { newsLei15599AfrmmNorteNordeste } from './lei-15599-prorroga-ate-2031-isencao-do-afrmm-para-cargas-no-norte-e-nordeste';
 import { newsBcEmprestimoNoPix } from './bc-emprestimo-no-pix-exige-autorizacao-e-espera-de-24-horas-a-partir-de-1-de-julho-de-2027';
 
 export const newsFiles = [
@@ -1256,4 +1257,5 @@ export const newsFiles = [
   newsLei15600Safristas,
   newsBcEmprestimoNoPix,
   newsLei15602CordaoGirassol,
+  newsLei15599AfrmmNorteNordeste,
 ] as const;
