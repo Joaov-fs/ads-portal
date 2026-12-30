@@ -629,6 +629,7 @@ import { newsLei15600Safristas } from './lei-15600-safristas-mantem-bolsa-famili
 import { newsLei15602CordaoGirassol } from './lei-15602-sus-distribuira-cordao-de-girassol-para-pessoas-com-deficiencias-ocultas';
 import { newsLei15599AfrmmNorteNordeste } from './lei-15599-prorroga-ate-2031-isencao-do-afrmm-para-cargas-no-norte-e-nordeste';
 import { newsBcEmprestimoNoPix } from './bc-emprestimo-no-pix-exige-autorizacao-e-espera-de-24-horas-a-partir-de-1-de-julho-de-2027';
+import { newsLei15617BndesInovacaoFat } from './lei-15617-bndes-inovacao-fat-tr-prorrogada-ate-2030';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1258,4 +1259,5 @@ export const newsFiles = [
   newsBcEmprestimoNoPix,
   newsLei15602CordaoGirassol,
   newsLei15599AfrmmNorteNordeste,
+  newsLei15617BndesInovacaoFat,
 ] as const;
