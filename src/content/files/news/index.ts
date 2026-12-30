@@ -630,6 +630,7 @@ import { newsLei15602CordaoGirassol } from './lei-15602-sus-distribuira-cordao-d
 import { newsLei15599AfrmmNorteNordeste } from './lei-15599-prorroga-ate-2031-isencao-do-afrmm-para-cargas-no-norte-e-nordeste';
 import { newsBcEmprestimoNoPix } from './bc-emprestimo-no-pix-exige-autorizacao-e-espera-de-24-horas-a-partir-de-1-de-julho-de-2027';
 import { newsLei15617BndesInovacaoFat } from './lei-15617-bndes-inovacao-fat-tr-prorrogada-ate-2030';
+import { newsLei15616StreamingSancionada } from './lei-15616-streaming-sancionada-condecine-cota-brasileira-vetos';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1260,4 +1261,5 @@ export const newsFiles = [
   newsLei15602CordaoGirassol,
   newsLei15599AfrmmNorteNordeste,
   newsLei15617BndesInovacaoFat,
+  newsLei15616StreamingSancionada,
 ] as const;

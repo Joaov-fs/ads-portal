@@ -136,6 +136,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   // Notícias
   'lei-15602-sus-distribuira-cordao-de-girassol-para-pessoas-com-deficiencias-ocultas':
     'Cordão de girassóis no SUS: Lei 15.602',
+  'lei-15616-streaming-sancionada-condecine-cota-brasileira-vetos':
+    'Lei do streaming sancionada: Lei 15.616 e vetos',
   'lei-15617-bndes-inovacao-fat-tr-prorrogada-ate-2030':
     'Lei 15.617 prorroga TR do FAT no BNDES até 2030',
   'lei-15599-prorroga-ate-2031-isencao-do-afrmm-para-cargas-no-norte-e-nordeste':
