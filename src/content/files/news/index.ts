@@ -1,3 +1,4 @@
+import { newsFeriados2027 } from './feriados-2027-dez-nacionais-tres-caem-no-sabado-carnaval-em-8-e-9-de-fevereiro';
 import { newsCagedNovembro2026 } from './caged-novembro-2026-perde-12-7-mil-vagas-primeiro-saldo-negativo-do-ano';
 import { newsVerao2027ElNino } from './verao-2027-el-nino-calor-acima-da-media-e-chuva-forte-no-sul-e-sudeste';
 import { newsLei15615Queimaduras } from './lei-15615-sus-assistencia-integral-vitimas-de-queimaduras-vetos';
@@ -1268,4 +1269,5 @@ export const newsFiles = [
   newsSubvencoesCombustiveis521Bi,
   newsVerao2027ElNino,
   newsCagedNovembro2026,
+  newsFeriados2027,
 ] as const;
