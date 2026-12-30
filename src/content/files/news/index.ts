@@ -625,6 +625,7 @@ import { newsGasDoPovoPrecosReferencia2027 } from './gas-do-povo-novos-precos-de
 import { newsBandeiraVerdeJaneiro2027 } from './bandeira-verde-em-janeiro-de-2027-aneel-conta-de-luz-sem-taxa-extra';
 import { newsLicencaPaternidade2027 } from './licenca-paternidade-sobe-para-10-dias-em-1-1-2027-lei-15371-quem-recebe';
 import { newsCopom2027Calendario } from './copom-2027-oito-reunioes-primeira-decisao-em-27-de-janeiro';
+import { newsLei15600Safristas } from './lei-15600-safristas-mantem-bolsa-familia-renda-do-contrato-de-safra-fora-do-calculo';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1250,4 +1251,5 @@ export const newsFiles = [
   newsDeficitNovembro2026,
   newsLei15607EducacaoFinanceira,
   newsCopom2027Calendario,
+  newsLei15600Safristas,
 ] as const;
