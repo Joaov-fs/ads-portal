@@ -146,6 +146,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Empréstimo no Pix só com autorização prévia',
   'lei-15600-safristas-mantem-bolsa-familia-renda-do-contrato-de-safra-fora-do-calculo':
     'Lei 15.600 mantém Bolsa Família de safrista',
+  'subvencoes-aos-combustiveis-somam-r-52-1-bi-e-tesouro-fala-em-retirada-futura':
+    'Subvenção a combustíveis soma R$ 52,1 bi em 2026',
   'copom-2027-oito-reunioes-primeira-decisao-em-27-de-janeiro':
     'Copom 2027: 8 reuniões e decisão em 27/1',
   'deficit-primario-novembro-r-9-1-bi-cai-55-e-acumulado-do-ano-fica-em-r-47-bi':
