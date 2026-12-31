@@ -1,4 +1,5 @@
 import { newsMp1407MegaDaVirada } from './mp-1407-mega-da-virada-premio-r-1-bilhao-regra-de-3-11-aposta-ate-31-12';
+import { newsStfDecisoesIndividuais } from './stf-julga-ate-8-1-limite-das-decisoes-individuais-placar-2-a-1-vista-de-mendonca';
 import { newsFeriados2027 } from './feriados-2027-dez-nacionais-tres-caem-no-sabado-carnaval-em-8-e-9-de-fevereiro';
 import { newsCagedNovembro2026 } from './caged-novembro-2026-perde-12-7-mil-vagas-primeiro-saldo-negativo-do-ano';
 import { newsVerao2027ElNino } from './verao-2027-el-nino-calor-acima-da-media-e-chuva-forte-no-sul-e-sudeste';
@@ -1276,4 +1277,5 @@ export const newsFiles = [
   newsVerao2027ElNino,
   newsCagedNovembro2026,
   newsFeriados2027,
+  newsStfDecisoesIndividuais,
 ] as const;

@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-julga-ate-8-1-limite-das-decisoes-individuais-placar-2-a-1-vista-de-mendonca':
+    'STF julga limite às decisões individuais até 8/1',
   'feriados-2027-dez-nacionais-tres-caem-no-sabado-carnaval-em-8-e-9-de-fevereiro':
     'Feriados 2027: 10 nacionais e Carnaval em 8 e 9/2',
   'lei-15602-sus-distribuira-cordao-de-girassol-para-pessoas-com-deficiencias-ocultas':
