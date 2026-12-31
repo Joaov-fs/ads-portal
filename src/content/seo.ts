@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'chuva-no-sul-ate-4-de-janeiro-rs-tem-100-a-200-mm-e-178-ocorrencias':
+    'Chuva no Sul até 4/1: RS terá 100 a 200 mm',
   'lei-15-619-alerta-pri-celular-desaparecidos-sancionada-operadoras-envio-gratuito':
     'Lei 15.619: alerta no celular para desaparecidos',
   'lei-15-620-minha-casa-minha-vida-prioridade-criancas-com-cancer-vale-em-180-dias':
