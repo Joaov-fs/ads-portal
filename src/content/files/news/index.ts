@@ -1,3 +1,4 @@
+import { newsMp1407MegaDaVirada } from './mp-1407-mega-da-virada-premio-r-1-bilhao-regra-de-3-11-aposta-ate-31-12';
 import { newsFeriados2027 } from './feriados-2027-dez-nacionais-tres-caem-no-sabado-carnaval-em-8-e-9-de-fevereiro';
 import { newsCagedNovembro2026 } from './caged-novembro-2026-perde-12-7-mil-vagas-primeiro-saldo-negativo-do-ano';
 import { newsVerao2027ElNino } from './verao-2027-el-nino-calor-acima-da-media-e-chuva-forte-no-sul-e-sudeste';
@@ -1250,6 +1251,7 @@ export const newsFiles = [
   newsLei15605SustentacaoOralHabeasCorpus,
   newsSalarioPaternidadeDecreto13213,
   newsLei15618MotoristasProfissionais,
+  newsMp1407MegaDaVirada,
   newsIbovespaDolar30Dezembro,
   newsIbovespaDolar28Dezembro,
   newsSisu2027Inscricoes19a23Janeiro,

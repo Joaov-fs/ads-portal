@@ -174,6 +174,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Recesso do Congresso vai de 23/12 a 1º/02/2027',
   'lei-15618-sancionada-sem-vetos-motoristas-profissionais-e-agro-carga-acima-do-limite-em-propriedade':
     'Lei 15.618 vale: padrão do fabricante a motoristas',
+  'mp-1407-mega-da-virada-premio-r-1-bilhao-regra-de-3-11-aposta-ate-31-12':
+    'MP 1.407 e Mega da Virada: prêmio segue em R$ 1 bi',
   'ibovespa-fecha-2026-em-168-1-mil-pontos-alta-de-4-33-no-ano-dolar-a-r-5-73-em-30-12':
     'Ibovespa fecha 2026 em alta de 4,33%; dólar R$ 5,73',
   'ibovespa-fecha-28-12-em-166-995-pontos-estavel-dolar-sobe-0-56-a-r-5-68':
