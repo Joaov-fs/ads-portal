@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mp-1412-etanol-subvencao-limitada-a-r-1-2-bi-so-produtores-habilitados-pela-anp':
+    'MP 1.412: subvenção ao etanol só a habilitados ANP',
+  'lei-15621-copa-feminina-2027-isenta-tributos-ate-2029-e-bens-ate-us-2200':
+    'Lei 15.621 isenta tributos da Copa Feminina 2027',
   'chuva-no-sul-ate-4-de-janeiro-rs-tem-100-a-200-mm-e-178-ocorrencias':
     'Chuva no Sul até 4/1: RS terá 100 a 200 mm',
   'lei-15-619-alerta-pri-celular-desaparecidos-sancionada-operadoras-envio-gratuito':

@@ -112,6 +112,8 @@ import { newsBolsaFamiliaDezembroNumeros } from './bolsa-familia-dezembro-19-02-
 import { newsPec26AjusteFiscalSenado } from './pec-26-ajuste-fiscal-senado-vota-10-12-emendas-corte-10';
 import { newsSisu2027Inscricoes19a23Janeiro } from './sisu-2027-inscricoes-de-19-a-23-de-janeiro-notas-do-enem-2024-2025-ou-2026';
 import { newsChuvaSulInmetJaneiro2027 } from './chuva-no-sul-ate-4-de-janeiro-rs-tem-100-a-200-mm-e-178-ocorrencias';
+import { newsMp1412EtanolSubvencao } from './mp-1412-etanol-subvencao-limitada-a-r-1-2-bi-so-produtores-habilitados-pela-anp';
+import { newsLei15621CopaFeminina } from './lei-15621-copa-feminina-2027-isenta-tributos-ate-2029-e-bens-ate-us-2200';
 import { newsGasolinaDesoneracaoJaneiro2027 } from './gasolina-desoneracao-ate-31-1-desconto-cai-de-r-0-89-para-r-0-79-por-litro';
 import { newsGasolinaDesoneracaoAte31Dezembro } from './gasolina-sem-tributos-prorrogada-ate-31-12-decreto-13200';
 import { newsStreamingAprovadoSenado } from './streaming-aprovado-no-senado-condecine-ate-3-cota-10-vai-a-sancao';
@@ -1288,4 +1290,6 @@ export const newsFiles = [
   newsLei15620MinhaCasaCancer,
   newsGasolinaDesoneracaoJaneiro2027,
   newsChuvaSulInmetJaneiro2027,
+  newsMp1412EtanolSubvencao,
+  newsLei15621CopaFeminina,
 ] as const;
