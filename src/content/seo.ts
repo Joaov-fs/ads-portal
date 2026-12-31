@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'mei-retorno-ao-simei-ate-29-1-limite-sobe-a-r-110-mil-e-das-de-dezembro-vence-20-1':
+    'MEI: volta ao Simei até 29/1 e limite de R$ 110 mil',
   'stf-julga-ate-8-1-limite-das-decisoes-individuais-placar-2-a-1-vista-de-mendonca':
     'STF julga limite às decisões individuais até 8/1',
   'feriados-2027-dez-nacionais-tres-caem-no-sabado-carnaval-em-8-e-9-de-fevereiro':

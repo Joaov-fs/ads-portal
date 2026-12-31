@@ -8395,3 +8395,14 @@ def _():
         + g(720, 700, -5, 1, tag('EL NIÑO', 320, '#f4a261'))
         + g(200, 760, -5, 1, pen(300), 'shs')
     )
+
+
+@scene('mei-simei-retorno-29-janeiro-2027', '#5b3f8c', (60, 100, 760))
+def _():
+    rows = label_rows([('DAS de dezembro', 'vence 20/01'), ('Retorno ao Simei', 'até 29/01'), ('Limite em 2027', 'R$ 110 mil'), ('Limite em 2026', 'R$ 81 mil')], 46, 170, 408, 64, 21, hl=(1, '#e9defa'))
+    return (
+        g(70, 100, -3, 1, doc(500, 580, 'MEI EM JANEIRO', '#5b3f8c', rows))
+        + g(700, 110, 4, 1, calendar_month('JANEIRO 2027', 5, 31, marks=(20, 29), accent='#5b3f8c', mark_color='#e8590c'))
+        + g(1300, 130, 7, 1, tag('R$ 110 mil', 330, '#e8590c'), 'shs')
+        + g(1230, 600, -5, 1, coins_stack(3), 'sh')
+    )
