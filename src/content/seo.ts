@@ -134,6 +134,10 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'lei-15-619-alerta-pri-celular-desaparecidos-sancionada-operadoras-envio-gratuito':
+    'Lei 15.619: alerta no celular para desaparecidos',
+  'lei-15-620-minha-casa-minha-vida-prioridade-criancas-com-cancer-vale-em-180-dias':
+    'Lei 15.620: Minha Casa e câncer infantil',
   'mei-retorno-ao-simei-ate-29-1-limite-sobe-a-r-110-mil-e-das-de-dezembro-vence-20-1':
     'MEI: volta ao Simei até 29/1 e limite de R$ 110 mil',
   'stf-julga-ate-8-1-limite-das-decisoes-individuais-placar-2-a-1-vista-de-mendonca':

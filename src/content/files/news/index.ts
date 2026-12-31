@@ -1,3 +1,5 @@
+import { newsLei15619AlertaPri } from './lei-15-619-alerta-pri-celular-desaparecidos-sancionada-operadoras-envio-gratuito';
+import { newsLei15620MinhaCasaCancer } from './lei-15-620-minha-casa-minha-vida-prioridade-criancas-com-cancer-vale-em-180-dias';
 import { newsMp1407MegaDaVirada } from './mp-1407-mega-da-virada-premio-r-1-bilhao-regra-de-3-11-aposta-ate-31-12';
 import { newsStfDecisoesIndividuais } from './stf-julga-ate-8-1-limite-das-decisoes-individuais-placar-2-a-1-vista-de-mendonca';
 import { newsMeiRetornoSimei29Janeiro } from './mei-retorno-ao-simei-ate-29-1-limite-sobe-a-r-110-mil-e-das-de-dezembro-vence-20-1';
@@ -1280,4 +1282,6 @@ export const newsFiles = [
   newsFeriados2027,
   newsStfDecisoesIndividuais,
   newsMeiRetornoSimei29Janeiro,
+  newsLei15619AlertaPri,
+  newsLei15620MinhaCasaCancer,
 ] as const;
