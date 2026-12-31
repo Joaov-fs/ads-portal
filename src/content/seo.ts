@@ -1102,6 +1102,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Nano até R$ 55 mil e MEI de R$ 110 mil em 2027',
   'pnad-desemprego-3o-trimestre-5-2-menor-desde-2012-103-6-milhoes-ocupados':
     'Desemprego cai a 5,2%, o menor desde 2012',
+  'gasolina-desoneracao-ate-31-1-desconto-cai-de-r-0-89-para-r-0-79-por-litro':
+    'Gasolina: desconto cai a R$ 0,79 por litro em jan',
   'gasolina-sem-tributos-vence-9-11-r-0-89-por-litro-prorrogacao-nao-confirmada':
     'Gasolina sem tributos vale até 9/11: R$ 0,89/L',
   'chuva-forte-aviso-amarelo-inmet-centro-oeste-sudeste-13-e-14-de-novembro':
