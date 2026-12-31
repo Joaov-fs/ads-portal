@@ -8406,3 +8406,14 @@ def _():
         + g(1300, 130, 7, 1, tag('R$ 110 mil', 330, '#e8590c'), 'shs')
         + g(1230, 600, -5, 1, coins_stack(3), 'sh')
     )
+
+
+@scene('bc-neon-chaves-pix-2026', '#3d405b', (80, 100, 620))
+def _():
+    rows = label_rows([('Chaves Pix expostas', '471 mil'), ('Período', '1º/8 a 27/11'), ('Dados expostos', 'cadastrais'), ('Senhas e saldos', 'não acessados')], 46, 170, 408, 64, 21, hl=(0, '#e4e5ee'))
+    return (
+        g(110, 120, -4, 1, doc(500, 580, 'INCIDENTE COM CHAVES PIX', '#3d405b', rows))
+        + g(700, 110, 5, 1, tag('471 mil', 300, '#e8590c'))
+        + g(1250, 100, 6, 1, phone(250, 500, phone_screen('Chave Pix', 'Cadastro', 'nome, CPF e conta', '#3d405b', check=False)))
+        + g(880, 470, -4, 1, stamp('ATENÇÃO', 320, '#d63031', -7))
+    )

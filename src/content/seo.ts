@@ -238,6 +238,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Dólar fecha a R$ 5,66 e Ibovespa estável em 18/12',
   'minha-casa-minha-vida-conselho-fgts-juros-teto-290-mil':
     'Minha Casa, Minha Vida: teto de R$ 290 mil',
+  'bc-neon-471-mil-chaves-pix-dados-cadastrais-expostos':
+    'BC: dados de 471 mil chaves Pix da Neon expostos',
   'cmn-reduz-juros-minha-casa-minha-vida-faixa-3-fundo-social-30-12':
     'CMN corta juros do Minha Casa, Minha Vida na faixa 3',
   'orcamento-2027-comissao-aprova-bolsa-familia-r-16-7-bi':

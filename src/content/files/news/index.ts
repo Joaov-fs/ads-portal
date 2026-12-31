@@ -646,6 +646,7 @@ import { newsBcEmprestimoNoPix } from './bc-emprestimo-no-pix-exige-autorizacao-
 import { newsLei15617BndesInovacaoFat } from './lei-15617-bndes-inovacao-fat-tr-prorrogada-ate-2030';
 import { newsLei15616StreamingSancionada } from './lei-15616-streaming-sancionada-condecine-cota-brasileira-vetos';
 import { newsSubvencoesCombustiveis521Bi } from './subvencoes-aos-combustiveis-somam-r-52-1-bi-e-tesouro-fala-em-retirada-futura';
+import { newsBcNeon471MilChavesPix } from './bc-neon-471-mil-chaves-pix-dados-cadastrais-expostos';
 import { newsCmnJurosMcmvFaixa3FundoSocial } from './cmn-reduz-juros-minha-casa-minha-vida-faixa-3-fundo-social-30-12';
 
 export const newsFiles = [
@@ -1294,4 +1295,5 @@ export const newsFiles = [
   newsMp1412EtanolSubvencao,
   newsLei15621CopaFeminina,
   newsCmnJurosMcmvFaixa3FundoSocial,
+  newsBcNeon471MilChavesPix,
 ] as const;
