@@ -278,6 +278,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Estatuto do Aprendiz vai à sanção',
   'minha-casa-minha-vida-cancer-infantil-prioridade-pl-5621':
     'Minha Casa: prioridade a criança com câncer',
+  'ldo-2027-sancionada-lei-15623-meta-de-r-73-2-bi-e-veto-a-emendas-de-bancada-ate-31-1':
+    'LDO 2027 sancionada: meta de R$ 73,2 bi e vetos',
   'ldo-2027-aprovada-meta-de-r-73-2-bi-o-que-nao-pode-ser-cortado':
     'LDO 2027: meta de R$ 73,2 bi e o que fica protegido',
   'contas-externas-novembro-2026-deficit-de-us-4-4-bi-investimento-direto-de-us-11-3-bi':

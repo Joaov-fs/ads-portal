@@ -650,6 +650,7 @@ import { newsLei15616StreamingSancionada } from './lei-15616-streaming-sancionad
 import { newsSubvencoesCombustiveis521Bi } from './subvencoes-aos-combustiveis-somam-r-52-1-bi-e-tesouro-fala-em-retirada-futura';
 import { newsBcNeon471MilChavesPix } from './bc-neon-471-mil-chaves-pix-dados-cadastrais-expostos';
 import { newsCmnJurosMcmvFaixa3FundoSocial } from './cmn-reduz-juros-minha-casa-minha-vida-faixa-3-fundo-social-30-12';
+import { newsLdo2027Sancionada } from './ldo-2027-sancionada-lei-15623-meta-de-r-73-2-bi-e-veto-a-emendas-de-bancada-ate-31-1';
 import { newsPosse5JanGramadoSemGrades } from './posse-5-de-janeiro-gramado-sem-grades-50-mil-no-congresso-e-500-mil-na-esplanada';
 
 export const newsFiles = [
@@ -1302,4 +1303,5 @@ export const newsFiles = [
   newsPosse5JanGramadoSemGrades,
   newsSimplesCgsn200Marco2027,
   newsStfAdiaCbsIbsMarco2027,
+  newsLdo2027Sancionada,
 ] as const;
