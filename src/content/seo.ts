@@ -1422,6 +1422,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Lei 15.598: limite de 35 anos em concurso de PM',
   'lei-15597-simbolo-de-acessibilidade-visao-monocular-obrigatorio-em-locais-e-servicos':
     'Lei 15.597: símbolo da visão monocular em locais',
+  'mega-da-virada-sete-apostas-dividem-r-905-milhoes-sena-paga-r-129-3-milhoes':
+    'Mega da Virada: 7 apostas dividem R$ 905 milhões',
 };
 
 /** Título usado em <title>, Open Graph e Twitter; cai para o título completo. */
