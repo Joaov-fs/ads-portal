@@ -311,6 +311,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Ibovespa sobe 0,70% e dólar fica em R$ 5,77',
   'mercados-digitais-pl-4675-senado-aprova-39-a-34-vai-a-sancao':
     'Big techs: Senado aprova regras do Cade',
+  'cadunico-2027-renda-de-ate-r-871-50-por-pessoa-gas-do-povo-e-tarifa-social':
+    'CadÚnico 2027: renda de até R$ 871,50 por pessoa',
   'lei-15588-sancionada-lci-lca-ir-5-o-que-vale-em-2027':
     'Lei sancionada: IR de 5% em LCI e LCA em 2027',
   'ultraprocessados-alerta-alto-potencial-cancerigeno-pl-2722':
