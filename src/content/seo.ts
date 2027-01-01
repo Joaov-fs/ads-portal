@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'simples-nacional-res-cgsn-200-cbs-e-ibs-so-em-1-de-marco-e-regime-de-caixa-acaba':
+    'Simples: CBS e IBS só em 1º/3/2027 (CGSN 200)',
   'stf-adia-cbs-e-ibs-para-1-de-marco-de-2027-pis-e-cofins-seguem-em-janeiro-e-fevereiro':
     'STF adia CBS e IBS para 1º de março de 2027',
   'mp-1412-etanol-subvencao-limitada-a-r-1-2-bi-so-produtores-habilitados-pela-anp':
