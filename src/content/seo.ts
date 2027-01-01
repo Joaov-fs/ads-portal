@@ -189,6 +189,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco':
     'Bolsa Família: janeiro paga de 18 a 21/01',
   'inss-calendario-janeiro-2027-25-1-a-5-2': 'INSS paga janeiro de 25/1 a 5/2',
+  'enamed-2027-prova-16-de-maio-inscricoes-6-1-a-1-2':
+    'Enamed 2027: prova em 16/5, inscrições até 1/2',
   'decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027':
     'Salário mínimo de 2027 será de R$ 1.743',
   'recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027':
