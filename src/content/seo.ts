@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'stf-adia-cbs-e-ibs-para-1-de-marco-de-2027-pis-e-cofins-seguem-em-janeiro-e-fevereiro':
+    'STF adia CBS e IBS para 1º de março de 2027',
   'mp-1412-etanol-subvencao-limitada-a-r-1-2-bi-so-produtores-habilitados-pela-anp':
     'MP 1.412: subvenção ao etanol só a habilitados ANP',
   'lei-15621-copa-feminina-2027-isenta-tributos-ate-2029-e-bens-ate-us-2200':

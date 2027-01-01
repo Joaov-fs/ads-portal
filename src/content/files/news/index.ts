@@ -1,6 +1,7 @@
 import { newsLei15619AlertaPri } from './lei-15-619-alerta-pri-celular-desaparecidos-sancionada-operadoras-envio-gratuito';
 import { newsLei15620MinhaCasaCancer } from './lei-15-620-minha-casa-minha-vida-prioridade-criancas-com-cancer-vale-em-180-dias';
 import { newsMp1407MegaDaVirada } from './mp-1407-mega-da-virada-premio-r-1-bilhao-regra-de-3-11-aposta-ate-31-12';
+import { newsStfAdiaCbsIbsMarco2027 } from './stf-adia-cbs-e-ibs-para-1-de-marco-de-2027-pis-e-cofins-seguem-em-janeiro-e-fevereiro';
 import { newsStfDecisoesIndividuais } from './stf-julga-ate-8-1-limite-das-decisoes-individuais-placar-2-a-1-vista-de-mendonca';
 import { newsMeiRetornoSimei29Janeiro } from './mei-retorno-ao-simei-ate-29-1-limite-sobe-a-r-110-mil-e-das-de-dezembro-vence-20-1';
 import { newsFeriados2027 } from './feriados-2027-dez-nacionais-tres-caem-no-sabado-carnaval-em-8-e-9-de-fevereiro';
@@ -1298,4 +1299,5 @@ export const newsFiles = [
   newsCmnJurosMcmvFaixa3FundoSocial,
   newsBcNeon471MilChavesPix,
   newsPosse5JanGramadoSemGrades,
+  newsStfAdiaCbsIbsMarco2027,
 ] as const;
