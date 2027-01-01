@@ -23,6 +23,7 @@ import { newsStfDinoDestaqueReformaTributaria } from './stf-dino-destaque-reform
 import { newsMaisCulturaEscolasPl533 } from './mais-cultura-nas-escolas-pl-533-2024-vai-a-sancao';
 import { newsRecessoParlamentar2026 } from './recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027';
 import { newsBolsaFamiliaCalendario2027 } from './bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco';
+import { newsInssCalendarioJaneiro2027 } from './inss-calendario-janeiro-2027-25-1-a-5-2';
 import { newsDecreto13219SalarioMinimo2027 } from './decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027';
 import { newsLei15618MotoristasProfissionais } from './lei-15618-sancionada-sem-vetos-motoristas-profissionais-e-agro-carga-acima-do-limite-em-propriedade';
 import { newsIbovespaDolar30Dezembro } from './ibovespa-fecha-2026-em-168-1-mil-pontos-alta-de-4-33-no-ano-dolar-a-r-5-73-em-30-12';
@@ -1251,6 +1252,7 @@ export const newsFiles = [
   newsRecessoParlamentar2026,
   newsBolsaFamiliaCalendario2027,
   newsDecreto13219SalarioMinimo2027,
+  newsInssCalendarioJaneiro2027,
   newsIpca15Dezembro2026Resultado,
   newsLicencaPaternidade2027,
   newsBandeiraVerdeJaneiro2027,

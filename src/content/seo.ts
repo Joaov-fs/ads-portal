@@ -188,6 +188,7 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Bancos fecham 31/12 e 1º/1 e voltam em 4/1',
   'bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco':
     'Bolsa Família: janeiro paga de 18 a 21/01',
+  'inss-calendario-janeiro-2027-25-1-a-5-2': 'INSS paga janeiro de 25/1 a 5/2',
   'decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027':
     'Salário mínimo de 2027 será de R$ 1.743',
   'recesso-parlamentar-comissao-representativa-23-12-a-1-2-2027':
