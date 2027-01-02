@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'bolsa-familia-1-09-milhao-de-familias-saem-em-janeiro-de-2027-68-por-renda-acima-do-limite':
+    'Bolsa Família: 1,09 milhão de famílias saem',
   'poupanca-rendeu-8-24-em-2026-cdb-e-tesouro-selic-ficaram-perto-de-11-5-por-cento':
     'Poupança rendeu 8,24% em 2026; CDB passou de 11%',
   'inmet-aviso-tempestade-21-estados-2-1-calor-vermelho-ate-5-1':

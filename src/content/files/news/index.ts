@@ -27,6 +27,7 @@ import { newsEnamed2027Edital } from './enamed-2027-prova-16-de-maio-inscricoes-
 import { newsPacoteFiscalVigencia2027 } from './pacote-fiscal-vale-desde-1-1-2027-o-que-vem-em-marco-e-abril';
 import { newsInmetTempestade2Janeiro } from './inmet-aviso-tempestade-21-estados-2-1-calor-vermelho-ate-5-1';
 import { newsPoupanca2026RendaFixa } from './poupanca-rendeu-8-24-em-2026-cdb-e-tesouro-selic-ficaram-perto-de-11-5-por-cento';
+import { newsBolsaFamiliaSaidasJaneiro2027 } from './bolsa-familia-1-09-milhao-de-familias-saem-em-janeiro-de-2027-68-por-renda-acima-do-limite';
 import { newsCadUnico2027Renda871 } from './cadunico-2027-renda-de-ate-r-871-50-por-pessoa-gas-do-povo-e-tarifa-social';
 import { newsInssCalendarioJaneiro2027 } from './inss-calendario-janeiro-2027-25-1-a-5-2';
 import { newsDecreto13219SalarioMinimo2027 } from './decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027';
@@ -1318,4 +1319,5 @@ export const newsFiles = [
   newsPacoteFiscalVigencia2027,
   newsInmetTempestade2Janeiro,
   newsPoupanca2026RendaFixa,
+  newsBolsaFamiliaSaidasJaneiro2027,
 ] as const;
