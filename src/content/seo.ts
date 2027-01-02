@@ -134,6 +134,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
   'simples-nacional-e-fator-r-como-pagar-menos-imposto':
     'Simples Nacional e Fator R: como pagar menos',
   // Notícias
+  'pacote-fiscal-vale-desde-1-1-2027-o-que-vem-em-marco-e-abril':
+    'Pacote fiscal: o que vale desde 1º/1 e o que vem',
   'simples-nacional-res-cgsn-200-cbs-e-ibs-so-em-1-de-marco-e-regime-de-caixa-acaba':
     'Simples: CBS e IBS só em 1º/3/2027 (CGSN 200)',
   'stf-adia-cbs-e-ibs-para-1-de-marco-de-2027-pis-e-cofins-seguem-em-janeiro-e-fevereiro':
