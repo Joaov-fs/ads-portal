@@ -25,6 +25,7 @@ import { newsRecessoParlamentar2026 } from './recesso-parlamentar-comissao-repre
 import { newsBolsaFamiliaCalendario2027 } from './bolsa-familia-janeiro-18-a-21-fevereiro-15-a-18-novo-modelo-em-marco';
 import { newsEnamed2027Edital } from './enamed-2027-prova-16-de-maio-inscricoes-6-1-a-1-2';
 import { newsPacoteFiscalVigencia2027 } from './pacote-fiscal-vale-desde-1-1-2027-o-que-vem-em-marco-e-abril';
+import { newsInmetTempestade2Janeiro } from './inmet-aviso-tempestade-21-estados-2-1-calor-vermelho-ate-5-1';
 import { newsCadUnico2027Renda871 } from './cadunico-2027-renda-de-ate-r-871-50-por-pessoa-gas-do-povo-e-tarifa-social';
 import { newsInssCalendarioJaneiro2027 } from './inss-calendario-janeiro-2027-25-1-a-5-2';
 import { newsDecreto13219SalarioMinimo2027 } from './decreto-13219-salario-minimo-r-1743-a-partir-de-1-1-2027';
@@ -1314,4 +1315,5 @@ export const newsFiles = [
   newsEnamed2027Edital,
   newsCadUnico2027Renda871,
   newsPacoteFiscalVigencia2027,
+  newsInmetTempestade2Janeiro,
 ] as const;
