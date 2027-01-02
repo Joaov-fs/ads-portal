@@ -660,6 +660,7 @@ import { newsCmnJurosMcmvFaixa3FundoSocial } from './cmn-reduz-juros-minha-casa-
 import { newsLdo2027Sancionada } from './ldo-2027-sancionada-lei-15623-meta-de-r-73-2-bi-e-veto-a-emendas-de-bancada-ate-31-1';
 import { newsMegaDaViradaResultado2027 } from './mega-da-virada-sete-apostas-dividem-r-905-milhoes-sena-paga-r-129-3-milhoes';
 import { newsPosse5JanGramadoSemGrades } from './posse-5-de-janeiro-gramado-sem-grades-50-mil-no-congresso-e-500-mil-na-esplanada';
+import { newsSenadoMesa1Fevereiro2027 } from './senado-elege-mesa-em-1-2-54-senadores-tomam-posse-presidente-precisa-de-41-votos';
 
 export const newsFiles = [
   newsMpBetsDevolucaoOutorga,
@@ -1320,4 +1321,5 @@ export const newsFiles = [
   newsInmetTempestade2Janeiro,
   newsPoupanca2026RendaFixa,
   newsBolsaFamiliaSaidasJaneiro2027,
+  newsSenadoMesa1Fevereiro2027,
 ] as const;

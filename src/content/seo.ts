@@ -188,6 +188,8 @@ export const metaTitles: Readonly<Record<string, string>> = {
     'Abono Salarial 2026: saque vai até 30/12',
   'posse-5-de-janeiro-gramado-sem-grades-50-mil-no-congresso-e-500-mil-na-esplanada':
     'Posse de 5/1: sem grades e 50 mil no gramado',
+  'senado-elege-mesa-em-1-2-54-senadores-tomam-posse-presidente-precisa-de-41-votos':
+    'Senado elege presidente em 1º/2: vitória exige 41',
   'esplanada-dos-ministerios-fechada-de-30-12-a-6-1-revista-obrigatoria-posse':
     'Esplanada fechada de 30/12 a 6/1, com revista',
   'igp-m-dezembro-0-43-fecha-2026-em-6-73-aluguel-de-r-2-000-vai-a-r-2-134-60':
